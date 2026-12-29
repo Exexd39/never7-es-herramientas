@@ -1,0 +1,210 @@
+text area offset and size:
+0x770
+0xD8C
+0x4C
+???gMakoto... Makoto...h%K%P
+
+0x58
+Alguien est„@ diciendo mi nombre.%K%P
+
+0x64
+... „GQui„An es?%K%N
+
+0x70
+„GEs... la voz de Haruka?%K%P
+
+0x7C
+Harukag„HMakoto! „HMakoto!h%K%P
+
+0x88
+(Ugh... d„Ajame dormir un poco m„@s. Anoche me acost„A%Ntarde.)%K%P
+
+0x94
+Cuando intento darme vuelta en la cama, algo me lo%Nimpide.%K%P
+
+0xA0
+Harukag„HOye, Makoto! „HMakoto!h%K%P
+
+0xAC
+Haruka me agarra de los hombros y me sacude de un%Nlado a otro.%K%P
+
+0xB8
+Y-Ya entend„B...%K%N
+
+0xC4
+Ya me levanto, ya me levanto, as„B que...%K%P
+
+0xD8
+„HQ-Qu„A...!%K%P
+
+0xF4
+Cuando me incorporo y abro los ojos, a unos%Ncent„Bmetros de m„B veo... „H„Gla cara de Haruka?!%K%P
+
+0x100
+Harukag„HKyaa...!h%K%P
+
+0x334
+Auuu...%K%NNos chocamos las frentes.%K%P
+
+0x340
+Veo estrellitas volando a mi alrededor.%K%P
+
+0x39C
+HarukagAy...h%K%P
+
+0x3A8
+Haruka frunce el ce„Eo mientras se soba la frente%Nadolorida.%K%P
+
+0x3B4
+Makotog... „GQ-Qu„A estabas haciendo, Haruka?h%K%P
+
+0x3C8
+HarukagMakoto... te costaba despertar, as„B que...h%K%P
+
+0x3D4
+MakotogNo es eso, te pregunto por qu„A tu cara%Nestaba justo frente a la m„Ba cuando abr„B los ojos.h%K%P
+
+0x3E0
+Harukag„GAlguna vez le„Bste... gLa Bella Durmienteh?h%K%P
+
+0x3EC
+MakotogB-Bueno... un poco... Es ese cuento de los%Nhermanos Grimm, „Gno?h%K%P
+
+0x3F8
+Nunca lo he le„Bdo, pero tengo un recuerdo muy vago%Nde haberlo visto una vez en un libro ilustrado...%K%P
+
+0x404
+HarukagEl cuento de los hermanos Grimm es gRosa de%NEspinoh. gLa Bella Durmienteh la escribi„C Perrault.h%K%P
+
+0x410
+Makotog„GEh? Ah, „Gen serio?h%K%P
+
+0x41C
+HarukagPero es la misma historia.h%K%P
+
+0x428
+Me deja por los suelos. Si es as„B, entonces no me lo%Ndigas...%K%P
+
+0x434
+HarukagHab„Ba una princesa que durmi„C por cientos de%Na„Eos, „Gverdad?h%K%P
+
+0x440
+MakotogS„B, as„B es. Y entonces, por fin lleg„C un%Npr„Bncipe a despertar a la princesa, y luego...h%K%P
+
+0x44C
+Cuando llego a esa parte, me quedo helado.%K%P
+
+0x458
+„HE-Espera! Entonces eso significa que...%K%P
+
+0x464
+Harukag........h%K%P
+
+0x470
+(Haruka... esta vez no dijo gEsa parte no importah...)%K%P
+
+0x47C
+........%K%P
+
+0x490
+HarukagYa que despertaste, vamos.h%K%P
+
+0x49C
+Haruka me tira del brazo como si nada hubiera%Npasado.%K%P
+
+0x4A8
+Makotog„GV-Vamos... ad„Cnde?h%K%P
+
+0x4B4
+Hago lo posible por preguntarlo con calma, aunque el%Ncoraz„Cn me late a mil.%K%P
+
+0x4C0
+HarukagA pescar.h%K%P
+
+0x4CC
+Makotog„GA pescar?h%K%P
+
+0x4D8
+Haruka asiente con firmeza, como si fuera lo m„@s%Nnatural.%K%P
+
+0x4E4
+Con esto ser„Ban tres d„Bas seguidos que vamos a%Npescar juntos...%K%N
+
+0x4F0
+Parece que a Haruka le encant„C de verdad...%K%P
+
+0x4FC
+HarukagAp„Drate, vamos.h%K%P
+
+0x508
+Parece que para Haruka ya est„@ decidido que voy a%Nir a pescar con ella.%K%N
+
+0x514
+Aunque yo todav„Ba no he dicho nada...%K%N
+
+0x520
+Bueno, es entretenido, as„B que no me molesta.%K%P
+
+0x52C
+Empiezo a prepararme r„@pido.%K%N
+
+0x538
+Haruka me mira fijamente.%K%P
+
+0x544
+MakotogHaruka... me voy a cambiar de ropa ahora...h%K%P
+
+0x550
+HarukagS„B.h%K%P
+
+0x55C
+Makotog... Voy a estar desnudo, as„B que, eh...h%K%P
+
+0x570
+HarukagS-S„B...h%K%P
+
+0x57C
+Por fin se da cuenta y enseguida aparta la vista%Nhacia el suelo.%K%N
+
+0x588
+Se le suben un poco los colores a las mejillas.%K%P
+
+0x594
+HarukagTe espero en la puerta principal...h%K%P
+
+0x5A8
+Y as„B, intenta salir de la habitaci„Cn.%K%P
+
+0x5B4
+MakotogHaruka...h%K%P
+
+0x5C0
+La llamo justo cuando empieza a salir.%K%N
+
+0x5CC
+Hay algo que tengo que decirle.%K%P
+
+0x5E0
+Harukag... „GQu„A?h%K%P
+
+0x5EC
+MakotogEn gLa Bella Durmienteh, el que besaba a la%Nprincesa era el pr„Bncipe, no al rev„As.h%K%P
+
+0x5F8
+Harukag........h%K%P
+
+0x604
+Makotog... Eso es todo.h%K%P
+
+0x610
+HarukagS„B, entiendo.h%K%P
+
+0x61C
+MakotogYo no intentar„Ba despertar a nadie m„@s con%Nese m„Atodo.h%K%P
+
+0x628
+HarukagEst„@ bien... Si t„D lo dices, no lo har„A.h%K%P
+
+0x63C
+Con esas palabras, Haruka sale de la habitaci„Cn.%K%P
+

@@ -1,0 +1,240 @@
+text area offset and size:
+0x6E8
+0xFDF
+0x9C
+%N
+
+0xA8
+Pasado el mediod„Ba, de repente Lunabeach se llen„C.%K%N
+
+0xB4
+Los clientes no paran de entrar y salir.%K%N
+
+0xC0
+Izumi-san volvi„C al trabajo, todav„Ba sin quedar%Nconforme.%K%N
+
+0xCC
+Obviamente, Kurumi ayud„C.%K%P
+
+0xE0
+%N
+
+0xEC
+Me qued„A solo, as„B que sal„B de Lunabeach a%Nrega„Eadientes...%K%N%N
+
+0xF8
+Pero aunque sal„B del local, no ten„Ba idea de ad„Cnde ir.%K%N
+
+0x104
+As„B que camin„A tambale„@ndome por el camino de la%Ncosta y, sin darme cuenta... llegu„A aqu„B.%K%P
+
+0x188
+As„B es... Ahora estoy en el Parque Mirador.%K%P
+
+0x194
+El paisaje que veo desde la punta del cabo no tiene%Ncolor.%K%P
+
+0x1A0
+El cielo gris me hace sentir como si estuviera en una%Nvieja foto en blanco y negro.%K%P
+
+0x1AC
+El aire est„@ muy h„Dmedo, pero no hay brisa marina. Lo%N„Dnico que se oye es el sonido de las olas rompiendo%Nen el cabo.%K%P
+
+0x1C4
+MakotogEl gato de Schr‡Jdinger, „Geh?...h%K%P
+
+0x1D0
+Lo murmuro para m„B mientras miro distra„Bdo este%Nmundo sin color.%K%P
+
+0x1DC
+No entend„B para nada lo que dijo Kurumi en el local.%K%P
+
+0x1E8
+Pero siento que m„@s o menos entiendo lo que quer„Ba%Ndecir.%K%P
+
+0x20C
+Kurumig„HLo que pas„C, pas„C, as„B que no hay nada que%Nhacer!h%K%P
+
+0x220
+Lo de hace un rato... Seguro Kurumi intentaba decir%Nque lo que pas„C con las cartas no era raro.%K%P
+
+0x22C
+(Pero... „Gde verdad es as„B?)%K%P
+
+0x238
+No, cuando lo pienso con calma, no hay forma de%Npensar que no fue raro.%K%P
+
+0x244
+Formar todos los pares de cartas correctamente... „HNo%Nhay... forma de que eso sea posible!%K%P
+
+0x258
+IzumigY es absolutamente imposible que Makoto-kun%Nsupiera d„Cnde estaban esas 46 cartas, „Gcierto?h%K%P
+
+0x26C
+gAbsolutamente imposible...h%K%P
+
+0x278
+O sea, as„B son las cosas.%K%P
+
+0x284
+„HNo hay forma de que eso hubiera pasado a menos%Nque yo supiera d„Cnde estaban todas las cartas!%K%P
+
+0x290
+\Un presentimiento.%K%N
+
+0x29C
+Fue otro presentimiento, igual que todos los dem„@s...%K%P
+
+0x2A8
+\La ca„Bda de Haruka en Moon Beach.%K%N
+
+0x2B4
+\Que no quedaba arroz en Lunabeach.%K%N
+
+0x2C0
+\El terremoto en la piscina del Hotel Tsukiya.%K%P
+
+0x2CC
+\La bater„Ba del auto.%K%N
+
+0x2D8
+\Lo que „Bbamos a comer en la cena.%K%N
+
+0x2E4
+\Y esas cartas...%K%P
+
+0x2F0
+........%K%P
+
+0x30C
+Pero... un momento...%K%N
+
+0x318
+„GDe verdad es eso...?%K%P
+
+0x324
+„GDe verdad puedo llamar gpresentimientoh a lo que%Npas„C con las cartas?%K%P
+
+0x330
+Por ejemplo, si hubiera sabido de antemano qu„A carta%Nera cu„@l, podr„Ba haber ido a prop„Csito por las cartas%Nque formaban pares.%K%P
+
+0x33C
+Pero no fue eso lo que pas„C.%K%N
+
+0x348
+„HNo, no pudo haber pasado!%K%P
+
+0x354
+Porque yo gno sab„Bah qu„A carta era ninguna hasta%Nque la daba vuelta...%K%P
+
+0x360
+Como gno sab„Bah, solo daba vuelta cartas al azar y%Ndaba la casualidad de que formaban pares...%K%P
+
+0x36C
+(Si es as„B...)%K%P
+
+0x378
+(... „GEntonces qu„A demonios fue eso?)%K%P
+
+0x384
+(Si no fue un simple gpresentimientoh, „Gqu„A fue...?)%K%P
+
+0x390
+Mi mente empieza a caer otra vez en la confusi„Cn.%K%P
+
+0x39C
+No veo nada. No oigo nada. Lo „Dnico que siento es%Nun miedo desconocido que se retuerce en mi%Ncoraz„Cn.%K%P
+
+0x3A8
+(„GPor qu„A... por qu„A... pas„C esto...?)%K%P
+
+0x3B4
+Todo empez„C con ese sue„Eo.%K%P
+
+0x3C0
+Ese sue„Eo sin esperanza... de la ma„Eana... del d„Ba 1...%K%P
+
+0x3CC
+Si no hubiera tenido ese sue„Eo...%K%N
+
+0x3D8
+Entonces nada de esto... estar„Ba pasando...%K%P
+
+0x44C
+Izumi... san...%K%P
+
+0x478
+„GNo hay forma de evitar lo que pasa en mi sue„Eo?%K%P
+
+0x484
+Aunque lo sepa de antemano, „Gel futuro es algo que%Nno se puede cambiar?%K%P
+
+0x490
+Entonces... Izumi-san va a...%K%N
+
+0x49C
+Ma„Eana... Izumi-san va a...%K%P
+
+0x4B8
+IzumigMakoto-kun...h%K%P
+
+0x4C4
+IzumigYo...h%K%P
+
+0x4D0
+IzumigYo...h%K%P
+
+0x4EC
+Anoche Izumi-san dijo eso.%K%P
+
+0x4F8
+Aqu„B... En este lugar...%K%P
+
+0x504
+Lo dijo en el mismo lugar donde estoy parado ahora...%K%P
+
+0x520
+MakotogPor qu„A...h%K%P
+
+0x52C
+MakotogPor qu„A...h%K%P
+
+0x538
+Makotog„H„H„H„GPor qu„A Izumi-san tiene que morir?!!!h%K%P
+
+0x544
+\„HClang!%K%P
+
+0x550
+Pateo la reja de fierro con todas mis fuerzas.%K%P
+
+0x55C
+\„HClang! „HClang! „HClang! „HClang!%K%P
+
+0x568
+La pateo un mont„Cn de veces, hasta querer%Ndestrozarla.%K%P
+
+0x574
+La rabia que se me filtra se desborda.%K%P
+
+0x580
+Pateo y pateo, pero la reja no cede ni un cent„Bmetro.%K%P
+
+0x58C
+Nada se rompe...%K%P
+
+0x598
+Eso solo me irrita m„@s que antes.%K%P
+
+0x5A4
+\„HClang! „HClang! „HClang! „HClang!%K%P
+
+0x5B0
+\„HClang! „HClang! „HClang! „HClang!%K%P
+
+0x5BC
+El sonido sordo de mis patadas contra el fierro%Nresuena bajo el cielo gris...%K%P
+
+0x5F4
+...%N...%N...%K%P
+

@@ -2,429 +2,515 @@
 Then we'll be going back before you. You two will be all alone, so don't get any funny ideas!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, nosotros nos vamos antes. ¡Se quedan solos, así que nada de cosas raras!
 
 億彦「まったくだ。おい、石原ぁ、お前には大きな貸しがあるんだからな！」%K%P
 No kidding. Hey, Ishihara, you owe me big time!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ni en broma. Oye, Ishihara, ¡me debes una muy grande!
 
 翌日、優夏達は、ひと足先にロッジを後にしていた。%K%N
 The next day, Yuka and Okuhiko left the lodge ahead of me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al día siguiente, Yuka y Okuhiko se fueron del albergue antes que yo.
 
 さすがにこれ以上滞在すると、今後の予定に響くとのことだ。%K%P
 As expected, if they stayed any longer, it would mess up their plans in the near future.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro, si se quedaban más tiempo, iban a tener problemas con sus planes.
 
 沙紀もどうやら、自分の生活に戻っていったようだ。%K%P
 It seems that Saki has also returned to her own life.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki, al parecer, también volvió a su vida de siempre.
 
 遙は本土の大病院に移され、精密検査などを受けることになった。%K%P
 Haruka was transferred to a large hospital on the mainland, where it was arranged for her to receive a work up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A Haruka la trasladaron a un hospital grande del continente para hacerle un chequeo.
 
 実際、ひどかったのは出血だけで特に問題は無さそうだったのだが、さすがにそのまま帰るわけには%N行かないということだ。%K%P
 Actually, her only major problem was the heavy bleeding, but of course there was no way she could just go back like that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En realidad, lo único grave era la hemorragia, pero no podía irse a casa así como así.
 
 それに、一気に血を失った体は、すぐには体力も%N戻らないだろう。%K%P
 Besides, she lost so much blood all at once that her physical strength probably wouldn't return immediately.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Además, había perdido tanta sangre de golpe que iba a tardar en recuperar las fuerzas.
 
 もちろん、オレは遙に付き添ってやることにした。%K%N
 Of course, I decided to attend on Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por supuesto, decidí quedarme a cuidarla.
 
 これからフェリーに乗って、その大病院へ向かうのだ。%K%P
 Afterwards, I took the ferry to the mainland and headed straight for the hospital.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Después tomé el ferry al continente y fui directo al hospital.
 
 遙と一緒にいられるだけでいい……。%K%N
 Just being able to be together with Haruka is fine...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con poder estar con Haruka me basta...
 
 ……そんな幸せをかみしめながら、%Nオレは約『２週間』ぶりに、島を出ることに%Nなった……。%K%P
 ... It's been approximately two weeks since I've left the island and found myself enjoying this happiness...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Han pasado unas dos semanas desde que me fui de la isla, disfrutando de esta felicidad...
 
 明けて、翌日のことである……。%K%P
 And so, the next day dawns...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y llega un nuevo día...
 
 昼過ぎになってから、遙の病室のドアを叩く%N音がした。%K%N
 Just past noon, someone knocks on the door to Haruka's hospital room.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Poco después del mediodía, alguien llama a la puerta del cuarto de Haruka.
 
 確かに今は面会時間だが、誰が……？%K%P
 It's true that it's visiting hours right now, but who...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es la hora de visitas, pero ¿quién será...?
 
 今、遙はベッドで安らかな寝息をたてている……。%K%P
 Right now, Haruka is sleeping on her bed, breathing peacefully...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka está dormida en la cama, respirando tranquila...
 
 誠「……はい、開いてますよ？」%K%P
 ... Yes, it's open.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí, está abierto.
 
 遠慮がちにドアが開かれ、ノックの主が現れた。%K%P
 The door is opened rather quietly, and the owner of the knock appears.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La puerta se abre casi sin ruido, y aparece quien llamaba.
 
 誠「……いづみさん！」%K%P
 ... Izumi-san!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡Izumi-san!
 
 そう、そこに立っていたのはいづみさんだったのだ。%K%P
 Yes, the one standing over there is Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, es Izumi-san.
 
 いづみさんは、リンゴやらみかんやらの積まれた果物かごを持って、そうっと病室の中に入って来た。%K%P
 Izumi-san is carrying a fruit basket with apples and oranges piled up, and quietly enters the hospital room.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entra en silencio en el cuarto, con una cesta llena de manzanas y naranjas.
 
 いづみ「……ごめんなさい、お見舞いが%N遅くなっちゃって……。%W%Wくるみは学校があるから、%N日曜日には来るって……」%K%P
 ... I'm sorry I didn't come to visit sooner... Kurumi has school, so she said she'll come on Sunday...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Perdón por no haber venido antes... Kurumi tiene clases, así que dijo que viene el domingo...
 
 誠「……いえ。%W%W%Wでも、%W%Wいづみさん、遙のこと……」%K%P
 ... No, it's fine. But Izumi-san, about Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...No, no pasa nada. Pero, Izumi-san, sobre Haruka...
 
 いづみ「うん……。結構迷ったのよ、これでも……。本当に私なんかが来ていいのかなって」%K%P
 Yes... Despite how it may seem, I was very hesitant... Honestly, I wonder if it's even all right for someone like me to come here...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... Aunque no lo parezca, lo dudé mucho... No sé si está bien que alguien como yo venga aquí...
 
 誠「そんなこと……」%K%P
 That's...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que...
 
 いづみ「遙、寝てるの？」%K%P
 Is Haruka asleep?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Haruka está dormida?
 
 誠「ええ。さっき寝ついたところです」%K%P
 Yeah. She fell asleep some time ago.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Se durmió hace un rato.
 
 いづみ「それなら……話の続きなんだけど、%W%W%W私、やっぱり%N自分の気持ちに正直になることにしたの」%K%P
 If that's the case... then I'll continue my story. I've decided I should be honest to my own feelings after all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces... te lo cuento a ti. He decidido ser sincera con lo que siento.
 
 いづみ「あの晩……遙が交通事故にあったって聞いて、私、本当に心配だった……%W%W心の底から……」%K%P
 On that night... when I heard Haruka was in a car accident, I was really worried... from the bottom of my heart...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aquella noche... cuando supe que Haruka-chan había tenido un accidente, me preocupé de verdad... de todo corazón...
 
 いづみ「そう、色々あったけど、遙は私の妹なのよ……。%W%W%W%N血のつながりとか、クローンとか関係ない……%W%W%W%Nそういう問題ではないのよね……」%K%P
 Yes, a lot happened, but Haruka is my little sister... our bonds of blood and her being a clone has nothing to do with it... It's not that kind of problem...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pasaron muchas cosas, pero Haruka-chan es mi hermanita... La sangre, o que sea un clon, no tienen nada que ver... No es cuestión de eso...
 
 そう言って、いづみはふっと笑った。%K%P
 As she says that, Izumi-san suddenly smiles.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces, Izumi-san sonríe de repente.
 
 いづみ「……都合のいい考え方よね。%W%W%Wでも、%N許してもらえなくてもいいの。ただ、そのままじゃ、%N私が自分自身を許せなかったのよ……」%K%P
 ... What a convenient way of thinking. But it's fine if I'm not forgiven. I just can't forgive myself as it is now...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Qué manera de pensar tan cómoda, ¿no? Pero no importa si no me perdona. Es que, si sigo así, soy yo la que no se lo puede perdonar...
 
 いつしか、いづみさんの瞳からは大粒の涙が%Nこぼれ落ちていた。%K%P
 Suddenly, large tears start falling from Izumi-san's eyes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De los ojos de Izumi-san empiezan a caer lágrimas enormes.
 
 誠「……それ、言ってあげて下さい。遙、本人に」%K%P
 ... Why don't you talk to Haruka about that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Por qué no se lo dices a Haruka?
 
 いづみ「……え？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 オレはひと言ひと言、かみしめるように、%N自分自身にも言い聞かせるように語った。%K%P
 I then slowly speak again as if I'm trying to persuade myself as well as Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo digo despacio, como tratando de convencerme también a mí mismo.
 
 誠「遙は、本当は人とのつながり……%W%W%W絆に飢えているんです。%Kだから、いづみさんのこと……%W%W許してくれると思います」%K%P
 The truth is that Haruka longs for connections with other people... bonds, that is.%K That's why... I think she'll forgive you..
 CN PLACEHOLDER
 RU PLACEHOLDER
+La verdad es que Haruka anhela tener lazos con otras personas...%K Por eso... creo que te va a perdonar...
 
 いづみ「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 誠「まあ、くるみには無理に本当のことを教える必要はないと思いますけど……」%K%P
 Well, I don't think you need to force yourself to tell Kurumi the truth, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No creo que haga falta contarle la verdad a Kurumi, pero...
 
 いづみ「……そうね。%W%Wわかった。%W%Wじゃあ、明日また来るわね？　その時に……」%K%P
 ... You're right. I understand. Then I'll come again tomorrow. At that time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Tienes razón. Está bien. Entonces vuelvo mañana. Y cuando venga...
 
 誠「ええ。よろしくお願いします」%K%P
 Yes, please do so.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, por favor.
 
 ……………………。%N……………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 
 そして翌日、いづみさんが遙の病室を訪れたとき、%Nオレは席を外してふたりきりにしておいた。%K%P
 And so, the next day, when Izumi-san came to Haruka's hospital room, I excused myself and left the two of them alone.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y al día siguiente, cuando Izumi-san vino al cuarto de Haruka, me disculpé y las dejé a solas.
 
 だから、ふたりの間でどのような会話があったのかは知らない。%K%N
 So I don't know what kind of conversation they had.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que no sé de qué hablaron.
 
 後でそれとなく遙に聞いてみたが、笑って首を横に%N振るだけだった……。%K%P
 When I tried indirectly asking Haruka about it afterwards, she just shook her head and smiled...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Después se lo pregunté a Haruka con rodeos, pero ella solo negó con la cabeza, sonriendo...
 
 ただし、ふたりに呼ばれてから病室に入ったとき、%Nうさぎのように真っ赤な目をしたふたりが抱き合っていたことだけは知っている……。%K%P
 However, when they called me back into the hospital room, they were embracing each other and their eyes were as red as a rabbit's. That alone is enough for me to know what was said...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, cuando me llamaron para que volviera a entrar, las dos estaban abrazadas y con los ojos rojos como los de un conejo. Con eso me basta para saber lo que se dijeron...
 
 ……………………。%N……………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 
 それから１週間後……遂に遙の退院が許された。%K%P
 And then one week after that... Haruka is finally allowed to leave the hospital.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y una semana después... por fin le dan el alta a Haruka.
 
 いづみ「本当によかったわね。一時はどうなることかと%N思ったわ」%K%P
 I'm really glad. For a while, I was really worried over what would happen.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué alegría. No sabes lo preocupada que estaba.
 
 くるみ「ホントよ〜。それにあの時、お兄ちゃんったら%N何にも言わないでくるみを自転車に乗せたんだから！どっかさらわれちゃうのかと思ったよ〜。%N結構怖かったんだからね〜！！」%K%P
 Same. Back then, Onii-chan said nothing and took off with Kurumi on the bike! Kurumi thought she was being kidnapped. She was really scared!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi también. ¡Aquella vez, Onii-chan se la llevó en la bicicleta sin decirle nada! Kurumi pensó que la estaban secuestrando. ¡¡Qué miedo le dio!!
 
 日曜日、退院した遙とオレは、置きっぱなしに%Nなっていた荷物を取りに、島に戻って来た。%K%P
 On Sunday, after leaving the hospital, Haruka and I returned to the island to pick up the luggage we'd left behind.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El domingo, cuando le dieron el alta a Haruka, los dos volvimos a la isla a recoger el equipaje que habíamos dejado.
 
 ロッジで荷物をまとめ……今、こうしてルナビーチに最後の挨拶に来ている。%K%P
 We gathered our luggage at the lodge... and so, we're at Lunabeach right now, saying our final farewells.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo recogimos en el albergue... y ahora estamos en Lunabeach, despidiéndonos.
 
 遙「心配かけて……%W%W%W本当にごめんなさい……」%K%P
 I'm really sorry... that I worried you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdón... por haberlos preocupado tanto...
 
 いづみ「いいっていいって。無事だったんだから」%K%P
 It's fine, it's fine. All that matters is that you're all right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No pasa nada, no pasa nada. Lo importante es que estás bien.
 
 くるみ「そうそう。遙さんが大丈夫だったんだから、%N何の問題もないわよ」%K%P
 Right, right. You were okay, Haruka-san, so there were no problems.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso, eso. Haruka-san está bien, así que no hay problema.
 
 誠「ちょ、%W%W%Wちょっと待て！%W%W　オレの体の心配は？」%K%P
 H-Hold on! You weren't worried about my body?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡U-Un momento! ¿Y por mí no se preocupó nadie?
 
 そうなのだ。%Kあの日、無茶をしたオレも、%N打撲や打ち身、筋肉痛などで３日ほど通院するハメになっていたのだ。%K%P
 That's right. I pushed myself so hard on that day that I ended up commuting to the hospital for three days due to getting my body battered, bruises, and muscle pain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es verdad. Aquel día me exigí tanto que tuve que ir tres días al hospital por los golpes, los moretones y los dolores musculares.
 
 出血を除けば、遙よりも重傷だったような……。%K%P
 If you ruled out Haruka's heavy bleeding, I was in a more serious state than she was...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si no contamos la hemorragia de Haruka, yo estaba peor que ella...
 
 くるみ「お兄ちゃんは大丈夫でしょ？　男の子だし……」%K%P
 You were fine, weren't you? You're a guy, after all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tú estabas bien, ¿no? Eres hombre...
 
 遙「そうそう。誠は頑丈だしね？」%K%P
 Yes, yes. You're a sturdy one, aren't you?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso, eso. Tú eres muy resistente, ¿no?
 
 誠「くそう……遙まで……」%K%P
 Damn it... not you too, Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Maldición... Tú también, Haruka...
 
 いづみ「あら、バスが来たみたいよ？」%K%P
 Oh, it looks like the bus is coming.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, parece que ya viene el autobús.
 
 くるみ「それじゃあ、元気でね！%N絶対、また遊びに来てよ！！」%K%P
 Well then, take care! Be sure to come back again!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Bueno, cuídense! ¡¡Tienen que volver, ¿eh?!!
 
 遙「うん。約束するね」%K%P
 Yes. It's a promise.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Lo prometo.
 
 いづみ「そうよ……ここには、あなたのお姉さんが２人も%Nいるんだから……」%K%P
 That's right... because your two older sisters will be here...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro que sí... Aquí tienes a tus dos hermanas...
 
 遙「……うん……ありがとう……」%K%P
 ... Yes... thank you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí... Gracias...
 
 いづみさんは、遙をまっすぐに見つめていた。%K%Nその瞳が、潤んだ涙で揺れている。%K%N
 Izumi-san looks straight at Haruka.%K%NHer eyes are cloudy with tears.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san mira a Haruka a los ojos.%K%NLos suyos están llenos de lágrimas.
 
 そして……それは遙も同じだった……。%K%P
 And... Haruka is the same...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y... los de Haruka también...
 
 くるみ「えー？　お姉ちゃん何言ってるの？%N遙さんの方がお姉ちゃんだよ〜。%Nお兄ちゃんもいるしね〜」%K%P
 Huh? What are you talking about, Onee-chan? Haruka-san is the older sister here. Because she's with Onii-chan〜
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Qué dices, Onee-chan? La hermana mayor es Haruka-san. Porque es de Onii-chan〜
 
 遙「うん……そうね。くるみはいい子にしてるのよ」%K%P
 Yes... you're right. You're a good girl, Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... tienes razón. Qué buena niña eres, Kurumi-chan.
 
 くるみ「うん！」%K%P
 Yep!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sip!
 
 そろそろバスの発車する時間だ。%Kオレは遙の分と%Nふたり分の荷物を持ち、歩き出した。%K%P
 It's time for the bus to depart. I take my luggage as well as Haruka's, and start walking.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es hora de que salga el autobús. Tomo mi equipaje y el de Haruka y empiezo a caminar.
 
 誠「それじゃ、また来年！」%K%P
 Well then, see you next year!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Bueno, hasta el año que viene!
 
 くるみ「ばいばーい！」%K%P
 Bye bye!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Adiós!
 
 窓の外に向かって、大きく手を振る遙……。%K%N
 Haruka is waving her hand towards outside the window...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka saluda con la mano por la ventanilla...
 
 名残惜しそうに、何度も何度も……。%K%P
 It's clear that she's going to miss them...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se nota que las va a extrañar...
 
 しかしその別れには、悲しみのようなものは見当たらなかった。%K%P
 But there's no signs that this parting is a sad one.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero no es una despedida triste.
 
 遙の笑顔は、春の穏やかな陽射しを浴びて、%Nすがすがしく澄み渡っている。%K%P
 Haruka's perfectly clear smile is bathed by the gentle spring sunlight.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La suave luz de la primavera baña la sonrisa limpia de Haruka.
 
 その表情の中に鮮やかに浮かび上がっていたものは、透き通った遙の心だった。%K%P
 In that expression of hers, something has vividly emerged: it's clearly her heart.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En esa expresión se ve claramente algo: su corazón.
 
 遙は、今ようやく、１００年の永い眠りから%N目覚めたのかもしれない……。%K%P
 Right now, Haruka might have finally been awoken from an eternal sleep that lasted one hundred years...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Quizá Haruka haya despertado por fin de un sueño de cien años...
 
 遙「さようなら……%W%W%Wさようなら……%Nお姉ちゃん達！！%W%W%W%W　……また会おうね……」%K%P
 Goodbye... Goodbye... my sisters!! ... We'll meet again...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Adiós... Adiós... ¡¡hermanas!! ...Volveremos a vernos...
 
 そして時の呪縛は解き放たれた。%K%Nここからは繰り返しやり直すことなどできない。%K%N
 And she is released from the curse of time.%K From now on, I won't be able to repeat and do things over.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se rompió la maldición del tiempo.%K A partir de ahora ya no podré volver a empezar.
 
 ……それでも……それでもオレの隣には、遙がいる。%K%P
 ... Even so... Even so, Haruka is by my side.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Pero aun así... Aun así, Haruka está a mi lado.
 
 遙の貴い微笑みがあれば、オレはどんな時だって、まっすぐに歩き続けることができるだろう。%K%P
 As long as Haruka has her precious smile, I can keep walking, no matter what time may throw at me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mientras Haruka tenga esa preciosa sonrisa, podré seguir caminando, por muchas cosas que me depare el tiempo.
 
 自分の存在を見つけ出したのは……%N%T060遙だけではないのだから……。%K%P
 Because the one who discovered their own existence... %T060wasn't just Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque quien descubrió su propia existencia... %T060no fue solo Haruka...
 
 『ＣＵＲＥ』シナリオ────覚醒。
 Izumi Cure route unlocked.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ruta Izumi Cure desbloqueada.
 

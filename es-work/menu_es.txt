@@ -1,0 +1,368 @@
+; Textos de init.bin (nombres, rutas, capitulos). Formato: offset|texto
+; Lo que no esta aqui queda como en la version inglesa.
+;
+;
+1ba8|???
+1bac|Makoto
+1bb0|Yuka
+1bb4|Okuhiko
+1bb8|Haruka
+1bbc|Izumi
+1bc0|Kurumi
+1bc4|Saki
+1bc8|Doctor
+1bcc|Todos
+1bd0|Pescador
+1bd4|Voz
+1bd8|Policía
+1bdc|Conductor
+1be0|Hermanas Morino
+1be4|Niño
+1be8|Niña
+1bec|Senpai
+1bf0|Guardia
+1bf4|Enfermera
+1bf8|Chico
+1bfc|Chica
+1c00|Hombre
+1c04|Mujer
+1c08|Anciano
+1c0c|Encargado
+1c10|Empleado
+1c1c|Padre
+1c20|Tritón
+1c24|Voz misteriosa
+1c28|Mente del tiburón
+1c2c|Tiburoncita
+1c30|Laplace
+1c34|Tokimi
+1c38|Kitaoji
+1c3c|Voz de mujer
+1c40|Voz de hombre
+1c44|Voz de chico
+1c48|Alumno nuevo
+1c4c|Alumno mayor
+1c50|Joven
+1c54|Profesor
+1c58|Ambos
+1c5c|Cliente pescador
+1c60|Cliente
+1c64|Madre
+1c68|Yue
+1c6c|Todos menos Izumi
+1c70|Sospechoso
+1c74|Makoto y Yuka
+1c78|Makoto y Kurumi
+1c7c|Yuka y Okuhiko
+1c80|Isleño A
+1c88|Silueta
+1c8c|Hombre amable
+1c90|Hombre presumido
+1c9c|Título
+1ca8|Modo de depuración
+1d24|Final malo de Yuka
+1d28|Final de Yuka
+1d2c|Final malo de Haruka
+1d30|Final de Haruka
+1d34|Final malo de Saki
+1d38|Final de Saki
+1d3c|Final malo de Kurumi
+1d40|Final de Kurumi
+1d44|Final malo de Izumi
+1d48|Final pésimo de Izumi
+1d4c|Final de Izumi
+1d50|Final malo de Izumi Cure
+1d54|Final de Izumi - Un sueño vano
+1d58|Final A de Izumi Cure
+1d5c|Final malo de Yuka Cure
+1d60|Final A de Yuka Cure - Sentimientos infinitos
+1d64|Final B de Yuka Cure - Sentimientos eternos
+1d68|Gran final
+1d6c|Fin de todas las historias extra
+1d70|Historia extra 00
+1d74|Historia extra 01
+1d78|Historia extra 02
+1d7c|Historia extra 03A
+1d80|Historia extra 03B
+1d84|Historia extra 04
+1d88|Historia extra 05
+1d8c|Historia extra 06
+1d90|Historia extra 07
+1d94|Historia extra 08
+1d98|Historia extra 09
+1d9c|Historia extra 10
+1da0|Historia extra 11
+1da4|Historia extra 12
+1da8|Historia extra 13
+1dac|Historia extra 14
+1db0|Historia extra 15
+1db4|Historia extra 16
+1db8|Historia extra 17
+1dbc|Historia extra 18
+1dc0|Historia extra 19
+1dc4|Historia extra 20
+1dc8|Historia extra 21
+1dcc|Historia extra 22
+1dd0|Historia extra 23
+1dd4|Historia extra 24
+1dd8|Historia extra 25
+1ddc|Historia extra 26
+1de0|Historia extra 27
+1de4|Historia extra 28
+1de8|Historia extra 29
+1dec|Historia extra 30
+1df0|Historia extra 31
+1df4|Historia extra 32
+1df8|Historia extra 33
+1dfc|Ruta Cure desbloqueada.
+1e00|Final de Izumi Cure
+1e08|Registro de programa 0
+1e0c|Registro de programa 1
+1e10|Registro de programa 2
+1e14|Registro de programa 3
+1e18|Registro temporal 0
+1e1c|Depuración
+1e24|Elección
+1e28|Año
+1e2c|Mes
+1e30|Día
+1e38|Hora
+1e3c|Minuto
+1ea0|Afecto de Yuka
+1ea4|Afecto de Haruka
+1ea8|Afecto de Saki
+1eac|Afecto de Kurumi
+1eb0|Afecto de Izumi
+1eb4|Cena
+1eb8|Tentación
+1ec0|Puntos de Makoto
+1ec4|Puntos de Yuka
+1ec8|¿Qué ruta?
+1ecc|¿Qué es esto?
+1ee4|Marca temporal 00
+1ee8|Marca temporal 01
+1eec|Marca temporal 02
+1ef0|Marca temporal 03
+1f60|Codazo
+1f64|LF Haruka Asakura
+1fa8|Curé Syndrome
+1fb8|Abrazo de la diosa
+1fc4|Magia de Kurumi
+1fe0|El primer amor de Yuka
+1fe4|Cangrejo Sumo
+1ff0|Ya no confío en nadie
+2008|Ruta común
+200c|Un sueño del que no se despierta
+2018|El comienzo de todo
+2024|El final de los “buenos días”
+2030|El hombre de los mil rumores
+203c|Seguro que lo hizo a propósito
+2048|¡Adiós, cielo azul!
+2054|Un encuentro a domicilio
+2060|Una elección peligrosa
+206c|Makoto vs. Yuka
+2078|La promesa de una vida
+2084|Un corazón que no se ve
+2090|¿Sueño o ilusión?
+209c|¡Todos a reunirse en Lunabeach!
+20a8|De compras los dos
+20b4|Una comida deliciosa
+20c0|A ella le sienta bien el agua
+20cc|Día de los Inocentes
+20d8|¡¿Fanservice para sangrar por la nariz?!
+20e4|¡Alerta oficial por ciclón tropical!
+20f0|Olor a inquietud
+20fc|¡Hoy toca piscina!♪
+2108|Tras los pasos de Kurumi...
+2114|La familia Morino
+2120|La enferma y la leche caliente
+212c|¡Trae tu traje de baño!
+2138|Una mano tendida
+2144|Me gustan los toboganes
+2150|Un cuerpo deslumbrante
+215c|¡¿En tu otra vida fuiste pez?!
+2168|Cerveza de barril de primera
+2174|La enferma y la leche
+2180|En busca del toro
+218c|El presentimiento de Yuka
+2198|Un atardecer que calma
+21a4|Mejor no saberlo
+21b0|¡Quiero llamarte Onii-chan!
+21bc|Un truco desagradable
+21c8|Un corazón preocupado
+21d4|Una sensación refrescante
+21e0|De las que dan ganas de proteger
+21ec|La vergüenza sabe a felicidad
+21f8|El precio de la alegría
+2204|Pensamientos inhumanos
+2210|El menú de esta noche es...
+221c|La propuesta de Kurumi
+2228|Una charla con la niña rica
+2234|La aterradora Prueba de Valor
+224c|Relax en las termas
+2258|La curiosidad de Kurumi
+2264|Kurumi y “Oedo Gatten”
+2270|La sonrisa de Kurumi
+227c|Cómo pasar un día libre
+2294|Las lágrimas de Haruka
+22a0|No puedo ser sincero
+22ac|Cangrejos en plena cría
+22b8|La verdadera cara de Izumi-san
+22c4|Preparando la barbacoa
+22d0|Ayudando a la hermana mayor
+22dc|Barbacoa en Princess Beach
+22e8|Desaparición misteriosa
+22f0|Yuka
+22f4|Entre el amor no correspondido y el mutuo
+2300|Shiki no Mori
+230c|Una traición
+2318|Al final del cabo
+2324|La pesadilla revivida
+2330|El día que se repite
+233c|Días sin fin
+2348|Todo viaje empieza con un paso
+2354|Recuerdos valiosos que proteger
+2360|Yuka ebria, ¿la alborotadora?
+236c|Preocupaciones divertidas
+2378|La campana de la esperanza
+2384|Una tierna venganza
+2390|No se parecen en nada
+239c|El vapor de la atracción
+23a8|Termas mixtas: el <paraíso>
+23b4|Izumi la profeta
+23c0|Barbacoa: segunda parte
+23cc|Un poco de celos
+23d8|El anillo del destino
+23e4|En busca de un mundo libre...
+23f0|Te quiero a mi lado
+23f8|Haruka
+23fc|Una sensibilidad misteriosa
+2408|El príncipe durmiente
+2414|Me gusta pescar
+2420|Un corazón satisfecho
+242c|Sin elección
+2438|La eterna Bella Durmiente
+2450|El día acelerado
+245c|Semillas de preocupación
+2468|Humano o clon...
+2474|La existencia llamada “Haruka”
+2480|Promesa bajo el cielo estrellado
+248c|Todo de Haruka, Haruka lo es todo
+2498|El valor de las mentiras
+24a4|Una cálida reacción
+24b0|Lo que se ve en el corazón
+24bc|Una pequeña posibilidad
+24c8|Lazos de sangre
+24d0|Saki
+24d4|Bondad oculta
+24e0|Soledad
+24ec|El filo de la mentirosa
+24f8|Debilidad oculta
+2504|Una mirada de duda
+2510|El juramento que no se cumplió
+2528|Una firme decisión
+2534|El pasado de Saki
+2540|El pasado de Haruka
+254c|Conclusiones apresuradas
+2558|Una chica linda
+2564|Tomados de la mano
+2570|Una nueva amistad
+257c|Blandito
+2588|Ya no dejaré que llores...
+2594|Más importante que las palabras
+25a0|La señorita sincera
+25a8|Kurumi
+25ac|Trauma
+25b8|Una felicidad común
+25c4|El secreto de Kurumi
+25d0|Las lágrimas de Kurumi
+25dc|La mano blanca de Kurumi
+25e8|Un rugido, y después...
+2600|Kurumi hace lo que puede
+260c|La visita de la borracha
+2618|“Santuario Shiki no Mori”
+2624|Una historia increíble
+2630|Las hermanas felices
+263c|Un mal terremoto
+2648|Uniendo los puntos
+2654|Una leve distorsión
+2660|El “yo” arrugado
+266c|La cicatriz, otra vez
+2678|La verdad que todos quieren saber
+2684|La sonrisa que no quiero perder
+2690|Kurumi y la luna llena
+269c|Luz fría y plateada
+26a8|Una vez más...
+26b0|Izumi
+26b4|La invitación de la “diosa”
+26c0|En el Cabo del Amor...
+26cc|Pronóstico
+26d8|Al lado de Izumi...
+26e4|Guardaespaldas
+26f0|La verdad en la mentira
+26fc|La diosa perdida
+2708|La venganza de Izumi
+2714|¡¡Revancha!!
+2720|La promesa con Yuka
+272c|Sin palabras
+2738|El pasado actuado
+2744|Grabación
+2750|Una actuación muy convincente
+275c|La segunda Prueba de Valor
+2768|Reunión sobre el “4 de abril”
+2774|Quiero transmitir lo que siento...
+2780|Okuhiko sin rumbo
+2798|Los labios de Saki
+27a4|Okkun el entusiasta
+27b0|Okkun el torpe
+27bc|Fin de la función... Y después...
+27c8|A la Ensenada del Amor
+27d4|Confesión
+27e0|10 días de recuerdos
+27e8|Izumi Cure
+281c|¡¿Dormir ayuda a crecer?!
+2828|¿Un juego clásico?
+2834|Angustia
+2840|Este instante es valioso
+284c|Recuerdos de lluvia
+2858|Verdad y mentiras
+2864|Curé...
+2870|Never7
+2888|El objetivo del campamento
+2894|“Cure.”
+28ac|Distorsión
+28b8|El Cabo del Amor y el santuario
+28c4|¿De dónde vienen los recuerdos?
+28dc|Un misterio cada vez más profundo
+28e8|Un momento de paz
+28f4|Schrödinger
+2900|Días iguales, días que cambian
+290c|El tercer rasgo
+2918|Qué es el viaje en el tiempo
+2924|Quiero creer en este calor
+2930|Un dolor que no sana
+2948|La luna y la medusa
+2954|La diosa de la luz
+2960|Sigue sonriendo
+296c|La realidad que desaparece
+2978|Entre el delirio y la realidad
+2984|Sentimientos...
+2990|¡Desaparición...!
+299c|Estrellas invisibles
+29a8|Un brillo eterno
+29b0|Epílogo
+29b4|Un sueño vano
+29c0|the end of infinity
+29c8|Yuka Cure
+29cc|1 - El primer infinito
+29d8|2 - Escapar del infinito
+29e4|3 - Un deseo al infinito
+29f0|4 - En la noche infinita...
+29fc|5 - Hora de huir del infinito
+2a08|6 - La razón del infinito
+2a14|7 - El infinito se repite
+2a20|8 - Sentimientos eternos
+2a2c|8 - Sentimientos infinitos
+2a34|Historias extra
+2ab0|Okuhiko CURE
+2b40|Las lágrimas de Pinocho

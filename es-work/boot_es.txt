@@ -1,0 +1,353 @@
+; Mensajes del sistema (BOOT.BIN). Formato: offset|texto
+; El espacio de cada texto es fijo; aplicar_boot_es.py avisa si alguno no cabe.
+; Incluye las ayudas del menu de opciones, que el parche ingles dejo en japones.
+;
+11bf28| (Dom)
+11bf34| (Lun)
+11bf40| (Mar)
+11bf4c| (Mié)
+11bf58| (Jue)
+11bf64| (Vie)
+11bf70| (Sáb)
+11caa0|▼Salir del juego
+11cab4|▼Ir al título
+11d0c4|“%s”%%NYa lo viste, así que se saltará.
+11d118|Guarda la partida en el Memory Stick™.
+11d14c|Carga una partida del Memory Stick™.
+11d184|Se conserva al guardar los datos del sistema.
+11d200|Carga el guardado rápido.
+11d228|Muestra lo que has jugado y carga escenas.
+11d25c|Cambia los ajustes del juego.
+11d288|Muestra los controles.
+11d2ac|Explica los términos del juego.
+11d2dc|Vuelve al título. (Podrás seguir desde la última partida)
+11d3f8|Guardar%NCargar%NGuardar rápido%NCarga rápida%NHistorial%NOpciones%NAyuda%NTips%NIr al título
+11d464|¿Volver a la pantalla de título?%N%SSí%n  /  %n%SNo
+11d4a8|¿Apagar la consola y salir del juego?%N%SSí%n  /  %n%SNo
+11d4ec|Tiempo total%X128%XS16
+11d514|Tiempo%X128%XS16
+11d59c|Mensajes escena:%X152%XS10
+11d5f0|Opciones escena:%X152%XS10
+11d628|Mensajes totales:%X152%XS10
+11d65c|Opc. totales:%X152%XS10
+11d68c|Guardar
+11d694|Cargar
+11d69c|Guardar rápido
+11d6ac|Carga rápida
+11d6bc|Opciones
+11d6c8|Ayuda
+11d6d0|Tips
+11d6dc|Título
+11d6e8|Saltar
+11d6f4|Automático
+11d704|Historial
+11d720|Volverás al título. ¿Aceptar?%N%SSí%n  /  %n%SNo
+11d768|Fecha:
+11d780|Cluster:
+11d94c|− Lista de finales −
+11d984|− Lista de escenas −
+11d9a8|− Registro de juego −
+11d9c4|⑳Finales
+11d9d4|⑳Escenas
+11d9e8|⑳CG
+11d9f0|⑳Videos
+11da00|⑳Música
+11da10|⑳Mensajes
+11da24|⑳Opciones
+11da30|⑳Tiempo total
+11dc80|¿Cambiar a salida progresiva?%N(En algunos televisores la imagen puede%Nno verse bien. Si no eliges “Sí” en 15 s en la%Npróxima pantalla, volverá a la salida normal.)%N%SSí%n  /  %n%SNo
+11dd84|¿Mantener la salida progresiva?%N(Si no eliges “Sí” en 15 segundos,%Nvolverá a la salida normal.)%N%SSí%n  /  %n%SNo
+11de20|Esta es una obra de ficción.%NLos personajes, lugares y hechos%Nno tienen relación con la realidad.
+11de8c|¿Apagar la consola y salir del juego?%N%SSí%n  /  %n%SNo
+11dee4|▼Empezar
+11def0|▼Mirage
+11df00|▼Continuar
+11df14|Los datos de “Never7 -the end of infinity-”%%Npueden estar dañados.%%N¿Quieres sobrescribirlos?%%N%%SSí%%n  /  %%n%%SNo
+11dfb0|Sobrescribiendo los datos.%%NNo saques el Memory Stick™.
+11e000|Copiar%%NPegar%%NBorrar%%NGuardar%%NDeshacer
+11e030|¿Guardar el estado actual%%Nen el Memory Stick™?%%N%%SSí%%n  /  %%n%%SNo
+11e094|¿Descartar los datos editados%%Ny volver al estado anterior?%%N%%SSí%%n  /  %%n%%SNo
+11e0f4|Ok%%N
+11e0fc|No hay ningún Memory Stick™ insertado.%%N
+11e128|El Memory Stick™ no está formateado.%%N
+11e15c|Falta espacio libre en el Memory Stick™.%%NSe necesitan al menos %s KB para guardar.%%N
+11e1c0|No hay datos guardados de%%N“Never7 -the end of infinity-”%%Nen el Memory Stick™.%%N
+11e21c|Los datos de%%N“Never7 -the end of infinity-”%%Npueden estar dañados.%%N
+11e270|Hay demasiados archivos abiertos%%Na la vez.%%N
+11e2a8|No se pudo reescribir.%%N
+11e2c4|Los datos del sistema de%%N“Never7 -the end of infinity-”%%Npueden estar dañados.%%N
+11e31c|No hay datos del sistema de%%NNever7 -the end of infinity-%%N
+11e360|¿Intentar otra vez?%%N
+11e380|¿Empezar el juego así?%%N
+11e3b0|%%SSí%%n  /  %%n%%SNo
+11e3d0|No hay espacio en el Memory Stick™%%Npara guardar “Never7 -the end of infinity-”.%%NSe necesitan al menos %s KB libres.%%N
+11e46c|No hay ningún Memory Stick™ insertado.%%N
+11e49c|El Memory Stick™ está protegido contra%%Nescritura y no se pudo acceder a los datos.%%N
+11e4f8|Error de acceso al Memory Stick™.%%N
+11e534|No había datos guardados de%%N“Never7 -the end of infinity-”.%%N
+11e57c|La utilidad no pudo funcionar:%%Nparámetros incorrectos.%%N
+11e5c8|Guardado cancelado por suspensión.%%N
+11e5f0|Error interno.%%N
+11e60c|Error de llamada continua.%%N
+11e62c|No se pueden añadir más%%Narchivos protegidos.%%N
+11e664|Revisando el Memory Stick™.%%NNo lo saques de la ranura.
+11e6cc|El Memory Stick™ no está formateado.%%N¿Formatearlo y crear los datos de guardado?%%N%%SSí%%n  /  %%n%%SNo
+11e758|Formateando.%%NNo saques el Memory Stick™.
+11e7a0|¿Crear datos de guardado para%%N“Never7 -the end of infinity-”?%%N%%SSí%%n  /  %%n%%SNo
+11e810|Creando los datos de guardado.%%NNo saques el Memory Stick™.
+11e85c|¿Cancelar el guardado?%%N%%SSí%%n  /  %%n%%SNo
+11e89c|¿Guardar los datos del sistema?%%N%%SSí%%n  /  %%n%%SNo
+11e8e8|¿Cargar los datos del sistema?%%N%%SSí%%n  /  %%n%%SNo
+11e934|Los datos del sistema pueden estar dañados.%%N¿Quieres sobrescribirlos?%%N%%SSí%%n  /  %%n%%SNo
+11e9b0|Guardando en el Memory Stick™.%%NNo lo saques de la ranura.
+11ea10|Cargando del Memory Stick™.%%NNo lo saques de la ranura.
+11ea70|¿Quieres sobrescribir?%%N%%SSí%%n  /  %%n%%SNo
+11eaac|¿Quieres cargar estos datos?%%N%%SSí%%n  /  %%n%%SNo
+11eae8|¿Borrar los guardados rápidos?%%N(Los bloqueados no se borran)%%N%%SSí%%n  /  %%n%%SNo
+11eb58|Guardado.
+11eb64|Cargado.
+11eb70|Sistema guardado.
+11eb84|Sistema cargado.
+11eb98|Elige dónde guardar.
+11ebb8|Los datos de “Never7 -the end of infinity-”%%Npueden estar dañados.%%NSi empiezas el juego así,%%Nse borrarán los datos del sistema.%%N¿Quieres seguir?%%N%%SSí%%n  /  %%n%%SNo
+11eca0|No hay ningún Memory Stick™ insertado.%%NSe necesitan al menos %s KB para guardar.%%N¿Empezar el juego así?%%N%%SSí%%n  /  %%n%%SNo
+11ed40|No hay datos de “Never7 -the end of infinity-”%%Nen el Memory Stick™.%%NSe necesitan al menos %s KB para guardar.%%N¿Empezar el juego así?%%N%%SSí%%n  /  %%n%%SNo
+11ee18|Falta espacio libre%%Nen el Memory Stick™.%%NSe necesitan al menos %s KB para guardar.%%N¿Empezar el juego así?%%N%%SSí%%n  /  %%n%%SNo
+11eee4|Falta espacio libre%%Nen el Memory Stick™.%%NSe necesitan al menos %s KB para guardar.%%N¿Borrar otros datos guardados%%Npara liberar espacio?%%N%%SSí%%n  /  %%n%%SNo
+11efe4|No se pudo obtener bien la hora.%%N¿Guardar de todos modos?%%N%%SSí%%n  /  %%n%%SNo
+11f040|Error al guardar.%%N
+11f058|Error al cargar.%%N
+11f070|Error al formatear.%%N
+11f090|Error al crear los datos.%%N
+11f0b8|No se sobrescribió.%%N
+11f0d0|Sin datos
+11f0e0|Datos dañados
+11f130|▼Cargar
+11f14c|▼Carga rápida
+11f1ac|¿Jugar con estos datos?%N%SSí%n  /  %n%SNo
+11f240|▼Ir a escena
+11f264|Esta historia es una obra de ficción.%NEn este glosario hay personajes, grupos,%Nlugares, hechos e historia ficticios.%NPor favor, no te confundas.%N%N¿Ocultar este aviso la próxima vez?%N%SSí%n  /  %n%SNo
+11f3e0|¿Seguir el juego desde aquí?%N%SSí%n  /  %n%SNo
+11f41c|¿Borrar el historial?%N%SSí%n  /  %n%SNo
+11f46c|▼Historial
+11f488|Presiona un botón para ver para qué sirve. Con × cierras esta pantalla.
+11f4ec|Mover el cursor y pasar página
+11f510|Aceptar, avanzar
+11f524|Cancelar, ocultar texto, detener automático o saltar
+11f568|Abrir el menú del sistema
+11f584|Abrir el historial
+11f59c|Iniciar o parar automático
+11f5b8|Función L, cambiar opción
+11f5d4|Salto forzado
+11f5e4|Función R, cambiar opción
+11f600|Saltar según opciones
+11f618|No se usa
+11f758|Guardado  XXXX/XX/XX XX:XX:XX
+11f79c|Jugado  XXX:XX:XX.XX
+11f840|Luna XX.X
+11f854|Fecha  XXXX/XX/XX (XXX)    YYXX:XX
+11f8d8|Escena
+11f8e8|Ruta
+11f8f0|Lugar
+11f8f8|BGM
+11f900|Luna
+11f908|Fecha
+11f910|Creado
+11f918|Tiempo
+11f92c|Entrada
+11f98c|Guardado  %s
+11f9a4|Jugado  %s
+11fa34|%N%N%LCSin mensajes
+11fb84|▼Rever
+11fd6c|Posición de la pantalla
+11fd88|Coord. Y:
+11fd94|Ajusta la posición de la pantalla del juego.
+11fdc8|Ajusta la posición con las flechas.
+11fdf8|  Ajusta la posición de la pantalla%N  durante el juego.%N%N  * Para mover solo la ventana de texto, usa%N    “Posición de la ventana de texto”.
+11feb4|Posición de ventana
+11fed0|Ajusta la posición de la ventana de texto.
+11ff00|Ajusta la posición de la ventana con las flechas.
+11ff3c|  Ajusta la posición de la ventana de texto.%N  Colócala de modo que se vea centrada.%N%N  * Para mover toda la pantalla del juego, usa%N    “Posición de la pantalla”.
+12003c|Color de la ventana
+120054|Azul%NVerde%NRojo%NNegro
+120078|Cambia el color de la ventana.
+1200a4|Elige el color de la ventana.
+1200cc|  Cambia el color de la ventana que se ve%N  en el juego.%N  Solo afecta a la ventana de texto.%N  La del sistema no cambia de color.
+120174|Opacidad de ventana
+12018c|Alfa
+120198|Ajusta la opacidad (valor alfa) de las ventanas.%N
+1201d0|Ajusta la opacidad (valor alfa) de las ventanas.%N
+12020c|  Ajusta la opacidad de las ventanas.%N  Cuanto mayor es el valor, más oscuras se ven.
+120288|Salida de sonido
+12029c|Estéreo%NMono
+1202b0|Cambia la forma de salida del sonido.
+1202dc|Elige la forma de salida del sonido.
+120304|  Cambia la salida del sonido.%N  Ajústala según tu equipo.
+120350|Modo dramático
+12036c|Personaje, fondo%NCG de evento%NPalabra clave%N
+12039c|Cambia cuándo se muestra el texto que tiene voz.
+1203e8|Elige cuándo se muestra el texto que tiene voz.
+12042c|  Si desmarcas una casilla, el texto con voz%N  no se mostrará en esas partes.%N  - Personaje y fondo: escenas con personajes%N    sobre un fondo.%N  - CG de evento: escenas con una ilustración.%N  - Palabras clave: textos que contienen%N    una palabra clave.%N%N  * Si desmarcas todas las casillas,%N    jugarás en modo dramático.%N
+120600|Velocidad del texto
+120618|Vel.
+120620|Cambia la velocidad del texto (menos es rápido).
+120654|Elige la velocidad del texto (menos: rápido).
+120684|  Cambia la velocidad a la que aparece el texto.%N  Cuanto mayor es la barra, más lento aparece.%N  Con 0, el texto aparece de golpe.
+120724|Sincronizar texto y voz
+120744|Sincronizar%NNo sincronizar
+120764|Elige si el texto con voz va al ritmo de la voz.
+1207b0|Elige si el texto va al ritmo de la voz.
+1207e4|  Sincroniza la velocidad del texto con voz%N  con la duración de la voz.%N  Si está activado, el texto con voz no usa%N  el ajuste “Velocidad del texto”.
+1208a0|Espera del modo automático
+1208c0|Espera
+1208c8|Cambia la espera antes de pasar al siguiente texto.
+120910|Elige la espera antes de pasar al siguiente texto.
+12095c|  Ajusta la espera antes de pasar de página%N  en el modo automático.%N  Cuanto mayor es la barra, más larga es.%N%N  * En modo automático también puedes pasar%N    de página con los botones.
+120a40|Color de lo leído
+120a54|Sin color%NCon color
+120a70|Cambia el color de las opciones que ya elegiste antes.
+120abc|Elige el color de las opciones que ya elegiste antes.
+120b08|  Cambia el color de las opciones que ya elegiste%N  en partidas anteriores.%N  Con color, también cambia el del historial.
+120b9c|Borde del texto
+120bb0|Nada%NSombra%NBorde
+120bc8|Cambia la decoración de las letras del juego.
+120c08|Elige la decoración de las letras del juego.
+120c44|  Cambia la decoración de las letras del juego.%N  - Nada: el texto se ve sin decoración.%N  - Sombra: agrega una sombra abajo a la derecha.%N  - Borde: rodea las letras con un borde negro.
+120d2c|Modo de salto
+120d40|Solo lo leído%NTodo el texto
+120d60|Cambia en qué condiciones se puede saltar texto.
+120d98|Elige en qué condiciones se puede saltar texto.
+120dcc|  Elige cuándo funciona el modo de salto.%N%N  * No se aplica al salto forzado.
+120e44|Personajes al saltar
+120e5c|Normal%NSilueta
+120e74|Cambia cómo se ven los personajes al saltar texto.
+120eb8|Elige cómo se ven los personajes al saltar texto.
+120ef8|  Elige cómo se ven los personajes mientras%N  saltas texto.%N  Con “Silueta” solo se ve su sombra,%N  pero el salto es más rápido.
+120fb0|Desplazar al saltar
+120fc8|Normal%NSin desplazar
+120fe0|Cambia el desplazamiento de pantalla al saltar.
+121024|Elige el desplazamiento de pantalla al saltar.
+121064|  Elige cómo se desplaza la pantalla mientras%N  saltas texto.%N  Con “Sin desplazar” no hay ese efecto,%N  pero el salto es más rápido.
+121114|Aviso al saltar
+12112c|Vibración%NSonido
+121154|Elige cómo avisa el juego si hace falta un botón al saltar.
+1211ac|Elige cómo avisa el juego si hace falta un botón al saltar.
+121200|  Si al saltar texto hace falta que presiones%N  un botón, el juego avisa con vibración%N  o con un sonido.%N%N  * No avisará si la vibración está desactivada%N    o si el volumen del sistema está en 0.
+121330|Al parar el salto
+121344|Auto%NNormal%NParar
+121358|Cambia qué pasa al llegar a un texto sin leer.
+12139c|Elige qué pasa al llegar a un texto sin leer.
+1213dc|  Elige qué pasa cuando el salto se detiene en un%N  texto sin leer.%N  - Auto: sigue en modo automático.%N    (El salto no se desactiva)%N  - Normal: sigue pasando página a mano.%N    (El salto no se desactiva)%N  - Parar: sigue pasando página a mano.%N    (El salto se desactiva)
+121588|Modo inicial
+1215a4|Normal%NAutomático%NSaltar
+1215c8|Cambia el modo de avance con que empieza el juego.
+12160c|Elige el modo de avance con que empieza el juego.
+12164c|  Elige el modo de avance del texto al empezar.%N  También se aplica al cargar una partida.
+1216d8|Guardar rápido
+1216ec|Opciones%NNueva escena%NFin del juego
+121714|Cambia cuándo se hace el guardado rápido automático.
+121754|Elige cuándo se hace el guardado rápido automático.
+121790|  Elige cuándo se guarda rápido automáticamente.%N  Si reinicias el juego sin guardar la partida,%N  pierdes los guardados rápidos.
+12182c|Botones de menú y salto
+121868|Cambia los controles del juego.
+121898|Elige los controles del juego.
+1218c4|  Cambia los controles del juego.%N  - Type A:%N    START: menú del sistema.%N    □: saltar texto.%N%N  - Type B:%N    START: saltar texto.%N    □: menú del sistema.
+1219c4|Stick izquierdo y L3
+1219e8|Nada%NFlechas%NBotones%N○ / ×%N× / ○
+121a30|Cambia la función del stick izquierdo y L3.
+121a68|Elige la función del stick izquierdo y L3.
+121a9c|  - Flechas: el stick funciona como las flechas%N    y L3 como SELECT.%N  - Botones: el stick funciona como △, ×, □ y ○%N    y L3 como START.%N  - ○ / ×: el stick funciona como ○%N    y L3 como ×.%N  - × / ○: el stick funciona como ×%N    y L3 como ○.
+121c5c|Stick derecho y R3
+121c80|Cambia la función del stick derecho y R3.
+121cb8|Elige la función del stick derecho y R3.
+121cec|Vibración
+121d20|Activa o desactiva la vibración.
+121d4c|Elige si se usa la vibración en el juego.
+121d80|  Activa o desactiva la vibración en el juego.%N%N  * No la uses si tienes alguna lesión en huesos,%N    articulaciones, dedos o manos.%N  * No juegues mucho tiempo seguido con vibración.%N    Descansa cada 30 minutos, más o menos.
+121eb0|Título de escena
+121ec8|Mostrar%NNo mostrar
+121ee0|Cambia si se muestra el título de la escena.
+121f14|Elige si se muestra el título de escena.
+121f40|  Muestra u oculta el título que aparece%N  al empezar cada escena.
+121f9c|Pistas
+121fb0|Cambia si se muestran pistas en las elecciones.
+121fe8|Elige si se muestran pistas al elegir.
+122018|  Muestra u oculta las pistas que aparecen junto%N  a las opciones para elegir.%N  Ten en cuenta que no siempre llevan%N  al mejor final.
+1220e8|Filtro de parpadeo
+122100|Filtro
+12210c|Ajusta con las flechas el nivel de parpadeo de la pantalla.
+122154|Ajusta el nivel del filtro de parpadeo de la pantalla.
+122194|  Reduce el parpadeo que causan las líneas%N  del televisor.%N%N  * Cuanto mayor es la barra, menos parpadea%N    la pantalla, pero se ve un poco borrosa.
+122284|Volumen del sonido
+12229c|Voz%NEfectos%NBGM%NVideos%NSistema
+1222c8|Cambia el volumen de cada tipo de sonido del juego.
+122310|Ajusta el volumen de cada tipo de sonido del juego.
+122354|  Cambia el volumen de cada sonido del juego.%N  Al ajustar “Voz” y “Efectos”,%N  presiona △ para oír una prueba.
+1223f0|Borrar historial
+12240c|No borrar%NBorrar al empezar o seguir%NBorrar todo al cargar de él%NBorrar lo posterior al cargar de él
+122480|Cambia cuándo se borra el historial de texto.
+1224cc|Elige cuándo se borra el historial de texto.
+122514|  - Al empezar o seguir: se borra todo al empezar%N    o cargar una partida.%N  - Todo al cargar de él: se borra todo solo%N    si cargas desde el historial.%N  - Lo posterior al cargar de él: si cargas desde%N    el historial, se borra lo que sigue%N    a ese punto.
+1226c0|Borrar guardados rápidos
+1226dc|No borrar%NBorrar al empezar o seguir%NBorrar todo con carga rápida%NBorrar lo posterior con carga rápida
+122758|Cambia cuándo se borran los guardados rápidos.
+1227b0|  - Al empezar o seguir: se borran todos al empezar%N    o cargar una partida.%N  - Todo con carga rápida: se borran todos solo%N    si usas la carga rápida.%N  - Lo posterior con carga rápida: al usarla, se%N    borran los que siguen a ese punto.%N  * Los bloqueados (con llave) no se borran.
+1229a0|Elección automática
+1229bc|Nada%NMarcada%NAl azar%NNo elegida
+1229e0|Cambia qué hacer ante una elección en modo automático.
+122a28|Elige qué hacer ante una elección en modo automático.
+122a6c|  Elige qué pasa si aparece una elección en modo%N  automático.%N  - Nada: eliges tú.%N  - Marcada: toma la que marcaste con SELECT.%N  - Al azar: toma cualquiera de las opciones.%N  - No elegida: toma una que nunca elegiste.%N    Si hay varias o ninguna, es al azar.
+122c14|Resaltar voz
+122c2c|Nada%NAuto
+122c3c|Baja el volumen de la música cuando suena una voz.
+122c78|Elige si se resaltan las voces.
+122ca0|  Baja la música y los efectos cuando suena una voz.%N  - Nada: no se resaltan las voces.%N  - Auto: el volumen cambia solo al empezar%N    y terminar cada voz.%N
+122d78|Nivel de resaltar voz
+122d98|Volumen
+122da0|Cambia el volumen de la música con voz.
+122dd8|Elige el volumen de la música con voz.
+122e0c|  Ajusta cuánto se resaltan las voces cuando%N  “Resaltar voz” está activado.%N  Con la barra al máximo, el efecto es 0.
+122ea4|Aviso progresivo
+122ebc|Sí%NNo
+122ecc|Elige si al iniciar se pregunta por la salida progresiva.
+122f1c|Elige si al iniciar se pregunta por la salida progresiva.
+122f70|  Elige si al iniciar el juego se pregunta%N  por la salida progresiva.%N%N  * Aunque elijas “No”, la pregunta aparece si%N    mantienes × y △ al iniciar el juego.
+123054|Salida de video
+123064|Normal%NProgresiva
+123088|Cambia la forma de salida de video.
+1230b4|Elige la forma de salida de video.
+1230dc|  Si tu pantalla admite salida progresiva,%N  puedes usarla para jugar.%N%N  * Para evitar errores al iniciar, esto no se guarda%N    en los datos del sistema.%N    Úsalo junto con “Aviso progresivo”.
+1231f0|Salida
+1231fc|¿Cambiar la salida de video?%N(En algunas pantallas la imagen puede%Nno verse bien. Si no eliges “Sí” en 15 s en la%Npróxima pantalla, volverá la salida anterior.)%N%SSí%n  /  %n%SNo
+12330c|Cambia el ajuste de salida de video.
+123338|  Pregunta para pantallas que admiten salida%N  progresiva.
+123384|¿Mantener esta salida de video?%N(Si no eliges “Sí” en 15 segundos,%Nvolverá la salida anterior.)%N%SSí%n  /  %n%SNo
+123418|Restablecer
+12342c|¿Restablecer todas las opciones?%N%SSí%n  /  %n%SNo
+123478|Restablece los ajustes.
+123494|Restablece todos los ajustes.
+1234bc|  Restablece todos los ajustes.
+1234e4|Anular
+1234ec|¿Descartar los cambios?%NLos ajustes volverán a como estaban.%N%SSí%n  /  %n%SNo
+12356c|Descarta todos los cambios hechos.
+123594|  Descarta todos los cambios hechos.%N  Los ajustes vuelven a como estaban al entrar.
+123600|Voz de personaje
+1236b8|Ajusta la voz de cada personaje por separado.
+1236f0|Elige qué personajes tienen voz.
+123724|  Activa o desactiva la voz de cada personaje.
+123770|Efectos visuales
+1237ac|Cambia el efecto visual de las imágenes.
+1237e0|Elige el efecto visual de las imágenes.
+123810|  Cambia el efecto visual de las imágenes.%N%N  * Con “Blindness”, según la escena, las imágenes%N    se ven en blanco y negro.
+1238c0|Saltar eventos
+1238d8|Verlos todos%NSaltarlos todos%NPreguntar
+123914|Cambia qué hacer con los eventos ya vistos.
+123948|Elige qué hacer con eventos vistos.
+123974|  Permite saltar los eventos que ya viste.%N
+1239c4|Información
+1239d4|Novedad%NEscena%NHora
+1239f8|Cambia la información que se muestra.
+123a24|Elige la información que se muestra.
+123a4c|  Elige qué información se muestra en el juego.%N%N  * “Novedad” avisa arriba a la izquierda cuando%N    hay algo que no has leído.%N    No aparece hasta que terminas el juego%N    al menos una vez.
+123bb8|Nada
+131ab8|Texto de muestra%N%LCNever7 -the end of infinity-%N%LR¿Se lee bien? ¡Sí!%K%P

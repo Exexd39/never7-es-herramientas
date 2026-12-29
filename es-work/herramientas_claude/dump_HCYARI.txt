@@ -1,0 +1,87 @@
+0||I exit the shop.
+1||Haruka is silently waiting there.
+2|誠|Well then, ready to go?
+3|遙|Yes...
+4||As we walk, I find myself being overwhelmed by Haruka's indifference.
+5|いづみ|Wait a minute!
+6||I watch as Izumi-san comes running out of the shop.
+7|いづみ|Sorry. I forgot to tell you that there's a bike by the side of the shop. Please use it.
+8|誠|A bike? Is that really necessary?
+9|いづみ|Well, even though it's not far on foot, you still have a lot to bring back, right?
+10|誠|True. Carrying 22 pounds of rice while walking does seem like a pain...
+11|いづみ|The key's attached to it. Well then, you two take care.
+12|誠|Will do.
+13||I politely wait for Izumi-san to leave before I walk towards the side of the shop.
+14||Just then... The bike starts moving, then quickly goes flying off. It's Haruka.
+15|誠|Huh? Haruka, when did you-
+16||She doesn't reply or stop.
+17|誠|Hey, wait up! Man...!
+18||I instinctively start to run after her.
+19||Haruka is getting farther away, despite my efforts to catch up. I desperately run faster.
+20||However, she's pedaling way too hard for me to keep up.
+21|誠|Hey, Haruka! I told you to wait!
+22||After that outburst, Haruka finally hits the brakes.
+23||I catch up to her, but then she says...
+24|遙|I can take care of this by myself...
+25||... Her words shock me.
+26|誠|You know, it kinda kills the purpose of me inviting you along if you go on without me.
+27|遙|... I can do this by myself.
+28|誠|Listen up, Haruka. There's only one bike. Do you understand what that means?
+29|遙|...
+30|誠|That's why...
+31|遙|Then do you want to get on?
+32|誠|Huh!?
+33|遙|I think you might be able to fit on the luggage carrier.
+34||“Thanks, but I don't think I should.”
+35||“Sounds like a plan... I guess.”
+36|誠|Thanks, but I don't think I should.
+37 =dup29|遙|...
+38|誠|Try to understand my position. I was the one who-
+39|遙|Nevermind, then.
+40||She gets ready to pedal again, wearing a calm expression. (Well, even if I DID invite her...) Swallowing my pride, I quickly jump onto the bike's luggage carrier.
+41|遙|What? Are you going to ride?
+42 =dup29|誠|...
+43 =dup29|遙|...
+44|誠|Yes... I'll take you up on your offer...
+45|誠|Sounds like a plan... I guess.
+46||I say this reluctantly.
+47||(Why does it have to be this way?)
+48||—And so, Haruka pedals the bike while I sit on the luggage carrier, barely fitting.
+49||This is a little pathetic and annoying, and... just a little bit sad.
+50||(We're so close, and yet she feels so distant...)
+51||It bothers me.
+52||I cram the large grocery bag into the bike's basket.
+53||Just then, the front wheel begins to bend under the weight of the rice. Figures. We did buy 22 pounds of it, after all.
+54||Without giving me a glance, Haruka heads straight for the bike again, with the same composure as earlier.
+55|誠|Hold on.
+56|遙|Hurry up and get on.
+57||No matter what, I can't let her handle the bike this time. Not with the bike in this condition.
+58||And besides, Haruka's a girl. Even if she has an unusual side to her, it's my duty as a man to help her in a situation like this...
+59|遙|Are you staying?
+60|誠|Isn't it my turn?
+61||I imminently ask this.
+62|遙|Huh?
+63|誠|Yeah. This time, I'll pedal. Okay?
+64||I help Haruka off the bike, and then grab its handles. Haruka turns around to face the luggage carrier.
+65|誠|People have to help each other out, right?
+66||This might come back to bite me in the ass later on, but who cares?
+67|遙|Help each other... out...
+68|誠|Right. Anyway, get on.
+69||Haruka nods. She seems stubborn, but she can also be surprisingly obedient.
+70||I glance at Haruka, whose legs are dangling off one side of the bike, and I feel warm inside.
+71||Looks like it really did come back to bite me in the ass. That is, letting Haruka ride on the luggage carrier.
+72||She's petite, and doesn't weigh much, but those 22 pounds of rice sure do. My thigh muscles are burning... Is this much pain even normal?
+73|遙|Should I get off?
+74||Haruka firmly grabs my waist from behind, waiting for an answer.
+75|誠|No, I'm fine.
+76||I hear a clink. That can't be good, but I can't just give up now!
+77|遙|I think it would be logical for me to do so.
+78||Logical? Screw that.
+79|誠|I said I'm fine! There's no way I'm stopping here!
+80|遙|Why are you angry?
+81|誠|Enough already! Look, I said I would do this, so I'm definitely doing it...!
+82|遙|... I see.
+83||Curious, I try to get a glimpse of her facial expression.
+84||However, just then, the rear wheel slips and collapses from the pressure.
+85|遙|Look out!
+86||Haruka clings to me with all her might. I feel two soft objects bulge against me. My whole body then burns up with extreme heat...

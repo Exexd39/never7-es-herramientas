@@ -2,359 +2,431 @@
 The vast sky is blue and clear.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El cielo se extiende azul y despejado.
 
 昨日の雨が嘘のようだ。%K%P
 It's as if the heavy rainfall yesterday never happened.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es como si el aguacero de ayer nunca hubiera existido.
 
 オレとくるみは手をつなぎながら、暖かな午後の海岸線を歩いている。%K%P
 Kurumi and I walk down the warm afternoon coastline while holding hands.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi y yo caminamos tomados de la mano por la costa, en una tarde cálida.
 
 くるみ「ねぇ？　お兄ちゃん？」%K%P
 Hey, Onii-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, Onii-chan.
 
 誠「ん？」%K%P
 Hmm?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Hmm?
 
 くるみ「お参り、行こっか？」%K%P
 Shall we go pay our respects?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y si vamos a rezar?
 
 誠「お参りって……どこに？」%K%P
 ‘Pay our respects’... where?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿A rezar...? ¿Adónde?
 
 くるみ「そんなの決まってるじゃな〜い！」%K%P
 That's obvious〜!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Adónde va a ser〜?
 
 誠「？？？」%K%P
 ???
 CN PLACEHOLDER
 RU PLACEHOLDER
+???
 
 くるみ「あの神社に♪」%K%P
 That shrine♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡A ese santuario!♪
 
 誠「神社！？　神社って、あれは昨日の地震で潰れちゃったじゃないかぁ……」%K%P
 The shrine!? But it was destroyed in that earthquake yesterday, wasn't it...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Al santuario?! Pero si se derrumbó con el terremoto de ayer...
 
 くるみ「いいのいいの。腐っても鯛って言うでしょ？　潰れても、神社は神社だよ」%K%P
 It's fine. Even if it's collapsed, it's still there, right? Even if it's been smashed, a shrine is a shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No importa. Aunque se haya derrumbado, sigue ahí, ¿no? Aunque esté hecho pedazos, un santuario es un santuario.
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「ね？　行こ行こっ♪」%K%P
 C'mon, let's go♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Anda, vamos!♪
 
 倒壊した神社……。%K%P
 The destroyed shrine...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El santuario derrumbado...
 
 かつての威厳のようなものは、すっかりと消え失せてしまっていた。%K%P
 The once majestic building has completely disappeared.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De aquel edificio tan imponente ya no queda nada.
 
 どこに手を合わせればいいのかもわからぬまま、オレ達は適当に、瓦礫の中央に向かって拍手を打った。%K%P
 Unsure of where to pray for a moment, we decide to face the dead center of the rubble and pray.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al principio no sabemos hacia dónde rezar, y al final nos ponemos de cara al centro de los escombros.
 
 参拝を終え、長い階段をちょうど下りきった頃だった。%K%P
 Once we've finished praying, we begin to walk down the stairs of the shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando terminamos de rezar, empezamos a bajar la escalinata.
 
 くるみは、いきなりこんなことを言い出した……。%K%P
 Suddenly, Kurumi says this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+De repente, Kurumi dice...
 
 くるみ「昨日くるみとお兄ちゃん、ここでちゅうしたんだよね？」%K%P
 This is where you and Kurumi kissed yesterday, huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aquí fue donde Kurumi y tú se besaron ayer, ¿eh?
 
 誠「……お、おいっ、くるみ。そういうことは、普通あからさまに言わないもんだぞ？」%K%P
 ... H-Hey, Kurumi, could you not say that so bluntly?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...O-Oye, Kurumi, ¿podrías no decirlo tan directo?
 
 誠「ひっそりと、自分だけの胸のうちにしまっとくもんだ」%K%P
 It's kind of embarrassing if you put it like that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dicho así, da un poco de vergüenza.
 
 くるみ「ふ〜ん……そうなんだぁ」%K%P
 Hmm... is that so...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... ¿En serio...?
 
 言いながら、くるみはひとり、顔をほころばせている。%K%P
 Kurumi says this with a proud, smiling face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo dice muy sonriente, orgullosa de sí misma.
 
 それはまるで、悪いいたずらをたくらむ子供のような笑みだった。%K%P
 It's like the smile of a child who's planning an evil prank.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como una niña que planea una travesura.
 
 くるみ「ねえ、お兄ちゃん？」%K%P
 Hey, Onii-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, Onii-chan.
 
 誠「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 くるみ「ちゅう、しよっか？」%K%P
 Shall we kiss?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Nos damos un beso?
 
 誠「は、はい！？」%K%P
 W-What!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Q-Qué?!
 
 くるみ「ちゅう、しよっ？」%K%P
 Let's kiss.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Besémonos.
 
 誠「だからぁ〜、そういうもんはなぁ……」%K%P
 I told you, saying something like that is...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te acabo de decir que eso...
 
 くるみ「ダメ？」%K%P
 You won't do it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No quieres?
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「じゃあくるみ、約束破っちゃお〜♪」%K%P
 Then Kurumi will break our promise〜♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces Kurumi va a romper la promesa〜♪
 
 誠「約束？？？」%K%P
 Promise???
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿¿¿Qué promesa???
 
 くるみ「うん。遊園地、行くのやめたの」%K%P
 Yeah. We're not going to the amusement park.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. No vamos al parque de diversiones.
 
 誠「え？？？」%K%P
 Huh???
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿¿¿Eh???
 
 くるみ「遊園地一緒に行く約束。もし破ったらぁ……ね？」%K%P
 You remember what happens if we break our promise to go to the amusement park... right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te acuerdas de lo que pasa si no se cumple la promesa de ir al parque de diversiones, ¿verdad?
 
 誠「……あのゆびきりの、約束か？」%K%P
 ... Are you talking about that pinky swear promise?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿La promesa del meñique?
 
 くるみ「えへっ♪」%K%P
 Eheh♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ji ji♪
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「はいっ。だからほっぺにちゅう、だよ？」%K%P
 Right. So kiss Kurumi on the cheek, okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Así que dale un beso en la mejilla a Kurumi, ¿sí?
 
 くるみが頬を差し出してきた。%K%P
 Kurumi presents her cheek.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi me acerca la mejilla.
 
 ……どうしよう……？%K%P
 ... What should I do...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Qué hago...?
 
 ……う〜ん……。%K%P
 ... Hmm〜...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Mmm〜...
 
 思い悩んだ末、そのやわらかな頬に、オレはくちびるを寄せ……%K%P
 I decide not to worry about it, and my lips close in on that soft cheek...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Decido no darle más vueltas, y voy a darle un beso en la mejilla...
 
 くるみ「あっ！」%K%P
 Ah!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah!
 
 ……ようとしたところで、くるみが急に声をあげた。%K%P
 ... But as I'm trying to, Kurumi suddenly shouts.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Pero justo entonces, Kurumi pega un grito.
 
 誠「な、何だ？　どうかしたのか？」%K%P
 Wh-What? Is something wrong?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Q-Qué? ¿Pasa algo?
 
 くるみ「いっけな〜いっ！　すっかり忘れてたよぉ！」%K%P
 This is bad! Kurumi completely forgot about it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Qué desastre! ¡A Kurumi se le olvidó por completo!
 
 誠「な、何を？」%K%P
 Wh-What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Q-Qué?
 
 くるみ「くるみ、明日始業式だった……」%K%P
 Tommorow is the day of the opening ceremony at Kurumi's school...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mañana es la ceremonia de inicio de clases en la escuela de Kurumi...
 
 誠「…………始業式？」%K%P
 ... Opening ceremony?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Ceremonia de inicio de clases?
 
 誠「でもフェリーって……もうこの時間じゃ出てなかったよな？」%K%P
 But the ferries have already stopped running at this hour, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero a esta hora ya no hay ferry, ¿no?
 
 くるみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「どうすんだ？」%K%P
 What are you going to do?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué vas a hacer?
 
 くるみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「くるみ？」%K%P
 Kurumi?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Kurumi?
 
 くるみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「くるみ？？？」%K%P
 Kurumi???
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿¿¿Kurumi???
 
 くるみ「……よしっ！　決めた！」%K%P
 ... All right! Got it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡Bien! ¡Ya sé!
 
 くるみはくるりと振り向いた。%K%P
 Kurumi suddenly turns around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De repente, Kurumi da media vuelta.
 
 そのまま、何も言わずに階段を駆けのぼって行く……。%K%P
 Just like that, she runs up the staircase without saying a word...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y sin decir nada, sube corriendo la escalinata...
 
 誠「ど、どこ行くんだよ、くるみ！？」%K%P
 Wh-Where are you going, Kurumi!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿A-Adónde vas, Kurumi?!
 
 くるみ「だってぇ、始業式出なくっちゃ！」%K%P
 Well, Kurumi's got to make it to the opening ceremony!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es que Kurumi tiene que llegar a la ceremonia de inicio de clases!
 
 誠「はぁ……？」%K%P
 Huh...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh...?
 
 くるみ「もう１度……」%K%P
 Once more...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Otra vez...
 
 くるみ「もう１度……するの！」%K%P
 Let's do it... once more!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Vamos a hacerlo... otra vez!
 
 誠「な、何を？」%K%P
 D-Do what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿H-Hacer qué?
 
 くるみ「決まってるでしょ！？」%K%P
 Isn't it obvious!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿No es obvio?!
 
 くるみ「もう１度……タイムスリップするのぉ！」%K%P
 Let's time travel... once more!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Viajar en el tiempo... otra vez!
 
 『ＣＵＲＥ』シナリオ────覚醒。
 Izumi Cure route unlocked.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ruta Izumi Cure desbloqueada.
 

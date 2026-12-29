@@ -2,1614 +2,1937 @@
 Hee hee...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ji ji...
 
 声のした方向を見ると、いづみさんがプールの縁に座って、オレを眺めていた。%K%P
 I turn to find Izumi-san, giggling as she watches me by the edge of the pool.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me doy la vuelta y veo a Izumi-san, que me mira riendo desde el borde de la piscina.
 
 いづみ「泳ぎ、上手だね」%K%P
 You're a good swimmer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nadas muy bien.
 
 誠「そうっすか？」%K%P
 You think so?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eso crees?
 
 いづみ「うん。それに息もよく続いてた。大したモンだよ」%K%P
 Yes, and you do a good job at holding your breath. It's not that easy to do.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Y aguantas muchísimo la respiración. No es nada fácil.
 
 誠「……そんなことないですよ」%K%P
 ... I don't think that's true.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...No es para tanto.
 
 そう言いつつも、まんざらでもない。誉められて嬉しくない奴なんているものか。%K%P
 Though my words are humble, I feel far from modest. Who wouldn't feel proud after being praised like that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo digo por modestia, pero la verdad es que me encanta. ¿A quién no le gusta que lo feliciten?
 
 それも、いづみさんのような美人であれば、なおさらのことだ。%K%P
 Especially when it's given by a beautiful woman like Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y más si lo hace una mujer tan guapa como Izumi-san.
 
 いづみ「……でも」%K%P
 ... But.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Aunque...
 
 誠「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 いづみ「それでも、たぶん私の方が誠くんよりも%N上手いかな？」%K%P
 Even so, I think I'm a better swimmer than you are, Makoto-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque yo creo que nado mejor que tú, Makoto-kun.
 
 誠「勝負します？」%K%P
 Wanna test that theory?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Lo comprobamos?
 
 それならばと、オレはいづみさんに勝負を挑んだ。%K%P
 I challenge Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...la reto.
 
 いづみさんは『いいよ』とばかりに頷いてくれる。%K%P
 She nods in agreement.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ella asiente.
 
 いづみ「なにか賭ける？」%K%P
 Do you want to bet?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Apostamos algo?
 
 誠「いいっすよ」%K%P
 Sure thing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por supuesto.
 
 自分の泳ぎに自信があるわけではなかった。%K%P
 It's not that I'm confident in my own swimming.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es que me sienta tan seguro de cómo nado.
 
 ただ、なんとなく話の流れ上、そういう風になってしまったわけで……。%K%P
 It's just that the way this conversation is going, it feels like the right thing to do...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es solo que, tal como va la conversación, es lo que toca...
 
 いづみ「誠くんは？」%K%P
 So what if I win?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y si gano yo?
 
 誠「オレは……肩モミ券１日分」%K%P
 I... will give you a day's worth of shoulder massages.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pues... te doy masajes en los hombros durante un día entero.
 
 いづみ「セコイわね。……せめて１週間分にしてくれない？」%K%P
 That's stingy... Why don't you make it one week?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué tacaño... Que sea una semana.
 
 誠「え？　そんなのでいいの？」%K%P
 Huh? Do you really need it for that long?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Con eso te conformas?
 
 いづみ「ええ。最近、肩凝っちゃって……。やっぱり年かしら……？」%K%P
 Yes. Lately, my shoulders have been so stiff... I wonder if age is catching up with me...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Últimamente tengo los hombros muy tensos... ¿Será la edad...?
 
 誠「いえ……そんな……」%K%P
 No... that's not...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... Claro que no...
 
 そっか……。いづみさん、１人であの店を切り盛りしてるんだものな。%K%P
 Of course... Izumi-san has been managing that restaurant alone.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro... Izumi-san lleva el local ella sola.
 
 そりゃ肩も凝るよ。よっし……それなら……。%K%P
 That's why her shoulders are stiff. All right... in that case...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso tiene los hombros tensos. Muy bien... En ese caso...
 
 誠「いづみさん。オレが負けたら、１日だけルナビーチの仕事手伝うよ。……それもタダで」%K%P
 Izumi-san, if I lose, then I'll help out at Lunabeach for one day... Sound good?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san, si pierdo, te ayudo un día en Lunabeach... ¿Qué te parece?
 
 いづみ「え〜。本当？」%K%P
 Huh, really?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ah, sí?
 
 誠「男に二言はない！」%K%P
 A man never goes back on his word!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Un hombre nunca falta a su palabra!
 
 いづみ「ふ〜ん……それじゃ私は……」%K
 Hmm... then if you win, I'll...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Entonces, si ganas tú...
 
 『膝枕！　膝枕してくれ〜』
 “Let me rest my head on your lap!”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“¡Déjame recostar la cabeza en tu regazo!”
 
 いづみさんに任せる
 Leave it to Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dejar que elija Izumi-san
 
 誠「膝枕！　いづみさん、膝枕してくれ〜」%K%P
 Let me rest my head on your lap!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Déjame recostar la cabeza en tu regazo!
 
 とっさにオレは言い放った。%K%P
 I immediately declare this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo digo sin pensármelo.
 
 いづみ「え！？」%K%P
 What!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué?!
 
 誠「……はっ！」%K%P
 ... Agh!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡¡Ah!!
 
 オレは何を言っているんだ？　これじゃ、まるでセクハラじゃないか？%K%P
 What the hell am I saying? Wouldn't that be considered sexual harassment?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué diablos estoy diciendo? ¿Eso no es acoso sexual?
 
 しかし、いづみさんはニコリと微笑んで%N答えてくれた。%K%P
 However, Izumi-san smiles sweetly at me, and answers.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero Izumi-san me sonríe con dulzura.
 
 いづみ「いいわよ。ただし、私に勝ったらね」%K%P
 All right. However, if I win...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está bien. Pero si gano yo...
 
 誠「え？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 これは、どう捉えていいのだろう？%K%P
 She's totally okay with it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿De verdad no le importa?
 
 相当な自信があるのか……？　それとも……？%K%P
 Is she really this confident...? Or is it...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Tan segura está de ganar...? ¿O es que...?
 
 いづみ「それじゃ、膝枕して耳掻きまでしてあげちゃおう♪」%K%P
 Well then, I'll let you rest your head in my lap while I pick your ears♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, además de recostarte en mi regazo, te limpio las orejas.♪
 
 誠「え？　本当！」%K%P
 Huh? Really!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¡¿De verdad?!
 
 もう言葉の意味なんかどうでもいいや。膝枕だ。耳掻きだ。%K%P
 It's like she doesn't even care about the meaning of those words. Laying my head in her lap as she picks my ears.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya no me importa nada más. La cabeza en su regazo. Y me va a limpiar las orejas.
 
 よっしゃ〜！　勝ったるぜ〜！！%K%P
 Hell yeah! I've gotta win!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sí, señor! ¡¡Tengo que ganar!!
 
 オレは気合を入れた。%K%P
 I get fired up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me lleno de energía.
 
 いづみ「ルナビーチのお食事券。１年分」%K%P
 I'll let you have a year's supply of free food from Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te doy de comer gratis en Lunabeach un año entero.
 
 誠「えっ？！　マジ？」%K%P
 WHAT!? Really?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿QUÉ?! ¿De verdad?
 
 いづみ「うん」%K%P
 Yes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí.
 
 誠「よっしゃ〜！　勝ったるぜ〜！！」%K%P
 All right〜! I've gotta win!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Muy bien〜! ¡¡Tengo que ganar!!
 
 オレは気合を入れた。%K%P
 I get fired up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me lleno de energía.
 
 ……………………。%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 オレ達は、競泳用のプールの飛びこみ台についた。%K%P
 We stand on the diving boards used for swimming races at the pool.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nos subimos a las plataformas de salida de la piscina.
 
 いづみ「それじゃ、行くわよ」%K%P
 Well then, let's go.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, vamos.
 
 誠「よ〜い……」%K%P
 Ready... Set...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En sus marcas... Listos...
 
 ？？「ド〜〜ン！」%K%P
 GOOOO!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡VAMOOOS!
 
 誠「は？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 オレは何者かに突き落とされて、頭からプールへと転落した。%K%P
 Someone pushes me from behind, and I fall head first into the pool.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Alguien me empuja por detrás, y caigo de cabeza en la piscina.
 
 いづみさんは、その隙にスタートを切っていた。%K%P
 Izumi-san starts swimming in that interval...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san aprovecha para empezar a nadar...
 
 優夏「キャハハハハ…………♪」%K%P
 Kyahahahaha...♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ja ja ja ja ja...!♪
 
 ……オレを突き落としたのは、優夏だった。%K%P
 ... The culprit was Yuka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...La culpable es Yuka.
 
 優夏は腹を抱えて笑っている。おまけに、手に持っているのは……ビール！%K%P
 She is holding her sides with laughter. In her hand, she is holding a glass of... beer!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se muere de risa. Y en la mano tiene un vaso de... ¡cerveza!
 
 誠「お、お前……酔ってんのか……？」%K%P
 A-Are you... drunk...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿E-Estás... borracha...?
 
 優夏「あれ〜？　早く泳がなくてもいいの？」%K%P
 Huh? Shouldn't you hurry up and swim?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿No deberías ponerte a nadar?
 
 誠「……え？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 そんなことをしている間に、いづみさんはとっくに遥か先の地点まで泳いでいる。%K%P
 In the time I've been floating here, Izumi-san has almost reached the other end of the pool.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mientras yo estoy aquí flotando, Izumi-san ya casi ha llegado al otro lado de la piscina.
 
 誠「あぁっ！！」%K%P
 AAHH!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡AAAH!!
 
 誠「……ひ、膝枕〜〜〜っ！！」%K%P
 ...Y-YOU JUST COST ME MY HEAD REST AND MY EAR PICKING!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡¡M-ME QUEDÉ SIN REGAZO Y SIN LIMPIEZA DE OREJAS!!
 
 優夏「ほえ〜？」%K%P
 Huh〜?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh〜?
 
 慌ててオレは泳ぎ始めた。%K%P
 I frantically start swimming.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me pongo a nadar como un loco.
 
 誠「……お、お食事券〜〜っ！！」%K%P
 ... Y-YOU JUST COST ME MY YEAR'S SUPPLY OF FOOD!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡¡M-ME QUEDÉ SIN COMIDA GRATIS PARA UN AÑO!!
 
 優夏「ほえ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 慌ててオレは泳ぎ始めた。%K%P
 I frantically start swimming.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me pongo a nadar como un loco.
 
 オレは、いづみさんに追いつこうと必死で泳いだ。%K%P
 I desperately swim after Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nado detrás de Izumi-san, desesperado.
 
 必死でクロールした。必死で水を掻いた。必死で息継ぎをした。%K%P
 I desperately crawl, paddle, and breaststroke.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Doy brazadas, desesperado. Pataleo, desesperado. Tomo aire, desesperado.
 
 たぶん、いつもより速く泳げていたに違いない。%K%P
 I desperately try every fast swimming technique in the book...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pruebo todas las técnicas que conozco para nadar más rápido...
 
 ……でも、それでも、いづみさんはもっと速かった。%K%P
 ... But even so, Izumi-san is faster.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Pero ni así. Ella es más rápida.
 
 オレが半分くらい泳いでいた頃には、すでにいづみさんはゴールしていたようだ。%K%P
 By the time I'm halfway there, Izumi-san has already reached the goal.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando voy por la mitad, Izumi-san ya ha llegado a la meta.
 
 …………しばらくの後、ようやくオレもゴールまで泳ぎ切る。%K%P
 ... I reach the finishing point soon after.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Al poco rato llego yo.
 
 いづみ「……どう？　恐れ入った？」%K
 ... Well? Are you impressed?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Y bien? ¿Impresionado?
 
 『恐れ入りました……』
 “Yeah, I am...”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Sí, mucho...”
 
 『い、今のはナシ！』
 “Th-That didn't count!”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“¡E-Eso no cuenta!”
 
 誠「恐れ入りました……」%K%P
 Yeah, I am...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, mucho...
 
 オレは素直に負けを認めた。%K%P
 I honestly admit defeat.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Reconozco mi derrota.
 
 おそらく、優夏の妨害（？）がなくても、勝てなかっただろう。%K%P
 Even if Yuka hadn't interfered, I probably still would have lost.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque Yuka no se hubiera metido, seguramente habría perdido igual.
 
 それほど速かったのだ。いづみさんは。%K%P
 Izumi-san is simply unbelievably fast.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san es rapidísima, increíble.
 
 いづみ「誠くんって、素直なんだね」%K%P
 You're an honest one, Makoto-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me gusta que seas sincero, Makoto-kun.
 
 誠「い、今のはナシ！」%K%P
 Th-That didn't count!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡E-Eso no cuenta!
 
 いづみ「え〜っ、どうして〜？」%K%P
 Huh〜, why not〜?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh〜? ¿Por qué no〜?
 
 誠「だって……」%K%P
 Because...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que...
 
 いづみ「男に二言はない！」%K%P
 Men don't go back on their word!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Un hombre nunca falta a su palabra!
 
 誠「うっ……！」%K%P
 Ugh...!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Ugh...!!
 
 誠「……だ、だって、オレ邪魔されたんですよ。%N優夏に」%K%P
 ... B-Because Yuka came and got in my way.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...E-Es que Yuka se metió en medio.
 
 いづみ「ふ〜ん……」%K%P
 Hmm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mm...
 
 いづみ「じゃあ、妨害さえ無ければ、勝ててた？」%K%P
 So you're saying that you would've won if she hadn't gotten in your way?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿O sea que, si no se hubiera metido, habrías ganado tú?
 
 誠「そりゃ、もう！」%K%P
 Of course!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Por supuesto!
 
 いづみ「……いいわよ。それじゃ再勝負ね」%K%P
 ... Very well. Then let's have a rematch.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Muy bien. Entonces, la revancha.
 
 ……ほっ。%K%P
 ... Bring it on.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Cuando quieras.
 
 ……………………。%N……………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 
 ……甘かった。何がって？　そりゃ考え方が。%K%P
 ... It was foolish for me to accept her challenge.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Aceptar fue una tontería.
 
 オレは負けた。それも惨敗だった。%K%P
 I lost. She completely trashed me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdí. Fue una paliza.
 
 おそらく、さっきも優夏の妨害（？）がなくても、勝てなかっただろう。%K%P
 Even if Yuka hadn't interfered earlier, I probably still would have lost.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Seguramente, aunque Yuka no se hubiera metido antes, habría perdido igual.
 
 それほど速かったのだ。いづみさんは。%K%P
 Izumi-san is simply too fast.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san es demasiado rápida.
 
 いづみ「……これで文句はないよね？」%K%P
 ... Are you satisfied now?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Ya estás conforme?
 
 オレは頷くしかなかった。%K%P
 I can't do anything but nod.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me queda más remedio que asentir.
 
 いづみ「ふふふ……。じゃあ誠くんは、ルナビーチでタダ働きね」%K%P
 Hee hee hee... then you have to work at Lunabeach as promised, Makoto-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ji ji ji... Entonces te toca trabajar en Lunabeach, como prometiste, Makoto-kun.
 
 誠「……はい」%K%P
 ... Okay.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Bueno.
 
 いづみ「いつでもいいからね♪　誠くんの都合のいい日で」%K%P
 Whenever's fine♪ Whichever is the most convenient day for you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando quieras.♪ El día que mejor te venga.
 
 誠「……はい」%K%P
 ... Okay.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Bueno.
 
 オレ達は、プールから上がるとプールの縁に腰を下ろした。%K%P
 We get out of the pool and sit down on the edge of the pool.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Salimos del agua y nos sentamos en el borde de la piscina.
 
 水面に足を浸す。%K%Nそう、昨夜の遙のように。%K%P
 I dip my feet into the water.%K%NJust like Haruka last night...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Meto los pies en el agua.%K%NIgual que Haruka anoche...
 
 いづみ「ふふふ……」%K%P
 Hee hee hee...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ji ji ji...
 
 誠「？　……どうしたんですか？」%K%P
 ? ... What's up?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿? ...¿Qué pasa?
 
 いづみ「そう言えば、こうやってプライベートな時間をエンジョイするなんて、久しぶりだなって思ったの」%K%P
 Now that I think about it, it's been a long time since I've had time in private to enjoy myself.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que hacía mucho que no tenía un rato para pasarlo bien.
 
 いづみ「誠くん達みたいな若いコと、付き合うこともほとんどないしね」%K%P
 I've almost no time to spend with people as young as your group.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y casi nunca estoy con gente tan joven como ustedes.
 
 誠「……ずっと、仕事ずくめなんですか？」%K%P
 ... Are you saying you're a workaholic or something?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Quieres decir que solo vives para trabajar?
 
 いづみ「う〜ん……。まあ、そういうわけでもないんだけどね」%K%P
 Hmm... Well, I wouldn't say that it's like that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Bueno, tampoco es eso.
 
 いづみ「まあ、社会に出るといろいろと苦労することが多くなるってことよ」%K%P
 Well, full fledged adults have lots of troubles.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que, cuando uno empieza a trabajar, todo se vuelve más complicado.
 
 誠「ふ〜ん」%K%P
 Hmm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mm...
 
 社会人か……。オレも２年後にはそうなるんだな。%K%N
 Full fledged adults, huh... In two years, I guess I'll be right up there with them.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Trabajar... Supongo que dentro de dos años me toca a mí.
 
 ……あ、その前に就職活動か……。%K%P
 ... Ah, but I've got to go job hunting before that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ah, pero antes tengo que buscar trabajo...
 
 なんだか実感がわかないな。%K%P
 It doesn't feel real.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me hago a la idea.
 
 社会に出るってどういうことなんだろう？%K%P
 What will I do when I go out into society?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué voy a hacer cuando salga al mundo?
 
 いづみ「どうしたの？　急に黙り込んじゃって」%K%P
 What's wrong? You suddenly fell silent.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué pasa? Te quedaste callado de repente.
 
 誠「いや……。オレももう２年もすれば社会人なんだな……って」%K%P
 No... it's just that I'll be a full fledged adult as well in just two years.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... Es que dentro de dos años a mí también me toca trabajar.
 
 誠「なんだか実感わかないですよ。それどころか、その頃オレは何をしているのやら……」%K%P
 It doesn't feel real. On the contrary, I don't even know what I'll be doing then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me hago a la idea. Ni siquiera sé qué voy a estar haciendo...
 
 いづみ「う〜ん……。ま、そのうち、わかるんじゃない？」%K%P
 Hmm... well, won't you know at that time?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Bueno, ya lo sabrás cuando llegue el momento, ¿no?
 
 誠「はあ……」%K%P
 Perhaps...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Puede ser...
 
 いづみ「大丈夫よ。誠くんなら、立派な社会人に%Nなれるって♪」%K%P
 It's fine. You'll be a fine adult, Makoto-kun♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+No te preocupes. Tú vas a ser un gran adulto, Makoto-kun.♪
 
 誠「……そうかな？」%K%P
 ... You think so?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Tú crees?
 
 いづみ「そうよ」%K%P
 I do.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí.
 
 誠「どうして？」%K%P
 Why's that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué?
 
 いづみ「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 誠「どうして『立派な社会人になれる』なんて、言い切れるんですか？」%K%P
 How can you assert that ‘I'll become a splendid adult’?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cómo puedes estar tan segura de que voy a ser ‘un gran adulto’?
 
 いづみ「はは〜ん、そうやって聞き返すってことは、そうとう自信が無いんだなぁ？」%K%P
 Ah ha, judging from that response, you don't have a lot of self-confidence, do you?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ajá. Por cómo lo dices, no tienes mucha confianza en ti mismo, ¿verdad?
 
 誠「自信、かぁ……」%K%P
 Confidence, huh...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Confianza...
 
 誠「確かに、無いかも」%K%P
 You're right, I don't have any.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, no tengo ninguna.
 
 誠「そもそも、ちゃんと卒業できるかどうかだって、わからないんだから」%K%P
 In the first place, I don't know if I'll even be able to graduate or not.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para empezar, ni siquiera sé si voy a poder graduarme.
 
 いづみ「授業、あんまり出てないの？」%K%P
 You don't attend your classes much?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No vas mucho a clase?
 
 誠「『あんまり』どころか『全然』ね？」%K%P
 ‘Much’ is an overstatement. Try ‘not at all’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Decir ‘no mucho’ es quedarse corto. No voy nada.
 
 そう言って自嘲したオレに、いづみさんも微笑みを返した。%K%P
 Izumi-san just sympathetically smiles as I deride myself.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san escucha cómo me burlo de mí mismo y sonríe, comprensiva.
 
 誠「単位もほとんど取れてないし、ほんとだったら留年するとこだったんだ」%K%P
 I've obtained virtually no credits, and I should have to repeat a year.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Casi no tengo créditos. En realidad, tendría que haber repetido el año.
 
 誠「でも、学科の主任に土下座して頼み込んで……」%K%P
 But I practically prostrated myself and begged before my course of study official...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero casi me arrodillé delante del jefe de estudios para suplicarle...
 
 いづみ「それで、いちおうなんとか３年に上がることはできた、と？」%K%P
 And so, somehow, you were able to temporarily advance to your junior year?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y así conseguiste pasar a tercero, más o menos?
 
 誠「まあ、そういうことです」%K%P
 Pretty much.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Más o menos.
 
 いづみさんは終始笑顔を絶やさなかった。%K%P
 Izumi-san still smiles at me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san me sigue sonriendo.
 
 その微笑みは、出来の悪い生徒の悩みを聞く小学校の先生みたいに……優しかった。%K%P
 It's like the smile of an elementary school teacher who's listening to one her students with bad grades tell her their worries... It's a very kind one.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es una sonrisa como la de una maestra de primaria que escucha las preocupaciones de un alumno con malas notas... Una sonrisa muy tierna.
 
 いづみ「だけど、確かに大変よね……」%K%P
 But that's certainly difficult...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero sí que debe de ser difícil...
 
 いづみ「心理学科って、文学部の中でも１番進級基準が厳しいでしょ？」%K%P
 The Psychology major has the strictest advancement criteria in the Literature Department, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+De toda la facultad de letras, psicología es la carrera donde más cuesta pasar de año, ¿no?
 
 誠「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 誠「……あっ……そうみたいですけど……」%K%P
 Yeah... it sure seems that way...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... Eso parece...
 
 誠「でもいづみさん……なんでオレが心理学科だって、知ってるんですか？」%K%P
 But Izumi-san... how did you know I was going for a Psychology major?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero... Izumi-san, ¿cómo sabes que estudio psicología?
 
 いづみ「……えっ？」%K%P
 ... Huh?!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡¿Eh?!
 
 いづみ「あ、ああ……それは……………………」%K%P
 A-Ah... that's...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-Ah... Es que...
 
 誠「？？？」%K%P
 ???
 CN PLACEHOLDER
 RU PLACEHOLDER
+???
 
 いづみ「……………………聞いたから」%K%P
 ... because I heard about it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...me lo contaron.
 
 いづみ「そうっ、優夏ちゃんに、聞いたからよ？」%K%P
 That's right, I heard it from Yuka-chan!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Eso, me lo contó Yuka-chan!
 
 いづみさんの表情が、ほんの少しだけこわばったように見えた。%K%P
 Izumi-san's expression momentarily stiffens.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por un momento, a Izumi-san se le tensa la cara.
 
 その視線をすっと下にそらすと、水面に浸していた足をバタバタを振って水しぶきをあげた。%K%P
 She lowers her head and kicks her legs, splashing the water.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Baja la cabeza y mueve los pies, salpicando agua.
 
 いづみ「ねえ？　誠くん？」%K%P
 Hey, Makoto-kun?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, Makoto-kun...
 
 足を止め、再びオレのほうに向きなおるいづみさん。%K%P
 She stops kicking, and looks at me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Deja de mover los pies y me mira.
 
 しかしすぐに……%K%P
 But immediately afterwards...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero enseguida...
 
 いづみ「ううん……何でもない……」%K%P
 No... it's nothing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... Nada.
 
 ……そう言って、また視線をそらしてしまった。%K%P
 ... she says this, and averts her gaze.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...dice, y aparta la mirada.
 
 誠「？？？」%K%P
 ???
 CN PLACEHOLDER
 RU PLACEHOLDER
+???
 
 それっきり、いづみさんは黙り込んでしまった。%K%P
 Izumi-san falls completely silent.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san se queda callada.
 
 何かを考え込んでいるかのように……。%K%P
 It's like she's deep in thought about something...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que le da vueltas a algo...
 
 ……別の話題に変えた方が無難かな？%K
 ... Should I change the topic?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Cambio de tema?
 
 『くるみって不思議な子ですよね』
 “Kurumi's quite a strange girl.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Kurumi es una chica muy curiosa, ¿no?”
 
 『趣味はなんですか？』
 “What are your hobbies?”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“¿Qué te gusta hacer?”
 
 『尊敬する人は誰ですか？』
 “Who do you respect most?”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“¿A quién admiras más?”
 
 『彼氏いるんですか？』
 “Do you have a boyfriend?”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“¿Tienes novio?”
 
 誠「くるみって不思議な子ですよね」%K%P
 Kurumi's quite a strange girl.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi es una chica muy curiosa, ¿no?
 
 いづみ「え？　どうして？」%K%P
 Huh? How so?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿En qué sentido?
 
 誠「う〜ん、なんて言ったらいいか……。その……」%K%P
 Hmm, how do I put it... err...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm, cómo decirlo... Eh...
 
 誠「普段は、すっごく子供っぽいのに、時々……やたら大人びた表情をしていたり……」%K%P
 Normally, she's very childish, but from time to time... she looks very mature...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Casi siempre es muy infantil, pero a veces... parece muy madura...
 
 いづみ「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「……あ、いや……。ただ、なんとなく、そう思えただけなんですよ」%K%P
 ... Ah, no... it's just, um, what I think.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ah, no... Es solo... eh... una impresión mía.
 
 いづみ「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「……あ、あの……あんまり深く%N考えないでください」%K%P
 ... U-Um... Please don't think too much about it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...E-Este... No le des tantas vueltas, por favor.
 
 いづみ「……ふふっ。誠くん……くるみの事、気になる？」%K%P
 ... Hee hee, Makoto-kun... are you interested in Kurumi?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ji ji. Makoto-kun... ¿te gusta Kurumi?
 
 誠「へ？」%K%P
 What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué?
 
 いづみ「図星」%K%P
 Bullseye!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Di en el blanco!
 
 誠「ち、違いますよ……な、何言っているんですか？」%K%P
 Y-You're wrong... Wh-What are you saying?
 CN PLACEHOLDER
 RU PLACEHOLDER
+N-No es eso... ¿Q-Qué dices?
 
 いづみ「くすっ♪　動揺してる」%K%P
 Hee hee♪ You're getting embarrassed.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ji ji.♪ Te dio vergüenza.
 
 いづみ「もぉ〜、しょうがないな〜。こうなったら、お姉さんが一肌脱いであげますか〜」%K%P
 Ge〜ez, guess I have no choice. At times like these, it's the big sister's duty to pitch in and help〜
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay〜, no me queda más remedio. En estos casos, la hermana mayor tiene que echar una mano〜.
 
 誠「や、やめてくださいよ……」%K%P
 P-Please stop...
 CN PLACEHOLDER
 RU PLACEHOLDER
+N-No, por favor...
 
 いづみ「うりうり〜♪　正直に白状しちゃいなさいよ」%K%P
 Heh heh〜♪ Just honestly confess to her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Je je〜.♪ Tú díselo con sinceridad.
 
 いづみさんは、オレの体を人差し指でグリグリとこねりながら、悪戯っぽい顔をする。%K%P
 Izumi-san says this with an impish face while poking me with her index finger.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...me dice con cara traviesa, y me da toquecitos con el dedo índice.
 
 ……知らなかった。この人、こんな子供っぽいところもあるんだ……。%K%P
 ... I had no idea that Izumi-san had this childish side...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Quién iba a pensar que Izumi-san tuviera este lado infantil...
 
 誠「あの……いづみさんの趣味はなんですか？」%K%P
 Um... what are your hobbies, Izumi-san?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eh... Izumi-san, ¿qué te gusta hacer?
 
 いづみ「ん？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 誠「あ、いや……その、趣味とかないのかな……って」%K%P
 Ah, no... I was just wondering... that's all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, no... Es solo curiosidad... nada más.
 
 いづみ「くすっ。なんだか、お見合いみたいな質問ね」%K%P
 Hee hee! That sounds kinda like a question at an arranged marriage interview.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ji ji! Suena a pregunta de cita arreglada.
 
 誠「そ……そうっすね」%K%P
 I... I suppose so.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pues... sí, un poco.
 
 いづみ「……そうねぇ……。最近ではやっぱり%N泳ぐことかな？」%K%P
 ... Let's see... Lately, I've been into swimming.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...A ver... Últimamente me dio por nadar.
 
 いづみ「このプールもよく利用する方だしね」%K%P
 I often use this pool for that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vengo mucho a esta piscina.
 
 誠「そっか……。それじゃ泳ぎも速いわけだ……」%K%P
 I see... So that's why you're a fast swimmer...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya veo... Por eso nadas tan rápido...
 
 いづみ「大学の頃は、車に凝ってたこともあったっけ……」%K%P
 In college, I became obsessed with cars...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando iba a la universidad, me volvían loca los autos...
 
 誠「へぇ……。いづみさん、免許もっているんだ」%K%P
 Wow... so you have your license?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Guau... ¿O sea que tienes licencia?
 
 いづみ「もちろん♪　これでも若い頃はブイブイと言わせていたものよ」%K%P
 Of course♪ I may not look like it, but I did a lot of these types of things when I was young.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro que sí.♪ Aunque no lo parezca, de joven hice muchas cosas de esas.
 
 誠「だから、今でも十分若いって……」%K%P
 You're still pretty young now...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero si todavía eres joven...
 
 いづみ「でもね……」%K%P
 But...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero...
 
 誠「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 いづみ「もう６回なの……」%K%P
 It's already been six times...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya van seis veces...
 
 誠「何が？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 いづみ「免停」%K%P
 That I've had my license suspended.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Que me suspenden la licencia.
 
 誠「…………は？」%K%P
 ... Come again?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Cómo?
 
 いづみ「おかしいのよね〜。これでもセーフティドライバーのつもりなのに……」%K%P
 It's strange〜. Even though I have every intention of being a safe driver...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué raro〜. Y eso que yo siempre intento conducir con prudencia...
 
 免停……つまり、免許停止。%K%N
 A suspended license...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La licencia suspendida...
 
 交通規則を違反するなどによって、一定期間、運転免許が使用できなくなり、つまりは、運転できなくなるっていう罰則だ。%K%P
 In other words, because she violated traffic laws, she's been unable to use her driver's license and forbidden to drive by penal regulations.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es decir, que infringió las leyes de tránsito, y como sanción le quitaron temporalmente el derecho a conducir.
 
 誠「何、やったの？　……いづみさん」%K%P
 Wh-What did you do?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Q-Qué hiciste?
 
 いづみ「え？　別に……。普通に運転してただけ」%K%P
 Huh? Nothing really... I was just driving normally.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? Nada, la verdad... Solo conducía, como siempre.
 
 誠「普通……って、それじゃ捕まることないでしょ？」%K%P
 If that's the case, then why were you pulled over?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces, ¿por qué te detuvieron?
 
 いづみ「うん……。でもね……血が騒ぐのよ」%K%P
 Well... you see... my blood got riled up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que... verás... me hierve la sangre.
 
 誠「……？」%K%P
 ...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...?
 
 いづみ「白いバイクを見るとね。血が騒ぐの……」%K%P
 I saw a white motorcycle... and my blood got riled up...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando veo una motocicleta blanca... me hierve la sangre...
 
 いづみ「で、ふと気がつくと……」%K%P
 But then, I suddenly regained my senses...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y cuando vuelvo en mí...
 
 誠「もう、いい……。%W%W%Wわかったよ……」%K%P
 That's enough... I get it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya entendí... No sigas...
 
 ………………。%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 どこが、セーフティドライバーなんだよ……。%K%N
 Some “safe driver” she was...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vaya con la “conductora prudente”...
 
 白バイと勝負するなんて、完全なスピード狂じゃないか。%K%P
 She raced the white motorcycle, and went completely over the speed limit, didn't she?
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea, que se pone a correr contra las motocicletas blancas de la policía y se pasa muchísimo del límite de velocidad.
 
 今は穏和そうに小首を傾げているいづみさん……。%K%N
 The same gentle Izumi-san who is tilting her head right now...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La misma Izumi-san dulce que ahora ladea la cabeza a mi lado...
 
 そんないづみさんが白バイと勝負している光景が、一瞬、頭に浮かんだ。%K%P
 The scene of Izumi-san racing the white motorcycle instantly flashes in my head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por un instante me la imagino echándole una carrera a una de esas motocicletas.
 
 誠「……尊敬する人っています？」%K%P
 ... Who do you respect the most?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿A quién admiras más?
 
 いづみ「は？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 ………………って、オ、オレは何を聞いているんだぁぁぁっ！！%K%P
 ... Wait, wh-what am I asking her!!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Un momento, ¡¡¿q-qué le estoy preguntando?!!
 
 いづみ「……そうねぇ」%K%P
 ... Let's see.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...A ver...
 
 そんなオレの心境はどこ吹く風という感じで、真剣に考え込んでいるいづみさん。%K%P
 Izumi-san takes my question seriously and thoughtfully ponders on an answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san se lo toma en serio y se queda pensando.
 
 いづみ「……探偵ホームズ」%K%P
 ... Sherlock Holmes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...A Sherlock Holmes.
 
 誠「え？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 いづみ「私の尊敬する人。それはホームズ」%K%P
 Sherlock Holmes. That's the person I respect the most.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A Sherlock Holmes. Es a quien más admiro.
 
 誠「……あ、でも……」%K%P
 ... Ah, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ah, pero...
 
 それはコナン・ドイルが創造した架空の人物で、実在した人じゃないでしょ？%K%N
 He's not real, he's just a fictional character created by Arthur Conan Doyle, isn't he?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero si no existe. Es un personaje que se inventó Arthur Conan Doyle, ¿no?
 
 オレがそう言おうとしたところを間髪入れずに言葉を続けるいづみさん。%K%P
 I'm about to say this, but Izumi-san continues without missing a beat.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Voy a decírselo, pero ella sigue hablando sin parar.
 
 いづみ「憧れちゃうよね〜、ああいうのって。私、将来は探偵になろうって思ってた頃もあって……」%K%P
 I admired him. There was a time where I thought I wanted to become a detective in the future...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo adoraba. Hubo una época en que quería ser detective de mayor...
 
 いづみ「僅かな証拠も見逃さない優れた洞察力……」%K%P
 His excellent perception that would allow him to not overlook even the smallest amount of evidence...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esa capacidad de observación, que no deja pasar ni la pista más pequeña...
 
 いづみ「僅かな証拠からトリックを導き出す無限の推理力……」%K%P
 His endless deductive skills, which he would use to derive tricks from those small amounts of evidence...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esas deducciones, con las que descubre cualquier truco a partir de esas pistas...
 
 いづみ「そして、最後まで諦めない不屈の精神力……」%K%P
 And his fortitude, which wouldn't allow him to give up until the end...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y esa fuerza de voluntad, que no lo deja rendirse hasta el final...
 
 いづみ「あぁ……シビれる〜。ね、誠くんもそう思うでしょ？」%K%P
 Ah... He's so amazing〜. Don't you think so?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay... Es genial〜. ¿No te parece?
 
 誠「え、ええ……まあ」%K%P
 Y-Yeah... sure.
 CN PLACEHOLDER
 RU PLACEHOLDER
+S-Sí... Claro.
 
 オレは、こんな質問を考えた自分をキツく叱っておくことにした。%K%N
 I never read the stories, so I can't really relate.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nunca lo he leído, así que no sé qué decirle.
 
 それにしても、いづみさんって……わからない。%K%P
 This isn't helping me to get to know Izumi-san better.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con esto no voy a conocer mejor a Izumi-san.
 
 誠「いづみさんって、今、彼氏いるんですか？」%K%P
 Izumi-san, do you have a boyfriend?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san, ¿tienes novio?
 
 いづみ「ん〜？　普通、前振りもなく、そういう無粋なこと聞くかなぁ〜？」%K%P
 Huh〜? Normally, you shouldn't ask such an insensitive question without a lead-in.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh〜? Esas cosas no se preguntan así, de golpe.
 
 いづみ「もし、私が最近、フラれたばかりだったとしたら、傷ついちゃうなぁ」%K%P
 What if I had been dumped recently? That question would have reopened sore wounds.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y si me acabaran de dejar? Me habrías puesto muy triste.
 
 ……はい。自分でもそう思います……って、え？　フラれた？%K%P
 ... Right. That's what I thought... wait, what? Dumped?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Es verdad. Tiene razón... Un momento, ¿qué? ¿Que la dejaron?
 
 誠「いづみさん……最近、フラれたの？」%K%P
 Izumi-san... were you dumped recently?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san... ¿te dejaron hace poco?
 
 いづみ「ふふっ……知りたい？」%K%P
 Hee hee... Do you want to know?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ji ji... ¿Quieres saberlo?
 
 ハイ、知りたいです。オレは頷く。%K%P
 I eagerly nod.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Asiento con muchas ganas.
 
 いづみ「残念ながら、フラれてません」%K%P
 Unfortunately, I haven't been been dumped.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pues, por desgracia, no me ha dejado nadie.
 
 誠「残念……。じゃない、それはよかったですね」%K%P
 Unfortunately... Wait, isn't that a good thing?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué lástima... Digo, no, me alegro por ti.
 
 いづみ「別に……誰とも付き合ってるなんて言ってないんだけど……」%K%P
 Not really... I never said I was going out with someone, after all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No creas... Tampoco dije que estuviera saliendo con alguien...
 
 誠「え？　彼氏いないの？」%K%P
 Huh? You don't have a boyfriend?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿No tienes novio?
 
 いづみ「悪かったわね」%K%P
 Well, sorry to disappoint you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdona si te decepciono.
 
 いづみさんは、口を尖らせて抗議する。%K%P
 Izumi-san objects with a pout.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...protesta, haciendo un puchero.
 
 なんだか、それはくるみの仕草に似てないこともなかった。%K%P
 It kinda reminds me of something Kurumi would do.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me recuerda un poco a Kurumi.
 
 誠「いえ……。そういう訳じゃなくて……」%K%P
 No... that's not what I...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... No quise decir eso...
 
 いづみ「くすっ♪　冗談よ」%K%P
 Hee hee♪ Just kidding!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ji ji.♪ ¡Es broma!
 
 いづみ「まぁ、今のところいないけど……。でも毎日が忙しいから、今のところ興味無いだけ……」%K%P
 Well, I don't have one right now... But I'm so busy everyday anyway that I'm not really interested in one at the moment...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora mismo no tengo... Pero estoy tan ocupada todos los días que tampoco me interesa mucho...
 
 いづみ「ふふっ……、こんなところでいいかしら？」%K%P
 Hee hee... but perhaps that's a good thing?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ji ji... ¿Con eso te basta?
 
 悪戯っぽい笑みを浮かべて、小首をかしげる。%K%P
 Izumi-san tilts her head and gives me a mischievous smile.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san ladea la cabeza y me sonríe, traviesa.
 
 ……オレは、そんないづみさんを見て、ふと思った。%K%P
 ... A thought occurs to me as I look at her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Al mirarla, se me ocurre una cosa.
 
 （いづみさんにとって、オレは、どういう風に映っているのだろう？）%K%P
 (How does Izumi-san see me?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Cómo me verá Izumi-san a mí?)
 
 ……守野いづみ……さん……か。%K%P
 ... Izumi... Morino...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Izumi... Morino...
 
 ……ん？%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 オレはそこでふと思い出す。守野っていう名字に聞き覚えがあったからだ。%K%N
 It then hits me. I remember where I've heard the name “Morino” before.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De pronto me acuerdo. Ya había oído antes el apellido “Morino”.
 
 初めて出会った時にも感じていた違和感。……確かにどこかで聞いたことがある。%K%P
 That was why I thought her name was familiar.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso me sonaba.
 
 ……思い出した！%K%P
 ... I've finally remembered!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡Por fin me acordé!
 
 誠「……そう言えば、いづみさんの『守野』っていう名字……」%K%P
 ... Now that I think about it, your last name is ‘Morino’, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ahora que lo pienso, te apellidas ‘Morino’, ¿no?
 
 誠「遺伝子工学の権威として世界的に有名な『守野博士』と同じですね」%K%P
 You have the same last name as Dr. Morino, the world famous authority on genetic engineering.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Igual que el doctor Morino, la autoridad mundial en ingeniería genética.
 
 いづみ「へぇ〜、よく知ってるわね」%K%P
 Wow, you're well informed.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vaya, qué bien informado estás.
 
 誠「ええ、授業で習いましたから……」%K%P
 Yes, I learned about it at school...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, lo estudiamos en clase...
 
 いづみ「ふ〜ん……」%K%P
 Hmm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mm...
 
 いづみ「その人ね、ウチの父なの」%K%P
 He's my father.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es mi padre.
 
 誠「へぇ〜、そうだったんですかぁ。それだったら同じなのは当然ですよね……」%K%P
 Oh, so that's it. It's only natural you'd have the same last name then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, es eso. Entonces es normal que tengan el mismo apellido...
 
 …………って、ウチの父？%K%P
 ... Wait, her father?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Un momento, ¿su padre?
 
 ええぇぇぇぇぇぇぇっ！！！！%K%P
 WHAAAAAAAAAAAT!!!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡¿QUÉEEEEEEEE?!!!
 
 誠「『ウチの父』……って、あの『守野博士』が、いづみさんの父親！？」%K%P
 You said ‘my father’... so THE Dr. Morino is your father!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dijiste ‘mi padre’... O sea que... ¡¿EL doctor Morino es tu padre?!
 
 いづみ「そうなの……ヘン？」%K%P
 Is that... strange?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Te parece... raro?
 
 誠「いや……。%Nヘンとか、そういうんじゃなくて……」%K%P
 No... It's not that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... Raro, no...
 
 驚いた……。%K%P
 It's just surprising...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que me sorprende...
 
 いや、今まで色々驚かされてきたけど、これが一番驚いた。%K%P
 No, this is quite possibly the most startling thing I've ever heard in my entire life.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, es que debe de ser lo más sorprendente que he oído en mi vida.
 
 いづみ「なんだか、すごい有名人らしいんだけど、家ではごく普通の父親よ……たぶん」%K%P
 It seems like he's a very famous person, but at home, he's just a normal father... probably.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por lo visto es muy famoso, pero en casa es un padre normal... creo.
 
 いづみ「お風呂から上がれば、下着１枚で平気でくつろいでいるし……」%K%P
 After getting out of the bath, he loiters around in his underwear...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sale del baño y anda por ahí en calzoncillos...
 
 ……世間って、意外と狭いんだな……。%K%P
 ... I guess it's a small world after all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Qué pequeño es el mundo...
 
 いやその前に、いづみさん『守野博士』のこと、%N『有名人らしい』だなんて……%N本当にわかっているのかな？%K%P
 No, but Izumi-san said “it seems like he's a very famous person”... Doesn't she know just how famous he is...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque eso de “por lo visto es muy famoso”... ¿Izumi-san sabrá de verdad quién es su padre...?
 
 いづみ「……あっ！」%K%P
 ... Ah!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡¡Ah!!
 
 突然、いづみさんは飛びあがるように立ちあがる。%K%P
 Suddenly, Izumi-san springs to her feet.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De repente, Izumi-san se levanta de un salto.
 
 誠「どうしたんですか？」%K%P
 Is something wrong?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Pasa algo?
 
 いづみ「うん……ちょっと……。私、電話してくるね」%K%P
 Well... you see... I have to make a phone call.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eh... Es que... tengo que hacer una llamada.
 
 誠「電話？」%K%P
 A phone call?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Una llamada?
 
 いづみ「忘れてたかもしれないの……%N裏口の鍵を閉めるのを。くるみに言って、%N確認してもらわなきゃ」%K%P
 I might have forgotten to lock the backdoor. I have to call Kurumi just to make sure.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A lo mejor se me olvidó cerrar con llave la puerta de atrás. Voy a llamar a Kurumi para estar segura.
 
 誠「くるみがいるなら、大丈夫じゃないんですか？」%K%P
 If Kurumi's there, then shouldn't it be all right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si está Kurumi, no pasa nada, ¿no?
 
 いづみ「うん……。でも、いちおう念の為」%K%P
 Yes... But I just want to be safe.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... Pero prefiero asegurarme.
 
 いづみ「それじゃ、誠くん。また後で♪」%K%P
 Well then, I'll see you later, Makoto-kun♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, ¡hasta luego, Makoto-kun!♪
 
 優夏「あれ〜？　誠？」%K%P
 Huh〜? Makoto?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh〜? ¿Makoto?
 
 ……いづみさんと別れたオレは、喉の渇きを覚え、売店へと向かった。%K%P
 ... After parting with Izumi-san, I'm feeling thirsty, so I go to get a drink.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Cuando Izumi-san se va, me entra sed, así que voy a buscar algo de tomar.
 
 そして、そこで優夏と合流した。%K%P
 And there, I met up with Yuka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y ahí me encuentro con Yuka.
 
 優夏の手には、相変わらずビールが握られている。%K%P
 She's still holding a glass of beer in her hand...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todavía lleva en la mano un vaso de cerveza...
 
 優夏「ど〜したの？　そんなに怖い顔して？」%K%P
 What's wrong? Your face looks scary.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué pasa? ¿Y esa cara tan seria?
 
 誠「……お前、もう忘れたんかいっ」%K%P
 ... Have you already forgotten?!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡¿Ya se te olvidó?!
 
 優夏「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 誠「さっき、オレがいづみさんと競泳してた時……」%K%P
 Earlier, when Izumi-san and I were racing in the pool...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Antes, cuando estaba compitiendo con Izumi-san en la piscina...
 
 優夏「ああ〜〜！　はいはいはいはいはい……」%K%P
 Oh〜〜! Right right right right right...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah〜〜! Sí, sí, sí, sí, sí...
 
 誠「やな奴だな。……お前って」%K%P
 ... You really get on my nerves sometimes, you know?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Qué mala eres, de verdad.
 
 優夏「そんな……。あんなの、ちょっとした軽いジョークじゃない……」%K%P
 Hey... that was just a harmless little joke...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay... Pero si solo fue una bromita...
 
 誠「その『ちょっとした軽いジョーク』のせいで……%Nオレは……オレは……」%K%P
 Because of your ‘harmless little joke’, I... I...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por culpa de esa ‘bromita’, yo... yo...
 
 ふるふる……と肩を震わせるオレ。%K%N
 My shoulders are shaking.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me tiemblan los hombros.
 
 ちくしょー！　もう許せんっ！！%K%P
 DAMMIT! You'll pay for that!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡MALDITA SEA! ¡¡¡Me las vas a pagar!!!
 
 優夏「も〜！　いつまでも細かいことでグジグジしてるのって、男らしくないなぁ」%K%P
 Gee〜ez! It's so unmanly for you to mope over trivial things forever.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ay〜! Eso de quedarse toda la vida enojado por una tontería no es de hombres.
 
 優夏「こうやって、誠意をもって謝っているってのに……」%K%P
 Even though I apologized to you in good faith...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con lo sinceramente que te estoy pidiendo perdón...
 
 ……いつ謝った？　こんちくしょうめ……。%K%P
 ... What apology, you damn bi... wait a minute.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Y cuándo me pediste perdón, maldita...? Un momento.
 
 誠「ほぉ〜……。では、その誠意とやらを見せてもらおうか？」%K%P
 Oh ho... Then why don't you show me that good faith?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ajá... Entonces, ¿por qué no me demuestras esa sinceridad?
 
 優夏「え？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 誠「なんか奢れ」%K%P
 Get me a drink.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Invítame algo de tomar.
 
 優夏「うん。いいよ♪」%K%P
 Sure, all right♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Claro!♪
 
 誠「……へ？」%K%P
 ... What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Qué?
 
 あまりにも、あっさりと承諾した優夏を見て、オレは目が点になった。%K%P
 I didn't think Yuka would agree so quickly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No pensé que me fuera a decir que sí tan rápido.
 
 優夏「それじゃ、あそこのデッキチェアで待っていて、持っていってあげるから」%K%P
 Well then, just wait in that deck chair, and I'll get one for you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, espérame en esa tumbona y te lo llevo.
 
 誠「ＯＫ〜♪」%K%P
 Okay♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Okey!♪
 
 ……………………。%N……………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 

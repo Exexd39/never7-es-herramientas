@@ -45,6 +45,9 @@ def main():
     scn_bytes = bytearray(f_scn.read())
 
 
+  # la version ya traducida (ISO inglesa) tiene los datos en otro sitio: manda la cabecera
+  shortcut_data_offset = int.from_bytes(scn_bytes[8:12], "little") or shortcut_data_offset
+
   head = scn_bytes[:addr_text[0]]
   shortcut_data = scn_bytes[shortcut_data_offset:]
 

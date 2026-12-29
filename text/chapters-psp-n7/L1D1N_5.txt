@@ -2,269 +2,323 @@
 ... After that, we talk about many things.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Después de eso, la charla se anima muchísimo.
 
 オレ達７人は、初対面とは思えないほどに意気投合した。%K%P
 We're all chatting like the best of friends despite it only being our first meeting.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los siete nos llevamos tan bien que nadie diría que nos acabamos de conocer.
 
 みんなの楽しい話を聞くうちに、いつの間にか、予知のことなんかどうでもよくなっていた。%K%P
 After listening to everyone's fun stories, I've slowly stopped worrying about my premonitions.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con tantas historias divertidas, sin darme cuenta dejo de pensar en las premoniciones.
 
 沙紀「……さっ、%Nそれじゃあそろそろ帰りましょうか？」%K%P
 ... Well, isn't it about time we all went home?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Bueno, ¿no es hora de que nos vayamos todos a casa?
 
 話の節目で、沙紀が切り出した。%K%P
 Saki brings this up as the conversation dies down.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...dice Saki, cuando la charla decae un poco.
 
 沙紀「いづみさんは、私達みたいに暇じゃないんだから」%K%P
 Izumi-san, aren't we taking up your time?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que... Izumi-san, ¿no te estamos quitando mucho tiempo?
 
 いづみ「だけどこのお店、明日はお休みなの。だから、私のことは気にしないでいいのよ？」%K%P
 But this shop will be closed tomorrow. Don't worry about me, it's fine!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mañana el local está cerrado. ¡Por mí no se preocupen!
 
 誠「え？　そうなんですか？」%K%P
 Huh? Really?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿De verdad?
 
 いづみ「うん。火曜日が定休日だから……」%K%P
 Yes. The shop is normally closed on Tuesdays, so...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Los martes no abrimos...
 
 優夏「……あっ！　それなら、こういうのはどう？」%K%P
 ... Oh! If that's the case, then I've got an idea!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡Ah! ¡Entonces tengo una idea!
 
 優夏「明日、ここにいる７人みんなで、さっきのプールに行ってみるっていうのは？」%K%P
 Why don't we try going to the pool tomorrow?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y si mañana vamos a la piscina?
 
 遙「私……プール行きたい」%K%P
 I... want to go to the pool.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo... quiero ir a la piscina.
 
 真っ先に賛成したのは遙だった。珍しいこともあるもんだ。%K%P
 The first one to agree is Haruka. That's a rare sight.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La primera en apuntarse es Haruka. Qué raro.
 
 沙紀「いいこと言うじゃない、優夏？」%K%P
 Sounds like a plan, Yuka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué buena idea, Yuka.
 
 沙紀も乗り気と見える。%K%P
 Saki also seems eager.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki también parece animada.
 
 優夏「誠は？」%K%P
 Makoto?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y tú, Makoto?
 
 誠「オレも別に構わないけど？」%K%P
 I don't really care, so sure.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por mí, bien.
 
 反対する理由なんかどこにもなかった。%K%P
 I don't have a reason to oppose this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No tengo ningún motivo para decir que no.
 
 当たり前のことだが、プールに行けば、みんなは水着に着替えるだろう。%K%P
 It's only natural, but if we're going to the pool, then everyone will likely be in their swimsuits.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y claro, si vamos a la piscina, todas se van a poner el traje de baño.
 
 オレもやっぱり男なわけで……。%K%P
 That's an opportunity simply too tempting for a guy to pass up...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una oportunidad así no la deja pasar ningún hombre...
 
 優夏「億彦くんはどう？」%K%P
 What about you, Okuhiko-kun?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y tú, Okuhiko-kun?
 
 億彦「悪いけど、僕は辞退させてもらうよ。%N明日はダイビングをする予定なんだ」%K%P
 Sorry, but I'm afraid I'll have to pass. I plan on going diving tomorrow.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo siento, pero yo paso. Mañana pienso ir a bucear.
 
 優夏「だいびんぐ？」%K%P
 Diving?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Bucear?
 
 億彦「ああ。商店街に、スキューバの道具を貸してくれるところがあるらしいから……」%K%P
 Yeah. There seems to be a place in the shopping district where you can rent scuba gear...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Parece que en el barrio comercial hay un lugar donde alquilan equipos de buceo...
 
 いづみ「それは無理よ、億彦くん？」%K%P
 You can't, Okuhiko-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No se puede, Okuhiko-kun.
 
 億彦「えっ、どうしてですか？　ライセンスなら、%Nちゃんと持ってますよ、僕」%K%P
 Huh, why not? I've already got my license, if that's what you're worried about.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Por qué no? Si es por la licencia, ya la tengo.
 
 いづみ「そうじゃなくて、明日は波が高いから」%K%P
 That's not it. It's because there'll be high waves tomorrow.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es por eso. Es que mañana va a haber olas muy altas.
 
 億彦「波が？」%K%P
 Waves?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Olas?
 
 いづみ「そう。南の方に、季節外れの熱帯低気圧が%N来てて、明日からうねりが高くなるらしいの」%K%P
 Right. There's an unseasonable tropical cyclone coming in from the south, so it seems the waves will be high tomorrow.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Viene del sur un ciclón tropical fuera de temporada, así que parece que mañana habrá mucho oleaje.
 
 いづみ「漁師の源さんが言ってたことだから、%N間違いないわ」%K%P
 I heard about it from Gen-san, the fisherman, so there's no doubt about it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me lo dijo Gen-san, el pescador, así que es seguro.
 
 いづみ「『沖の方が荒れてるから、漁に出れない』って、ぼやいてたもの……」%K%P
 He complained that he wouldn't be able to go out to sea and fish because of the storm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se quejaba de que no va a poder salir a pescar por la tormenta.
 
 いづみ「それに、今回の低気圧……移動速度が遅いから、１週間ぐらいはダメかもよ？」%K%P
 Also, because this cyclone's migration velocity is slow, it'll be like this for about a week.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y como el ciclón avanza despacio, seguirá así como una semana.
 
 億彦「ええっ！？　そうなんですかぁ！？」%K%P
 What!? Are you sure!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué?! ¿En serio?
 
 いづみさんはゆっくりとうなずいた。%K%P
 Izumi-san slowly nods.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san asiente despacio.
 
 億彦「はぁ……楽しみにしてたのになぁ……」%K%P
 Damn... I was really looking forward to this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vaya... Con las ganas que tenía...
 
 億彦「まっ、それなら仕方ないかぁ……。%N僕も、メンバーに加わることにするよ」%K%P
 Well, forget about that then... Guess I'll join up with you guys as well.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, ¡qué remedio...! Entonces, yo también me apunto.
 
 億彦はしぶしぶ承諾した。%K%P
 Okuhiko reluctantly agrees.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...acepta Okuhiko, de mala gana.
 
 優夏「くるみちゃんは、どうかなぁ？」%K%P
 Kurumi-chan, what about you?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y tú, Kurumi-chan?
 
 くるみ「くるみは……」%K%P
 Kurumi will...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi...
 
 優夏「……？」%K%P
 ...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...?
 
 くるみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「ん？」%K%P
 Hmm?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Mmm?
 
 くるみ「……くるみも、プール行く」%K%P
 ... Kurumi will also go to the pool.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Kurumi también va a la piscina.
 
 いづみ「くるみ……」%K%P
 Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi...
 
 いづみさんは、くるみを見つめている。%K%P
 Izumi-san looks at Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san mira a Kurumi.
 
 ほんの少しだけ、まゆが垂れ下がっていた。%K%P
 For a split second, her eyebrows narrow.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por un instante, frunce un poco el ceño.
 
 何か言いたそうにも見えるが……？%K%P
 Is it just me, or does she want to say something...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Será que quiere decirle algo...?
 
 いづみ「……それなら私も……一緒に行かせてもらおうかな？」%K%P
 ... Then... I'll go with you all too.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Entonces, yo... también voy con ustedes.
 
 優夏「よかった♪　これで決まりだね？」%K%P
 Glad to hear it♪ Then it's decided.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Así me gusta!♪ Entonces está decidido.
 
 優夏はとても上機嫌だ。%K%P
 Yuka's in a very good mood.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka está de muy buen humor.
 
 優夏「じゃあ明日、ここに迎えに来ますから……」%K%P
 Then we'll meet up here tomorrow...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, mañana nos vemos aquí...
 
 優夏「今日のところは、ひとまず帰ります」%K%P
 As for now, I guess we'll call it a day and go back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por hoy, ya es hora de irnos.
 
 いづみ「うん。それじゃあ、気をつけてね？」%K%P
 Right. Well then, please be careful.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Bueno, vayan con cuidado.
 
 オレ達は、くるみといづみさんに挨拶をし、ルナビーチを出た……。%K%P
 We say goodbye to Kurumi and Izumi-san, then leave Lunabeach...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nos despedimos de Kurumi e Izumi-san y salimos de Lunabeach...
 

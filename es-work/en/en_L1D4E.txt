@@ -1,0 +1,1295 @@
+[1]
+EN: ... The barbecue is finally set up.
+JP: ……ようやく準備が整った。%K%N
+
+[2]
+EN: Everyone is holding their own paper cup.
+JP: みんなは手に手に紙コップを持っている。%K%N
+
+[3]
+EN: Inside them is ice cold beer.
+JP: 中にはよく冷えたビール。%K%P
+
+[4]
+EN: (However, Kurumi and Haruka have orange juice.)
+JP: （ただし、くるみと遙はオレンジジュース）%K%P
+
+[5]
+EN: Savory smoke begins to rise from the iron plate.
+JP: 鉄板からジュワーッと香ばしい煙が立ち昇っていた。%K%P
+
+[6]
+EN: Well then, shall we make a toast?
+JP: いづみ「それじゃあ、乾杯しましょうか？」%K%P
+
+[7]
+EN: The one to lead off the toast will be... right. Leader of the Kawashima Party, would you do the honors?
+JP: いづみ「乾杯の音頭は……そうね、ここは川島班の班長さんに、お願いしようかな？」%K%P
+
+[8]
+EN: Huh? Me?
+JP: 優夏「えっ？　私が？」%K%P
+
+[9]
+EN: Everyone's gazes immediately turn to Yuka.
+JP: みんなの視線が、一斉に優夏の方へと向けられた。%K%P
+
+[10]
+EN: All right! Leave it to me!
+JP: 優夏「よしっ。まかせて！」%K%P
+
+[11]
+EN: ... But... what should I toast to?
+JP: 優夏「……だけど……何に乾杯すれば、いいのかな？」%K%P
+
+[12]
+EN: Geez, you're supposed to think it up yourself, Yuka-san!
+JP: くるみ「もう、そういうのは自分で考えるもんだよ、優夏さん？」%K%P
+
+[13]
+EN: I see... You're right.
+JP: 優夏「そっかぁ……。それもそうね」%K%P
+
+[14]
+EN: Let's see...
+JP: 優夏「う〜んと……」%K%P
+
+[15]
+EN: All right, then to our chance meeting...
+JP: 優夏「じゃあ、こうしてみんなが巡り会えたことに……」%K%P
+
+[16]
+EN: And it's a little late, but also to Saki's recovery...
+JP: 優夏「それから、ちょっと遅いけど、沙紀の快気祝いの意味も込めて……」%K%P
+
+[17]
+EN: Well then, cheers♪
+JP: 優夏「それじゃあ、乾杯っ♪」%K%P
+
+[18]
+EN: Cheers!
+JP: みんな「かんぱ〜い！」%K%P
+
+[19]
+EN: With their voices in unison, everyone touts their paper cups...
+JP: 声を合わせ、紙コップを掲げるみんな……。%K%N
+
+[20]
+EN: ... They're all smiling...
+JP: それぞれに笑顔を浮かべながら……。%K%N
+
+[21]
+EN: They're... smiling...?
+JP: 笑顔を……%T030浮かべながら……？%K%P
+
+[22]
+EN: I only realized it just now...
+JP: オレはふと気づいた。今さらながら……。%K%P
+
+[23]
+EN: I must not have realized it because everyone's acting so naturally.
+JP: きっとあまりにもみんなの様子が自然だったから気づかなかったのだろう。%K%P
+
+[24]
+EN: Saki and Haruka's happy faces...
+JP: 沙紀と遙の嬉しそうな顔……。%K%N
+
+[25]
+EN: Why do they seem so happy, even though they fought only yesterday?
+JP: 昨日あれだけのことがあったのに、２人が嬉しそうにしているのはどういうことだ？%K%P
+
+[26]
+EN: Kurumi, Kurumi... come here...
+JP: 誠「くるみ、くるみ……ちょっと……」%K%P
+
+[27]
+EN: Hmm? What?
+JP: くるみ「ん？　な〜に？」%K%P
+
+[28]
+EN: When everyone else becomes engrossed in conversation with each other, I pick that time to casually call Kurumi over towards a nook.
+JP: 他のみんなが会話に夢中になっているのを見計らって、オレはくるみをさり気な〜く隅っこの方に呼び出した。%K%P
+
+[29]
+EN: This may be an abrupt question, but...
+JP: 誠「つかぬことを聞くけど……」%K%P
+
+[30]
+EN: ?
+JP: くるみ「？」%K%P
+
+[31]
+EN: Were Saki and Haruka in this kind of mood before I arrived at Lunabeach?
+JP: 誠「沙紀と遙って、オレがルナビーチに来る前から、あんな感じだったのか？」%K%P
+
+[32]
+EN: I quickly glance towards the circle of people that has now formed by the plate.
+JP: オレは、輪になっているみんなの方にチラッと視線を向けた。%K%P
+
+[33]
+EN: Oh, that's right... Onii-chan, you don't know...
+JP: くるみ「あっ、そっかぁ……。%Nお兄ちゃん、知らないんだぁ……」%K%P
+
+[34]
+EN: Did something happen?
+JP: 誠「なんか、あったのか？」%K%P
+
+[35]
+EN: Yeah. Guess what?
+JP: くるみ「うん。あのね？」%K%P
+
+[36]
+EN: When she says that, Kurumi suddenly begins to whisper.
+JP: そう言うと、くるみは急に声をひそめて話し始めた。%K%P
+
+[37]
+EN: Truth is, it seems Saki-san... had no intention of coming to Lunabeach.
+JP: くるみ「沙紀さん……本当はルナビーチに来るつもりは%Nなかったみたいなの」%K%P
+
+[38]
+EN: ?
+JP: 誠「？」%K%P
+
+[39]
+EN: And then, before you came, Onii-chan... Kurumi thinks it was just about 4:00.
+JP: くるみ「それで、お兄ちゃんが来る前……って言っても４時ぐらいだけど……」%K%P
+
+[40]
+EN: Onee-chan went to Saki-san's summer house, and managed to persuade her somehow...
+JP: くるみ「お姉ちゃんが、沙紀さんの別荘に行って、なんとか説得して……」%K%P
+
+[41]
+EN: So that put Saki back in a good mood...
+JP: 誠「で、沙紀は機嫌を直した、と……」%K%P
+
+[42]
+EN: That's right. See, that's Onee-chan's specialty, right?
+JP: くるみ「そういうこと。ほら、お姉ちゃんって、そういうの得意でしょ？」%K%P
+
+[43]
+EN: ... But is Haruka okay?
+JP: 誠「……だけど遙の方は、それでＯＫだったのか？」%K%P
+
+[44]
+EN: Yeah. It seems you don't have to worry much about Haruka-san.
+JP: くるみ「うん。遙さんは、あんまり気にしてないみたいだったよ？」%K%P
+
+[45]
+EN: Then those two have made peace?
+JP: 誠「じゃあ、２人は仲直り、したのかな？」%K%P
+
+[46]
+EN: Hmm... Kurumi wonders about that... Kurumi doesn't think she would go as far as to say that...
+JP: くるみ「う〜ん……それはどうかなぁ……。%Nそこまではいってないと思うけど……」%K%P
+
+[47]
+EN: Saki-san does seem to be a little upset...
+JP: くるみ「なんだかんだ言っても、沙紀さんの方は、やっぱりちょっと引っかかってるみたいだし……」%K%P
+
+[48]
+EN: Really?
+JP: 誠「そうなのか？」%K%P
+
+[49]
+EN: Ah... it's not like Kurumi can tell if she feels that way or not...
+JP: くるみ「あっ……別にこれと言って、%N理由があるってわけじゃないんだけど……」%K%P
+
+[50]
+EN: It's just what Kurumi... happens to... think...
+JP: くるみ「ただくるみには……そう思えちゃうんだよ%Nねぇ……なんとなく……」%K%P
+
+[51]
+EN: Hmm... I see.
+JP: 誠「ふーん……なるほど」%K%P
+
+[52]
+EN: Thank you, Kurumi!
+JP: 誠「ありがとな、くるみ！」%K%P
+
+[53]
+EN: I pat her on the head.
+JP: そう言って、オレはくるみの頭を撫でてやった。%K%P
+
+[54]
+EN: Saki seems happy...
+JP: 沙紀の嬉しそうな顔……。%K%N
+
+[55]
+EN: She was fighting with Haruka mere hours ago. How's this possible?
+JP: さっきあれだけのことがあったのに、沙紀が嬉しそうにしているのはどういうことだ？%K%P
+
+[56]
+EN: Kurumi, Kurumi... come here...
+JP: 誠「くるみ、くるみ……ちょっと……」%K%P
+
+[57]
+EN: Hmm? What?
+JP: くるみ「ん？　な〜に？」%K%P
+
+[58]
+EN: When everyone else becomes engrossed in conversation with each other, I pick that time to casually call Kurumi over towards a nook.
+JP: 他のみんなが会話に夢中になっているのを見計らって、オレはくるみをさり気な〜く隅っこの方に呼び出した。%K%P
+
+[59]
+EN: This may be an abrupt question, but...
+JP: 誠「つかぬことを聞くけど……」%K%P
+
+[60]
+EN: ?
+JP: くるみ「？」%K%P
+
+[61]
+EN: Was Saki in this kind of mood before Haruka and I arrived at Lunabeach?
+JP: 誠「沙紀って、オレと遙がルナビーチに来る前から、あんな感じだったのか？」%K%P
+
+[62]
+EN: I quickly glance towards Saki.
+JP: オレは、沙紀の方にチラッと視線を向けた。%K%P
+
+[63]
+EN: Oh, that's right... Onii-chan, you don't know...
+JP: くるみ「あっ、そっかぁ……。%Nお兄ちゃん、知らないんだぁ……」%K%P
+
+[64]
+EN: Did something happen?
+JP: 誠「なんか、あったのか？」%K%P
+
+[65]
+EN: Yeah. Guess what?
+JP: くるみ「うん。あのね？」%K%P
+
+[66]
+EN: When she says that, Kurumi suddenly begins to whisper.
+JP: そう言うと、くるみは急に声をひそめて話し始めた。%K%P
+
+[67]
+EN: Truth is, it seems Saki-san... had no intention of coming to Lunabeach.
+JP: くるみ「沙紀さん……本当はルナビーチに来るつもりはなかったみたいなの」%K%P
+
+[68]
+EN: ?
+JP: 誠「？」%K%P
+
+[69]
+EN: And then, before you came, Onii-chan... Kurumi thinks it was just about 4:00.
+JP: くるみ「それで、お兄ちゃんが来る前……って言っても４時ぐらいだけど……」%K%P
+
+[70]
+EN: Onee-chan went to Saki-san's summer house, and managed to persuade her somehow...
+JP: くるみ「お姉ちゃんが、沙紀さんの別荘に行って、なんとか説得して……」%K%P
+
+[71]
+EN: So she brought Saki along...
+JP: 誠「で、沙紀を連れて来た、と……」%K%P
+
+[72]
+EN: That's right. See, that's Onee-chan's specialty, right?
+JP: くるみ「そういうこと。ほら、お姉ちゃんって、そういうの得意でしょ？」%K%P
+
+[73]
+EN: ... Then does that mean that completely put Saki in a good mood?
+JP: 誠「……じゃあ沙紀は、もうすっかり機嫌を直したってことか？」%K%P
+
+[74]
+EN: Hmm... Kurumi wonders about that... Kurumi doesn't think she would go as far as to say that...
+JP: くるみ「う〜ん……それはどうかなぁ……。%Nそこまではいってないと思うけど……」%K%P
+
+[75]
+EN: (Well... that's a given...)
+JP: （まぁ……そりゃそうだよな……）%K%P
+
+[76]
+EN: I don't know how Izumi-san managed to persuade Saki. Given that she quarreled with Haruka today, it would have taken a miracle to cheer her up so much.
+JP: いづみさんがどうやって沙紀を説得したのかはわからないが、今日の遙との言い争いを見た限りでは、そう簡単に沙紀が機嫌を直すとは思えない。%K%P
+
+[77]
+EN: Ah... it's not like Kurumi can tell if she feels that way or not...
+JP: くるみ「あっ……別にこれと言って、理由があるってわけじゃないんだけど……」%K%P
+
+[78]
+EN: It's just what Kurumi... happens to... think...
+JP: くるみ「ただくるみには……そう思えちゃうんだよ%Nねぇ……なんとなく……」%K%P
+
+[79]
+EN: Hmm... I see.
+JP: 誠「ふーん……なるほど」%K%P
+
+[80]
+EN: Thank you, Kurumi!
+JP: 誠「ありがとな、くるみ！」%K%P
+
+[81]
+EN: I pat her on the head.
+JP: そう言って、オレはくるみの頭を撫でてやった。%K%P
+
+[82]
+EN: Saki and Haruka's happy faces...
+JP: 沙紀と遙の嬉しそうな顔……。%K%N
+
+[83]
+EN: How are they both so happy when they fought mere hours ago?
+JP: さっきあれだけのことがあったのに、２人が嬉しそうにしているのはどういうことだ？%K%P
+
+[84]
+EN: Kurumi, Kurumi... come here...
+JP: 誠「くるみ、くるみ……ちょっと……」%K%P
+
+[85]
+EN: Hmm? What?
+JP: くるみ「ん？　な〜に？」%K%P
+
+[86]
+EN: When everyone else becomes engrossed in conversation with each other, I pick that time to casually call Kurumi over towards a nook.
+JP: 他のみんなが会話に夢中になっているのを見計らって、オレはくるみをさり気な〜く隅っこの方に呼び出した。%K%P
+
+[87]
+EN: This may be an abrupt question, but...
+JP: 誠「つかぬことを聞くけど……」%K%P
+
+[88]
+EN: ?
+JP: くるみ「？」%K%P
+
+[89]
+EN: Have Saki and Haruka been in this mood since the beginning?
+JP: 誠「沙紀と遙って、最初から、あんな感じだったっけ？」%K%P
+
+[90]
+EN: I quickly glance towards the circle of people that has now formed by the plate.
+JP: オレは、輪になっているみんなの方にチラッと視線を向けた。%K%P
+
+[91]
+EN: Oh, that's right... Onii-chan, you don't know...
+JP: くるみ「あっ、そっかぁ……。%Nお兄ちゃん、知らないんだぁ……」%K%P
+
+[92]
+EN: Did something happen?
+JP: 誠「なんか、あったのか？」%K%P
+
+[93]
+EN: Yeah. Guess what?
+JP: くるみ「うん。あのね？」%K%P
+
+[94]
+EN: When she says that, Kurumi suddenly begins to whisper.
+JP: くるみは声をひそめて話し始めた。%K%P
+
+[95]
+EN: According to her, Saki originally had no intention of coming to Lunabeach.
+JP: その話によると、どうやら沙紀は、最初ルナビーチに来るつもりはなかったようだ。%K%P
+
+[96]
+EN: But then Okuhiko managed to calm her down, and persuaded her to come along with him.
+JP: そこで億彦が、沙紀をなだめ、なんとか説得して連れて来たらしい。%K%P
+
+[97]
+EN: (Okuhiko actually managed to persuade Saki...)
+JP: （あの沙紀を説得するとは……）%K%P
+
+[98]
+EN: (Damn, he's good...!)
+JP: （億彦もなかなかやるもんだ……）%K%P
+
+[99]
+EN: I feel a bit of admiration.
+JP: オレは少しだけ感心した。%K%P
+
+[100]
+EN: ... But is Haruka okay?
+JP: 誠「……だけど遙の方は、それでＯＫだったのか？」%K%P
+
+[101]
+EN: Yeah. It seems you don't have to worry much about Haruka-san.
+JP: くるみ「うん。遙さんは、あんまり気にしてないみたいだったよ？」%K%P
+
+[102]
+EN: (Don't worry... about Haruka?)
+JP: （遙は……気にしてない？）%K%P
+
+[103]
+EN: Then... are you saying that... those two have made peace?
+JP: 誠「じゃあ……まさかとは思うけど……２人は仲直りした、とか？」%K%P
+
+[104]
+EN: Hmm... Kurumi wonders about that... Kurumi doesn't think she would go as far as to say that...
+JP: くるみ「う〜ん……それはどうかなぁ……。%Nそこまではいってないと思うけど……」%K%P
+
+[105]
+EN: To put it some way or another, at the very least, Saki does seem a little bothered by it all after all...
+JP: くるみ「なんだかんだ言っても、沙紀さんの方は、やっぱりちょっと引っかかってるみたいだし……」%K%P
+
+[106]
+EN: (Well, that's probably true...)
+JP: （まあ、そうだろうな……）%K%P
+
+[107]
+EN: Given that she quarreled with Haruka today at Viewpoint Park, it would have taken a miracle to cheer her up so much.
+JP: 今日の展望公園での言い争いを見た限りでは、そう簡単に２人が仲直りするとは思えない。%K%P
+
+[108]
+EN: Ah... it's not like Kurumi can tell if she feels that way or not...
+JP: くるみ「あっ……別にこれと言って、理由があるってわけじゃないんだけど……」%K%P
+
+[109]
+EN: It's just what Kurumi... happens to... think...
+JP: くるみ「ただくるみには……そう思えちゃうんだよ%Nねぇ……なんとなく……」%K%P
+
+[110]
+EN: Hmm... I see.
+JP: 誠「ふーん……なるほど」%K%P
+
+[111]
+EN: Thank you, Kurumi!
+JP: 誠「ありがとな、くるみ！」%K%P
+
+[112]
+EN: I pat her on the head.
+JP: そう言って、オレはくるみの頭を撫でてやった。%K%P
+
+[113]
+EN: Saki and Haruka's happy faces...
+JP: 沙紀と遙の嬉しそうな顔……。%K%N
+
+[114]
+EN: Why do they seem so happy, even though they fought only yesterday?
+JP: 昨日あれだけのことがあったのに、２人が嬉しそうにしているのはどういうことだ？%K%P
+
+[115]
+EN: Kurumi, Kurumi... come here...
+JP: 誠「くるみ、くるみ……ちょっと……」%K%P
+
+[116]
+EN: Hmm? What?
+JP: くるみ「ん？　な〜に？」%K%P
+
+[117]
+EN: When everyone else becomes engrossed in conversation with each other, I pick that time to casually call Kurumi over towards a nook.
+JP: 他のみんなが会話に夢中になっているのを見計らって、オレはくるみをさり気な〜く隅っこの方に呼び出した。%K%P
+
+[118]
+EN: This may be an abrupt question, but...
+JP: 誠「つかぬことを聞くけど……」%K%P
+
+[119]
+EN: ?
+JP: くるみ「？」%K%P
+
+[120]
+EN: Have Saki and Haruka been in this mood since the beginning?
+JP: 誠「沙紀と遙って、最初から、あんな感じだったっけ？」%K%P
+
+[121]
+EN: I quickly glance towards the circle of people that has now formed by the plate.
+JP: オレは、輪になっているみんなの方にチラッと視線を向けた。%K%P
+
+[122]
+EN: Oh, that's right... Onii-chan, you don't know...
+JP: くるみ「あっ、そっかぁ……。%Nお兄ちゃん、知らないんだぁ……」%K%P
+
+[123]
+EN: Did something happen?
+JP: 誠「なんか、あったのか？」%K%P
+
+[124]
+EN: Yeah. Guess what?
+JP: くるみ「うん。あのね？」%K%P
+
+[125]
+EN: When she says that, Kurumi suddenly begins to whisper.
+JP: くるみは声をひそめて話し始めた。%K%P
+
+[126]
+EN: According to her, Saki originally had no intention of coming to Lunabeach.
+JP: その話によると、どうやら沙紀は、最初ルナビーチに来るつもりはなかったようだ。%K%P
+
+[127]
+EN: But then Okuhiko managed to calm her down, and persuaded her to come along with him.
+JP: そこで億彦が、沙紀をなだめ、なんとか説得して連れて来たらしい。%K%P
+
+[128]
+EN: (Okuhiko actually managed to persuade Saki...)
+JP: （あの沙紀を説得するとは……）%K%P
+
+[129]
+EN: (Damn, he's good...!)
+JP: （億彦もなかなかやるもんだ……）%K%P
+
+[130]
+EN: I feel a bit of admiration.
+JP: オレは少しだけ感心した。%K%P
+
+[131]
+EN: ... But is Haruka okay?
+JP: 誠「……だけど遙の方は、それでＯＫだったのか？」%K%P
+
+[132]
+EN: Yeah. It seems you don't have to worry much about Haruka-san.
+JP: くるみ「うん。遙さんは、あんまり気にしてないみたいだったよ？」%K%P
+
+[133]
+EN: Then those two have made peace?
+JP: 誠「じゃあ、２人は仲直り、したのかな？」%K%P
+
+[134]
+EN: Hmm... Kurumi wonders about that... Kurumi doesn't think she would go as far as to say that...
+JP: くるみ「う〜ん……それはどうかなぁ……。%Nそこまではいってないと思うけど……」%K%P
+
+[135]
+EN: Saki-san does seem to be a little upset...
+JP: くるみ「なんだかんだ言っても、沙紀さんの方は、やっぱりちょっと引っかかってるみたいだし……」%K%P
+
+[136]
+EN: Really?
+JP: 誠「そうなのか？」%K%P
+
+[137]
+EN: Ah... it's not like Kurumi can tell if she feels that way or not...
+JP: くるみ「あっ……別にこれと言って、理由があるってわけじゃないんだけど……」%K%P
+
+[138]
+EN: It's just what Kurumi... happens to... think...
+JP: くるみ「ただくるみには……そう思えちゃうんだよ%Nねぇ……なんとなく……」%K%P
+
+[139]
+EN: Hmm... I see.
+JP: 誠「ふーん……なるほど」%K%P
+
+[140]
+EN: Thank you, Kurumi!
+JP: 誠「ありがとな、くるみ！」%K%P
+
+[141]
+EN: I pat her on the head.
+JP: そう言って、オレはくるみの頭を撫でてやった。%K%P
+
+[142]
+EN: I go back into the circle with everyone.
+JP: 再びみんなの輪の中に戻る。%K%P
+
+[143]
+EN: Now that Kurumi's mentioned it, it's easy to tell by Saki's expression that there's definitely something bothering her about this whole situation.
+JP: 言われてみると、確かに沙紀の表情には、何か納得のいかない思いを抱いているような、そんな陰りが見て取れる。%K%P
+
+[144]
+EN: If Kurumi hadn't told me, I wouldn't have noticed it...
+JP: それは、言われてみなければ気づかないほど、微妙な陰りだったのだけれど……。%K%P
+
+[145]
+EN: Just then, Haruka suddenly speaks...
+JP: すると、ふいに遙が口を開いた……。%K%P
+
+[146]
+EN: This...
+JP: 遙「これ……」%K%P
+
+[147]
+EN: Haruka dangles a slightly dirty, clear plastic bag in front of her.
+JP: そう言って遙が掲げたものは、どこかで拾ってきたような、薄汚れた透明のビニール袋だった。%K%P
+
+[148]
+EN: Inside is a wriggling group of small, living creatures, closely packed and jammed in the bag.
+JP: 中には、何やらウヨウヨと蠢く小さな生き物がびっしりと詰め込まれている。%K%P
+
+[149]
+EN: Everyone's jaws drop...
+JP: みんなは口をポカ〜ンと開けて、絶句していた……。%K%P
+
+[150]
+EN: Wh-What are those...?
+JP: 誠「な、なんだよ、それ……？」%K%P
+
+[151]
+EN: Resolving myself, I decide to try asking her.
+JP: オレは思い切って聞いてみた。%K%P
+
+[152]
+EN: Sea roaches.
+JP: 遙「フナムシ」%K%P
+
+[153]
+EN: Haruka quickly answers.
+JP: あっさりと答える遙。%K%P
+
+[154]
+EN: Wh-Wh-Wh-What d-do you intend to do with them, Haruka-chan?
+JP: 億彦「そ、そ、そ、それを、ど、どうするつもりなんだい、遙ちゃん？」%K%P
+
+[155]
+EN: Soon enough, she responds with...
+JP: すると返ってきた答は……%K%P
+
+[156]
+EN: Eat them.
+JP: 遙「食べるの」%K%P
+
+[157]
+EN: ... Huh?
+JP: 億彦「…………え？」%K%P
+
+[158]
+EN: ... Huh?
+JP: 優夏「…………え？」%K%P
+
+[159]
+EN: ... Huh?
+JP: いづみ「…………え？」%K%P
+
+[160]
+EN: ... Huh?
+JP: 沙紀「…………え？」%K%P
+
+[161]
+EN: ... Huuuh!?
+JP: 誠「…………ええっ！？」%K%P
+
+[162]
+EN: ... But they might be surprisingly tasty!
+JP: くるみ「……だけど、意外と美味しいかもよ？」%K%P
+
+[163]
+EN: Kurumi mutters this.
+JP: くるみがポツリとつぶやいた。%K%P
+
+[164]
+EN: Th-There's no way something like that would be good!
+JP: 沙紀「お、美味しいわけないでしょ、そんなもの！」%K%P
+
+[165]
+EN: ... Shall I try grilling them?
+JP: 遙「……焼いてみよ？」%K%P
+
+[166]
+EN: Hey, listen to what people are saying, dammit!
+JP: 沙紀「ちょっとあんた、人の話聞いてるの！？」%K%P
+
+[167]
+EN: Grill them, grill them, grill the sea roaches♪
+JP: くるみ「焼こぉ、焼こぉ、フナムシ焼こぉ♪」%K%P
+
+[168]
+EN: Don't grill them!
+JP: 沙紀「焼かないの！」%K%P
+
+[169]
+EN: Haruka ignores her pleas...
+JP: 完全に２人のペースだ……。%K%P
+
+[170]
+EN: As Saki protests, Haruka has almost finished opening the plastic bag.
+JP: そんなことを言ってる間にも、遙は黙々と、結わいたビニールの口をほどこうとしていた。%K%P
+
+[171]
+EN: Hold on, Haruka-chan..?
+JP: いづみ「ちょっと遙ちゃん……？」%K%P
+
+[172]
+EN: Stop it, Haruka!
+JP: 優夏「やめなさい、遙！」%K%P
+
+[173]
+EN: Yuka reaches her arm out, and tries to snatch the plastic bag out of Haruka's hands.
+JP: 優夏が手を伸ばし、遙の手からビニール袋を奪おうとする。%K%P
+
+[174]
+EN: And in that instant!
+JP: ──と、その瞬間だった！%K%P
+
+[175]
+EN: The opening to the plastic bag opens up, and the large group of sea roaches scatter.
+JP: ビニールの口がガバッと開き、フナムシの大群が飛び散ったのだ。%K%P
+
+[176]
+EN: GUWAAAAAAA!!!
+JP: 億彦「ぐわぁーーーっ！！！」%K%P
+
+[177]
+EN: Okuhiko screams in an extremely loud voice.
+JP: 最も大きな声をあげたのは億彦だった。%K%P
+
+[178]
+EN: We all panic, and begin to frantically run away.
+JP: 慌てふためく一同……超速で四方八方へと逃げ出していく。%K%P
+
+[179]
+EN: We're like spiders running away from a fire.
+JP: クモの子を散らすようとは、まさにこのことだ。%K%N
+
+[180]
+EN: Fortunately, none of the sea roaches land on top of the iron plate as they scatter away...
+JP: 飛び散ったフナムシは、運よく鉄板の上には乗らず、砂浜の上を右往左往しながら……%K%P
+
+[181]
+EN: ... And before long, they've all disappeared in the direction of the rocks.
+JP: ……やがて、岩場の方へと消えて行った。%K%P
+
+[182]
+EN: Heeey, it's all right now!
+JP: 誠「おーい、もう大丈夫だぞぉ！」%K%P
+
+[183]
+EN: When they hear my voice, everyone timidly comes back.
+JP: オレの声を聞いて、みんなは恐る恐る戻って来た。%K%P
+
+[184]
+EN: Sheesh! Haruka!? Kurumi-chan!?
+JP: 優夏「もう！　遙！？　くるみちゃん！？」%K%P
+
+[185]
+EN: As soon as Yuka comes back, she cries in a thunderous voice.
+JP: 優夏が戻って来るなり一喝する。%K%P
+
+[186]
+EN: But...
+JP: 遙「だって……」%K%P
+
+[187]
+EN: ... We wanted to eat them.
+JP: くるみ「……食べたかったんだもん」%K%P
+
+[188]
+EN: Haruka and Kurumi slump their shoulders in disappointment...
+JP: 遙とくるみは、しゅんと肩を落としていた……。%K%P
+
+[189]
+EN: About an hour has passed since then.
+JP: あれから１時間以上が経った。%K%N
+
+[190]
+EN: I guess you could say the party's in full swing?
+JP: 宴もたけなわ、と言ったところか？%K%P
+
+[191]
+EN: On contrary to what you'd expect, it seems that sea roach incident only caused everyone's hearts to become heated up.
+JP: あのフナムシ事件は、かえってみんなの心をヒートアップさせたようだった。%K%P
+
+[192]
+EN: I mean “heated up” in a good way—in other words, it's even livelier than before.
+JP: いい意味でのヒートアップ──つまり、さっきよりもますます活気が出てきたということだ。%K%P
+
+[193]
+EN: Everything is calm as we fool around and poke fun at each other.
+JP: お互いに、茶化したり、おどけてみたりの和やかな雰囲気。%K%P
+
+[194]
+EN: No, calling it “calm” is too much of a stretch, as there's still a noisy clamor about.
+JP: いや、和やかな、という表現を遥かに超えて、やかましいぐらいの大騒ぎだ。%K%P
+
+[195]
+EN: Particularly from... Yuka.
+JP: 特に……%K優夏。%K%P
+
+[196]
+EN: Phaaa! Beer goshe well wif barbecuesh, doeshen't it? Right? Right?
+JP: 優夏「プッハーッ！　やっぱバーベキューにはビールれしょ？　ね？　ね？」%K%P
+
+[197]
+EN: To her, one short hour must be more than enough time to get plastered.
+JP: 彼女にとっては、小一時間もあれば、出来上がるのには十分だった。%K%P
+
+[198]
+EN: Kurumi-tan, yuu want a drink?
+JP: 優夏「くるみたんも、のむ？」%K%P
+
+[199]
+EN: As she says this, she takes Kurumi's paper cup filled with orange juice and tries to pour in beer.
+JP: 言いながら、オレンジジュースの入った%Nくるみの紙コップに、ビールを注ごうとする優夏。%K%P
+
+[200]
+EN: Hey, hey, don't encourage minors!
+JP: 誠「おいおい、未成年に勧めるなよ！」%K%P
+
+[201]
+EN: Sheesh, yer shou shtiff.
+JP: 優夏「もう、かたいこといっちゃってぇ〜」%K%P
+
+[202]
+EN: Yuu haven't had enuff to drink yet, have yuu, Mako-tan?
+JP: 優夏「のみがたらないんらないれすか？　まこったん？」%K%P
+
+[203]
+EN: This time, she thrusts a beer can towards me.
+JP: 今度はオレの方に、ビールの缶を向ける。%K%P
+
+[204]
+EN: (Geez, Yuka should be banned from alcohol...)
+JP: （ったく、優夏に酒は禁物だな）%K%P
+
+[205]
+EN: (I should've kept a close eye on her...)
+JP: （ちゃんと監視しとくべきだった……）%K%P
+
+[206]
+EN: Haah...
+JP: 誠「はぁ……」%K%P
+
+[207]
+EN: I release a weary sigh.
+JP: いつの間にか、ため息が出ていた。%K%P
+
+[208]
+EN: Ahh, if yer like dat, yer gonna widder away shooooooon.
+JP: 優夏「あっ、ま〜たそうやってすぐしぼむぅぅぅ」%K%P
+
+[209]
+EN: Yuu'll bee like a shiitake!
+JP: 優夏「あんたはシイタケかっつーの！」%K%P
+
+[210]
+EN: Dahahahaha♪ Aren't shiitakes nice, Yuka-chan?
+JP: 億彦「だっはっはっはっは♪　シイタケはいいね、%N優夏ちゃん？」%K%P
+
+[211]
+EN: Thanks to Okuhiko's laugh, I'm kind of pissed off.
+JP: 億彦に笑われたせいで、何だか腹が立ってきた。%K%P
+
+[212]
+EN: In an attempt to sway off my irritation, I reach my chopsticks out for a grilled piece of beef.
+JP: その腹立たしさをまぎらわそうと、焼けた牛肉に箸を伸ばすオレ。%K%P
+
+[213]
+EN: But just as I'm on the verge of grabbing it, my hand slips accidentally, and the chopsticks fall on top of the iron plate.
+JP: ところがその際、誤って手を滑らし、箸を鉄板の上に落っことしてしまった。%K%P
+
+[214]
+EN: Geez, Onii-chan, you sure you're not drunk?
+JP: くるみ「もう、お兄ちゃん、酔っ払ってるんじゃないのぉ？」%K%P
+
+[215]
+EN: Drunk?
+JP: 酔っ払ってる？%K%N
+
+[216]
+EN: ... Hmm... that's certainly possible.
+JP: ……うーん……確かにそうかもな。%K%N
+
+[217]
+EN: Doing things such as knocking over cups and dropping my chopsticks are signs that I could be drunk.
+JP: コップを倒したり、箸を落としたりするのは、酔ってきた兆候だ。%K%P
+
+[218]
+EN: (I need to show a little more self-control...)
+JP: （もう少し自制しなくちゃな……）%K%P
+
+[219]
+EN: While I'm thinking this...
+JP: そんなことを思いながら……%K%N
+
+[220]
+EN: ... I seem to have lost my mind, as I suddenly try to grab my chopsticks off the iron plate with my bare hands.
+JP: ……しかし何を血迷ったか、オレはいきなり、素手で鉄板の上の箸をつかもうとしてしまった。%K%P
+
+[221]
+EN: HOT!!
+JP: 誠「あっち！！」%K%P
+
+[222]
+EN: I frantically jerk my hand away.
+JP: 慌てて手を離すオレ。%K%P
+
+[223]
+EN: Kyahahaha♪ Geez, you're so helpless... Kurumi will get them for you♪
+JP: くるみ「キャハハハッ♪　しょうがないなぁ、もう……くるみが取ってあげるよぉ♪」%K%P
+
+[224]
+EN: Kurumi picks up my chopsticks using her own.
+JP: くるみは自分の箸を使って、%Nオレの箸を取ってくれた。%K%P
+
+[225]
+EN: Just then...
+JP: すると……%K%P
+
+[226]
+EN: Ahh!!
+JP: 優夏「あっ！！」%K%P
+
+[227]
+EN: ... Suddenly, Yuka tries to bend herself forward, and points at my lightly burnt hand.
+JP: ……突然、優夏が身を乗り出すようにして、軽い火傷を負ったオレの手の平をビシッと指差した。%K%P
+
+[228]
+EN: She points at me using her middle and index fingers...
+JP: それも人差し指と中指、２本の指を使って……。%K%P
+
+[229]
+EN: Eye have jusht come up wif shomefing amashin'!
+JP: 優夏「わたくし、たったいま、ものすごいことにきづいてしまいましたっ！」%K%P
+
+[230]
+EN: ... Huh?!
+JP: くるみ「……えっ？」%K%P
+
+[231]
+EN: Whaa doo yuu call a burnt Ishihara?
+JP: 優夏「焼けた石原は、シイタケや！」%K%P
+
+[232]
+EN: ... What?
+JP: くるみ「……へっ？」%K%P
+
+[233]
+EN: Ish a joke, a joke!
+JP: 優夏「かいぶんよ、か・い・ぶ・ん！」%K%P
+
+[234]
+EN: Whaa doo yuu call a burnt Ishihara? An ‘Ishiitakehara’!
+JP: 優夏「『やけたいしはらはシイタケや』……ぎゃくからよんれも『やケタイシはらはしいたけや』」%K%P
+
+[235]
+EN: ...
+JP: くるみ「…………」%K%P
+
+[236]
+EN: ... Th-That's pretty weak...
+JP: 誠「……ま、またかよ……」%K%P
+
+[237]
+EN: Hmm... Yuka-san, sorry, but it's not really that funny.
+JP: くるみ「う〜ん……優夏さん、それ、ちょっとイマイチかも」%K%P
+
+[238]
+EN: Huuuuh! Yer kiddin'! Even dough I fought it wash radder clever! Boo...
+JP: 優夏「ええーっ！　ウソォー！%Nけっこうじしんあったのにぃー！　ぶぅ……」%K%P
+
+[239]
+EN: She's booing again...
+JP: ぶぅたれている……。%K%P
+
+[240]
+EN: Well, for the time being, I'm relieved.
+JP: まあ、オレ的にはとりあえず安心した。%K%N
+
+[241]
+EN: If Yuka and Kurumi were in perfect synch, then I'd fear for the future of this planet.
+JP: 優夏＆くるみの最強タッグが組まれると、後々かなり厄介だからな。%K%P
+
+[242]
+EN: Hmmm〜〜〜〜〜〜〜mmmm.
+JP: 優夏「う〜〜〜〜〜〜〜ん」%K%P
+
+[243]
+EN: Den haush dish?
+JP: 優夏「なら、こういうのはどう？」%K%P
+
+[244]
+EN: Yuka's eyes sparkle.
+JP: 瞳を輝かせる優夏。%K%P
+
+[245]
+EN: —And at that time!
+JP: ──と、その時！%K%P
+
+[246]
+EN: This time, Saki's the one who commits a blunder.
+JP: 今度は沙紀がヘマをやらかした。%K%N
+
+[247]
+EN: The instant she tries to transfer the paper cup in her right hand to her left hand, her hand slips.
+JP: 右手に持っていた紙コップを左手に持ち替えようとした拍子に、手を滑らせてしまったのだ。%K%P
+
+[248]
+EN: Her beer splashes all over Yuka, who was standing right next to her.
+JP: そして、その最大かつ唯一の犠牲者となったのは、隣に立っていた優夏だった。%K%P
+
+[249]
+EN: From her chest to her lower sections... almost her entire body has been soaked by a large amount of beer.
+JP: 胸元から下の部分……ほぼ全身に、大量のビールを浴びている。%K%P
+
+[250]
+EN: ... H-Hey, Shakiiiiii...
+JP: 優夏「……ちょ、ちょっと、さきぃぃぃ……」%K%P
+
+[251]
+EN: ... S-Sorry.
+JP: 沙紀「……ご、ごめん」%K%P
+
+[252]
+EN: Everyone becomes completely silent.
+JP: あたりは水を打ったような静けさだった。%K%P
+
+[253]
+EN: But I guess you could say she's ‘soaking up the beer’, right? That's not much of a difference.
+JP: 億彦「だけど、これぞまさに『水もしたたるいい女』じゃないか？」%K%P
+
+[254]
+EN: Okuhiko makes an unnecessary joke.
+JP: 億彦が余計なことを言う。%K%N
+
+[255]
+EN: When Saki hears that...
+JP: それを聞いた沙紀は……%K%P
+
+[256]
+EN: Hee hee...
+JP: 沙紀「ふふっ」%K%P
+
+[257]
+EN: ... She giggles.
+JP: ……含み笑いをした。%K%P
+
+[258]
+EN: Geesh, dish ish no laffin' matter!
+JP: 優夏「もう、笑いごとじゃないよぉ」%K%P
+
+[259]
+EN: ... Really, I'm sorry.
+JP: 沙紀「……ほんとに、ごめん」%K%P
+
+[260]
+EN: It's just what Okuhiko-kun, hee hee, said was... kinda true...
+JP: 沙紀「だって億彦くんが、ふふっ、変なこと…言うから……」%K%P
+
+[261]
+EN: —The instant she says this, something comes flying from a different direction!
+JP: ──言ったとたん、さっきとは別の方角から何かが飛んだ！%K%P
+
+[262]
+EN: It's an orange colored liquid... juice.
+JP: オレンジ色の液体……ジュースだ。%K%N
+
+[263]
+EN: That orange juice flies straight as if it were a living being, landing a direct hit on Saki.
+JP: そのオレンジジュースは、まるで個体のように真っ直ぐ飛んで、沙紀に直撃していた。%K%P
+
+[264]
+EN: We all simultaneously look in the direction of where the juice was thrown...
+JP: それが発射された方角を一斉に見る一同……。%K%P
+
+[265]
+EN: Standing there is Haruka, holding an empty paper cup.
+JP: そこには、空になった紙コップを手にした遙の姿があった。%K%P
+
+[266]
+EN: ...
+JP: 沙紀「…………」%K%P
+
+[267]
+EN: Saki seems bewildered, as if she doesn't fully understand what just happened.
+JP: 沙紀は、何が起こったのか分からない、といった感じで茫然としている。%K%P
+
+[268]
+EN: You don't seem... to feel bad about what you did.
+JP: 遙「悪いと思って……ないみたいだったから」%K%P
+
+[269]
+EN: ...
+JP: 沙紀「…………」%K%P
+
+[270]
+EN: I didn't think you'd understand... unless the same thing was done to you.
+JP: 遙「同じことしてあげないと……分からないんじゃないかと、思ったから」%K%P
+
+[271]
+EN: Wh... Wh... What the hell's your problem!?
+JP: 沙紀「な……な……なにすんのよ！」%K%P
+
+[272]
+EN: I did feel bad! That's why I apologized countless times!
+JP: 沙紀「悪いと思ってたわよ！%Nだから何度も何度も謝ったじゃない！」%K%P
+
+[273]
+EN: Only apologizing twice... is hardly what you'd call ‘countless’.
+JP: 遙「謝ってない……２回しか」%K%P
+
+[274]
+EN: Twice is enough for this shameful drunkard, right?!
+JP: 沙紀「２回も謝れば十分でしょ！%Nこんなみっともない酔っ払いに！」%K%P
+
+[275]
+EN: Shameful drunkahd!?
+JP: 優夏「みっともない酔っ払い！？」%K%P
+
+[276]
+EN: Aren't yuu de drunk wan here!? If yuu weren't, den dere'sh nah wei yuu would have shpilled beer over me!
+JP: 優夏「酔っ払いはそっちでしょ！？　そうじゃなきゃビールなんかこぼしたりするわけないんだから！」%K%P
+
+[277]
+EN: Or ah yuu shayin' yuu did it on purposhe!?
+JP: 優夏「それとも、わざとやったって言うの！」%K%P
+
+[278]
+EN: What kind of person would do that on purpose!?
+JP: 沙紀「わざとそんなことする人がどこにいるのよ！？」%K%P
+
+[279]
+EN: That's right! If you're a ‘human’, then you'd never do something like that on purpose!
+JP: 沙紀「そうよ！　人間だったらそんなこと、故意にやったりしないのよ！」%K%P
+
+[280]
+EN: But somehow, it seems that ‘clones’ are different in that regard, aren't they!?
+JP: 沙紀「クローンっていう人種は、どうやら違うみたいだけどね！」%K%P
+
+[281]
+EN: Just then...
+JP: すると……%K%P
+
+[282]
+EN: ENOUGH!!!
+JP: いづみ「いい加減にしなさいっ！！！」%K%P
+
+[283]
+EN: ... Finally, Izumi-san raises her voice, unable to watch any longer. That same gentle Izumi-san.
+JP: ……遂に見かねたいづみさんが、大声をはりあげた。あの穏和ないづみさんが、だ。%K%N
+
+[284]
+EN: Her roar immediately shuts us up...
+JP: そのひと言で、あたりに再び静寂が訪れた……。%K%P
+
+[285]
+EN: You're all adults here, so don't fight over such a trivial thing!
+JP: いづみ「もうみんな大人なんだから、そんな下らないことでケンカしないの！」%K%P
+
+[286]
+EN: The three of them are overwhelmed and can't face Izumi-san's deathly glare, staying firmly silent while staring at the ground.
+JP: 例の３人は、さすがにいづみさんには%N刃向うことができないと見えて、%Nぐっと押し黙ったまま下を向いてしまった。%K%P
+
+[287]
+EN: This is really awkward...
+JP: 嫌な空気が流れる……。%K%N
+
+[288]
+EN: Even though I'm a third party, I really want to run away...
+JP: 第三者のオレでさえ逃げ出したくなるような、ぎこちない空気だ。%K%P
+
+[289]
+EN: No, I might want to run away exactly because I'm a third party.
+JP: いや、第三者だったからこそ、逃げ出したかったのかもしれない。%K%P
+
+[290]
+EN: It couldn't possibly get any worse... Saki breaks the silence and mutters something.
+JP: そんな最悪の雰囲気の中……やがて沙紀は、こうつぶやいた。%K%P
+
+[291]
+EN: Anyway...
+JP: 沙紀「とにかく……」%K%P
+
+[292]
+EN: ... I'm going home now.
+JP: 沙紀「……私はもう帰るから」%K%P
+
+[293]
+EN: Saki picks up her bag, which she'd placed at her feet.
+JP: 足元に置いた自分のバッグを拾い上げる沙紀。%K%P
+
+[294]
+EN: She accidently drops something.
+JP: その弾みで、バッグの中から何かがこぼれ落ちた。%K%P
+
+[295]
+EN: I look on top of the sand.
+JP: 砂の上を見る。%K%N
+
+[296]
+EN: Sprawled on the beach is the “Beef Bag”... the bag full of beef that we all paid Izumi-san to buy.
+JP: そこにあったのは、なんと、みんなで割り勘していづみさんに買って来てもらった…………『牛肉のパック』だった。%K%P
+
+[297]
+EN: Why does Saki...?
+JP: どうして沙紀が……？%K%P
+
+[298]
+EN: What are you planning to do... by stealing that?
+JP: 遙「そんなの盗んで……どうするつもり？」%K%P
+
+[299]
+EN: Haruka asks her this unfalteringly.
+JP: 遙は何のためらいも見せずにそう言い放った。%K%P
+
+[300]
+EN: I'm not stealing!
+JP: 沙紀「盗んだんじゃないわよ！」%K%P
+
+[301]
+EN: Then... you're taking it?
+JP: 遙「じゃあ……もらったんだ？」%K%P
+
+[302]
+EN: ... Shut up! It's not worth worrying over, is it!?
+JP: 沙紀「……うるさいわね！　どうだっていいでしょ、そんなこと！」%K%P
+
+[303]
+EN: You can't do that...
+JP: 遙「よくないよ……」%K%P
+
+[304]
+EN: Because everyone chipped in... to buy this.
+JP: 遙「みんなでお金出して……買ったんだから」%K%P
+
+[305]
+EN: Geez, shut your damn mouth, you bitch!!
+JP: 沙紀「もうっ、うるさいのよ、あんたイチイチ！！」%K%P
+
+[306]
+EN: Then why don't you report me to the police!?
+JP: 沙紀「だったら警察にでもなんでも通報すれば！？」%K%P
+
+[307]
+EN: I won't run or hide, because I'll always be in that summer house!
+JP: 沙紀「私は逃げも隠れもしないっ！　あの別荘にずっといるから！」%K%P
+
+[308]
+EN: Saki turns around as if she's blocking something, and runs towards the hill road while kicking up sand...
+JP: 沙紀は何かを断ち切るようにきゅっと振り向くと、砂を巻き上げながら坂道に向かって駆けて行ってしまった……。%K%P
+
+[309]
+EN: The beef left on the sandy beach looks artificial, like waxwork.
+JP: 砂浜に残された牛肉が、まるでロウ細工の作り物のように見える。%K%P
+
+[310]
+EN: The fire under the iron plate seems like it could go out any time now.
+JP: 鉄板の下の火は、今にも消えてしまいそうな程にほのかだ。%K%P
+
+[311]
+EN: ... One minute, two minutes, and even ten minutes pass without a single person opening their mouths.
+JP: ……１分経っても、２分経っても、１０分経っても、誰ひとりとして口を開く者はいなかった。%K%P
+
+[312]
+EN: Why did things turn out this way?
+JP: どうしてこんなことになってしまったんだろう？%K%N
+
+[313]
+EN: Just a few mere minutes ago, the air was covered with the sound of our happy laughter...
+JP: ついさっきまで、あんなに楽しそうに笑いあっていたのに……。%K%P
+
+[314]
+EN: In the end, it seems the tension between Saki and Haruka really was still weighing heavily on their minds.
+JP: 結局、やっぱり沙紀と遙は、例の一件を引きずっていたのだ。%K%P
+
+[315]
+EN: (I need to do something...)
+JP: （なんとかしなくちゃいけない……）%K%P
+
+[316]
+EN: (But what can I even do...?)
+JP: （けれど、オレにいったい何ができる……？）%K%P
+
+[317]
+EN: As I think this, my gaze suddenly shifts towards the shadow of a distant rock.
+JP: そんなことを思いながら、オレはふと、遠くの岩陰へと視線を移した。%K%P
+
+[318]
+EN: Over there, alone and filled with sadness, is Kurumi...
+JP: そこには、ひっそりとうずくまったくるみの姿が……。%K%P
+
+[319]
+EN: Right now, she's curled up her small back while her shoulders shake as she cries.
+JP: 彼女は今、小さな背中を丸めながら、肩を揺らして泣いている。%K%P
+
+[320]
+EN: She lets out the sobs that have been welling up inside of her... *Sob*, *sob*... *sob*, *sob*...
+JP: 込み上げる鳴咽を懸命にこらえて……しくしく…しくしく…と……。%K%P
+
+[321]
+EN: I understand Kurumi's torment so well that it almost hurts.%K%NKurumi's the kind of kid who can't bear such an ugly argument like that...
+JP: オレには、くるみの悲しみが痛いほどよく分かった。%K%Nこんな醜い言い争いに、耐えられるような子じゃないのだ、くるみは……。%K%P
+
+[322]
+EN: I think of running up to her and comforting her, but I can't think of any words I should use to do so.
+JP: 駆け寄って慰めようかとも思ったが、かけるべき言葉が見つからなかった。%K%N
+
+[323]
+EN: Right now... I have no choice but to stay silent...
+JP: 今は……そっとしておくしかない……。%K%P
+
+[324]
+EN: The sound of the waves incessantly breaking on the shore is the sound of the sea's lamentations.
+JP: 絶え間無く打ち寄せる細波の音は、海の嘆きの音だった。%K%P

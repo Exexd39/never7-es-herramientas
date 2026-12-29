@@ -1,0 +1,380 @@
+0||I suddenly notice Haruka, who's sitting on the steps of the slide.
+1||She doesn't seem to be doing anything in particular other than hugging her knees while gazing at the sparkling sunlight reflecting off the pool's surface.
+2|誠|Yo! What's up?
+3||I call out to Haruka.
+4|遙|...
+5||She doesn't reply... Her eyes are glued on the the water's surface.
+6|誠|This is the water slide. Do you want to ride it too?
+7 =dup4|遙|...
+8||... Not a word. She seems so terribly focused.
+9||I follow suit and stare at the water.
+10||... There's nothing interesting or unusual about it.
+11|誠|... Say, what are you looking at?
+12||I ask another question.
+13 =dup4|遙|...
+14||She's still looking at the water...
+15 =dup4|誠|...
+16|誠|... Say, Haruka. I don't see anything but water...
+17 =dup4|遙|...
+18|誠|It couldn't be that you're just looking at the water, right?
+19||I try asking this, but even I think it's a stupid question. There's no way she'd...
+20|遙|... The water.
+21||Haruka finally speaks. She's still fixated on the water's surface.
+22|誠|Huh...?
+23|遙|I was looking... at the water...
+24||Haruka replies as if it's normal to do.
+25 =dup4|誠|...
+26||I'm dumbfounded.
+27||Could she be mocking me?
+28||Act like I understand.
+29||Ignore Haruka.
+30|誠|I see... You were looking at the water... Yeah... yeah, I get it...
+31||For the time being, I try to act like I understand her.
+32||However, I feel pretty bad about lying...
+33|遙|I like... looking at the water...
+34||She's still staring at it.
+35||I observe her face.
+36||She has a very apathetic expression.
+37||I don't see any signs of her mocking me, however.
+38||Now that I think about it... I remember something.
+39||Yesterday morning, she also stared at the water dripping from that faucet.
+40||She also soaked her bare feet in the waves on Princess Beach yesterday.
+41 =dup4|誠|...
+42 =dup4|遙|...
+43||The two of us fall silent again. This silence is getting uncomfortable.
+44||I want to as her “Why do you like water so much?”
+45||... But I decide not to. At any rate, I don't think she'll answer me anyway.
+46||I should change the topic.
+47||I need to bring up a topic that'll interest Haruka.
+48||... Umm, what topic would interest her... Mmm...
+49||... Hmm?
+50||Then it hits me.
+51||What topic would interest Haruka?
+52||I can't think of anything... because I don't know anything about her yet, right?!
+53||I should ask her questions about herself. Well, she might not answer me, but...
+54 =dup4|遙|...
+55||Well, it can't hurt to try!
+56||If things stay this awkward, I'm going to suffocate to death.
+57|誠|Hey, Haruka?
+58 =dup4|遙|...
+59||Like always, she doesn't turn to face me, but I know she's listening.
+60||Well then, what should I try asking her...?
+61||Comment on how she skipped a grade.
+62||What do you do on your days off?
+63||What are your favorite foods?
+64||What's your type?
+65|誠|Haruka... you're one year younger than us, right?
+66 =dup4|遙|...
+67||She doesn't respond, but I continue to talk anyway.
+68|誠|But you're in the same grade we are. ... So that means you've skipped a grade, right?
+69 =dup4|遙|...
+70|誠|Skipping a grade... that's amazing. Only top notch students can accomplish that!
+71 =dup4|遙|...
+72|誠|Seriously, that's amazing. You're a year younger than us, yet you're just as smart as we are... No, you might even be smarter than us.
+73||I keep saying “amazing.”
+74||Being praised makes everyone feel good.
+75||With this, I feel that the mood has now lightened enough for us to talk normally...
+76 =dup4|遙|...
+77|遙|... Is that rare?
+78|誠|... Huh?
+79|遙|Is that rare? Is that not normal?
+80|誠|Ah... that's, umm...
+81||Her unexpected reply has left me at a loss for words.
+82|誠|... Hmm, well, I wouldn't call it normal...
+83|遙|I see...
+84|誠|Ah, but isn't that something to be proud of? Because it's not normal, it means you're not an ordinary human...
+85||I decided I had to follow up on that.
+86|遙|It doesn't... matter to me.
+87|誠|Oh... I see...
+88||I kinda feel like I've suffered an magnificent, honorable defeat.
+89||... I'll change the topic.
+90 =dup62||What do you do on your days off?
+91 =dup63||What are your favorite foods?
+92 =dup64||What's your type?
+93|誠|Haruka, what do you do on your days off?
+94 =dup4|遙|...
+95|誠|The image I have of you is somewhat of an honor student, but not one who's glued to her desk 24/7...
+96|誠|On the other hand, I can't see you doing sports...
+97|誠|And you don't really strike me as someone with a part time job either...
+98|誠|... So, what is it that you really do?
+99 =dup4|遙|...
+100|誠|Ah... Umm... If you don't want to answer that, that's fine.
+101||There goes another failed attempt... As I'm about to change the subject, Haruka speaks.
+102|遙|... I go home.
+103|誠|... Home?
+104|遙|Right, home. ... Because I live at my dorm most of the time.
+105|誠|Ah... I see.
+106|遙|When I go home, I help my mother out...
+107|誠|I see. You're great, Haruka.
+108||It feels like I'm praising a child.
+109|遙|Makoto...
+110 =dup49|誠|... Hmm?
+111|遙|Makoto... do you like... your father and mother?
+112|誠|U-Umm...
+113||I'm bewildered by her sudden question.
+114||How should I answer that?
+115||“I like them.”
+116||“I don't really like them.”
+117|誠|Yeah, I like them.
+118||Those are my true feelings.
+119||They occasionally have fights, and sometimes make me feel depressed,%K
+120|| but they're my parents, and to me, are people who should be loved.
+121|誠|People who hate their parents... well, they definitely exist, but... I think most people who claim to hate their parents still love them deep down, you know?
+122|遙|... I see.
+123|誠|What about you?
+124|遙|... I also... like them.
+125||Haruka looks at me as she says this.
+126 =dup83|誠|I see...
+127|遙|... Because they... are my only bond.
+128 =dup4|誠|...
+129||For some reason, I feel that I mustn't pry any further.
+130 =dup89||... I'll change the topic.
+131 =dup61||Comment on how she skipped a grade.
+132 =dup63||What are your favorite foods?
+133 =dup64||What's your type?
+134|誠|Hmm... I don't really like them.
+135||I don't really feel this way. I'm just embarrassed to admit it.
+136||They sometimes drive me insane...
+137||... But they're my parents, and to me, are people who should be loved.
+138|誠|Well, I am grateful to them for a lot things, but sometimes, I feel they can be so irritating.
+139|誠|For example, I'm already 20 years old, but they still treat me like I'm a kid. I wish they'd just cut it out.
+140 =dup122|遙|... I see.
+141|誠|Haruka, do you feel that way too?
+142|遙|... I... like them.
+143||Haruka looks at me as she speaks.
+144|誠|... I-I see.
+145 =dup127|遙|... Because they... are my only bond.
+146 =dup4|誠|...
+147||I begin to feel extremely awkward.
+148 =dup89||... I'll change the topic.
+149 =dup61||Comment on how she skipped a grade.
+150 =dup63||What are your favorite foods?
+151 =dup64||What's your type?
+152|誠|I'm not really picky; I'll eat just about anything.
+153|誠|Still, I have some favorites.
+154|誠|What I'm trying to ask is, well, do you have any favorite foods?
+155 =dup4|遙|...
+156||Haruka silently lowers her head.
+157|誠|Ah... what am I saying? If you don't want to answer, that's fine...
+158|遙|Cabbage cores...
+159||She says this with her head still down.
+160|誠|... H-Huh?
+161|遙|Cabbage cores... are delicious.
+162||Haruka looks at me. There's no signs that she's joking.
+163|遙|The day before yesterday... The day we arrived at the lodge, Yuka made... yakisoba... It was quite salty.
+164|誠|So are you saying that there were cabbage cores in the yakisoba...?
+165||Haruka nods.
+166|誠|I... I see...
+167||I'm a little shocked. I'm surprised that Haruka likes cabbage cores... but I'm even more surprised that Yuka actually cooked something edible.
+168||If I had arrived at the lodge earlier that day, I might have seen it too... I'm a bit disappointed.
+169|誠|Th-Then... what do you dislike?
+170||Pretending to be calm, I ask her another question.
+171|遙|... Eggs and milk.
+172|誠|Huh, why's that?
+173|遙|... Because they're gooey.
+174|誠|Gooey?
+175|遙|They make me feel sick...
+176||I find it strange how someone who can't drink their milk and eat eggs can happily look at creatures like sea roaches.
+177||Well, I guess those simply might be a part of her likes and dislikes, but still...
+178|誠|You don't eat them at all...?
+179|遙|... No.
+180|誠|You can't be picky. If you don't have eggs or milk, your body won't grow up big and...
+181||I abruptly stop talking.
+182||What the hell am I saying? Haruka's a college student. I was treating her like a kid just now, wasn't I...?
+183||I become kind of embarrassed, and look away from Haruka.
+184|遙|... Yes.
+185|誠|...?
+186|遙|... I'll try to have them more often.
+187|誠|A-Ah... Yeah.
+188||I'm a little surprised by her declaration, but also pleased that she took my advice.
+189 =dup89||... I'll change the topic.
+190 =dup61||Comment on how she skipped a grade.
+191 =dup62||What do you do on your days off?
+192 =dup64||What's your type?
+193|誠|Haruka, what kind of guy is your type?
+194||... Wait, isn't this question a little bit too personal?
+195 =dup4|遙|...
+196||Of course she doesn't want to answer... That's only natural.
+197|誠|Nevermind, sorry...
+198||I decide to change the topic.
+199|遙|What about you...?
+200 =dup22|誠|Huh...?
+201|遙|Makoto, what's your type...?
+202||Wha...!!!
+203||I wasn't expecting this.
+204|誠|Umm... Umm...
+205||Haruka is waiting for my answer with a serious expression.
+206||I need to answer properly, or this could be bad...
+207||I answered.
+208||An active girl like Yuka
+209||A quiet girl like you
+210||A determined girl like Saki
+211||A sisterly girl like Kurumi
+212||An adult woman like Izumi-san
+213|誠|An active girl like Yuka... I guess?
+214 =dup122|遙|... I see.
+215||Haruka replies in a mumbled voice.
+216||Her expression is hard to read.
+217|誠|A quiet girl like you... I guess?
+218|遙|... Like... me...?
+219||Haruka repeats my words.
+220 =dup4|遙|...
+221||She silently lowers her head.
+222 =dup216||Her expression is hard to read.
+223|誠|A determined girl like Saki... I guess?
+224 =dup122|遙|... I see.
+225 =dup215||Haruka replies in a mumbled voice.
+226 =dup216||Her expression is hard to read.
+227|誠|A sisterly girl like Kurumi... I guess?
+228 =dup122|遙|... I see.
+229 =dup215||Haruka replies in a mumbled voice.
+230 =dup216||Her expression is hard to read.
+231|誠|An adult woman like Izumi-san... I guess?
+232 =dup122|遙|... I see.
+233 =dup215||Haruka replies in a mumbled voice.
+234 =dup216||Her expression is hard to read.
+235 =dup4|誠|...
+236 =dup4|遙|...
+237||The two of us are dead silent.
+238||Hmm. I guess it's time to move on to another topic.
+239 =dup89||... I'll change the topic.
+240 =dup61||Comment on how she skipped a grade.
+241 =dup62||What do you do on your days off?
+242 =dup63||What are your favorite foods?
+243|遙|... Why?
+244|誠|Huh?
+245|遙|... Why are you so curious about me?
+246||She asks me this with a truly confused expression and voice.
+247|誠|U... Umm, that's because...
+248||I can't answer. The truth is, even I don't understand it very well myself.
+249|遙|Why?
+250||Haruka asks again.
+251||Because I'm interested in you.
+252||Because I like you.
+253|誠|It's because... I'm interested in you.
+254|遙|You're interested... in me?
+255|誠|I want to know more about you, Haruka.
+256 =dup4|遙|...
+257||I look at Haruka.
+258 =dup4|誠|...
+259||I stare firmly into her eyes.
+260|遙|...!
+261||Flustered, she averts her gaze from me.
+262||Though she's trying to hide it, Haruka is blushing...
+263|誠|It's because... I like you.
+264||Like? I like Haruka?
+265||Is that true?
+266||Even though we're just acquaintances? Even though I know nothing about her?
+267|遙|... ‘Like’?
+268|誠|Y... Yeah.
+269||I nod before forcing myself to say this.
+270 =dup4|遙|...
+271||Haruka lowers her head again.
+272|誠|Ah... Umm...
+273||I'm on edge. Am I annoying her?
+274|誠|Ah... err... it was just a joke, ahahaha... don't take it seriously.
+275||I desperately try to smooth this over.
+276|遙|It was... a joke?
+277 =dup268|誠|Y... Yeah.
+278|遙|I see... I'm glad...
+279 =dup4|誠|...
+280||As I thought, I was pestering her...
+281||I try to hide my shock.
+282|遙|Because I don't know... The meaning of the word ‘like’...
+283 =dup22|誠|Huh...?
+284|遙|Because if someone told me they liked me, I wouldn't know... how to react...
+285|遙|Because if someone told me they liked me, I wouldn't know... what to think...
+286 =dup4|誠|...
+287||We fall silent again.
+288||Once again, the atmosphere is awkward...
+289|誠|Hey, do you want to go on the slide?
+290||For the time being, in order to break this deadlock between us, I've got to act.
+291|遙|... The slide?
+292|誠|See, this is the slide. You didn't notice?
+293 =dup165||Haruka nods.
+294|誠|Do you want to ride it?
+295 =dup4|遙|...
+296||She seems hesitant.
+297|誠|Let's do it! I know you're gonna love it, it feels great!
+298|遙|Feels great...?
+299|誠|Yeah, when you're sliding, you can't think about anything...
+300||I keep on insisting, exaggerating it a little bit. No, scratch that, I'm really overexaggerating...
+301|遙|Can't think... about anything...?
+302|誠|Yeah.
+303 =dup4|遙|...
+304|遙|Then I'll do it.
+305||Haruka answers clearly.
+306 =dup4|遙|...
+307|誠|Haruka...? What's wrong?
+308 =dup4|遙|...
+309||She's expressionless. ... No, would it be better to say that her expression has gone stiff?
+310|誠|Haruka... could it be that you're nervous?
+311 =dup4|遙|...
+312||She nods.
+313|遙|Hey...
+314||Suddenly, Haruka grabs my hand, startling me.
+315|遙|Let's go on the slide together...
+316||...%N...%N...
+317||In the end, it's come down to the two of us sliding together.
+318||Haruka sits down between my legs as I hold her from behind.
+319||The warm water flowing from behind me feels pleasant against my back.
+320||But... at this rate...
+321|誠|D-Don't you... think this is a little dangerous...?
+322|遙|It's all right... You're holding me tight enough...
+323|誠|No... that's not what I meant...
+324|遙|Let's go...!
+325|誠|W-Wait, not ye...!
+326||But Haruka doesn't wait. We take a deep breath.
+327||As we ride the flowing water, we slide down with great speed.
+328|遙|!!...
+329||Haruka can't help but shout.
+330|誠|...!!
+331||I yell for a totally different reason.
+332||While Haruka is intoxicated by the exhilarating feeling of sliding down, I don't share her sentiments.
+333||We're two adults on a water slide. The fact that we're practically glued together as well causes me to feel uneasy.
+334||We finally reach the end point. Our bodies are flung into the pool's water.
+335|誠|Whew...
+336||Haruka turns towards me with water dripping from her head.
+337|誠|... Ah!
+338|遙|Hee hee...
+339||What the... Haruka just smiled...
+340||It was just a small grin, but I've never seen her smile like that before.
+341|遙|Hey... one more time.
+342 =dup78|誠|... Huh?
+343|遙|Let's go... one more time.
+344 =dup4|誠|...
+345||We took so many trips down the slide together that I lost track.
+346 =dup316||...%N...%N...
+347||Once I leave Haruka, I head over to the drink stand to quench my thirst.
+348|優夏|Huh? Well, if it isn't Makoto.
+349|誠|Oh... Yuka.
+350|優夏|You look kinda beat.
+351|誠|Y... Yeah. I was riding on the slide together with Haruka...
+352 =dup22|優夏|Huh...?
+353||I tell Yuka what we were doing just now.
+354|優夏|Hmm, that sounds kinda childish.
+355|誠|Agreed. Perhaps this is the first time Haruka's ever been on a slide?
+356|優夏|Wrong, wrong... I was talking about you.
+357|誠|Huh? Me? Why?
+358|優夏|Because weren't you the one who invited her in the first place? You're 20 years old, and yet you're doing things that only kids do.
+359|誠|Ugh...!
+360||I have no comeback. Certainly, what I did was pretty childish...
+361|優夏|Anyway, are you thirsty? It's on me.
+362|誠|Oh! Looks like I got lucky! Thank you very much!
+363||(This is no good...)
+364||I'll just ignore Haruka for now. It's extremely unlikely I can hold up a conversation with her anyway.
+365|誠|Haruka... I'm going on the slide now.
+366 =dup4|遙|...
+367||With those final words, I run up the stairs to the slide.
+368 =dup316||...%N...%N...
+369||Whooooosh...
+370 =dup4|誠|...
+371||I went on the slide, but for some reason, it wasn't as fun as I thought it'd be.
+372||Even though it was much more fun when I was a kid...
+373|誠|That's enough... I'll go now.
+374||I head over to the drink stand to quench my thirst.
+375 =dup348|優夏|Huh? Well, if it isn't Makoto.
+376 =dup349|誠|Oh... Yuka.
+377 =dup361|優夏|Anyway, are you thirsty? It's on me.
+378 =dup362|誠|Oh! Looks like I got lucky! Thank you very much!
+379 =dup316||...%N...%N...

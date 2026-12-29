@@ -1,0 +1,178 @@
+0||... We arrive in front of an incredibly long flight of moss-covered stone steps.
+1|誠|This is it...?
+2|くるみ|C'mon, hurry up♪
+3||Kurumi grabs my hand, and tries to drag me up the stairs.
+4|誠|H-H-H-Hold on, Kurumi!
+5|誠|Could it be that this place is...
+6|くるみ|Right! This is the ‘Shiki no Mori’ Onee-chan mentioned in her story yesterday!
+7||Kurumi boldly declares this.
+8|くるみ|Well? This an interesting place, isn't it?
+9|誠|W-Well, I'd be lying if I said I wasn't interested in it...
+10|くるみ|Right? So hurry up and let's go.
+11|誠|But yesterday, Izumi-san said specifically not to go here, didn't she...?
+12|くるみ|It's fine! Onee-chan's just a scaredy cat, that's all!
+13|くるみ|It's stupid to believe in an old legend... A superstition is nothing more than superstition, after all.
+14|誠|Hmm...
+15|くるみ|Huh? ... Don't tell Kurumi that even you believe that story about the ‘Demon of Death’...?
+16|誠|It's not like I really believe it. It's just...
+17|くるみ|Then let's go!
+18||Kurumi tugs at my arm again.
+19|誠|W-Wait! We shouldn't be so rash!
+20|くるみ|... Then we'll wait, but only for a minute.
+21||One minute... that sounds like something a child would say...
+22||But for now, I'll humor her.
+23||In that short period of time, I try to make my decision.
+24||—Should I go? —Or should I not?
+25||It's not like I completely believe Izumi-san's story, but that's not the real part that bothers me.
+26||It's that Izumi-san was incredibly threatening last night.
+27||She had a furious tone, as if she were intimidating us by saying “You must never go to that shrine!”...
+28||Now that I remember it, it feels like those words weren't aimed towards me and the rest of the Seminar members, but rather just Kurumi.
+29||In other words, Izumi-san doesn't want Kurumi to go to the shrine, no matter what...
+30||Is it because it's dangerous? Was it because Izumi-san doesn't want to put her beloved little sister in danger?
+31||... I can't figure out a clear reason.
+32||But at any rate, if Kurumi goes up to the shrine now, it might feel like I'm betraying Izumi-san.
+33||What should I do...?
+34||Go.
+35||Don't go.
+36|誠|... All right. Since you're so set on this, let's go together.
+37||I give her this answer.
+38|くるみ|Yay!♪ That's the spirit!
+39|誠|But on one condition.
+40|くるみ|What's that?
+41|誠|You must absolutely... not tell Izumi-san that we went to the shrine!
+42|くるみ|Kyahaha! What, that's all it was...?
+43|くるみ|You didn't have to say anything! Kurumi wasn't gonna tell her in the first place!
+44|くるみ|It's because of last night. After you and the others left, Kurumi thought she'd try asking Onee-chan to tell the story of the shrine once more in detail...
+45|くるみ|But when Kurumi did that, Onee-chan got angry, though not as much as she was back on Moon Beach...
+46|くるみ|Even so, Kurumi won't say anything. Not even if she's being held at gunpoint...
+47|誠|No, it's fine, I trust you won't...
+48|くるみ|Well then, those things don't matter, so let's hurry up and go, okay?
+49||Kurumi urges me on, and we begin to climb up the long staircase.
+50||... Shortly afterwards, the two of us are standing at the top of the staircase, staring at the infamous shrine.
+51||Every part of the shrine, from the outer walls, pillars, and even the large roof, have rotted away extensively, probably due to many years of being subjected to the sea breeze.
+52||I wouldn't be surprised if it collapsed this very second...
+53||Nevertheless, despite its decrepit appearance, the building being bathed with moonlight still gives off the impression of being surrounded by an imposing air.
+54||It's an intimidating atmosphere that feels like it could scare off anyone who tried to trespass on this ground.
+55|くるみ|Hey, wanna try going in?
+56|誠|S-Sure...
+57||We've already come this far, so we can't turn back.
+58||Kurumi and I walk across the stone paving towards the shrine.
+59||We're still holding each other's hands.
+60|くるみ|Onii-chan?
+61|誠|Yeah?
+62|くるみ|If... If by any chance, something happens to Kurumi...
+63|くるみ|... Onii-chan, will you save her?
+64|誠|From what...?
+65|くるみ|Hmm... for example, ah, got it...
+66|くるみ|For example, what if that Demon of Death appears in the shrine and tries to grab Kurumi?
+67||I'd save you.
+68||I wouldn't save you.
+69|誠|Of course I'd save you.
+70|誠|Don't ask me something so obvious...
+71|くるみ|Eheh♪
+72||Kurumi smiles happily.
+73|誠|If that happened, then there's no way I could save you, right?
+74|誠|My first priority would be protecting myself...
+75|くるみ|... Huh?
+76||A sad look appears in Kurumi's eyes.
+77|誠|I-Idiot... I'm kidding!
+78|誠|Don't take it seriously!
+79|くるみ|... Were you really... kidding?
+80|誠|Isn't that obvious? If anything happened, I would risk my life to save you, Kurumi!
+81|くるみ|...
+82||The troubled look in Kurumi's eyes has cleared away.
+83||... Before long, we arrive at the front of the shrine.
+84||For some reason, I can feel a lukewarm breeze coming from the shrine.
+85||It's as if it's the sigh of someone trying to tempt us to go in.
+86|くるみ|Well then, shall we... go in?
+87||And then, in the instant Kurumi mutters this!
+88|？？|HEY!!!
+89||—A shout that could pierce the darkness breaks out like a roar!
+90|？？|Who the hell are you damn kids!!!?
+91||Startled, we look around us, but we can't find the owner of the voice which has caused even the surrounding trees to shake.
+92||Forget it... we've got to get out of here now!
+93||I run through the grounds while clasping Kurumi's hand with all my might...
+94||... We descend the stone staircase, going so fast that it's like we're rolling down it...
+95|誠|I don't think we should do this after all, Kurumi...
+96|くるみ|W-What!? Whyyyy!?
+97|誠|Izumi-san... she sounded pretty serious. There really must be something at that shrine.
+98|くるみ|Kurumi said it's fine!
+99|くるみ|Geez, what's wrong? Maybe you're getting cold feet... That's not like you at all, Onii-chan...
+100|誠|No, it's not that I'm getting cold feet.
+101|誠|It has nothing to do with the story of the Demon of Death either.
+102|誠|It's just... how should I put this?
+103|誠|... There's probably something here. That's my reason for why we can't go...
+104|くるみ|That's not an explanation.
+105|誠|That's fine, the reason doesn't matter. Anyway, let's try going back for today...
+106|くるみ|Whaaaaat...?
+107||I pull Kurumi's hand in the opposite direction, trying to go back through the thicket we just came out of.
+108||However...
+109|くるみ|Fine then! Kurumi will go by herself!
+110||... Kurumi violently shakes off my hand and turns around.
+111||She runs up the stone stairs at top speed.
+112|誠|Hey! Wait, Kurumi!
+113||I follow after her, ascending the stairs...
+114||When I finally reach the top, I catch up with Kurumi, and firmly grab her arm.
+115|くるみ|Hee hee hee... just as planned♪
+116||Kurumi has a triumphant expression.
+117||So when Kurumi said that she'd go by herself, that was a bluff?
+118||She predicted from the beginning that I'd follow her?
+119||Geez... cut me a break.
+120 =dup50||... Shortly afterwards, the two of us are standing at the top of the staircase, staring at the infamous shrine.
+121 =dup51||Every part of the shrine, from the outer walls, pillars, and even the large roof, have rotted away extensively, probably due to many years of being subjected to the sea breeze.
+122 =dup52||I wouldn't be surprised if it collapsed this very second...
+123 =dup53||Nevertheless, despite its decrepit appearance, the building being bathed with moonlight still gives off the impression of being surrounded by an imposing air.
+124 =dup54||It's an intimidating atmosphere that feels like it could scare off anyone who tried to trespass on this ground.
+125 =dup55|くるみ|Hey, wanna try going in?
+126|誠|Didn't I tell you that we shouldn't?
+127 =dup109|くるみ|Fine then! Kurumi will go by herself!
+128||Kurumi desperately tries to violently shake off my hand, but I'm not falling for the same trick again.
+129||I firmly grab Kurumi by the arm and don't let go.
+130|誠|Heh heh heh. Too bad...
+131|くるみ|O-Oww...
+132|誠|Huh?!
+133|くるみ|... That hurts... Onii-chan...
+134||This is bad. Did I use too much strength...?
+135|誠|Ah, sorry...
+136||I instantly let go of her.
+137|くるみ|Heh heh♪ Just as planned yet again♪
+138|誠|Wha...
+139||I reach out for her again, but it's too late.
+140||Kurumi is running towards the entrance of the shrine...
+141|誠|Damn you... Kurumi!
+142||And then, in the instant I yell this!
+143 =dup88|？？|HEY!!!
+144 =dup89||—A shout that could pierce the darkness breaks out like a roar!
+145 =dup90|？？|Who the hell are you damn kids!!!?
+146 =dup91||Startled, we look around us, but we can't find the owner of the voice which has caused even the surrounding trees to shake.
+147 =dup92||Forget it... we've got to get out of here now!
+148||Kurumi has also turned around, and runs my way at full speed.
+149||Her face is twisted in fear, looking like a kid who's prank has gone horribly wrong.
+150||Kurumi rushes straight towards me...
+151||I take her hand, and we descend the stone staircase, going so fast that it's like we're rolling down it...
+152||... Having made our getaway somehow, we walk towards the lodge from the coastline.
+153|くるみ|Kurumi told you, right? That it was an ‘interesting place’...
+154||Kurumi flashes me a satisfied grin filled with triumph, which seems to shine and grow bigger by the second...
+155|優夏|Geez, where did you go!? Don't worry us!
+156||As soon as we go through the front door, Yuka begins to scold us.
+157||It's seems they got back from the hot springs quite some time ago.
+158||Everyone's hair is already completely dry.
+159|誠|Sorry. We went for a little walk...
+160||I pretend to be contemplating my actions.
+161|くるみ|You see, Onii-chan wanted to see the ocean at night no matter what, but didn't listen to Kurumi!
+162|誠|... Huh???
+163|くるみ|Even though Kurumi said ‘Don't do this, you'll make everyone worried sick’ over and over again!
+164|優夏|Hold on Makoto, what's the meaning of this!?
+165||It seems she completely bought it...
+166||Having said that, there's no way I can say what we really did in front of Izumi-san...
+167||(Geez, Kurumi, you didn't have to make me look bad...)
+168 =dup81||...
+169||... Before long, Kurumi and Izumi-san leave to return to Lunabeach.
+170||At the end, Kurumi...
+171|くるみ|Bye bye♪
+172||... Looks at me with a grin as she waves goodbye.
+173|誠|Well then, time to go to bed...
+174||I walk towards my bedroom.
+175||But three steps later, someone forcefully grabs me by my collar.
+176|優夏|Makoto-kun...? We have a lot to talk about...
+177||... For two hours afterwards, I become stuck with Yuka, who interrogates me under suspect of abducting a minor...

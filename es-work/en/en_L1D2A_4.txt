@@ -1,0 +1,575 @@
+[1]
+EN: This is the life... isn't it?
+JP: 優夏「なんかいいよねぇ〜……こういうの」%K%P
+
+[2]
+EN: Yuka and I are sitting down in two deck chairs by the poolside, watching kids innocently playing in the water.
+JP: オレと優夏はプールサイドのデッキチェアに腰をかけ、無邪気に水遊びをしている子供達の様子を眺めていた。%K%P
+
+[3]
+EN: The refreshing sound of water and the cheering of children... The warm sunlight, and some first-rate draft beer...
+JP: 優夏「爽やかな水の音と子供達の歓声……。暖かな陽射しと、それから極上の生ビール……」%K%P
+
+[4]
+EN: That's right. Right now, she has a glass of draft beer on her lips, drinking down the pure white foam from the top of the glass.
+JP: そう。今、こいつがくちびるに真っ白い泡をつけながらノホホ〜ンと飲んでいるのは、生ビール以外の何ものでもない。%K%P
+
+[5]
+EN: Even after telling me that I was nuts for drinking beer during the day... You damn hypocrite!
+JP: 自分で『昼間っから？』などと言っていたにもかかわらず！%K%P
+
+[6]
+EN: That's right. Right now, she has a glass of draft beer on her lips, drinking down the pure white foam from the top of the glass.
+JP: そう。今、こいつがくちびるに真っ白い泡をつけながらノホホ〜ンと飲んでいるのは、生ビール以外の何ものでもなかった。%K%P
+
+[7]
+EN: Hey? Don't you think so?
+JP: 優夏「ねぇ？　そう思わない？」%K%P
+
+[8]
+EN: As she asks me for agreement, I grip a glass cup in my right hand, filled with flat soda.
+JP: そんな同意を求められても、オレが右手に握りしめているコップの中身は気の抜けたコーラなのだ。%K%P
+
+[9]
+EN: To make matters worse, my soda is so flat that it's more like water...
+JP: しかも、限りなく水に近い気の抜けたコーラ……。%K%N
+
+[10]
+EN: No matter how I think about it, this is not a situation where I can empathize with her.
+JP: どう考えても共感できる状況ではない。%K%P
+
+[11]
+EN: In other words, thanks to Yuka, I'm stuck with this flat soda that's more like water.
+JP: つまり、優夏がおごってくれたのは、この限りなく水に近い気の抜けたコーラだったというわけだ。%K%P
+
+[12]
+EN: No matter how I think, this is not a situation I can empathize with her with.
+JP: どう考えたって共感できる状況ではないだろう。%K%P
+
+[13]
+EN: It'd be nice if it continued to go on like this forever...
+JP: 優夏「こういうのが、ずうっと続けばいいのになぁ……」%K%P
+
+[14]
+EN: It'd be nice if we could keep on living as though we were wandering in a dream like this...
+JP: 優夏「こんなふうに夢の中を漂うようにして、生きていけたらいいのに……」%K%P
+
+[15]
+EN: But if this really did go on forever, don't you think you'd eventually get bored?
+JP: 誠「だけど、ずっとこんなのが続いたら、いつかは飽きると思うけど？」%K%P
+
+[16]
+EN: Is that what you think?
+JP: 優夏「そんなもんかなぁ？」%K%P
+
+[17]
+EN: Yes.
+JP: 誠「そんなもんだよ」%K%P
+
+[18]
+EN: But for now, I'd love to stay here as long as I wanted until I get bored.
+JP: 優夏「でも、とりあえず飽きるまでは、ずっとここにいたいけどなぁ、私は」%K%P
+
+[19]
+EN: ...
+JP: 誠「…………」%K%P
+
+[20]
+EN: Once this Camp is over, school will start again right away, won't it?
+JP: 優夏「だってこの合宿が終わったら、すぐに学校が始まっちゃうんだよ？」%K%P
+
+[21]
+EN: Back to boring classes and a boring job... Those ordinary days that make me want to scream...
+JP: 優夏「退屈な授業と退屈なバイト……。叫び出したいぐらいに平凡な日常……」%K%P
+
+[22]
+EN: To me, that world is incredibly tedious.
+JP: 優夏「私にとっては、あっちの世界の方が、よっぽどうんざりしちゃうよぉ」%K%P
+
+[23]
+EN: Well, you might have a point there...
+JP: 誠「まっ、確かにそうかもな……」%K%P
+
+[24]
+EN: As I say this, Yuka delicately places her cup to her lips...
+JP: そんなことを話しながら、優夏は女の子らしく、ちびちびとビールに口をつけて……%K%P
+
+[25]
+EN: ... And gulps it down.
+JP: ……なんかいなかった。%K%P
+
+[26]
+EN: She's chugging it faster than a sailor.
+JP: その感傷的なセリフとは対照的に、船乗りみたいな豪快な飲みっぷりをしている。%K%P
+
+[27]
+EN: (Is she all right?)
+JP: （大丈夫か、こいつ？）%K%P
+
+[28]
+EN: I become a little worried.
+JP: オレはちょっとだけ心配になった。%K%P
+
+[29]
+EN: Shalom!!
+JP: 億彦「シャラ〜ンッ！！」%K%P
+
+[30]
+EN: Whoa!!
+JP: 誠「ぬはっ！」%K%P
+
+[31]
+EN: Okuhiko's sudden appearance causes me to almost instinctively drop the cup in my hand.
+JP: いきなりの億彦の登場に、思わず手に持ったコップを滑り落としそうになる。%K%P
+
+[32]
+EN: Pardon me for interrupting.
+JP: 億彦「お話中失礼」%K%P
+
+[33]
+EN: W-What the hell was that about?
+JP: 誠「な、なんだよ突然？」%K%P
+
+[34]
+EN: Well, it's just that I think everyone is starved right about now.
+JP: 億彦「いや、そろそろみんな、お腹も減った頃だろうと思ってね」%K%P
+
+[35]
+EN: Ah! Now that you mention it, we've haven't eaten anything today...
+JP: 優夏「あっ、そう言えば私達、朝から何にも食べてなかったっけ……」%K%P
+
+[36]
+EN: Right? That's why, right now, everyone is gathering to eat.
+JP: 億彦「だろ？　だから今、こうやってみんなを集めてるところなんだ」%K%P
+
+[37]
+EN: I see. Thanks for telling us.
+JP: 優夏「そっかそっか。ご苦労様」%K%P
+
+[38]
+EN: Look, see that parasol over there by that stand?
+JP: 億彦「ほら、向こうの売店の所にパラソルが%N立ってるだろ？」%K%P
+
+[39]
+EN: With the theatrics of an opera singer, Okuhiko points in that direction.
+JP: 億彦は歌劇俳優のような身のこなしで、ある方向を指差した。%K%P
+
+[40]
+EN: I saved some seats for us over there.
+JP: 億彦「席はあそこに確保してあるから」%K%P
+
+[41]
+EN: Gee, how awfully considerate of you...
+JP: 誠「なんか、やけに気が利くじゃないか、億彦？」%K%P
+
+[42]
+EN: Oh come on, it's no big deal.
+JP: 億彦「な〜に、こんなこと、たいしたことじゃないさ」%K%P
+
+[43]
+EN: Well then, I have to go find Haruka-chan, so if you'll excuse me...
+JP: 億彦「それじゃ僕、あと遙ちゃんを探さなくちゃいけないから、これで失礼するよ？」%K%P
+
+[44]
+EN: Okuhiko proceeds to flip his long hair...
+JP: 億彦は、長い後ろ髪をブルンと振り回しながら……%K%P
+
+[45]
+EN: Ciao♪
+JP: 億彦「チャオ♪」%K%P
+
+[46]
+EN: ... While leaving us behind with those words.
+JP: ……最後にそう言い残して去って行った。%K%P
+
+[47]
+EN: “Ciao”...
+JP: 『チャオ♪』って……。%K%P
+
+[48]
+EN: Yuka and I watch him go in awkward silence...
+JP: オレと優夏の間を、冷たい風が吹き抜けていく……。%K%P
+
+[49]
+EN: ... Well, shall we go?
+JP: 優夏「……さっ、行こっか？」%K%P
+
+[50]
+EN: Yuka slaps my knees and stands up.
+JP: オレのヒザをポンとたたいて優夏が立ち上がった。%K%P
+
+[51]
+EN: I peek into Yuka's cup to discover that it's empty.
+JP: ふと、優夏の手にしたコップに目をやると、既にその中身が空っぽであることに気がつく。%K%P
+
+[52]
+EN: (Yuka... is she an alcoholic or something..?)
+JP: （こいつ……ひょっとしたら物凄い酒豪なのかもしれないな……）%K%P
+
+[53]
+EN: As I'm thinking, me and Yuka walk towards the parasol...
+JP: そんなことを思いながら、オレは優夏と並ぶようにして、パラソルへと向かって歩いて行った……。%K%P
+
+[54]
+EN: In a dream...
+JP: 誠「夢の中ねぇ……」%K%P
+
+[55]
+EN: Oh!! Speaking of dreams...
+JP: 優夏「あっ！　『夢』で思い出したけど……」%K%P
+
+[56]
+EN: ?
+JP: 誠「？」%K%P
+
+[57]
+EN: I'm really sorry about yesterday.
+JP: 優夏「昨日はほんとにごめんね？」%K%P
+
+[58]
+EN: Huh? What do you mean?
+JP: 誠「え？　何が？」%K%P
+
+[59]
+EN: Yesterday morning! You know, when I was sorta half asleep.
+JP: 優夏「昨日の朝のこと！　なんか、寝ぼけてたみたいでぇ」%K%P
+
+[60]
+EN: Oh, that?
+JP: 誠「ああ、あれな？」%K%P
+
+[61]
+EN: Well, I figured that was the case...
+JP: 誠「まっ、そんなことだろうとは思ってたけど……」%K%P
+
+[62]
+EN: It felt like the continuation of a dream.
+JP: 優夏「夢の続きをね？　見てるような感じだったの」%K%P
+
+[63]
+EN: It felt like I had awoken to another dream...
+JP: 優夏「夢から覚めた夢を、見てるような感覚……」%K%P
+
+[64]
+EN: Hmm...
+JP: 誠「ふーん……」%K%P
+
+[65]
+EN: And what kind of dream was it?
+JP: 誠「で、それってどんな夢だったんだ？」%K%P
+
+[66]
+EN: Umm... it's kind of hard to explain...
+JP: 優夏「えーっと……なんて説明したらいいのかなぁ……」%K%P
+
+[67]
+EN: Anyway, it was a really unpleasant one.
+JP: 優夏「とにかく、嫌な夢だったんだよ」%K%P
+
+[68]
+EN: It was the worst kind possible... a hopeless dream.
+JP: 優夏「最低で最悪で……絶望的な夢」%K%P
+
+[69]
+EN: A hopeless... dream? Could you be more specific?
+JP: 誠「絶望的な……夢って？　具体的にはどんな夢だったんだ？」%K%P
+
+[70]
+EN: Mmm... you say that, but...
+JP: 優夏「う〜ん……そう言われてもなぁ……」%K%P
+
+[71]
+EN: I honestly don't really remember it too well...
+JP: 優夏「実は、あんまりよく覚えてないんだよねぇ……」%K%P
+
+[72]
+EN: ...
+JP: 誠「…………」%K%P
+
+[73]
+EN: Oh! But I do know...
+JP: 優夏「あっ、だけど確か……」%K%P
+
+[74]
+EN: That...
+JP: 優夏「確か……」%K%P
+
+[75]
+EN: Shalom!!
+JP: 億彦「シャラ〜ンッ！！」%K%P
+
+[76]
+EN: !!!
+JP: 誠「！！！」%K%P
+
+[77]
+EN: Okuhiko's sudden appearance causes me to almost instinctively drop the cup in my hand.
+JP: 突然の億彦の登場……。思わず手に持ったコップを滑り落としそうになった。%K%P
+
+[78]
+EN: Pardon me for interrupting.
+JP: 億彦「お話中失礼」%K%P
+
+[79]
+EN: Huh? What is it, Okuhiko-kun?
+JP: 優夏「あれっ、どうしたの、億彦くん？」%K%P
+
+[80]
+EN: Well, it's just that I think everyone is starved right about now.
+JP: 億彦「いや、そろそろみんな、お腹も減った頃だろうと思ってね」%K%P
+
+[81]
+EN: Oh, I see... Now that you mention it, we haven't eaten anything today...
+JP: 優夏「あっ、そっかぁ……。そう言えば私達、朝から何にも食べてなかったっけ……」%K%P
+
+[82]
+EN: Right? That's why, right now, everyone is gathering to eat.
+JP: 億彦「だろ？　だから今、こうやってみんなを集めてるところなんだ」%K%P
+
+[83]
+EN: Thanks for telling us.
+JP: 優夏「それはそれはご苦労様ですぅ」%K%P
+
+[84]
+EN: Look, see that parasol over there by that stand?
+JP: 億彦「ほら、向こうの売店の所にパラソルが%N立ってるだろ？」%K%P
+
+[85]
+EN: With the agility of an opera singer, Okuhiko points in that direction.
+JP: 億彦が歌劇俳優のような身のこなしで、ある方向を指差した。%K%P
+
+[86]
+EN: We have a table over there reserved for us.
+JP: 億彦「席はあそこに確保してあるから」%K%P
+
+[87]
+EN: That's awfully considerate of you...
+JP: 優夏「なんか、やけに気が利くじゃない、億彦くん？」%K%P
+
+[88]
+EN: Oh come on, it's no big deal.
+JP: 億彦「な〜に、こんなこと、たいしたことじゃないさ」%K%P
+
+[89]
+EN: Well then, I have to go find Haruka-chan, so if you'll excuse me...
+JP: 億彦「それじゃ僕、あと遙ちゃんを探さなくちゃいけないから、これで失礼するよ？」%K%P
+
+[90]
+EN: Okuhiko proceeds to flip his long hair...
+JP: 億彦は、長い後ろ髪をブルンと振り回しながら……%K%P
+
+[91]
+EN: Ciao♪
+JP: 億彦「チャオ♪」%K%P
+
+[92]
+EN: ... And leaves us behind with those words.
+JP: ……最後にそう言い残して去って行った。%K%P
+
+[93]
+EN: Well then, shall we go?
+JP: 優夏「さっ、行こっか？」%K%P
+
+[94]
+EN: Yuka slaps my knees and stands up.
+JP: オレのヒザをポンとたたいて優夏が立ち上がる。%K%P
+
+[95]
+EN: Huh!? ... But we're not done talk-
+JP: 誠「えっ？　……だけど話はまだっ」%K%P
+
+[96]
+EN: Without listening to me, Yuka briskly walks over towards the parasol.
+JP: オレの言葉も聞かず、優夏はスタスタとパラソルめがけて歩いて行ってしまった。%K%P
+
+[97]
+EN: (A hopeless dream.)%K I'm a little worried for some reason.
+JP: 『絶望的な夢』%K──何だか少し気にかかる。%K%P
+
+[98]
+EN: “But I do know-”%K “But I do know”... What was Yuka going to say after that?
+JP: 『だけど確か』%K──だけど確か%W%W……その後優夏は何て言おうとしたんだろう？%K%P
+
+[99]
+EN: My heart is filled with a heavy sense of dread.
+JP: 胸に何かがつかえているような、%Nそんな感覚が残った。%K%P
+
+[100]
+EN: After we had lunch, everyone bathed in the afternoon sunlight while playing in the water like children.
+JP: 昼食を取った後、みんなは午後の陽光を浴びながら水と戯れていた。水に触れることによって、人は童心に返るという。%K%N
+
+[101]
+EN: Yuka, Izumi-san, Saki, and Okuhiko resembled kids as they merrily played in the water.
+JP: 御多分に洩れず、優夏も、いづみさんも、沙紀も、億彦も、幼い子供みたいに水の中でふざけ合っていた。%K%N
+
+[102]
+EN: Even Haruka looked like she was having fun.
+JP: あの遙でさえも、頬にいっぱいの光を受けて、いかにも楽し気な様子だった。%K%P
+
+[103]
+EN: Before I knew it, my mind had become free from the shadows of Yuka's remaining words.
+JP: そんなほがらかなじゃれ合いの中では、%Nいつしか優夏の残した言葉の影も、%N音もなく薄らぎ遠のいていった。%K%N
+
+[104]
+EN: The strongly shining sunlight has wiped out even the smallest traces of clouds in my mind...
+JP: 照りつける強い陽射しは、オレの心に一点の曇りさえも残すことはなかった……。%K%P
+
+[105]
+EN: After we had lunch, everyone bathed in the afternoon sunlight while playing in the water like children.
+JP: 昼食を取った後、オレ達は午後の陽光を浴びながら水と戯れた。水に触れることによって、人は童心に返るという。%K%N
+
+[106]
+EN: Yuka, Izumi-san, Saki, and Okuhiko resembled kids as they merrily played in the water.
+JP: 御多分に洩れず、優夏も、いづみさんも、沙紀も、億彦も、そしてオレも、バカな子供になって水の中でふざけ合った。%K%N
+
+[107]
+EN: Even Haruka looked like she was having fun. Surprisingly, the sprays of water seemed to suit her very well...
+JP: あの遙でさえも、頬にいっぱいの光を受けて、いかにも楽し気な様子だった。意外なことに、遙には水しぶきがとてもよく似合った……。%K%P
+
+[108]
+EN: The sun is going down, causing the temperature to gradually decrease.
+JP: 日が傾くにつれ、しだいに気温も下がってきた。%K%P
+
+[109]
+EN: Shouldn't we be leaving now?
+JP: 沙紀「そろそろ出ようか？」%K%P
+
+[110]
+EN: As soon as Saki says this, we all simultaneously begin preparing to go back.
+JP: 沙紀のひと言で、みんなは一斉に帰り仕度を始める。%K%P
+
+[111]
+EN: However, there's still one other person roaming, staggering by the poolside. Said person staggers towards us and comes up to us...
+JP: しかし１人だけ、いまだフラフラとプールサイドをさまよっている人物がいた。その人物はよろめきながらオレ達の前にやって来て……%K%P
+
+[112]
+EN: Huh? Ah we goin' back arready, guysh?
+JP: 優夏「ほへっ？　%W%Wもお、かえったうの、みんな？」%K%P
+
+[113]
+EN: ... then speaks.
+JP: ……と言った。%K%P
+
+[114]
+EN: Yeah, it's already getting cold.
+JP: 誠「ああ、もう寒くなってきたしな」%K%P
+
+[115]
+EN: I answer as calmly as possible.
+JP: 努めて冷静に対応してやる。%K%P
+
+[116]
+EN: Culd? Yer culd?
+JP: 優夏「さぶい？　%W%Wさぶいの？」%K%P
+
+[117]
+EN: Buh eyem naht culd aht all.
+JP: 優夏「あたひは、れんれんさぶくないれすよ？」%K%P
+
+[118]
+EN: She's speaking in a comedic drunk-like tone.
+JP: まるでコントみたいな酔いどれ口調だ。%K%P
+
+[119]
+EN: Well, I guess I should have seen this coming...
+JP: まあ、こうなるだろうということは大体予想していたけれど……。%K%P
+
+[120]
+EN: After we finished lunch, Yuka spent her time at the stand, buying more draft beer.
+JP: 昼食を食べ終えた後、優夏は暇さえあれば売店に行き、生ビールを買っていた。%K%P
+
+[121]
+EN: As far as I know, she downed at least 10 cups worth of beer.
+JP: オレの知ってる限りでも、少なくとも１０杯以上はそれを飲み干している。%K%P
+
+[122]
+EN: And if she had 10 cups over the course of about 2 hours, then that means she's had roughly one glass every 12 minutes.
+JP: 約２時間の間に１０杯だから、単純計算しても、１２分に１杯のペースで飲み続けていたということになるだろう。%K%P
+
+[123]
+EN: Anyone could mistake her at this point for a drunkard.
+JP: 今の優夏は、誰がどう見ても、ただの酔っぱらいだった。%K%P
+
+[124]
+EN: ... Well, we also have to check on Kurumi.
+JP: 誠「……それに、くるみのこともあるしな」%K%P
+
+[125]
+EN: Oh, Kurumi... yuu meen Kurumi-tan? Yesh yesh yesh yesh...
+JP: 優夏「ああ、くるみ……%W%Wくるみたんね？　%W%Wはい%Wはい%Wはい%Wはい……」%K%P
+
+[126]
+EN: If we don't hurry back, she'll be lonely.
+JP: 誠「早く帰ってやんなきゃ、かわいそうだろ？」%K%P
+
+[127]
+EN: H〜〜〜mm............ Dash true.
+JP: 優夏「う〜〜〜%Wん……%W……%W……%W……%W%Wそだねっ」%K%P
+
+[128]
+EN: Somehow, it seems I've managed to get her to agree with me.
+JP: どうやら、なんとか納得してくれたようだった。%K%N
+
+[129]
+EN: Just as I think that...
+JP: と思ったとたん……%K%P
+
+[130]
+EN: Ah!!
+JP: 優夏「ああっ！！」%K%P
+
+[131]
+EN: Wh-What is it? Don't shout so suddenly.
+JP: 誠「な、%Wなんだよ？　%Wいきなり大声あげるなよ」%K%P
+
+[132]
+EN: Now dat yuu mention Kurumi-tan...
+JP: 優夏「そういえば、くるみたん……」%K%P
+
+[133]
+EN: Ishen't Kurumi-tan waitin' for ush at Lunabeach?
+JP: 優夏「くるみたん、るなびーちれ、まってるんらないの？」%K%P
+
+[134]
+EN: That's what I just told you!
+JP: 誠「だから今その話をしてたんだろーがっ！」%K%P
+
+[135]
+EN: Sho if we don't get back shoon, Kurumi-tan wil bee lonely?
+JP: 優夏「そろそろかえらないと、くるみたん、かあいそうなんらない？」%K%P
+
+[136]
+EN: ...
+JP: 誠「……………………」%K%P
+
+[137]
+EN: She completely ignored me...
+JP: 黙殺することにした……。%K%P
+
+[138]
+EN: Well♪ Eberiwan, lesh go back♪
+JP: 優夏「さっ♪　%Wみなたん、かえりまぁーすよぉー♪」%K%P
+
+[139]
+EN: Yuka calls out towards a group of boogie boards on top of a bench.
+JP: 優夏は、ベンチの上に立てかけられた%Nビート板に向かって声をかけていた。%K%P
+
+[140]
+EN: Everyone has already left the shower rooms and are now headed to the changing rooms.
+JP: みんなはとっくにシャワー室を抜けて更衣室の方へと向かっている。%K%P
+
+[141]
+EN: Haah... oh brother...
+JP: 誠「はぁ……%W%Wやれやれ……」%K%P
+
+[142]
+EN: I firmly grab Yuka by the hand and escort her to the shower room. Yuka walks behind me with tottering steps, enthusiastically singing an English song.
+JP: 無理矢理優夏の手を引いて、オレは足早にシャワー室を目指した。%Kちどり足で後ろについて来る優夏は、聞いたこともない英語の歌を熱唱している。%K%P
+
+[143]
+EN: At least, I think she was trying to sing in English; her words are so incomprehensible that it's kind of hard to tell.
+JP: その英語の歌は、英語ではない言語で%N唄われていた。%K%P
+
+[144]
+EN: I shamefully watch as strangers coldly glare at us walk by.
+JP: オレの背中には、他の客の冷たい視線が痛いぐらいに突き刺さっていた。%K%P

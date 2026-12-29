@@ -43,6 +43,26 @@ become the test subject for the Curé Syndrome
 counter experiment.
 ~en~1~
 
+~es
+Makoto Ishihara
+~es~0
+Estudiante universitario de la Facultad de Letras, en la
+carrera de Psicología. Esta primavera pasa a tercer
+año y le quedan dos para salir al mundo laboral. Como
+no tiene verdaderas ambiciones, suele faltar a clases
+y deja pasar los días sin rumbo.
+~es~0~
+~es~1
+Lo normal habría sido que repitiera el año, pero supo
+que podía salvarse si asistía al Campamento de
+Seminario. Así “participó” en un seminario del que
+jamás había oído hablar. Sin embargo, Izumi, la
+profesora a cargo, tenía planes para él: se había
+asegurado de que no conociera a nadie allí para
+convertirlo en el sujeto de prueba del
+contraexperimento del Curé Syndrome.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -97,6 +117,32 @@ speech and conduct resembles the boy's, her
 feelings become conflicted.
 ~en~1~
 
+~es
+Yuka Kawashima
+~es~0
+Altura: 160 cm. Edad: 20 años. Cumpleaños: 3 de agosto
+de 1998.
+Le gusta: las minifaldas, su familia, el alcohol.
+No le gusta: el natto (soya fermentada).
+Pasa a tercer año en la misma universidad que Makoto.
+Es la líder del grupo en este campamento, pues su
+carácter alegre y optimista la hace ideal para el
+puesto. Es simpática y sociable, pero su costumbre
+de andar borracha y su desastrosa cocina han
+manchado su reputación.
+~es~0~
+~es~1
+Aun así, es fácil llevarse bien con ella gracias a su
+amabilidad y su don de gentes. En la secundaria
+conoció a su primer amor, un compañero de clase al
+que nunca le confesó lo que sentía. Cinco años
+después de su muerte, todavía lo llora y no logra
+librarse de esos recuerdos amargos. Hace lo posible
+por ocultarlo, pero al conocer a Makoto y notar
+cuánto se parecen su forma de hablar y de actuar a
+las de aquel chico, sus sentimientos se confunden.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -150,6 +196,36 @@ sisterly love and Kurumi's purity, her heart is slowly
 beginning to open.
 ~en~1~
 
+~es
+Haruka Higuchi
+~es~0
+Altura: 157 cm. Edad: 19 años. Cumpleaños: 15 de febrero
+de 2000.
+Le gusta: el agua, las cosas que ve por primera vez,
+sus padres.
+No le gusta: el tabaco, que la miren con lástima, los
+huevos, la leche.
+~es~0~
+~es~1
+Está en el mismo seminario que Makoto. Alumna de
+honor que se saltó un año y pasa a tercero de
+universidad. El complejo nacido de su crianza tan
+particular y su intelecto excepcional la han aislado de
+los demás. No tiene amigos, aunque eso no parece
+hacerla sufrir.
+~es~1~
+~es~2
+Es un clon creado por el Dr. Shigezo Morino antes de
+que se aprobara la Ley de Clones, y para ocultar el
+secreto de su nacimiento, la familia Higuchi la adoptó
+cuando era pequeña. A primera vista parece poco
+sociable e ignora a quienes no conoce, y guarda
+sentimientos muy complejos hacia su hermana mayor,
+Izumi, y hacia su propia Original, Kurumi. Sin embargo,
+gracias al amor de hermana de Izumi y a la pureza de
+Kurumi, su corazón empieza a abrirse poco a poco.
+~es~2~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -201,6 +277,34 @@ a clone, as a result of regret and fear she felt from
 when she was a child, when her mother forced her to
 injure a clone girl whom Saki had been friends with.
 ~en~1~
+
+~es
+Saki Asakura
+~es~0
+Altura: 156 cm. Edad: 20 años. Cumpleaños: 7 de
+noviembre de 1998.
+Le gusta: la naturaleza, los animales, ella misma.
+No le gusta: lo que daña la naturaleza, sus padres, los
+vehículos rápidos.
+Chica rica que asiste a la prestigiosa Universidad K.
+~es~0~
+~es~1
+Pasa sus vacaciones en su casa de veraneo, justo
+al lado del albergue del grupo de Makoto. Fue
+compañera de Yuka en la secundaria, donde la clase
+sospechó que ella había destruido el “Retrato del
+Mago”, un dibujo de Yuka.
+~es~1~
+~es~2
+Desde aquel incidente desconfía un poco de los
+demás y no le ha mostrado su verdadero yo a nadie,
+salvo a los animales, porque con ellos no hace falta
+hablar. Eso empezó a cambiar cuando conoció al
+grupo de Makoto. Siente rencor hacia Haruka, que es
+un clon, por el miedo y el arrepentimiento que arrastra
+desde niña, cuando su madre la obligó a herir a una
+niña clon que era su amiga.
+~es~2~
 
 ####################################################################################################
 
@@ -267,6 +371,39 @@ Encouraged by Makoto's coaxing, Izumi decided to tell
 Kurumi the truth, strengthening their sisterly bond.
 ~en~2~
 
+~es
+Kurumi Morino
+~es~0
+Altura: 152 cm. Edad: 17 años. Cumpleaños: 18 de junio
+de 2001 (en realidad, 1998). Géminis.
+Le gusta: ¡un montón de cosas! (Onii-chan, lo oculto,
+etc.)
+No le gusta: la zanahoria, el pimiento verde, la cebolla.
+Alegre e inocente estudiante de preparatoria que
+aprovecha las vacaciones de primavera para visitar
+a su hermana Izumi y ayudarla en el café “Lunabeach”.
+~es~0~
+~es~1
+Fue secuestrada cuando era bebé y, pese a la
+búsqueda desesperada de la policía, no la
+encontraron hasta tres años después, en el nuevo
+Santuario Shiki no Mori, reconstruido tras la
+destrucción del original. Milagrosamente, no había
+crecido nada desde el día del secuestro, aunque
+tenía una herida grave en la espalda por el derrumbe
+del Santuario Shiki no Mori, ocurrido una semana
+después de que se la llevaran.
+~es~1~
+~es~2
+Nadie pudo explicar este extraño hecho, pero, como
+medida excepcional, se corrigió su acta de nacimiento
+para mover tres años la fecha. A Kurumi se lo
+contaron, pero aun así siente que su familia le
+esconde algo sobre su infancia. Animada por Makoto,
+Izumi decidió contarle la verdad, y eso fortaleció su
+lazo de hermanas.
+~es~2~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -323,6 +460,36 @@ her student.
 What is the truth of Curé Syndrome that she sees...?
 ~en~1~
 
+~es
+Izumi Morino
+~es~0
+Altura: 163 cm. Edad: 22 años. Cumpleaños: 24 de marzo
+de 1997.
+Le gusta: los detectives, las conjeturas, las bicicletas
+de paseo.
+No le gusta: Gen-san, el pescador del lugar (por
+manosearle el trasero).
+~es~0~
+~es~1
+Hermana mayor de Kurumi; trabaja medio tiempo en el
+café “Lunabeach”. Ordenada y sabia, es tan amable y
+cariñosa que parece una diosa. Aparenta tener los
+pies en la tierra, pero es bastante despistada. Muy
+atractiva, y popular entre los hombres sin
+proponérselo.
+~es~1~
+~es~2
+A pesar de su carácter tranquilo, le encanta la
+velocidad: ya le han suspendido la licencia seis
+veces, y quizás la batería de su auto murió por su
+forma de conducir. Gracias a su talento es una joven
+profesora en la universidad de Makoto, y organizó
+este campamento para hacer un contraexperimento
+del Curé Syndrome. Lo empieza sintiéndose culpable
+por tener que engañar a Makoto, su alumno.
+¿Cuál es la verdad del Curé Syndrome que ella ve...?
+~es~2~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -373,6 +540,30 @@ share of burdens. He's unable to live without care, but
 his dreams are full of days of him fighting evil as
 “Artifical Human Okkuman”.
 ~en~1~
+
+~es
+Okuhiko Iida
+~es~0
+Altura: 179 cm. Edad: 20 años. Cumpleaños: 11 de enero
+de 1999.
+Le gusta: las chicas lindas.
+No le gusta: los hombres.
+Miembro del mismo seminario que Makoto. Al parecer
+todos conocen su nombre, porque es hijo del
+distinguido “Grupo Financiero Iida”. Se considera todo
+un caballero y es galante con las chicas, pero con los
+hombres es increíblemente desagradable.
+~es~0~
+~es~1
+Antes del campamento, Izumi le habló del
+contraexperimento del Curé Syndrome. Le interesó y
+se ofreció para el papel del realista que niega todas
+las premoniciones de Makoto. Como heredero del
+Grupo Financiero Iida, parece que carga con lo suyo.
+No puede vivir sin preocupaciones, pero sus sueños
+están llenos de días en los que lucha contra el mal
+como el “Humano Artificial Okkuman”.
+~es~1~
 
 ####################################################################################################
 
@@ -425,6 +616,27 @@ conflict, as Izumi ended up hurting her sisters, causing
 her to suffer from guilt.
 ~en~1~
 
+~es
+Shigezo Morino
+~es~0
+Padre de Izumi y Kurumi, autoridad mundial en ingeniería
+genética. Participó con resultados sobresalientes en
+el Proyecto Genoma Humano, cuya meta es descifrar al
+ser humano por completo analizando su genoma.
+Incapaz de soportar la pérdida y la desesperación
+por el secuestro de su querida hija Kurumi, poco
+después de que naciera, usó técnicas de clonación
+cuando aún eran ilegales para crear a su clon: Haruka.
+~es~0~
+~es~1
+Más tarde, cuando Kurumi volvió sana y salva, entregó
+a Haruka a unos conocidos, los Higuchi, que la
+adoptaron antes de que el secreto de su nacimiento
+saliera a la luz. Pensó que así protegería a sus hijas,
+pero solo provocó conflictos: Izumi terminó lastimando
+a sus hermanas y ha cargado con esa culpa.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -454,6 +666,19 @@ It seems that she'll treasure the keychain for a long time.
 Yue was the name of the main heroine from the KID
 Visual Novel “Memories Off”.
 ~en~0~
+
+~es
+Yue-chan
+~es~0
+Una niña inocente que vino a la isla de paseo con su
+familia. Encontró por casualidad la campana que Yuka
+había tirado, y se la devolvió a cambio del llavero del
+gato gordo. Parece que va a atesorar ese llavero
+durante mucho tiempo.
+
+Yue también es el nombre de la heroína principal de
+“Memories Off”, otra novela visual de KID.
+~es~0~
 
 ####################################################################################################
 
@@ -509,6 +734,29 @@ the same situation as him, as her experiment was a sort
 of challenge against the existence of the phenomenon.
 ~en~1~
 
+~es
+Schrödinger
+~es~0
+Erwin Rudolf Josef Alexander Schrödinger (1887-1961).
+Físico austriaco que desarrolló la mecánica
+ondulatoria y contribuyó a construir la mecánica
+cuántica. Su popular experimento mental, “el gato de
+Schrödinger”, causó revuelo al cuestionar la
+interpretación de la mecánica cuántica que dominaba
+en aquella época.
+~es~0~
+~es~1
+Se suele creer que el gato de Schrödinger buscaba
+describir un fenómeno extraño. Al contrario: era una
+crítica a la interpretación de Copenhague, para
+mostrar que llevaba a una paradoja así.
+En ese sentido, Izumi, que dudaba del Curé Syndrome e
+hizo un experimento para encontrarle otra
+explicación, quizás estaba en la misma situación que
+él: su experimento también era un desafío a la
+existencia del fenómeno.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -551,6 +799,26 @@ that accompany the lifestyle of a son of a financial
 group's head family.
 ~en~1~
 
+~es
+Humano Artificial Okkuman
+~es~0
+Emocionante show de efectos especiales
+protagonizado por Okuhiko Iida, el muchacho “siempre
+rebosante de juventud” que se transforma en
+Okkuman, el héroe de la justicia enviado por los
+cielos... al parecer.
+~es~0~
+~es~1
+Se saben varias cosas de Okkuman: su compañera,
+Lady Jenny, tiene debilidad por el razonamiento
+inductivo; se transforma con el poder desconocido
+de la Energía Neutrino; y actúa en shows de héroes en
+parques de diversiones. Sin embargo, se cree que
+todo esto no son más que delirios de Okuhiko. Es
+razonable, si se piensa en la presión y la ansiedad de
+ser hijo de la familia que dirige un grupo financiero.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -591,6 +859,23 @@ It is predicted that as cloning gains acceptance,
 clones will reach new areas of social standing, and
 bring diversity to society, for better or worse.
 ~en~1~
+
+~es
+Yumemi
+~es~0
+Antigua compañera y amiga de Izumi, que la llamaba
+Yume-chan. Como nació cuando la Ley de Control de
+Clones aún estaba vigente, tuvo que ocultar durante
+años que era un clon. Dicho sin rodeos, un clon es la
+copia genética de otra persona. Aun así, muchos en la
+comunidad de clones aceptan serlo como parte de su
+identidad.
+~es~0~
+~es~1
+Se prevé que, a medida que se acepte la clonación,
+los clones alcanzarán nuevos lugares en la sociedad
+y le traerán diversidad, para bien o para mal.
+~es~1~
 
 ####################################################################################################
 
@@ -661,6 +946,37 @@ keyword “twin” that spans across the whole story is
 something of great interest.
 ~en~2~
 
+~es
+Chico
+~es~0
+Compañero de Yuka en la secundaria y su primer amor.
+Lo describen como alguien amable sin darle
+importancia, con una forma de hablar algo afectada y,
+sobre todo, con una voluntad fuerte y muy suya. Murió
+en un viaje escolar, al dar la vida para salvar a Yuka y
+a sus amigas de un incendio en el hotel. Según Yuka y
+Saki, la actitud de Makoto se parece mucho a la de él.
+~es~0~
+~es~1
+Quizás el rechazo que Makoto siente por él, además
+de celos, sea el odio entre semejantes: le molesta lo
+mucho que se parecen.
+
+Cambiando de tema, la noche del viaje escolar él le
+contó a Yuka el mito de Géminis:
+el hermano mayor, mortal, que murió antes que el menor,
+y el hermano menor, inmortal, que nunca podía morir.
+~es~1~
+~es~2
+Aunque eran parecidos, tuvieron destinos distintos.
+Parece insinuar algo profundo. Yuka quedó atrapada
+en un bucle infinito en el que ni siquiera podía morir, y
+su destino se superpuso al de Makoto...
+
+Además, resulta muy interesante cada aparición de la
+palabra clave “gemelos” a lo largo de toda la historia.
+~es~2~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -695,6 +1011,21 @@ limited to horizontal movement.
 Sumo Crab's true strength thus remains to be confirmed.
 ~en~0~
 
+~es
+Cangrejo Sumo
+~es~0
+El entrenador jefe de un gimnasio de sumo solo para
+cangrejos. Es jefe a pesar de su pequeño tamaño, así
+que en su época debió ser muy fuerte... al menos
+según la lógica de Kurumi. Es la viva imagen del que
+nadie daba por ganador, y logró una victoria
+magnífica en el campeonato. Pero algunos
+comentaristas aún dudan de que esto sea un
+deporte, ya que los cangrejos básicamente solo se
+mueven de lado.
+Su verdadera fuerza sigue sin confirmarse.
+~es~0~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -725,6 +1056,19 @@ would christen “Curé Syndrome”, causing great
 repercussions on the scientific community.
 ~en~0~
 
+~es
+Michael Cabin
+~es~0
+Psiquiatra estadounidense. Atendió a Tom Faiblin, un
+niño con paranoia del hospital donde trabajaba.
+Durante la terapia notó que el niño tenía una condición
+única, parecida al Trastorno Psicótico Compartido,
+pero que no encajaba en ninguna definición existente.
+Más tarde publicó sus hallazgos sobre esa condición,
+a la que bautizó como “Curé Syndrome”, y causó gran
+revuelo en la comunidad científica.
+~es~0~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -750,6 +1094,17 @@ life. He continued to hear his family say things like “He
 has the miraculous power to resurrect the dead.” As a
 result, he became obsessed with this delusion.
 ~en~0~
+
+~es
+Tom Faiblin
+~es~0
+Niño que recibió terapia del psiquiatra Michael Cabin. A
+los 10 años salvó a su hermana menor de ahogarse y
+la devolvió milagrosamente a la vida. Desde entonces
+oía a su familia decir cosas como “tiene el poder
+milagroso de resucitar a los muertos”, y terminó
+obsesionado con ese delirio.
+~es~0~
 
 ####################################################################################################
 
@@ -790,6 +1145,21 @@ explanation can be considered a bit ridiculous in that
 regard.
 ~en~1~
 
+~es
+Robot detector Beli-kun Unidad 1
+~es~0
+Nombre del robot que detecta las partículas α del
+material radiactivo cuando Yuka explica “el gato de
+Schrödinger”. El “Beli” de Beli-kun viene de “believe”
+(creer). El nombre indica no solo la gran precisión del
+robot, sino también su alta eficiencia.
+~es~0~
+~es~1
+Sin embargo, para detectar partículas α no hacía
+ninguna falta usar un robot, así que en ese punto la
+explicación de Yuka es un poco ridícula.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -823,6 +1193,20 @@ girl. She accelerated the transmission of Curé
 Syndrome through the doctors and patients, as if it
 were some sort of virus.
 ~en~0~
+
+~es
+Julia
+~es~0
+Amiga de la infancia de Tom Faiblin y paciente del
+hospital donde trabajaba Michael Cabin. A los 12 años
+estaba por morir de un cáncer terminal, pero con el
+brote de Curé Syndrome que causó Tom, ese cáncer
+supuestamente incurable desapareció por completo.
+En la época del milagro, Julia se había hecho muy
+amiga de una niña japonesa de 12 años. Aceleró el
+contagio del Curé Syndrome entre médicos y
+pacientes, como si fuera una especie de virus.
+~es~0~
 
 ####################################################################################################
 
@@ -862,6 +1246,23 @@ as tolerant. Were he to behave this intimate towards
 them, He might be charged with sexual harassment.
 ~en~1~
 
+~es
+Gen-san
+~es~0
+Pescador que al parecer vive cerca de Lunabeach.
+Intenta tocarle el trasero a Izumi cada vez que puede.
+Un acto tan envidiable... digo, tan desvergonzado, la
+hace enojar. Aun así, ella no lo odia de verdad, y eso
+le da a él un aire de “viejo alegre y un poquito
+pervertido”.
+~es~0~
+~es~1
+De todos modos, debería tener más cuidado. La
+mayoría de las mujeres no son tan tolerantes. Si se
+tomara esas confianzas con ellas, podrían
+denunciarlo por acoso sexual.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -894,6 +1295,20 @@ main tourist attraction, it's also frequented by couples
 for various reasons.
 ~en~0~
 
+~es
+Princess Beach
+~es~0
+Pequeña cala cerca del Parque Mirador, llamada
+también “Himegahama”. En la zona hay una tradición:
+“declara tus sentimientos en el Cabo del Amor y
+llévalos a cabo en la Ensenada del Amor”. Antes se la
+conocía como “Himegoto wo suru hama”, la Playa de
+los Secretos, porque allí los enamorados guardaban
+sus “secretos”. Su mayor atractivo es un barco
+abandonado, pero también la frecuentan las parejas
+por diversos motivos.
+~es~0~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -922,6 +1337,17 @@ derived from the beach. Perhaps there are more
 locations named after the moon in the group of islands
 this one is located in.
 ~en~0~
+
+~es
+Moon Beach
+~es~0
+Larga playa en el extremo sureste de la isla. Debe su
+nombre a su forma de luna creciente. Junto a ella
+están Lunabeach y el Hotel Tsukiya (“casa de la
+luna”), cuyos nombres también vienen de la playa.
+Quizás haya más lugares con nombre de luna en este
+grupo de islas.
+~es~0~
 
 ####################################################################################################
 
@@ -956,6 +1382,19 @@ which is a mere five minutes away, the number of
 customers has declined.
 ~en~0~
 
+~es
+Lunabeach
+~es~0
+Café de comida italiana, cerca de una playa de la isla
+donde el grupo de Makoto hace su campamento. Ahora
+lo atiende Izumi, porque el dueño está en Italia
+comprando vajilla. De noche abre como bar. Desde la
+terraza hay una vista impresionante de Moon Beach,
+perfecta para crear ambiente... Sin embargo, por la
+competencia del Hotel Tsukiya, a solo cinco minutos,
+cada vez tiene menos clientes.
+~es~0~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -987,6 +1426,18 @@ surrounding the lobby are black clothed security
 guards.
 ~en~0~
 
+~es
+Hotel Tsukiya
+~es~0
+El único hotel de la isla. Además de un restaurante en
+el último piso con vista a Moon Beach, tiene una
+piscina climatizada para sus huéspedes. Como sus
+tarifas son bastante razonables, se hospeda ahí
+todo tipo de gente cuando visita la isla. Está bien
+protegido: hay guardias vestidos de negro alrededor
+del vestíbulo.
+~es~0~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -1017,6 +1468,17 @@ there, so it's become a popular spot for hesitant
 couples.
 ~en~0~
 
+~es
+Parque Mirador
+~es~0
+Parque con una gran vista al mar, al final de la hermosa
+hilera de cerezos. En su terreno hay un faro que guía
+a los barcos cuando cae la noche. Además, aunque
+nadie sabe de dónde viene, es tradición que las
+parejas se declaren su amor ahí, así que se ha vuelto
+un lugar popular entre los indecisos.
+~es~0~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -1045,6 +1507,18 @@ Kurumi to scare everyone? ... The truth remains
 unknown.
 ~en~0~
 
+~es
+Cementerio
+~es~0
+Cementerio de aspecto lúgubre dentro de un bosque
+al que pocos se acercan. Se rumorea que el pozo que
+hay en algún lugar del cementerio tiene una historia
+antigua y oscura. ¿Será verdad que todos los
+enterrados aquí son muenbotoke, o es un invento de
+Kurumi para asustar a todos? ... La verdad sigue
+siendo un misterio.
+~es~0~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -1070,6 +1544,16 @@ by anyone, most likely due to its isolated location.
 Despite the place being thought to be dangerous,
 it’s attracting a lot of visitors.
 ~en~0~
+
+~es
+Termas
+~es~0
+Termas escondidas en lo profundo del bosque. Son
+naturales, pero sus beneficios son dudosos, porque
+nadie las administra, seguramente por lo apartadas
+que están. Aunque se cree que el lugar es peligroso,
+atrae a muchos visitantes.
+~es~0~
 
 ####################################################################################################
 
@@ -1100,6 +1584,19 @@ Every year at Tanabata, the Shiki no Mori Festival and
 the Tokitsukasa Festival are held, but it is unknown
 what connection they have to Tanabata.
 ~en~0~
+
+~es
+Santuario Shiki no Mori
+~es~0
+Construido junto con el Santuario Tokitsukasa para
+honrar a los dioses gemelos de una antigua leyenda
+de la isla. Se creó una campana de luz plateada para
+albergar y venerar a los dioses. Dicen que quien
+toque esa campana recibirá poderes misteriosos.
+Cada año, en el Tanabata, se celebran el Festival Shiki
+no Mori y el Festival Tokitsukasa, aunque no se sabe
+qué relación tienen con esa fecha.
+~es~0~
 
 ####################################################################################################
 
@@ -1146,6 +1643,27 @@ meaning “peerless mountain”), Mt. Fuji (不死山, meaning
 “immortality mountain”), etc.
 ~en~1~
 
+~es
+Santuario Tokitsukasa
+~es~0
+Santuario construido junto con el Santuario Shiki no
+Mori para adorar a los dioses gemelos de la antigua
+leyenda de la isla. Hoy ya se derrumbó, y solo queda
+su larga escalera de piedra. Es probable que su
+nombre venga de que se construyó para adorar al
+dios que “gobierna” (tsukasadoru) “el tiempo” (toki).
+~es~0~
+~es~1
+Por cierto, en Japón, con el paso de los años se
+pierde el significado original de los lugares y cambian
+los kanji con que se escriben. Por ejemplo, se dice
+que el monte Fuji, el más alto y famoso del país (富士山,
+con los caracteres de “riqueza”, “guerrero” y
+“montaña”), antes se escribía 不二山 (“montaña sin
+igual”) o 不死山 (“montaña de la inmortalidad”), entre
+otras formas.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -1175,6 +1693,20 @@ Sumisora Academy, where various dramas emerged
 due to its many emotional students. Sumisora was the
 setting of the KID Visual Novel “Memories Off”.
 ~en~0~
+
+~es
+Sumisora
+~es~0
+Ciudad de la prefectura de Kanagawa. Sus residentes
+usan el “Shikaden”, el veloz tren de la isla Ashika. La
+zona de la estación es moderna, pero el antiguo barrio
+residencial aún conserva huellas del pasado. Izumi
+estudió ahí, en la preparatoria privada Academia
+Sumisora, donde surgieron varios dramas por culpa de
+sus muchos y muy sentimentales alumnos. Sumisora es
+el escenario de “Memories Off”, otra novela visual de
+KID.
+~es~0~
 
 ####################################################################################################
 
@@ -1208,6 +1740,19 @@ pier; it'd be wise for those who go fishing to be wary of
 the weather.
 ~en~0~
 
+~es
+Muelle
+~es~0
+Llamado también rompeolas. Es un dique artificial
+hecho para amarrar barcos y proteger la tierra de las
+olas. Es un lugar de pesca bastante popular, porque
+está muy cerca de una tienda del barrio comercial
+donde alquilan equipo. Sin embargo, es muy viejo, y
+cuando el mar está agitado las olas pasan fácilmente
+por encima. Quien vaya a pescar debería estar atento
+al clima.
+~es~0~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -1237,6 +1782,18 @@ definition. In case patients are seriously ill or in critical
 condition, they need to be transported to the mainland
 via a high-speed ferry.
 ~en~0~
+
+~es
+Clínica
+~es~0
+La única institución médica de la isla. Según el artículo
+1, inciso 5, de la Ley de Servicios Médicos, una clínica
+es “una institución que no interna pacientes, o que
+interna a no más de 19”. La de la isla es del primer tipo.
+Si un paciente está grave o en estado crítico, hay
+que trasladarlo al continente en un ferry de alta
+velocidad.
+~es~0~
 
 ####################################################################################################
 
@@ -1278,6 +1835,23 @@ said that the lighthouse will shine fortune upon the
 lovers' future... maybe.
 ~en~1~
 
+~es
+Faro
+~es~0
+Estructura con una luz potente que llega muy lejos y le
+indica a los barcos dónde está la tierra. Hay dos en la
+isla: uno en la punta de un cabo y otro en el puerto. En
+ese sentido son como señales de tránsito, pero es
+más acertado decir que son guías, tanto en sentido
+literal como figurado.
+~es~0~
+~es~1
+Se dice que si dos personas se declaran su amor en
+el del Parque Mirador y hacen realidad esos
+sentimientos, el faro iluminará el futuro de los
+enamorados... tal vez.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -1310,6 +1884,18 @@ many boutiques oriented towards tourists, though it's
 mainly a community-based shopping area with a
 slightly old-fashioned atmosphere.
 ~en~0~
+
+~es
+Barrio comercial
+~es~0
+Hilera de tiendas a la entrada del puerto. Hay una
+tienda de recuerdos con llaveros y otros accesorios,
+otra donde alquilan equipo de pesca, de buceo y de
+otros deportes marinos, y también un mercado con
+pescado fresco. Hay muchas tiendas pensadas para
+los turistas, pero en el fondo es una zona de barrio
+con un ambiente un poco anticuado.
+~es~0~
 
 ####################################################################################################
 
@@ -1344,6 +1930,19 @@ cramped for Makoto's group, as it's a full house;
 there's only three bedrooms and beds, and Okuhiko
 uses the loft.
 ~en~0~
+
+~es
+Albergue
+~es~0
+Alojamiento que usan Makoto y los demás para el
+Campamento de Seminario. Es una rústica cabaña de
+troncos, como un gran refugio de montaña. Se puede
+disfrutar de la naturaleza, pero la ubicación es poco
+práctica, lejos del barrio comercial y del puerto. Es
+ideal para campamentos de estudio, aunque al grupo
+de Makoto le queda chico: solo hay tres dormitorios
+con cama, y Okuhiko duerme en el altillo.
+~es~0~
 
 ####################################################################################################
 
@@ -1388,6 +1987,23 @@ three of them... They provide a great means of
 transportation to tourists, and are used frequently all
 season.
 ~en~1~
+
+~es
+Isla
+~es~0
+Pequeña isla con unos 4000 habitantes. En verano se
+disfrutan los deportes acuáticos, y en primavera, la
+belleza de los cerezos. El ferry de ida y vuelta al
+continente pasa una vez al día, pero suelen
+suspenderlo cuando hay tormenta, así que a los
+turistas les conviene venir con tiempo de sobra, por si
+terminan quedándose más de la cuenta.
+~es~0~
+~es~1
+Hay taxis en la isla, aunque solo son tres... Son un gran
+medio de transporte para los turistas y se usan
+mucho en toda época.
+~es~1~
 
 ####################################################################################################
 
@@ -1435,6 +2051,25 @@ was likely another individual enchanted by the beauty
 of the cherry blossoms.
 ~en~1~
 
+~es
+Hilera de cerezos
+~es~0
+La suave subida hacia el Parque Mirador es un rincón
+turístico poco conocido, con cerezos a ambos lados.
+En primavera caen innumerables pétalos y el lugar se
+llena de un aire de ensueño.
+~es~0~
+~es~1
+A veces se bromea con que hay un cadáver
+enterrado bajo los cerezos. Una teoría atribuye esa
+historia a Saigyo Hoshi, poeta del periodo Heian, que
+en sus últimos años escribió: “Deseo morir en
+primavera bajo las flores, cerca de la luna llena de
+febrero”. Según esa teoría, su idea de la muerte se
+difundió con el poema. Saigyo Hoshi seguramente fue
+otra persona hechizada por la belleza de los cerezos.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -1468,6 +2103,20 @@ others, so there hopefully won't be any issues with its
 heir.
 ~en~0~
 
+~es
+Grupo Financiero Iida
+~es~0
+Si le dices a cualquiera “Grupo Financiero Iida”,
+pensará en uno de los conglomerados más grandes
+del país. Además de sus contactos y su enorme
+riqueza, se rumorea que tienen vínculos con el Dr.
+Shigezo Morino, autoridad mundial en ingeniería
+genética. Okuhiko Iida, el único hijo de la familia, es
+quien heredará el grupo. El actual jefe estudió en la
+misma universidad que Makoto y los demás, así que no
+debería haber problemas con el heredero... ojalá.
+~es~0~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -1494,6 +2143,17 @@ Haruka is so interested in it that she never fails to
 record it while on the island, though it's a mystery as
 to what sort of appeal it could possibly have.
 ~en~0~
+
+~es
+A Healthy YOUtopia
+~es~0
+Programa de uno de los canales locales de la “isla”
+donde se hace el campamento. Lo de “Healthy”
+(saludable) le queda bien, porque promueve una vida
+sana. A Haruka le interesa tanto que nunca deja de
+grabarlo mientras está en la isla, aunque es un
+misterio qué atractivo le encuentra.
+~es~0~
 
 ####################################################################################################
 
@@ -1536,6 +2196,24 @@ techniques that they called “Professor Asakura's
 Love Formula”.
 ~en~1~
 
+~es
+Fórmula de amor de la profesora Yuka
+~es~0
+Técnicas de amor que Yuka y Saki inventaron en la
+secundaria. Ley 1: “No te gusten los hombres
+insistentes”. Ley 2: “En los chicos, la audacia es
+esencial”. Ley 3: “Las promesas deben cumplirse”...
+Son 48 en total, así que lo dejamos aquí. Muchas se
+contradicen entre sí, pero se justifica porque cada
+técnica depende del momento, el lugar y la ocasión...
+tal vez.
+~es~0~
+~es~1
+Yuka y Saki también crearon una serie de técnicas
+parecidas, llamada “Fórmula de amor de la profesora
+Asakura”.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -1567,6 +2245,20 @@ in mind, the name “Love Formula” implies that “Love has
 no answer”. A truly deep name befitting a truly deep
 formula.
 ~en~0~
+
+~es
+Fórmula de amor de la profesora Asakura
+~es~0
+Técnicas de amor que Yuka y Saki inventaron en la
+secundaria. Las leyes 1 a 3 son iguales a las de la
+“profesora Yuka”; la 4 es “el hombre, valor; la mujer,
+encanto”. Cambiando de tema, en matemáticas las
+fórmulas existen para resolver “lo que no se ha
+resuelto”. Pensándolo así, el nombre “Fórmula de amor”
+da a entender que “el amor no tiene respuesta”. Un
+nombre realmente profundo para una fórmula
+realmente profunda.
+~es~0~
 
 ####################################################################################################
 
@@ -1607,6 +2299,22 @@ move serves, like “Sun's Warmth Kiss of Fire Serve”,
 Pole Eight Below Emerald Cooler Serve”, all of them
 containing the names of cocktails in them.
 ~en~1~
+
+~es
+Saque Trueno Alexander Rugido Relámpago
+~es~0
+El saque definitivo de Yuka. “Trueno” y “Relámpago”
+hacen pensar en un saque velocísimo, y “Alexander”
+es el nombre de un cóctel, lo que deja muy claro
+cuánto le gusta el alcohol.
+~es~0~
+~es~1
+Además tiene otros saques definitivos, como el “Beso
+de Fuego del Calor del Sol”, el “Saque Kamikaze
+Remolino del Viento del Norte” y el “Saque Esmeralda
+Fresca Ocho Bajo del Polo Sur”. Todos llevan nombres
+de cócteles.
+~es~1~
 
 ####################################################################################################
 
@@ -1650,6 +2358,25 @@ warned... Because in every society and in every age,
 cute girls are justice.
 ~en~1~
 
+~es
+Onii-chan
+~es~0
+Se refiere a la idea de Kurumi: “¡Una chica que no tiene
+hermano mayor puede llamar Onii-chan a alguien que
+parece hermano mayor!”.
+~es~0~
+~es~1
+En sentido estricto, la palabra japonesa “nii” puede
+usarse para cualquier hombre mayor que uno, sin
+ninguna otra connotación. Por eso, a Makoto y a los
+otros personajes que encajan en la descripción les
+cuesta refutar la frase de Kurumi. Pero ni se te ocurra
+aprovecharte de su argumento y tratar a todas las
+chicas menores como hermanitas. Quedas advertido...
+Porque en toda sociedad y en toda época, las chicas
+lindas son la justicia.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -1673,6 +2400,16 @@ as weapons for a girl her age, but the natural way she
 says it is indeed quite cute. A synonym for this is a
 “KuruKuru Kurumiracle♪”
 ~en~0~
+
+~es
+Magia KuruKuru de Kurumi♪
+~es~0
+Palabra del idioma kurumiés que usa Kurumi cada vez
+que muestra algo que lleva consigo. A su edad se
+podría considerar un arma, pero la naturalidad con
+que lo dice es de verdad muy tierna.
+Sinónimo: “Kurumilagro KuruKuru♪”.
+~es~0~
 
 ####################################################################################################
 
@@ -1702,6 +2439,17 @@ Yuka, full of precious memories. Yuka calls it the “Nin Nin
 Neko Pyon”, Kurumi calls it “Schrödy”, and Makoto calls
 it “Lashy”.
 ~en~0~
+
+~es
+Mascota del gato gordo
+~es~0
+Llavero muy simpático con forma de gato gordo
+caricaturizado. Es bastante común, como esos que
+llevan grabado “Esfuerzo” o “Agallas”. Aun así, para
+Yuka es un objeto nostálgico, lleno de recuerdos
+valiosos. Yuka lo llama “Nin Nin Neko Pyon”; Kurumi,
+“Schrödy”; y Makoto, “Lashy”.
+~es~0~
 
 ####################################################################################################
 
@@ -1734,6 +2482,18 @@ all. It seems that when summer ends, they go off
 season.
 ~en~0~
 
+~es
+Club de la Prueba de Valor
+~es~0
+Misteriosa organización que, según Kurumi, existe. Su
+meta es difundir por el mundo la Prueba de Valor de
+verano, un pasatiempo que se practica desde la era
+Heian. Fija sus reglas y trabaja día y noche para que
+no se olvide esta gran tradición milenaria... si es que
+existe. Parece que cuando termina el verano, entra en
+temporada baja.
+~es~0~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -1763,6 +2523,19 @@ phrase “gatten shouchi!” This phrase is amusing for
 its rhythmic sense, similar to the English phrase
 “okey-dokey.”
 ~en~0~
+
+~es
+Oedo Gatten
+~es~0
+Programa cómico de los canales locales de la “isla”.
+Por la palabra japonesa “gatten” (entender), se
+supone que es una especie de documental cómico
+ambientado en el periodo Edo (1603-1868). Como
+curiosidad, “gatten” a veces se usa junto a su
+sinónimo “shouchi” en la frase “¡gatten shouchi!”, que
+resulta graciosa por su ritmo. Algo así como decir
+“¡entendido y anotado!”.
+~es~0~
 
 ####################################################################################################
 
@@ -1804,6 +2577,24 @@ classroom, barely avoiding being late, and then see
 the girl from earlier entering the class as a transfer
 student... Kurumi probably likes games like that.
 ~en~1~
+
+~es
+Este tipo de situaciones
+~es~0
+Por la mañana, la hermanita linda o la amiga de la
+infancia que vive al lado intenta despertar al
+protagonista, pero a él le cuesta levantarse. Lo
+normal es que se le haga tarde el primer día de clases
+y corra como loco contra el reloj. Entonces choca con
+una chica de uniforme desconocido que lleva un pan
+en la boca, y sin querer le ve la ropa interior.
+~es~0~
+~es~1
+La misteriosa chica le grita de todo, el protagonista
+huye a su salón, llega justo a tiempo y ve entrar a la
+misma chica como nueva alumna... A Kurumi
+seguramente le gustan los juegos así.
+~es~1~
 
 ####################################################################################################
 
@@ -1859,6 +2650,29 @@ According to Dr. Shigezo Morino, it seems that there is
 one more “Curé” in this world...
 ~en~1~
 
+~es
+Curé Syndrome
+~es~0
+Tipo especial de paranoia propuesto por el psiquiatra
+Michael Cabin. Sus síntomas son únicos: cuando se
+cumplen dos condiciones (1: que tanto el mentiroso
+como los engañados crean de corazón que la mentira
+es verdad; y 2: que mucha gente la reconozca como
+verdad), se dice que la mentira se convierte en una
+nueva realidad. Esta teoría tan extraña tiene muchos
+opositores y no está reconocida como caso médico
+oficial.
+~es~0~
+~es~1
+Pero la definición de “realidad” es vaga: si lo que es
+real para ti es lo mismo que lo que es real para tu
+vecino es algo que ni “el problema de las otras
+mentes” puede explicar. Por eso, el Curé Syndrome no
+puede negarse de plano como caso médico.
+Según el Dr. Shigezo Morino, parece que hay otro
+“Curé” más en este mundo...
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -1882,6 +2696,16 @@ This high quality plane was thanks to the brave
 sacrifice of the previous sixteen units, but its
 creation method is shrouded in mystery.
 ~en~0~
+
+~es
+Kurumi Unidad 17
+~es~0
+Avión de papel hecho con mucho cuidado por Kurumi,
+apasionada experta del origami. Este avión de alta
+calidad existe gracias al valiente sacrificio de las
+dieciséis unidades anteriores, pero su método de
+fabricación es un misterio.
+~es~0~
 
 ####################################################################################################
 
@@ -1909,6 +2733,18 @@ order to play it. The rest is all conjecture, but when
 you manage to make a pair, it seems that you shout
 out “Mental Guts!”
 ~en~0~
+
+~es
+¡Agallas Mentales!
+~es~0
+Juego de cartas muy parecido a la Concentración que
+conoce Kurumi. Cada vez que volteas una carta
+tienes que decir una palabrita ridícula, así que un
+hombre necesita prepararse mentalmente para
+jugarlo. El resto son conjeturas, pero cuando logras
+formar un par, parece que hay que gritar “¡Agallas
+Mentales!”.
+~es~0~
 
 ####################################################################################################
 
@@ -1940,6 +2776,18 @@ leaves a lot to the imagination, but perhaps it's
 because the game is “super popular” in the circles
 where Izumi learned it from.
 ~en~0~
+
+~es
+Súper Memoria
+~es~0
+Juego de cartas muy parecido a la Concentración que
+conoce Izumi. Cada vez que volteas una carta tienes
+que decir una palabrita ridícula, así que un hombre
+necesita prepararse mentalmente para jugarlo. De
+dónde sale lo de “Súper” queda a la imaginación, pero
+quizás es porque el juego es “súper popular” en el
+círculo donde Izumi lo aprendió.
+~es~0~
 
 ####################################################################################################
 
@@ -2018,6 +2866,41 @@ Perhaps the events on the “island” that Makoto and
 the others are on might be depicted as a similar story.
 ~en~3~
 
+~es
+Isla Vana
+~es~0
+Uno de los mangas favoritos de Kurumi. Se cree que lo
+de “Vana” viene de “un sueño vano de riqueza y
+esplendor”. Es un relato chino sobre un joven que
+vivió cincuenta años de altibajos, pero en realidad
+todo era un sueño que tuvo mientras dormía sobre la
+misteriosa almohada que le prestó un taoísta. Enseña
+que los vaivenes de la fortuna son fugaces y
+pasajeros.
+~es~0~
+~es~1
+En Isla Vana también aparece un gato llamado
+“Schrödy”, cuyo nombre se supone que viene del
+“gato de Schrödinger”. Con todas sus complejidades,
+el manga parece mucho más profundo de lo que
+aparenta.
+~es~1~
+~es~2
+Si el Curé Syndrome de verdad existe, entonces
+cuando un delirio se vuelve realidad... Cuando una
+convicción firme crea una nueva realidad... Se dice
+que la persona afectada por el Curé regresa al
+verdadero mundo real desde el mundo delirante en
+que vivía. Como si se liberara del bucle infinito, como si
+despertara de su propio “sueño vano de riqueza y
+esplendor”...
+~es~2~
+~es~3
+Quizás los hechos de la “isla” donde están Makoto y
+los demás puedan contarse como una historia
+parecida.
+~es~3~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -2057,6 +2940,23 @@ profoundly memorable, and she picked out the fat cat
 key chain from its appearance.
 ~en~1~
 
+~es
+Nin Nin Neko Pyon
+~es~0
+Nombre de un gato ninja de cara hosca, con una
+herida en forma de cruz en la frente que parece un
+shuriken. Como Kurumi también lo conoce,
+probablemente es personaje de algún manga o anime.
+Y como Makoto nunca ha oído hablar de él, es justo
+suponer que venía de una obra para niñas, aunque su
+aspecto tan serio no pega con ese género.
+~es~0~
+~es~1
+Para Yuka, ese llavero de Nin Nin Neko Pyon es algo
+inolvidable, y por su apariencia eligió después el
+llavero del gato gordo.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -2088,6 +2988,19 @@ attraction's name to not give a single hint as to what it
 entails. However, with that in mind, maybe there's
 actually a purpose behind the enigmatic name.
 ~en~0~
+
+~es
+Popping Deflating Babirinko
+~es~0
+Nombre de la misteriosa atracción de parque de
+diversiones que obsesiona a Haruka. Como veterana
+del Babirinko, intenta convencer a Makoto y a Kurumi
+de subirse, pero solo dice cosas incomprensibles
+como “¡es de lo más Babi!”. No es nada común que el
+nombre de una atracción no dé ni una pista de lo que
+es. Aunque, pensándolo así, quizás ese nombre tan
+enigmático tenga algún propósito.
+~es~0~
 
 ####################################################################################################
 
@@ -2133,6 +3046,24 @@ belief, as the sad ending to the six days that “never
 bring luck or happiness”.
 ~en~1~
 
+~es
+Never7
+~es~0
+El título de este juego. Significa “nunca puede ser 7”,
+y eso se refiere a muchas cosas. Principalmente, a no
+poder escapar del “bucle infinito” de seis días y no
+llegar nunca al 7 de abril. También alude a los siete
+personajes, Makoto, Okuhiko, Yuka, Haruka, Saki, Kurumi
+e Izumi, pues no siempre logran seguir todos con vida.
+~es~0~
+~es~1
+Además, en las máquinas tragamonedas, “777”
+simboliza el premio mayor, y en muchas partes del
+mundo el 7 es el número de la suerte. El título también
+se basa en esa creencia: el triste final de seis días
+que “nunca traen suerte ni felicidad”.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -2172,6 +3103,25 @@ is already a rarely seen gem. A human must either have
 no sense of taste or an extremely strong mind to even
 consider biting it, let alone finish it.
 ~en~1~
+
+~es
+Objeto misterioso
+~es~0
+El querido (?) plato de Yuka que debía hacerse en 15
+minutos, pero terminó tomando una hora. La receta:
+huevos, tomate, carne en conserva, natto, setas
+enoki, mayonesa, chocolate, helado y gelatina de uva
+moscatel, todo a la licuadora y luego a la sartén.
+Demás está decir que el resultado supera la
+imaginación.
+~es~0~
+~es~1
+Después se sirve sobre pan tostado totalmente
+quemado, que de por sí ya es una rareza. Para pensar
+siquiera en morderlo, y ni hablar de terminarlo, hay que
+carecer del sentido del gusto o tener una mente muy
+fuerte.
+~es~1~
 
 ####################################################################################################
 
@@ -2217,6 +3167,26 @@ Tokitsukasa Shrine. The reason the two bells exist
 might also have a connection to the twin shrines.
 ~en~1~
 
+~es
+Campana
+~es~0
+Instrumento musical. Esfera hueca de metal o cerámica
+con una bolita adentro que suena cada vez que se
+agita. Se usa en los rituales sintoístas cuando la
+doncella del santuario hace una danza, y también
+existe como campana grande en los santuarios y en
+las bandas de los festivales, pues en Japón está muy
+ligada a las fiestas religiosas. Se dice que su timbre
+claro y fuerte calma el corazón de quien lo oye.
+~es~0~
+~es~1
+En la historia, “la campana” aparece muchas veces.
+¿De verdad es una campana de rituales? En la isla
+está el Santuario Shiki no Mori, y también el Santuario
+Tokitsukasa. Quizás la razón de que haya dos
+campanas tenga que ver con los santuarios gemelos.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -2256,6 +3226,24 @@ genetic engineering), and her mother (Kozue Morino),
 his assistant, for being so caught up with work that
 they rarely come home.
 ~en~1~
+
+~es
+Lo oculto
+~es~0
+Término general para lo sobrenatural y para las cosas
+demasiado misteriosas para el sentido común, como
+esas leyendas urbanas de fantasmas que suenan
+medio creíbles.
+~es~0~
+~es~1
+Que Kurumi adore estos fenómenos tan poco
+científicos se debe, claro, a su curiosidad. Pero
+también podría verse como su forma de rebelarse
+contra su padre, Shigezo Morino (la famosa autoridad
+en ingeniería genética), y su madre, Kozue Morino, que
+es su asistente, por estar tan metidos en el trabajo
+que casi nunca vuelven a casa.
+~es~1~
 
 ####################################################################################################
 
@@ -2301,6 +3289,26 @@ inevitable that the (questionably) upstanding college
 students Makoto and Yuka will continue to make light of
 their nightmare on the 1st.
 ~en~1~
+
+~es
+Sueño
+~es~0
+¿Por qué soñamos mientras dormimos? Es un
+mecanismo que ni la medicina moderna tiene claro. Se
+dice que, al dormir, vemos el proceso con que el
+cerebro ordena los recuerdos y lo interpretamos
+como un sueño. Pero eso no explica por qué hay
+“sueños proféticos” que se cumplen, ni sueños
+lúcidos en los que uno se da cuenta de que sueña y
+puede controlarlo.
+~es~0~
+~es~1
+Son fenómenos que hasta hoy siguen sin explicación.
+Como sigue siendo un misterio, quizás era inevitable
+que Makoto y Yuka, estudiantes universitarios
+(supuestamente) ejemplares, no se tomaran en serio
+la pesadilla del día 1.
+~es~1~
 
 ####################################################################################################
 
@@ -2390,6 +3398,47 @@ long, Makoto discovered the “truth,” in the “story of
 the cuckoo clock and the boy”...
 ~en~3~
 
+~es
+Reloj de cuco
+~es~0
+Reloj de pared con una puertita que se abre a cada
+hora en punto y de la que sale un pájaro que canta
+para anunciar la hora. Se dice que el primero se
+inventó en Grecia en el siglo II a. C., pero el reloj de
+cuco moderno nació y se popularizó en Alemania en el
+siglo XVIII. En casi todo el mundo llevan un cuco, pero
+en Japón lo más común es que salga una paloma.
+~es~0~
+~es~1
+De hecho, en japonés no se les dice “relojes de
+cuco”, sino “relojes de paloma”.
+No hay una respuesta definitiva de por qué se hizo
+común la paloma. Una razón posible es que, en
+japonés, “canta el cuco” es una expresión que
+significa “el negocio anda flojo”, así que quizás su
+canto daba sensación de soledad. Y como la paloma
+es símbolo de paz y es mucho más querida, tal vez por
+eso reemplazó al cuco.
+~es~1~
+~es~2
+Para Yuka, el reloj de su recuerdo se superponía con
+la imagen de unos “amantes separados”: una pareja
+de palomas que solo podía encontrarse dos veces al
+día, prisioneras del tiempo. Queriendo reunirlas,
+aunque fuera en un dibujo, las dibujó acurrucadas
+mientras detenían las manecillas. Sin embargo, eso
+pasó a formar parte de un pasado del que Yuka no
+podía librarse: el de la “muerte de su primer amor”.
+~es~2~
+~es~3
+En aquel entonces, ese chico dijo: “Si quieres detener
+el tiempo, basta con destruir el tiempo”. Varios años
+después, esas mismas palabras cobraron sentido
+para Makoto y Yuka, los “prisioneros del tiempo”. Al
+poco tiempo, Makoto descubrió la “verdad” en la
+“historia del reloj de cuco y el chico”...
+~es~3~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -2435,6 +3484,26 @@ possible that Yuka is ignorant of her sudden change
 of behavior when she's drunk...
 ~en~1~
 
+~es
+Sonambulismo
+~es~0
+Condición en la que alguien se levanta de repente
+mientras duerme y empieza a caminar. Los sonámbulos
+nunca recuerdan haberlo hecho, porque ocurre
+cuando están inconscientes. No tiene una causa
+clara, pero una teoría razonable es que se debe al
+exceso de ansiedad, cansancio, estrés y cosas por
+el estilo.
+~es~0~
+~es~1
+La primera mañana del campamento, para ocultar su
+vergüenza por haber irrumpido en el cuarto de Makoto,
+Yuka dice que fue “como una sonámbula”, aunque en
+su caso habría sido más exacto decir “como una
+borracha”. Claro que es posible que Yuka no sepa
+cuánto cambia cuando bebe...
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -2478,6 +3547,25 @@ because they want to think it's just a dream. It's a
 phenomenon that shows how complex the human brain
 is.
 ~en~1~
+
+~es
+Déjà vu
+~es~0
+Sensación de haber visto antes algo que está
+pasando. En concreto, es sentir que ya lo viviste,
+aunque se supone que nunca fue así. Lo típico del
+déjà vu es que, a pesar de esa sensación, por lo
+general no logras recordar con qué experiencia
+pasada se relaciona.
+~es~0~
+~es~1
+A veces esa “experiencia pasada” parece un sueño,
+un recuerdo borroso que apenas distingues. Otras
+veces crees haberlo soñado. Pero a menudo uno lo
+cree solo porque quiere pensar que fue un sueño. Es
+un fenómeno que muestra lo complejo que es el
+cerebro humano.
+~es~1~
 
 ####################################################################################################
 
@@ -2523,6 +3611,26 @@ phenomenon” occuring to his own body could be the
 act of a so-called sixth sense, but in reality, he had
 gotten involved in a much more terrifying situation...
 ~en~1~
+
+~es
+Sexto sentido
+~es~0
+Sería el que sigue a los cinco sentidos (vista, oído,
+tacto, gusto y olfato) con que el ser humano
+reconoce el mundo físico. Se lo considera una
+habilidad sobrenatural, como la precognición o la
+percepción extrasensorial. En un sentido más amplio,
+este sexto sentido sería una forma de “intuición”.
+~es~0~
+~es~1
+Su existencia no está demostrada ni por la ciencia ni
+por la medicina, pero palabras como “presentimiento”
+existen desde la antigüedad, así que tampoco puede
+negarse de plano. Al principio, Makoto pensó que el
+“fenómeno misterioso” que le ocurría podía ser obra
+del llamado sexto sentido, pero en realidad se había
+metido en algo mucho más aterrador...
+~es~1~
 
 ####################################################################################################
 
@@ -2571,6 +3679,25 @@ possible, then those who come from the future could
 be called prophets. Yes... just like Makoto...
 ~en~1~
 
+~es
+Precognición
+~es~0
+Capacidad de saber de antemano lo que ocurrirá en el
+futuro. Usarla para contarles a otros ese futuro se
+llama predicción. Hubo quienes llamaron profeta al
+médico Nostradamus, pero como muchas de sus
+predicciones nunca se cumplieron, abundan los que
+dudan de la credibilidad de estas cosas.
+~es~0~
+~es~1
+Además, alrededor del año 2000 apareció en internet
+un tal John Titor, que decía venir del año 2036 y dejó
+muchas predicciones de las que hablar. Si el viaje en
+el tiempo de verdad es posible, a quienes vienen del
+futuro se les podría llamar profetas. Sí... igual que a
+Makoto...
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -2599,6 +3726,19 @@ them, it is rather ironic that Makoto had his dream on
 April Fool's Day, and has put in a lot of effort into trying
 to prevent it from occurring ever since.
 ~en~0~
+
+~es
+Día de los Inocentes
+~es~0
+Fecha en la que la gente dice mentiras y se hace
+bromas. En Japón, como en muchos países, se celebra
+cada 1 de abril. Por supuesto, sin romper ninguna ley ni
+norma moral. Su origen no está claro. Es imposible que
+los sueños le hagan bromas a uno, pero no deja de
+ser irónico que Makoto tuviera el suyo justo ese día y
+que desde entonces se haya esforzado tanto por
+evitar que se cumpla.
+~es~0~
 
 ####################################################################################################
 
@@ -2631,6 +3771,19 @@ portion of meat. It is custom for every game in this
 series to feature a “tuna” in some form. It all started
 with Yuka's “proposal”...
 ~en~0~
+
+~es
+Toro
+~es~0
+La parte de adentro del atún, sobre todo la carne más
+grasosa de la barriga. Se dice que el nombre viene de
+su textura espesa (torori). Llamarle “toro” a un atún
+vivo es un error, como llamarle “bistec” a una vaca
+viva: la palabra solo se refiere a esa parte de la
+carne. En cada juego de esta serie es costumbre que
+aparezca un “atún” de alguna forma. Todo empezó
+con la “propuesta” de Yuka...
+~es~0~
 
 ####################################################################################################
 
@@ -2687,6 +3840,28 @@ cards were which, or did he “decide” it? That still
 remains a mystery.
 ~en~1~
 
+~es
+Casualidad
+~es~0
+Suceso sin relación de causa cuya aparición no
+parece inevitable. De hecho, “inevitable” sería su
+antónimo. Pero aunque algo parezca casual, hay
+quienes creen que tiene un significado. Por ejemplo,
+para quien crea en el “Demonio de Laplace”,
+propuesto por el propio Laplace, ese suceso en
+realidad era inevitable.
+~es~0~
+~es~1
+Piensa en un programa de cámara escondida, donde
+una serie de aparentes casualidades estaba
+planeada de antemano. Para el sorprendido puede ser
+“casualidad”, pero para los bromistas es “inevitable”.
+Makoto no dejaba de formar pares en el juego de
+cartas... ¿Fue casualidad o era inevitable? Si era
+inevitable, ¿Makoto “sabía” qué carta era cada una, o
+lo “decidía” él? Eso sigue siendo un misterio.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -2726,6 +3901,23 @@ what's written on the talisman enshrined in the Shiki no
 Mori Shrine. Was this talisman really meant to prevent
 disasters? Or could it possibly be...
 ~en~1~
+
+~es
+Talismán
+~es~0
+Especie de amuleto que, según se cree, protege de
+las desgracias. Suele llevar escritos nombres de
+dioses, letras en sánscrito y cosas así. Normalmente
+se lleva pegado a la ropa o al cuerpo para que haga
+efecto.
+~es~0~
+~es~1
+(La lluvia de primavera/ al final del cabo/ junto con/ la
+campana resonante/ te liberará del tiempo.) Eso dice
+el talismán guardado en el Santuario Shiki no Mori. ¿De
+verdad ese talismán era para evitar desgracias? ¿O
+acaso podría ser...?
+~es~1~
 
 ####################################################################################################
 
@@ -2770,6 +3962,25 @@ sitting in a circle, Kurumi was instantly reminded of an
 “UFO summoning ritual”. It's only a guess, but maybe
 she's actually held one of these rituals before.
 ~en~1~
+
+~es
+Ritual para invocar OVNIs
+~es~0
+El más famoso consiste en que varias personas se
+tomen de las manos, formen un círculo y repitan sin
+parar: “Ventura, ventura, space people”. ¿Los
+extraterrestres entienden inglés...? Si piensas eso, ya
+perdiste. Puede parecer un poco dudoso, pero lo
+importante es tener la mente abierta.
+~es~0~
+~es~1
+Por supuesto, no hay informes confirmados de que
+alguien haya contactado con OVNIs o extraterrestres
+gracias a este ritual. Cuando Kurumi vio a Makoto y a
+los demás sentados en círculo, enseguida pensó en
+un “ritual para invocar OVNIs”. Es solo una suposición,
+pero quizás ella ya hizo alguno.
+~es~1~
 
 ####################################################################################################
 
@@ -2822,6 +4033,28 @@ personal experience of hers. It was to be able to
 explain the truth behind the incident in order to help
 her sister...
 ~en~1~
+
+~es
+Desaparición misteriosa
+~es~0
+En Japón, desde la antigüedad, a las desapariciones
+inexplicables se les llama kamikakushi, “ser escondido
+por los dioses”. Se cree que esta idea tiene mucho
+del animismo, que venera y teme a las montañas y los
+bosques como a dioses. En los registros históricos
+hay casos de personas que desaparecieron así y
+más tarde regresaron.
+~es~0~
+~es~1
+Cuando Rip van Winkle desapareció de repente, quizás
+su familia y sus amigos pensaron que se lo habían
+llevado los dioses. Es casi imposible imaginar cómo se
+sintió la familia Morino tras la desaparición de Kurumi.
+Irónicamente, quizás lo que impulsó a Izumi a triunfar en
+el camino de la ciencia fue esa vivencia de pesadilla,
+tan poco científica: quería explicar la verdad del
+caso para ayudar a su hermana...
+~es~1~
 
 ####################################################################################################
 
@@ -2887,6 +4120,36 @@ the Devil's Proof, and only natural that Makoto is at a
 loss for an answer. At any rate, good luck.
 ~en~2~
 
+~es
+Corazón (Kokoro)
+~es~0
+En japonés, “kokoro” es el lugar del cuerpo donde
+nacerían la razón y las emociones, algo parecido al
+“alma”. Antiguamente se pensaba que estaba en el
+órgano del corazón (que en japonés se llama
+“shinzou”). Como herencia de esa idea, en español
+“corazón” sirve tanto para el órgano como para los
+sentimientos.
+~es~0~
+~es~1
+Hoy, si preguntas dónde está el “corazón”, lo más
+probable es que te respondan “en el cerebro”, pero ni
+los médicos lo tienen claro. Aunque no hay pruebas
+científicas de que exista, al menos sí se reconocen
+las enfermedades relacionadas con él (las
+enfermedades mentales). Curiosamente, ese campo ha
+avanzado tanto que el estudio de sus tratamientos
+es una especialidad muy importante.
+~es~1~
+~es~2
+Pero, ¿hay tratamiento para alguien que asegura que
+“no tiene corazón”? Mientras no se sepa si el corazón
+existe, no hay forma médica de comprobar si alguien
+“no lo tiene”. Es un problema difícil, parecido a la
+prueba diabólica, y es normal que Makoto no sepa qué
+responder. En fin, buena suerte.
+~es~2~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -2936,6 +4199,29 @@ suitors who were given unreasonable demands by
 Princess Kaguya.
 ~en~1~
 
+~es
+El cuento del cortador de bambú
+~es~0
+El cuento más antiguo de Japón, de época y autor
+desconocidos. En él, Taketori no Okina saca a una
+bebé de un bambú resplandeciente y la llama princesa
+Kaguya. Ella crece y se vuelve una mujer hermosa.
+Tuvo muchos pretendientes, pero los rechazó a
+todos, y cuando quedó claro que no podía casarse,
+terminó por volver a la Capital de la Luna, donde había
+nacido.
+~es~0~
+~es~1
+La princesa Kaguya y Taketori no Okina son
+personajes ficticios, pero dentro del mundo del
+cuento “existieron” en la era Nara, según se deduce
+de los detalles. Quizás la situación de Haruka se
+parece a la de la princesa Kaguya. En ese caso, a
+Makoto y a Okuhiko se los podría comparar con los
+pretendientes a los que ella les hacía exigencias
+imposibles.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -2982,6 +4268,25 @@ could lead to the birth of a new discrimination based
 around one's genes.
 ~en~1~
 
+~es
+Clon
+~es~0
+Grupo de células creado por reproducción asexual
+que tiene exactamente la misma información genética
+que su progenitor (el Original). También se le llama así
+al ser humano nacido por este método.
+~es~0~
+~es~1
+En la historia, el “Juicio de los Clones” de 2010 dio un
+vuelco total a la opinión pública y llevó a levantar la
+prohibición de clonar humanos. En la realidad, Japón
+tiene leyes que “restringen el uso de la clonación en
+seres humanos”, y a nivel internacional está prohibido
+crear clones humanos. Si la técnica se aprovechara
+con personas de genes superiores, quizás nacería
+una nueva discriminación basada en los genes.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -3012,6 +4317,20 @@ three characters: “Mu” (無), meaning “nothing”, “En” (縁),
 meaning “relations/bonds”, and “botoke” (仏), meaning
 “the dead”.
 ~en~0~
+
+~es
+Muenbotoke
+~es~0
+“Hotoke” es una forma japonesa de llamar a los
+muertos.
+En concreto, muenbotoke es quien murió sin parientes
+ni familia cercana que recen por él. También se le llama
+así a un cuerpo sin identificar. Quizás en un futuro
+lejano todos estemos destinados a ser muenbotoke,
+cuando ya nadie recuerde ni nuestro nombre. Se
+escribe con tres caracteres: “mu” (無), “nada”; “en”
+(縁), “lazo”; y “botoke” (仏), “difunto”.
+~es~0~
 
 ####################################################################################################
 
@@ -3044,6 +4363,19 @@ round eyeballs don't seem very lovable, but if you look
 carefully, you won't be able to ignore the fact that
 they're compelling. Don't let them deceive you, Haruka!
 ~en~0~
+
+~es
+Cucaracha de mar
+~es~0
+Crustáceo del orden de los isópodos, presente en las
+playas cálidas de todo el mundo. A veces muerden a
+las personas, pero suelen ser inofensivas. En general
+se las detesta por su cuerpo pequeño y áspero, sus
+movimientos rápidos y otras famosas cualidades. Sus
+ojos grandes y redondos no parecen muy tiernos,
+pero si los miras bien, no podrás negar que tienen
+algo cautivador. ¡No te dejes engañar, Haruka!
+~es~0~
 
 ####################################################################################################
 
@@ -3141,6 +4473,47 @@ might mean that bringing up the Theory of Relativity is
 completely pointless.
 ~en~3~
 
+~es
+Teoría de la Relatividad
+~es~0
+Término para las teorías de la relatividad especial y
+general de A. Einstein. La famosa relatividad especial
+dice que “cuanto más se acerca algo a la velocidad
+de la luz, más lento pasa el tiempo para ello” y que “la
+materia no puede superar la velocidad de la luz”.
+Muchos la conocen por obras de ciencia ficción en
+las que un astronauta viaja muchos años por el
+espacio y vuelve a casa casi sin haber envejecido.
+~es~0~
+~es~1
+Al aplicar esta teoría al universo, se entiende que
+este se contrae o se expande continuamente. Pero,
+aunque la idea era suya, Einstein no la creyó.
+Convencido de que el universo no cambiaba, propuso
+como solución la “constante cosmológica”. Años
+después se demostró que el universo sigue
+expandiéndose, y Einstein llamaría a esa constante
+“el mayor error” de su vida.
+~es~1~
+~es~2
+Cuando Makoto niega la teoría del viaje en el tiempo
+de Yuka, menciona la relatividad. Según esa teoría,
+para volver atrás, un viajero tendría que superar la
+velocidad de la luz. La verdad es que, si se considera
+el eje del tiempo y su simetría, en teoría podría existir
+un eje que avance hacia el pasado. Pero como, por
+regla general, “la materia no puede superar la
+velocidad de la luz”, se cree que es imposible.
+~es~2~
+~es~3
+Aunque, si lo piensas bien, no son los cuerpos de
+Makoto y Yuka los que viajan al pasado. Solo sus
+recuerdos (¿sus almas? ¿sus mentes?) regresan al 1
+de abril. Por lo tanto, quizás para el fenómeno que
+viven Makoto y los demás no tenga ningún sentido
+mencionar la Teoría de la Relatividad.
+~es~3~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -3174,6 +4547,20 @@ However, just like a CD player on Repeat can be
 stopped with a button, an “infinity” with a beginning
 has an end.
 ~en~0~
+
+~es
+Bucle infinito
+~es~0
+Lo mismo repetido sin fin. Para Makoto, es el periodo
+del 1 al 6 de abril. Todo tiene un final, sea la vida de un
+planeta o la de un hombre, así que el bucle infinito se
+considera un concepto teórico. “Infinito” viene del
+latín “in-” (no) y “finis” (límite): lo verdaderamente
+infinito no tiene fin, ni tampoco principio.
+Sin embargo, así como un reproductor de CD en modo
+repetición se detiene con un botón, un “infinito” que
+tiene principio tiene un final.
+~es~0~
 
 ####################################################################################################
 
@@ -3219,6 +4606,26 @@ present. As a result, sci-fi novels seem to enjoy
 exploring different methods and solutions on how time
 travel could be possible.
 ~en~1~
+
+~es
+Viaje en el tiempo
+~es~0
+Salir del eje temporal en el que estamos y moverse al
+pasado o al futuro. En japonés tiene varios nombres:
+“time trip”, “time leap” o “time slip”. Si hubiera que
+clasificar el que Makoto cree estar viviendo, sería un
+“time slip”, un desliz en el tiempo. La idea se popularizó
+con la novela “La máquina del tiempo”, del escritor
+inglés H. G. Wells, “el padre de la ciencia ficción”.
+~es~0~
+~es~1
+Aun suponiendo que hubiera una respuesta clara
+sobre si es posible, sus contradicciones hacen que
+el peligro de una paradoja temporal siga muy
+presente. Por eso, a las novelas de ciencia ficción les
+gusta explorar distintos métodos y soluciones que lo
+harían posible.
+~es~1~
 
 ####################################################################################################
 
@@ -3268,6 +4675,27 @@ the fault of the butterfly effect... we don't know whether
 that's true or not, but we sincerely hope that you don't
 make choices lightly.
 ~en~1~
+
+~es
+Efecto mariposa
+~es~0
+Ejemplo de cómo incluso las cosas y decisiones más
+triviales pueden tener efectos inesperados a través
+de varios sucesos. El nombre viene del título de una
+conferencia: “¿El aleteo de una mariposa en Brasil
+puede desencadenar un tornado en Texas?”. Se
+parece al dicho japonés “cuando sopla el viento, los
+toneleros prosperan”.
+~es~0~
+~es~1
+Yuka usó este ejemplo para animar a Makoto, que
+había caído en la desesperación por el bucle infinito.
+En las novelas visuales, una sola elección
+equivocada también provoca varios sucesos que
+separan un final feliz de uno trágico. ¿Será culpa del
+efecto mariposa? No lo sabemos, pero esperamos de
+corazón que no elijas a la ligera.
+~es~1~
 
 ####################################################################################################
 
@@ -3324,6 +4752,30 @@ Laplace's Demon. That is, if her story is true and she
 was actually called that.
 ~en~1~
 
+~es
+Laplace
+~es~0
+Pierre-Simon Laplace, matemático francés (23 de
+marzo de 1749 - 5 de marzo de 1827). Defensor del
+determinismo, la idea de que todo lo que ocurre de
+ahora en adelante está causado por algo que ocurrió
+antes. El origen de esta idea es que, si suponemos
+que hay un ser trascendental que conoce el estado
+de todo lo que existe en este mundo, para él todo ya
+estaría decidido.
+~es~0~
+~es~1
+Laplace llamó a ese ser un “intelecto”, pero por lo
+general, a un “ser omnipotente que lo sabe todo” se le
+llama “Dios”. Más tarde, considerando la idea de un
+dios, afirmó que si existiera un ser que conociera el
+estado de cada átomo, no podría confirmarse. Se
+cree que a Izumi la llamaban “la Laplace de Sumisora”
+cuando era estudiante, porque podía adivinarlo y
+predecirlo todo, como el Demonio de Laplace. Eso, si su
+historia es cierta y de verdad la llamaban así.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -3354,6 +4806,18 @@ some action conducted in one's past life. Perhaps you
 playing this game and reading this TIP had already
 been predetermined... Do you believe that?
 ~en~0~
+
+~es
+Determinismo
+~es~0
+Forma de pensar según la cual todo lo que ocurre en
+este mundo está decidido de antemano por algún tipo
+de fenómeno. A ese “algún tipo de fenómeno” a veces
+se le ha llamado “la voluntad de Dios” o, según la idea
+del karma, es el resultado de algo que hiciste en una
+vida pasada. Quizás ya estaba decidido que jugarías
+este juego y leerías este TIP... ¿Tú lo crees?
+~es~0~
 
 ####################################################################################################
 
@@ -3405,6 +4869,26 @@ the title logo of this game. The shape behind the words
 “Never7” is a möbius strip.
 ~en~1~
 
+~es
+Cinta de Möbius
+~es~0
+Anillo sin anverso ni reverso, que se hace dando
+media vuelta a una tira larga y pegando sus extremos.
+Se descubrió en Alemania en el siglo XIX. Si empiezas a
+recorrer el anverso, cuando te das cuenta ya estás
+en el reverso, y al revés. Como esto se repite sin fin, y
+como su forma se parece al símbolo de infinito (∞),
+suele usarse como metáfora de lo que no tiene final.
+~es~0~
+~es~1
+Sin embargo, si piensas que se puede hacer
+fácilmente con papel o con alga nori, entenderás que
+la cinta en sí es finita. Si aún no logras imaginar cómo
+es, no busques más allá del logo de este juego: la
+figura que está detrás de las letras de “Never7” es
+una cinta de Möbius.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -3447,6 +4931,25 @@ from person to person. There is a broad line between
 moderation and alcohol abuse, a line Yuka has clearly
 passed.
 ~en~1~
+
+~es
+El buen vino hace buena sangre
+~es~0
+Esta frase, escrita por James Howell, tiene su
+equivalente en un libro chino de hace dos mil años, el
+Shihuozhi: “el alcohol es la mejor de las cien
+medicinas”. Según esta idea, beber alcohol con
+moderación es más eficaz que cualquier remedio.
+~es~0~
+~es~1
+La creencia sigue viva, aunque ya no tanto. Hay datos
+clínicos que sugieren que quienes beben con
+moderación viven más que quienes no beben nada. Sin
+embargo, ten en cuenta que lo “moderado” varía
+mucho de una persona a otra. Entre la moderación y el
+abuso hay una línea muy ancha, y es evidente que
+Yuka ya la cruzó.
+~es~1~
 
 ####################################################################################################
 
@@ -3515,6 +5018,34 @@ most comprehensible interpretation to you... Then
 “that” is the “truth” with regards to this story.
 ~en~2~
 
+~es
+Paradoja temporal
+~es~0
+Contradicción causada por un cambio en el pasado
+debido a un viaje en el tiempo. El ejemplo más famoso
+es volver atrás y matar a tus padres. Si lo hicieras, no
+habrías podido nacer, y si no naciste en este mundo,
+no podrías haber viajado al pasado para matarlos. ...
+Así funciona.
+~es~0~
+~es~1
+Una forma de explicarla es que, en el momento en que
+cambias el pasado, nace otro mundo distinto del
+“original”. Es la idea del “mundo paralelo”, relacionada
+con la “interpretación de los muchos mundos” de la
+mecánica cuántica. Esto plantea muchas preguntas,
+como si existe una fuerza que corrija la historia, o si
+de verdad se podría cambiar, pero claro, son solo
+conjeturas.
+~es~1~
+~es~2
+Ahora bien, en el mundo de esta historia, ¿qué haría
+falta para anular esa contradicción llamada paradoja
+temporal? Si descubres la interpretación que más te
+convenza... entonces “esa” es la “verdad” de esta
+historia.
+~es~2~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -3557,6 +5088,25 @@ dowsing, in which the object in question is found
 whenever the wires start to move on their own.
 ~en~1~
 
+~es
+Radiestesia
+~es~0
+Técnica para encontrar objetos ocultos con
+herramientas como varillas o péndulos. Se usa sobre
+todo para buscar agua subterránea, vetas de mineral
+y objetos perdidos. Una teoría dice que lo que
+reacciona al objeto es el subconsciente de quien
+busca, no la herramienta. Por eso, su base científica
+es bastante débil.
+~es~0~
+~es~1
+Cuando Kurumi busca la campana, camina con una
+varilla en forma de L en cada mano, extendidas hacia
+adelante. Se supone que practica una forma bastante
+común de radiestesia, en la que el objeto aparece
+cuando las varillas se mueven solas.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -3589,6 +5139,20 @@ same was forwards and backwards, like “Rats live on
 no evil star”): “Kurumi to hoto miruku” and “Yaketai
 Ishihara wa shiitake ya”.
 ~en~0~
+
+~es
+Juego de palabras
+~es~0
+Unir dos palabras para crear una nueva, como
+“Kurumilk”. Yuka los inventa cuando está borracha,
+mezclando el nombre de alguien con una comida o
+bebida.
+... Aunque quizás no hace falta mucho talento para
+eso. En la versión japonesa, Yuka inventaba
+palíndromos (frases que se leen igual al derecho y al
+revés, como “anita lava la tina”): “Kurumi to hotto
+miruku” y “Yaketai Ishihara wa shiitake ya”.
+~es~0~
 
 ####################################################################################################
 
@@ -3642,6 +5206,28 @@ languages, might mistake its pronunciation for things
 like “El Nyo Nyo” or “Ero Ninyo”... I guess?
 ~en~1~
 
+~es
+El Niño
+~es~0
+Aumento anormal de la temperatura del mar en la zona
+del ecuador, en el Pacífico Sur, cerca de Sudamérica.
+Provoca cambios en la presión atmosférica y, con
+ellos, un fenómeno meteorológico. Cuando ocurre, en
+Japón se ven largas temporadas de lluvia, veranos
+frescos e inviernos suaves. El nombre se refiere al
+Niño Jesús, porque suele aparecer cerca de la
+Navidad en el Pacífico Sur.
+~es~0~
+~es~1
+Quizás los primeros en presenciarlo quedaron tan
+maravillados que lo compararon con Cristo. Cambiando
+de tema, a los japoneses les cuesta bastante
+pronunciar “El Niño”. Alguien como el pescador
+Gen-san, poco acostumbrado a los idiomas europeos,
+podría decir cosas como “El Nyo Nyo” o “Ero Ninyo”...
+supongo.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -3690,6 +5276,29 @@ Metaphorically, it would mean “an ordinary child born of
 remarkable parents”.
 ~en~1~
 
+~es
+La manzana no cae lejos del árbol
+~es~0
+Dicho para describir el gran parecido de un hijo con
+sus padres, en lo físico o en el carácter. Si la manzana
+no cae lejos del árbol, el hijo terminará siendo como
+ellos. Se parece a “de tal palo, tal astilla” o a “hijo de
+tigre sale rayado”. Viene de la Alemania del siglo XVI,
+donde ya en 1554 se decía “Der Apfel fällt nicht weit
+vom Baum”.
+~es~0~
+~es~1
+Kurumi, como hija del profesor Morino, dice que “la
+manzana cayó lejos del árbol”. En el fondo, dice que
+no tiene el talento de su padre, aunque quizás solo no
+se da cuenta del suyo.
+En la versión japonesa, Kurumi decía “un halcón que
+tuvo un milano”, por las dos aves: el halcón es un
+cazador experto con gran vista, y el milano es inferior
+en ambas cosas. Es decir, un hijo común de padres
+extraordinarios.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -3732,6 +5341,24 @@ state, this effective salt removal detergent is
 required, which is cleanser that mixes polishing powder
 with slurry. Izumi-san knows this well.
 ~en~1~
+
+~es
+Detergente para quitar la sal
+~es~0
+Hay muchos detergentes, pero en general se dividen
+en tres tipos, que son los que se usan para lavar
+platos: los tensioactivos, que quitan la suciedad; los
+alcalinos, que descomponen aceites y proteínas; y
+los ácidos, que se usan para limpiar los restos de
+sarro.
+~es~0~
+~es~1
+Como Lunabeach está pegado al mar, la brisa marina
+es su enemigo natural. Para quitar la sal y dejar todo
+como estaba hace falta este eficaz detergente, que
+mezcla polvo de pulir con un líquido espeso. Izumi-san
+lo sabe muy bien.
+~es~1~
 
 ####################################################################################################
 
@@ -3782,6 +5409,26 @@ the screw industry... that might be the most baffling
 thing.
 ~en~1~
 
+~es
+Revista mensual de tornillos
+~es~0
+A muchos les parecerá rarísimo, pero de verdad
+existe una revista mensual sobre las tendencias de la
+industria del tornillo. También hay revistas mensuales
+que solo hablan de piedra y de cemento. A los
+fabricantes de esos rubros no les sorprenderá que
+haya revistas tan especializadas. Lo sorprendente
+es que haya gente que disfrute de esos pasatiempos
+y las lea.
+~es~0~
+~es~1
+Por cierto, dicen que han visto esa revista en el
+vestuario de mujeres de “cierto parque temático
+submarino”. Que una empleada de un parque temático
+esté suscrita a una revista sobre tornillos... quizás
+eso sea lo más desconcertante de todo.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -3815,6 +5462,21 @@ attracted Makoto's attention, and so he discovered
 the “spring rain...” talisman and the secret rear
 entrance.
 ~en~0~
+
+~es
+Campana con cuerda
+~es~0
+Campana grande que cuelga en la sala de culto de un
+santuario sintoísta. Dicen que, al tocarla durante la
+visita, le avisas de tu presencia al dios del lugar. La
+cuerda se llama suzuo, y la campana, hontsubo. La
+gente común puede comprarlas en tiendas de
+artículos budistas y de rituales. Curiosamente, la
+“campana con cuerda” del Santuario Shiki no Mori llamó
+la atención de Makoto, y así descubrió el talismán de
+“la lluvia de primavera...” y la entrada secreta de
+atrás.
+~es~0~
 
 ####################################################################################################
 
@@ -3878,6 +5540,33 @@ that compared to the existence called the universe
 that lies in space time, your own existence is so
 incredibly small.
 ~en~2~
+
+~es
+Universo
+~es~0
+Espacio inmenso y sin fin más allá de la atmósfera
+terrestre. Se cree que se formó hace unos 13 700
+millones de años por una supuesta gran explosión
+llamada Big Bang.
+~es~0~
+~es~1
+Según la Teoría de la Relatividad de Einstein, parece
+que el universo se expande sin parar. Pero si lo creó
+el Big Bang, ¿qué había antes? ¿Y qué hay en el
+borde del universo (si es que hay borde)? Son solo
+dos de los muchos misterios sin resolver en el intento
+del ser humano por entender el origen de todas las
+cosas.
+~es~1~
+~es~2
+Aunque la ciencia moderna aún no pueda explicarlos,
+casi no hay misterios del espacio que la ciencia no
+llegue a explicar algún día. En la vida diaria casi nadie
+piensa en el “universo”, pero si miras el cielo
+estrellado como hizo Makoto, te darás cuenta de lo
+increíblemente pequeña que es tu existencia
+comparada con la de ese universo.
+~es~2~
 
 ####################################################################################################
 
@@ -3950,6 +5639,36 @@ loop phenomena may be said to be part of the “eternal
 flow of time”.
 ~en~2~
 
+~es
+El eterno fluir del tiempo
+~es~0
+La palabra “tiempo” tiene varias definiciones. Puede
+ser una duración determinada, o bien un punto
+específico. También es un componente esencial del
+mundo, que va del pasado al presente y sigue hacia el
+futuro. Además es un concepto que sirve para
+reconocer los cambios de todas las cosas: en la
+ciencia ficción, por ejemplo, si no hay cambios se
+considera que el tiempo está “detenido”.
+~es~0~
+~es~1
+En otras palabras, el eterno fluir del tiempo implica que
+en el universo siempre hay algo cambiando. Hay varias
+teorías sobre su destino final. Según una de ellas,
+cuando se expanda hasta cierto punto, terminará
+contrayéndose en un solo lugar. Tras ese “Big
+Crunch” ocurriría otro Big Bang, y entonces el fluir del
+tiempo sería de verdad eterno.
+~es~1~
+~es~2
+En cuanto a si un bucle infinito como el de esta serie
+es parte del “eterno fluir del tiempo”... Si uno conserva
+sus recuerdos, como Makoto, puede provocar
+reacciones distintas a partir de ellos. Por eso podría
+decirse que incluso los bucles forman parte del
+“eterno fluir del tiempo”.
+~es~2~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -3995,6 +5714,25 @@ characters for sea (海) and moon (月). These two are
 important keywords that continue to show up in this
 series.
 ~en~1~
+
+~es
+Medusa
+~es~0
+Cnidario que flota en el agua, con un cuerpo
+gelatinoso en forma de paraguas y tentáculos. Entre
+ellas está la medusa inmortal, de apenas un
+centímetro de largo. Su vida tiene una duración más o
+menos fija, pero posee la misteriosa capacidad de
+volver a su estado de pólipo, así que se dice que
+literalmente tiene vida eterna.
+~es~0~
+~es~1
+Flotar en el mar sin prisa y con suavidad, y seguir
+viviendo por toda la eternidad... ¿Qué sentirá? Por
+cierto, en japonés, medusa se escribe con los
+caracteres de mar (海) y luna (月), dos palabras clave
+importantes que siguen apareciendo en esta serie.
+~es~1~
 
 ####################################################################################################
 
@@ -4047,6 +5785,27 @@ between origami Makoto and himself. Perhaps the art of
 origami is in the eye of the folder.
 ~en~1~
 
+~es
+Origami
+~es~0
+Pasatiempo tradicional japonés de doblar papel para
+hacer grullas, shuriken, globos, animales y objetos de
+todo tipo. También se llama así a la figura terminada. El
+papel no tiene un tamaño fijo, aunque lo típico es de 15
+cm por lado. Este juego tiene mucho aire de tradición
+japonesa, pero todavía no está claro si de verdad
+nació en Japón.
+~es~0~
+~es~1
+La técnica de Kurumi es divina. Con una sola hoja hace
+un escarabajo, al Rey Girado, a Takeda Shingen, una
+campanilla, la Cumbre de Okinawa... casi cualquier cosa.
+Makoto piensa que todas sus obras se parecen
+bastante a lo que deben ser. Sin embargo, no le ve
+ningún parecido al Makoto de origami. Quizás el arte
+del origami está en los ojos de quien dobla.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -4076,6 +5835,17 @@ for scatterbrained, “occhokochoi”, is a portmanteau
 of the words “otto” (oops), “chokochoko” (restless),
 and “choi” (hold up).
 ~en~0~
+
+~es
+Despistada
+~es~0
+Persona que no se fija, que saca conclusiones
+apresuradas o que mete la pata seguido. También se
+le dice a quien se atolondra cuando se le junta el
+trabajo. En una palabra: Izumi-san. La palabra
+japonesa, “occhokochoi”, es una mezcla de “otto”
+(¡uy!), “chokochoko” (inquieto) y “choi” (de pronto).
+~es~0~
 
 ####################################################################################################
 
@@ -4109,6 +5879,20 @@ Shared Psychotic Disorder. The illness was first
 discovered in French psychiatry as “folie à deux”,
 meaning “madness shared by two”.
 ~en~0~
+
+~es
+Trastorno Psicótico Compartido
+~es~0
+Enfermedad mental en la que las personas cercanas a
+un paciente se ven influidas por él y empiezan a
+mostrar un estado parecido. Puede causar histeria
+colectiva o fuertes delirios de persecución. Como el
+paciente provoca los síntomas, suelen debilitarse al
+alejarse de él. El Curé Syndrome puede describirse
+como un tipo de este trastorno. Lo descubrió la
+psiquiatría francesa con el nombre de “folie à deux”,
+“locura de dos”.
+~es~0~
 
 ####################################################################################################
 
@@ -4152,6 +5936,24 @@ order to escape that environment. A patient suffering
 from Curé Syndrome could also be said to also be
 afflicted with this illness at the same time.
 ~en~1~
+
+~es
+Mitomanía
+~es~0
+También llamada Pseudologia Fantastica. Enfermedad
+mental en la que, aunque la memoria y los sentidos
+funcionan bien, la persona toma por verdad las
+fantasías que nacen de sus deseos y deja de dudar
+de ellas. Al notar diferencias entre la fantasía y la
+realidad, cambia la fantasía para que no haya
+contradicciones.
+~es~0~
+~es~1
+A veces aparece en quien ha tenido una crianza o un
+entorno dolorosos, como forma de escapar de ellos.
+Podría decirse que quien sufre de Curé Syndrome
+padece también esta enfermedad al mismo tiempo.
+~es~1~
 
 ####################################################################################################
 
@@ -4233,6 +6035,44 @@ to the Yuka's Route('s world that Makoto is
 observing).
 ~en~3~
 
+~es
+El gato de Schrödinger
+~es~0
+Experimento mental del físico Erwin Schrödinger. Si se
+mete a un gato en una caja con un material radiactivo
+que tiene cierta probabilidad de desintegrarse, y se
+lo deja ahí un tiempo determinado, al cumplirse el plazo,
+¿el gato está vivo o muerto? Como en la historia, es el
+observador quien decide si está vivo o muerto al
+observarlo. Esta forma de pensar se llama
+interpretación de Copenhague.
+~es~0~
+~es~1
+También es posible que el mundo donde el gato está
+en la caja se divida en dos: “el mundo donde el gato
+vive” y “el mundo donde el gato muere”. Al observar al
+gato y confirmar su estado, sabes en qué mundo
+estás. Esta forma de pensar se llama interpretación
+de Everett (o de los muchos mundos).
+~es~1~
+~es~2
+En la historia, el Curé Syndrome se explica al estilo de
+la interpretación de Copenhague, pero si miras la obra
+completa (desde un “punto de vista macroscópico,
+como el de un dios”), verás que todas las rutas se
+organizan según la interpretación de los muchos
+mundos.
+~es~2~
+~es~3
+O bien, si seguimos la interpretación de Copenhague,
+hasta las causas de los fenómenos importan. Por
+ejemplo, como en la ruta de Yuka nunca se menciona el
+“Curé Syndrome”, Makoto “no puede observar el
+concepto de Curé Syndrome”. Por lo tanto, “el Curé
+Syndrome no existe” en la ruta de Yuka (en el mundo
+que Makoto observa ahí).
+~es~3~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -4275,6 +6115,25 @@ relationship with Kurumi, and the existence of Curé
 Syndrome... It might be packed with various meanings.
 ~en~1~
 
+~es
+Régulo
+~es~0
+Estrella Alfa (la más brillante) situada en el corazón de
+Leo, cuyo nombre significa “pequeño rey”. Está a 70
+años luz de la Tierra. Es decir, la luz que vemos a
+simple vista salió de ella hace 70 años, así que hasta
+es posible que ya no exista. Pensándolo así, el cielo
+estrellado es una máquina del tiempo que lleva al
+pasado a quien lo observa.
+~es~0~
+~es~1
+Se podría decir que las palabras de Izumi, “incluso
+ahora, Régulo sigue brillando”, se refieren a lo que
+siente por Makoto, a su relación con Kurumi o a la
+existencia del Curé Syndrome... Quizás estén llenas de
+significados.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -4305,6 +6164,18 @@ excessively to the point that her intoxication levels
 shoot through the roof, it's no wonder she often makes
 Makoto anxious.
 ~en~0~
+
+~es
+Embriaguez
+~es~0
+Estado de borrachera severa por consumo de
+bebidas alcohólicas. Según la concentración de
+alcohol en la sangre, hay una clasificación detallada
+de sus distintos niveles. En el caso de Yuka, si se
+modera, las cosas suelen salir bien. Pero como a
+menudo bebe hasta que sus niveles se van por las
+nubes, no es raro que ponga nervioso a Makoto.
+~es~0~
 
 ####################################################################################################
 
@@ -4337,6 +6208,19 @@ the swordsmith, but perhaps that mystery only adds
 to the rarity of his masterworks. Yuka's toy sword just
 might possibly be a Masamune... imitation.
 ~en~0~
+
+~es
+Masamune
+~es~0
+Forjador de espadas de fines de la era Kamakura
+(1185-1333). No se sabe cuándo nació ni cuándo murió.
+A veces “Masamune” se usa para hablar de una sola
+espada, aunque en rigor se refiere a todas las que él
+hizo. Se conoce poco del forjador, pero quizás ese
+misterio aumenta la rareza de sus obras. La espada
+de juguete de Yuka bien podría ser una Masamune...
+de imitación.
+~es~0~
 
 ####################################################################################################
 
@@ -4380,6 +6264,24 @@ Guts” or “Super Memory”, but this has not been fully
 confirmed.
 ~en~1~
 
+~es
+Concentración
+~es~0
+Juego de cartas. Primero se sacan los comodines, se
+barajan las 52 cartas y se extienden boca abajo
+sobre una superficie plana. Cada jugador voltea dos
+cartas y, si tienen el mismo número, se queda con el
+par. Se repite hasta que no quedan cartas, y gana
+quien tenga más pares. Hace falta muchísima
+concentración para memorizar cada carta y su lugar,
+y de ahí el nombre.
+~es~0~
+~es~1
+En algunos lugares parece que se lo conoce como
+“Agallas Mentales” o “Súper Memoria”, pero no se ha
+podido confirmar del todo.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -4418,6 +6320,23 @@ The “Miracle of Immortality” brought about from Curé
 Sydrome seemed to spread in the blink of an eye “as if
 it were some kind of viral infection,” didn't it...?
 ~en~1~
+
+~es
+Virus
+~es~0
+Tipo de microbio que se propaga sobre todo como
+parásito de animales y plantas. La palabra significa
+“veneno” en latín. Hoy también se usa para los
+programas ilegales que intentan dañar otros
+programas. Y por su naturaleza, cuando algo se
+difunde muy rápido, se suele decir que “se propaga
+como un virus”.
+~es~0~
+~es~1
+El “Milagro de la Inmortalidad” que trajo el Curé
+Syndrome parecía propagarse en un parpadeo,
+“como si fuera algún tipo de virus”, ¿verdad...?
+~es~1~
 
 ####################################################################################################
 
@@ -4467,6 +6386,26 @@ had on them... Is something that there is probably no
 need to say.
 ~en~1~
 
+~es
+Arena de estrellas
+~es~0
+Como dice su nombre, es un grano de arena con forma
+de estrella... bueno, no exactamente. En realidad es el
+caparazón de unos protistas llamados foraminíferos.
+Cuando el foraminífero muere, su caparazón con forma
+de estrella llega a la playa. Se cree que recibe su
+nombre porque, entre tanta arena, brilla como una
+estrella.
+~es~0~
+~es~1
+Saber la verdad puede arruinar su misterio, así que
+quizás es mejor dejarse cautivar por la luz de las
+estrellas y buscarle una explicación romántica a esta
+arena. Las hermanas Morino encuentran un grano
+cada una. En cuanto a lo que sintieron... seguramente
+no hace falta decirlo.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -4513,6 +6452,24 @@ pinching each others cheeks during the game, like
 what Makoto and Izumi were doing. Hats off to Kurumi's
 creative imagination.
 ~en~1~
+
+~es
+Piedra, papel o tijera de bulldog
+~es~0
+Versión para dos del piedra, papel o tijera. Si ganas
+una vez, le pellizcas una mejilla a tu rival. Si ganas dos,
+las dos mejillas. Si ganas tres, cantas “arriba, arriba,
+afuera, afuera, un círculo, ¡y ya!” mientras se las
+estiras. Cuando llegas al “¡y ya!”, tienes que soltarlo.
+~es~0~
+~es~1
+Jugado en serio, siempre hay alguien que termina
+llorando, aunque sea un adulto. Y aun así, no es un
+juego tan divertido. Por cierto, nunca se había visto
+que los dos se pellizcaran las mejillas a la vez, como
+Makoto e Izumi. Un aplauso para la imaginación de
+Kurumi.
+~es~1~
 
 ####################################################################################################
 
@@ -4562,6 +6519,27 @@ forth, but what's most important to remember is that we
 hope you take your entrance exams fair and square.
 Please don't try to pull a stupid stunt like Kurumi did.
 ~en~1~
+
+~es
+Un relato desde mi choza
+~es~0
+Libro publicado en 1212, escrito por Kamo no Chomei y
+titulado “Hojoki” en japonés. Es una obra famosa por
+combinar kanji, katakana e hiragana, mezclando el
+estilo japonés y el chino. Junto con las “Ocurrencias
+de un ocioso” de Kenkou Houshi (o Yoshida Kenkou) y
+“El libro de la almohada” de Sei Shonagon, es uno de
+los Tres Grandes Ensayos de Japón.
+~es~0~
+~es~1
+Un “ensayo” es un texto donde el autor apunta sus
+observaciones y pensamientos personales. Con esto
+podemos decir con seguridad que “Un relato desde mi
+choza” es un ensayo escrito en el periodo Kamakura.
+... Y así podríamos seguir, pero lo más importante es
+que hagas tus exámenes de ingreso limpiamente. Por
+favor, no intentes una tontería como la de Kurumi.
+~es~1~
 
 ####################################################################################################
 
@@ -4614,6 +6592,27 @@ Makoto to ride it with her... Or if she knew, and just didn't
 care...
 ~en~1~
 
+~es
+Tobogán acuático
+~es~0
+Tobogán por el que corre agua, que se ve en piscinas
+y parques temáticos de todo el país. La idea es
+deslizarse en traje de baño por una superficie
+resbalosa. Los hay de varios tipos: tubos cerrados
+que parecen una cañería, otros por los que bajas
+sobre un flotador, otros como los de los parques
+infantiles, otros por los que te tiras de cabeza, etc.
+~es~0~
+~es~1
+Algunos son para que bajen dos personas juntas.
+Pero suelen estar pensados para niños pequeños
+con sus padres, así que cuando bajan un chico y una
+chica, sus cuerpos quedan pegadísimos. La pregunta
+es si Haruka lo sabía cuando le pidió a Makoto que
+bajaran juntos... O si lo sabía y simplemente no le
+importó...
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -4663,6 +6662,28 @@ may have given her some inspiration, but maybe Yuka's
 actually quite poetic when she's sober.
 ~en~1~
 
+~es
+Ruiseñor
+~es~0
+El ruiseñor japonés, o uguisu, es un ave del orden de
+los paseriformes. Su hermoso canto ha cautivado a
+los japoneses desde tiempos lejanos, y es una de las
+Tres Aves Cantoras de Japón, junto con el petirrojo
+japonés y el papamoscas azul. Su canto suena como
+“ho-hokekyo”, que se parece al nombre japonés del
+Sutra del Loto, así que también le dicen “el ave que lee
+sutras”.
+~es~0~
+~es~1
+Como su canto se empieza a oír a comienzos de la
+primavera, también le dicen “el ave que anuncia la
+primavera”. En la ruta de Yuka, el primer día del
+segundo bucle, Yuka le miente a Okuhiko sobre un
+ruiseñor. Para una mentira inventada en el momento,
+fue muy elegante. Quizás la inspiró el reloj de cuco, o
+quizás Yuka es bastante poética cuando está sobria.
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -4696,6 +6717,19 @@ disclose the problems of an entrance exam to a
 prospective student, it would be best if Izumi-san
 gave up on that idea.
 ~en~0~
+
+~es
+Suplantación en un examen
+~es~0
+Hacer que otra persona rinda en tu lugar un examen,
+como el de ingreso. Es un delito: viola los artículos 159
+y 161 del Código Penal, sobre falsificación y uso de
+documentos privados. No es ningún chiste, así que
+quedas advertido. Además, por normas de la
+universidad, un profesor no puede revelarle las
+preguntas del examen a un postulante, así que lo
+mejor sería que Izumi-san se olvidara de esa idea.
+~es~0~
 
 ####################################################################################################
 
@@ -4739,6 +6773,22 @@ What was the result of the experiment? Was Curé
 Syndrome denied... or proven..?
 ~en~1~
 
+~es
+Contraexperimento
+~es~0
+Experimento hecho para volver a probar la fiabilidad
+científica de una hipótesis y ver si aparecen pruebas
+en contra. El nombre engaña: su fin no es rechazar la
+hipótesis. Si la hipótesis resiste (no aparecen
+pruebas en contra), gana fiabilidad. Si no resiste (sí
+aparecen), la pierde. El término no tiene más
+connotación que esa.
+~es~0~
+~es~1
+¿Cuál fue el resultado del experimento? ¿El Curé
+Syndrome quedó refutado... o demostrado...?
+~es~1~
+
 ####################################################################################################
 
 ####################################################################################################
@@ -4781,6 +6831,23 @@ no different to him than “reality”. Taking a logical leap
 from there, perhaps “reality” is also relative. Maybe
 everybody experiences their own variant world.
 ~en~1~
+
+~es
+Delirio
+~es~0
+Término de psicología que en su origen describía algo
+frecuente en los pacientes mentales: juicios
+sumamente subjetivos basados en creencias
+erróneas. Hoy también se usa a la ligera para las
+fantasías de la gente sana.
+~es~0~
+~es~1
+La palabra japonesa para “delirio” viene de un término
+budista. Para el paciente, su “delirio” no es distinto de
+la “realidad”. Dando un salto a partir de ahí, quizás la
+“realidad” también es relativa. Tal vez cada persona
+percibe un mundo distinto.
+~es~1~
 
 ####################################################################################################
 

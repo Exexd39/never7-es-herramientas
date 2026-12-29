@@ -2,844 +2,1013 @@
 I pursue Izumi-san in the intense rain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Persigo a Izumi-san bajo una lluvia torrencial.
 
 なぜか、妙な胸騒ぎがする。%K%P
 For some reason, I feel strangely uneasy.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé por qué, pero tengo un mal presentimiento.
 
 『急がなければ！』%K%N──何かがオレを駆り立てていた。%K%P
 (I have to hurry!)%K%N—I urge myself onwards.
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡Tengo que darme prisa!)%K%N―me digo a mí mismo.
 
 海岸線の道に出て、視線を左右に流す。%K%P
 I arrive out on the coastline road, and look around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Salgo a la carretera de la costa y miro a mi alrededor.
 
 ──いた！%K%P
 —Found her!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Ahí está!
 
 いづみさんの後ろ姿が小さく見えた。%K%N
 I see Izumi-san's small, retreating figure.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Veo la figura menuda de Izumi-san, que se aleja.
 
 西の方へと駆けて行く。%K%P
 She's running to the west.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Corre hacia el oeste.
 
 濡れたアスファルトを蹴飛ばして、オレは全力でその後を追った……。%K%P
 I run after her with all my strength, kicking off the wet asphalt...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Corro detrás de ella con todas mis fuerzas, golpeando el asfalto mojado...
 
 林道に入っても、なおいづみさんのスピードは衰えない。%K%P
 Even when I enter the forest path, Izumi-san's speed still hasn't dropped a bit.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ni al entrar en el camino del bosque baja la velocidad.
 
 懸命に足を振り上げ、坂道を駆け登るオレ。%K%P
 I run up the hill road as fast as I can.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Subo la cuesta tan rápido como puedo.
 
 いづみさんは、１度も振り向かなかった。%K%P
 Izumi-san hasn't looked back once.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san no ha mirado atrás ni una vez.
 
 にもかかわらず、オレが追い駆けているのを知っているかのように、必死で走っている。%K%P
 Despite that, she desperately runs, as if she knows I'm chasing her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y aun así corre desesperada, como si supiera que voy detrás.
 
 ２人の距離は、一向に縮まらなかった。%K%P
 I'm unable to close the distance between us.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No consigo acortar la distancia.
 
 ようやくいづみさんが立ち止まったのは、ロッジの付近に辿り着いた頃だった。%K%P
 Izumi-san finally stops just as she arrives in the vicinity of the lodge.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por fin se detiene, justo al llegar cerca del albergue.
 
 いづみ「来ないでっ！」%K%P
 Stay away!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No te acerques!
 
 オレの姿に気づいたいづみさんは、振り絞るように%Nひと声発した。%K%P
 When she notices me, Izumi-san shouts.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al verme, Izumi-san da un grito.
 
 そして再び、逃げるように走り出す……。%K%P
 And once again, she goes running off...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y echa a correr otra vez...
 
 誠「いづみさん！」%K%P
 Izumi-san!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Izumi-san!
 
 深い茂みをかき分けながら、いづみさんは森の奥へと入って行く。%K%P
 Izumi-san pushes through the deep thicket while retreating deep into the forest.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san se mete entre la maleza y se interna en el bosque.
 
 必然的に、その速度はゆるまった。%K%P
 But as a natural result, her speed drops.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ahí, claro, ya no puede correr tan rápido.
 
 すぐ後ろまで追いついたオレは、思い切り手を伸ばしていづみさんの腕をつかんだ！%K%P
 I use this opportunity to quickly catch up to her and grab her arm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aprovecho para alcanzarla y la agarro del brazo.
 
 誠「いづみさんっ！」%K%P
 Izumi-san!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Izumi-san!
 
 言いながら、その腕を力任せに引っ張って振り向かせる。%K%P
 I tug her arm, forcing her to turn around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiro de él y la obligo a darse la vuelta.
 
 いづみ「……どうして、%T030追いかけて来たの？」%K%P
 ... Why did you chase after me?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Por qué me seguiste?
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「ごめん……さっきは言い過ぎたよ」%K%P
 I'm sorry... I went way too far earlier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdóname... Antes me pasé de la raya.
 
 つぶやいたオレの言葉に、いづみさんは小さく首を振った。%K%P
 When I mutter these words, Izumi-san shakes her head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al oírme, Izumi-san niega con la cabeza.
 
 いづみ「誠くんが、私を非難するのは当たり前だと思う」%K%P
 Makoto-kun, it was reasonable for you to blame me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun, es normal que me culpes.
 
 いづみ「あんなこと、言われても当然よ」%K%P
 It's only natural that you said those things.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es normal que me dijeras todo eso.
 
 いづみ「私をどんなに悪く思ってくれても構わない」%K%P
 I don't care how badly you think about me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me importa lo mal que pienses de mí.
 
 いづみ「……だけど……あのことだけは……」%K%P
 ... But... I want you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Pero... quiero...
 
 いづみ「あのことだけは……信じて欲しかった……」%K%P
 I want you to believe this, if nothing else...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...quiero que al menos creas una cosa...
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「唯一、だますことのできなかった……私の気持ち……」%K%P
 The one thing I couldn't lie about... were my feelings...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En lo único que no pude mentir... fue en lo que siento...
 
 いづみ「誠くんのことを好きだっていう私の気持ちだけは、信じてほしかったの！」%K%P
 I love you, Makoto-kun, so if nothing else, I want you believe my feelings!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Te amo, Makoto-kun! ¡Quiero que al menos creas eso!
 
 オレは、いづみさんの瞳を見つめた。%K%P
 I stare into Izumi-san's eyes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La miro a los ojos.
 
 いづみさんも、まっすぐオレの目を見ている。%K%P
 Izumi-san is also looking straight into my eyes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ella también me mira directamente a los míos.
 
 その真剣な眼差しに、嘘は感じられなかった。%K%P
 I can't feel anything that makes it seem like she's lying in that serious gaze of hers.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En esa mirada tan seria no hay ni una sombra de mentira.
 
 誠「……じゃあ、何で……」%K%P
 ... Then why...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Y entonces por qué...?
 
 誠「何であんなバカなことに、協力してたんだよ？」%K%P
 Why did you team up to do all these ridiculous things?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué se pusieron de acuerdo para hacer semejante estupidez?
 
 いづみ「それは…………」%K%P
 That's because of...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que...
 
 いづみ「それは…………」%K%P
 That's because of...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que...
 
 いづみ「……キュレイ……」%K%P
 ... Curé...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...el Curé...
 
 と、いづみさんが言いかけたその時……%K%P
 Then, just as Izumi-san says this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y justo cuando lo dice...
 
 億彦「おーいっ！」%K%P
 Hey!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Hola!
 
 優夏「いづみさーんっ！」%K%P
 Izumi-san!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Izumi-san!
 
 ……背後から、億彦達の声が聞こえてきた。%K%P
 ... I can hear Okuhiko and the others' voices from behind.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...oigo detrás de mí las voces de Okuhiko y los demás.
 
 振り返るオレ。%K%P
 I turn around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me doy la vuelta.
 
 一瞬、注意がそれた。%K%P
 In that instant, my attention slips from Izumi-san to the others.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por un instante dejo de prestarle atención a Izumi-san.
 
 と同時に、いづみさんは強引にオレの腕を振り払った。%K%P
 At that time, Izumi-san shakes off my grip.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y en ese momento se suelta de mi mano.
 
 いづみ「ごめんなさい……」%K%P
 I'm so sorry...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo siento mucho...
 
 いづみさんが再び走り出す。%K%P
 Izumi-san takes off again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san echa a correr de nuevo.
 
 誠「おいっ、待てよ！」%K%P
 WAIT!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡ESPERA!!
 
 オレもすぐにその後を追う。%K%P
 I pursue her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La persigo.
 
 いづみさんはぐんぐんと、森の奥に向かって進んで行った。%K%P
 Izumi-san steadily advances through the forest.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san avanza por el bosque sin detenerse.
 
 草木をかき分け、張り出したこずえをくぐり抜けながら……。%K%P
 She pushes her way through the plants while heading towards a treetop that's sticking out...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aparta las plantas y va hacia la copa de un árbol que asoma al frente...
 
 ──しかし、次の瞬間！%K%P
 —But in the blink of an eye!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Y en un abrir y cerrar de ojos...!
 
 いづみ「！！！」%K%P
 !!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+!!!
 
 いづみさんの姿が…………%K%N
 Izumi-san...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san...
 
 …………消えた。%K%P
 ... disappears.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...desaparece.
 
 まるで神隠しにあったかのように……こつ然と……。%K%P
 It's so sudden... as if she was spirited away...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tan de repente... como si se la hubieran llevado los espíritus...
 
 誠「い……いづみさん！？」%K%P
 I... Izumi-san!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo... ¡¿Izumi-san?!
 
 あわてて駆け寄ったオレが目にしたもの……。%K%N
 I rush over there and then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Corro hacia allá y entonces...
 
 それは……。%K%P
 I see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya veo...
 
 ──いづみさん！！！%K%P
 —Izumi-san!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¡¡Izumi-san!!!
 
 とっさに手を伸ばした。%K%P
 I instantly stretch out my hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estiro la mano al instante.
 
 森の最果てに面した断崖絶壁……。%K%P
 Izumi-san has fallen off a steep cliff at the farthest end of the forest...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al final del bosque, Izumi-san se cayó por un acantilado...
 
 飛び出した木の根をかろうじて、いづみさんは左手でつかんでいた。%K%P
 She barely managed to grab a protruding tree root with her left hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Consiguió agarrarse, a duras penas, a la raíz de un árbol con la mano izquierda.
 
 オレは思い切り、腕を伸ばしてその手に触れた。%K%P
 With all my strength, I reach my arm out, and touch her hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estiro el brazo con todas mis fuerzas y le toco la mano.
 
 限界まで、身を乗り出すようにして手首をつかんだ。%K%P
 I bend myself forward far as I can in order to grab her wrist.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me inclino hacia delante todo lo que puedo para agarrarla por la muñeca.
 
 眼下には、黒々とぬれた大地……。%K%P
 I look down, and see the black, wet ground...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro hacia abajo y veo el suelo, negro y mojado...
 
 目もくらむような高さだった。%K%P
 My eyes get disoriented from the staggering height.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está tan alto que me da vértigo.
 
 いづみ「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 その瞳はおびえきっていた。%K%P
 Her eyes are filled with fear.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san tiene los ojos llenos de miedo.
 
 いづみ「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 オレは答えない。%K%P
 I don't answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No contesto.
 
 答える余裕などなかった。%K%P
 I have no time to answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No tengo tiempo para contestar.
 
 腹ばいになった体がズルズルと滑っていく。%K%P
 I'm lying on my stomach so I can reach her, but all of a sudden, my body begins to slip forward.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estoy tendido boca abajo, y de repente mi cuerpo empieza a resbalar hacia delante.
 
 力を入れて引き上げようにも、支えとなるものが何もない。%K%P
 I've nothing supporting me, since I've put all my strength into pulling her up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Puse todas mis fuerzas en tirar de ella, y no hay nada que me sostenga a mí.
 
 いづみ「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 いづみ「放して……」%K%P
 Let go...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Suéltame...
 
 （──！？）%K%P
 (—!?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(―?!)
 
 いづみ「このままじゃ……」%K%P
 At this rate...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si sigues así...
 
 いづみ「誠くんまで……」%K%P
 Even you will...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...tú también vas a...
 
 （──なに言ってんだよっ！！）%K%P
 (—What are you saying!?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(―¡¿Qué estás diciendo?!)
 
 （──なにバカなこと言ってんだよ！！！）%K%P
 (—Why are you saying something so ridiculous?!!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(―¡¡¿Cómo se te ocurre semejante disparate?!!)
 
 その細い手首を力の限り握りしめた。%K%P
 I'm gripping her thin wrist as tightly as possible.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le aprieto la muñeca delgada con todas mis fuerzas.
 
 ギリギリと砕けるぐらいに奥歯をかんだ。%K%P
 I grind my molars so hard that it feels like they could break.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Rechino los dientes hasta casi rompérmelos.
 
 限界が、近づいている。%K%P
 I'm reaching my limit.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya no aguanto más.
 
 いづみさんの腕から急速に、力が失われていくのを感じた。%K%P
 I feel Izumi-san's arm begin to rapidly lose strength.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento que el brazo de Izumi-san se queda sin fuerzas.
 
 ──と、その直後！%K%P
 —And, right after that!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Y justo entonces...!
 
 グンッ！と凶暴なまでの力が、オレの腕を引いた。%K%P
 Whoosh! She pulls my arm with ferocious strength, propelling me forward.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Fuuu! Una fuerza brutal tira de mi brazo y me arrastra hacia delante.
 
 ふわりと浮かぶような感覚……。%K%P
 I feel like I'm gently floating...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento como si flotara...
 
 何が起こったのかわからずに……%K%N
 I don't know what just happened...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé qué acaba de pasar...
 
 ……オレはただ、%T030黒い空を%T030見%Wて%Wい%Wた%W…%W…%W。%K%P
 ... I just see the black sky...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Solo veo el cielo negro...
 
 ……。%K%N
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 ……。%K%N
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 ……。%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 ズンッ！%K%P
 Slam!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡PUM!
 
 雨に濡れた地面に、冷たく横たわるいづみさんの肢体……。%K%P
 Izumi-san's cold body is stretched out in the soaking wet mud...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El cuerpo frío de Izumi-san está tendido en el barro empapado...
 
 （……あ……%T015ああ……）%K%P
 (... Ah... Aah...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...Ah... Aah...)
 
 （……いづみさんを早く……）%K%P
 (... I need to hurry...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...Tengo que darme prisa...)
 
 （……助けなきゃ……）%K%P
 (... and save Izumi-san...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...y salvar a Izumi-san...)
 
 立ち上がろうとしたのだが、なぜか体が動かない。%K%P
 I try to stand up, but for some reason, my body can't move.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Intento levantarme, pero no sé por qué el cuerpo no se me mueve.
 
 力が入らない。%K%P
 I can't put any strength into it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No tengo fuerzas.
 
 突如、込み上げてくる強烈な吐き気……。%K%P
 Suddenly, I feel intense nausea...
 CN PLACEHOLDER
 RU PLACEHOLDER
+De pronto me dan unas náuseas terribles...
 
 ゴボゴボとすべてを吐き出した。%K%P
 With a loud gurgle, I throw everything up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se me revuelve el estómago y lo vomito todo.
 
 （……血%T030…%W…%Wか%W…%W…）%K%P
 (... It's blood...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...Es sangre...)
 
 真っ赤な鮮血が、水の中に溶けていく……。%K%P
 My bright red blood begins to dissolve into the water...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mi sangre, de un rojo vivo, se va deshaciendo en el agua...
 
 （……いづみさん……）%K%P
 (... Izumi-san...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...Izumi-san...)
 
 （……どうしよう……）%K%P
 (... What...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...¿Qué...)
 
 （……オレ……%T030どう%T015したら%W…%W…%W）%K%P
 (... What... should I do...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...qué... tengo que hacer...?)
 
 粉々に砕けた体に、無理矢理力を入れた。%K%P
 Even though my body feels like it's been smashed into pieces, I force power into it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me siento como si me hubieran hecho pedazos, pero saco fuerzas de donde no las hay.
 
 泥の上を這うようにして、いづみさんのかたわらにすり寄った。%K%P
 I do my best to painfully crawl across the mud until I'm beside Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me arrastro por el barro como puedo, entre dolores, hasta llegar junto a Izumi-san.
 
 いづみ「……まこと……くん……」%K%P
 ... Makoto... kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Makoto... kun...
 
 小さく開かれた口から、かすかな声がこぼれる。%K%P
 I hear a small, faint voice come from her mouth.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De su boca sale una voz pequeña, muy débil.
 
 いづみ「もういちど……」%K%P
 I wanted...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Quería...
 
 いづみ「……もういちど……」%K%P
 ... to see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...ver...
 
 いづみ「見たかったね……」%K%P
 the stars with you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...las estrellas contigo...
 
 いづみ「………………………………星……」%K%P
 ... just one more time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...solo una vez más...
 
 いづみさんがゆっくりと、まぶたを閉じていく……。%K%P
 Izumi-san slowly begins to close her eyes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los ojos de Izumi-san se van cerrando...
 
 （──いづみさん！）%K%P
 (—Izumi-san!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(―¡Izumi-san!)
 
 叫ぼうとして……%K%N
 I try to scream this out...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Intento gritar...
 
 ……けれど、言葉の代わりに口からあふれたのは大量の……赤い血だった。%K%P
 ... But instead of words coming out of my mouth... overflowing blood comes out instead.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...pero, en lugar de palabras, de la boca me sale sangre a borbotones.
 
 雨にまみれ、泥にまみれ、鮮血にまみれながら、オレはいづみさんの体を抱きしめた。%K%P
 I embrace Izumi-san's body while covered in rain, mud, and blood.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Abrazo el cuerpo de Izumi-san, cubierto de lluvia, de barro y de sangre.
 
 （ねえ……）%K%P
 (Hey...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Oye...)
 
 （……起きてよ……）%K%P
 (... Wake up...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...Despierta...)
 
 （起きてよ……いづみさん……）%K%P
 (Wake up... Izumi-san...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Despierta... Izumi-san...)
 
 （……星……）%K%P
 (... The stars...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...Las estrellas...)
 
 （見ようよ……）%K%P
 (I want to see...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Quiero ver...)
 
 （一緒に見ようよ！　いづみさん！！）%K%P
 (The stars with you, Izumi-san!!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡¡...las estrellas contigo, Izumi-san!!)
 
 強く……抱きしめれば抱きしめるほど、張り裂けるような激痛に襲われた。%K%P
 I embrace her tighter than I've ever held anything ever before, as I am assaulted with intense pain that feels like it's splitting me apart.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La abrazo como nunca he abrazado a nadie, con un dolor tan intenso que parece partirme en dos.
 
 しかし……%K%P
 However...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin embargo...
 
 ……いづみさんはもはや、動かない。%K%P
 ... Izumi-san has already stopped moving.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Izumi-san ya no se mueve.
 
 重く垂れ下がった右の手の平には、小さな光の欠片（かけら）が握りしめられていた。%K%P
 Her heavily dangling palm is clutching onto a small fragment of light.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la mano, que le cuelga pesada, sujeta un pequeño fragmento de luz.
 
 ──鈴。%K%N
 —The bell.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―La campana.
 
 あの『鈴』だ……。%K%P
 It's that “bell”...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es aquella “campana”...
 
 やがて手の平から、そうっとすり抜けるようにして……%K%P
 Before long, the bell begins to quietly slip out of her palm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Poco a poco, la campana se le va resbalando de la mano...
 
 ……鈴は……%K%P
 ... It then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...y entonces...
 
 ……こぼれ落ちた。%K%P
 ... slips out and falls.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...cae.
 
 徐々に薄れていく意識の中、オレはいづみさんの背中に泣きすがりながら、小刻みに体を震わせていた。%K%P
 I tearfully cling to Izumi-san's back as the trembling of my body gradually intensifies.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me aferro llorando a Izumi-san, y el cuerpo me tiembla cada vez más.
 
 腕の中に、冷たく濡れた肌の感触……。%K%P
 In my arms, I can feel her cold, wet skin...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento entre mis brazos su piel, fría y mojada...
 
 透き通るようないづみさんのほほは、触れたら壊れてしまいそうなほどに、はかなく見えた。%K%P
 Looking at her ghastly pale, almost transparent cheeks, I feel like she might shatter into a thousand pieces if I touched her cheek.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiene las mejillas pálidas, casi transparentes. Siento que, si las toco, se van a romper en mil pedazos.
 
 それはあたかも、ガラス細工の人形のようで……。%K%P
 As if she were a doll made of glass...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como si fuera una muñeca de cristal...
 
 いづみ「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 いづみ「私ね……」%K%P
 I...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo...
 
 いづみ「私……」%K%P
 I...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo...
 
 いづみ「好きなの……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 いづみ「誠くんのことが……」%K%P
 I love you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te amo...
 
 あの展望公園で……%K%N
 At Viewpoint Park...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En el Parque Mirador...
 
 満天の星空の下で……%K%N
 Under the starry sky...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bajo las estrellas...
 
 いづみさんは、そう言ってくれた。%K%P
 Izumi-san told me that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Izumi-san me lo dijo.
 
 （……なのに……オレは……）%K%P
 (... Even so... I...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...Y yo...)
 
 （……オレは伝えることが……できなかった……）%K%P
 (... I wasn't able... to tell her...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...no fui capaz... de decirle...)
 
 （……オレもいづみさんのことが……）%K%P
 (... that I also felt the same for her...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...que yo también sentía lo mismo...)
 
 （……好きだったのに……）%K%P
 (... Even though...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...Y eso que...)
 
 （……大好きだったのに……）%K%P
 (... I loved her...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...la amaba...)
 
 どうして……言ってやらなかったんだよ！！%K%P
 Why... didn't I tell her!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Por qué... no se lo dije?!
 
 誠「どうして%W…%W…%W」%K%P
 Why...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué...?
 
 重く沈み込むような声が、虚しく宙をただよった。%K%P
 My hoarse voice alone fills this empty void.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Solo mi voz ronca llena este vacío.
 
 深い悲しみと自分に対する激しい憤りが、どんどんどんどんと膨れ上がっていった。%K%P
 My sadness and self-loathing rapidly become more and more profound.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La tristeza y el odio que siento por mí mismo son cada vez más profundos.
 
 張り裂けんばかりの熱い怒りは、オレの中から理性を奪った。%K%P
 This hot rage overwhelms me and brutally snatches away my sense of reasoning.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una rabia ardiente me arrolla y me arranca de golpe la razón.
 
 理性を失ったオレは、すでにオレではなくなってしまっていた。%K%P
 I feel as if I've lost my sense of self.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es como si ya no fuera yo.
 
 殴りつけるようなどしゃ降りの中……%K%P
 In the middle of the pelting rain...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En medio del aguacero...
 
 ……オレはやがて……%K%N
 ... I soon...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...poco a poco...
 
 ……意識を……%T030失%Wっ%Wた%W…%W…。%K%P
 ... Lose... consciousness...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...pierdo... el conocimiento...
 

@@ -2,2509 +2,3011 @@
 As I wake up, I kick the covers off the bed with all my strength.
 CN PLACEHOLDER
 Проснувшись, я изо всех сил потянулся на кровати.
+Al despertar, aparto las cobijas de una patada con todas mis fuerzas.
 
 しばし茫然として虚空を眺める。%K%P
 Still half asleep, I blankly stare into space.
 CN PLACEHOLDER
 Всё ещё в полудрёме я какое-то время тупо смотрю в никуда.
+Todavía medio dormido, me quedo mirando al vacío.
 
 見たことのある……%T030天井……。%K%P
 It's a familiar... ceiling...
 CN PLACEHOLDER
 Такой знакомый... %T030потолок...
+Es un techo... que conozco...
 
 気がつけば、体中がぐっしょりと汗に覆われていて、やけに冷たかった。%K%P
 I realize I'm freezing, my body soaked with sweat all over.
 CN PLACEHOLDER
 Придя в себя, я понял, что весь в холодном поту.
+Estoy helado, con todo el cuerpo empapado en sudor.
 
 オレは大きく息を吸い込み、そして静かに吐き出した。%K%P
 I take a deep breath and slowly exhale.
 CN PLACEHOLDER
 Я глубоко вдохнул, затем медленно выдохнул.
+Respiro hondo y suelto el aire lentamente.
 
 杉の木の温かい香りが、鼻腔の奥から脳の中心へと沁み込んでいく。%K%P
 The warm scent of wood goes through my nose and fills my head.
 CN PLACEHOLDER
 Тёплый аромат кедра свкозь ноздри проник прямо в мою голову.
+El cálido olor a madera me entra por la nariz y me llena la cabeza.
 
 これを３回繰り返したおかげで…………。%K%P
 It takes me three more breaths until...
 CN PLACEHOLDER
 Трижды повторив эту процедуру...
+Respiro otras tres veces, y entonces...
 
 誠「え……？」%K%P
 Huh...?
 CN PLACEHOLDER
 Чего?...
+¿Eh...?
 
 誠「こ、ここは……」%K%P
 T-This is...
 CN PLACEHOLDER
 Э-это...
+E-Esto es...
 
 誠「ロッジ……」%K%P
 The lodge...
 CN PLACEHOLDER
 Домик...
+El albergue...
 
 誠「……ロッジじゃないかぁ！」%K%P
 ... This is the lodge, isn't it!?
 CN PLACEHOLDER
 ...Это же домик!
+...¡¿Este es el albergue, no?!
 
 弾かれたようにベッドから飛び退く。%K%P
 I quickly jump out of the bed.
 CN PLACEHOLDER
 Я резко подскочил с футона.
+Salto de la cama.
 
 床の中央に立ち、部屋の中をぐるりと見回した。%K%P
 I stand in the center of the room, and look around.
 CN PLACEHOLDER
 Затем встал посреди комнаты и оглянулся.
+Me paro en el centro del cuarto y miro a mi alrededor.
 
 （間違いない……）%K%P
 (There's no mistaking it...)
 CN PLACEHOLDER
 (Ошибки быть не может...)
+(No hay duda...)
 
 （ここはオレの寝室だ！）%K%P
 (This is my bedroom!)
 CN PLACEHOLDER
 (Это моя спальня!)
+(¡Este es mi cuarto!)
 
 どういうことだ？%K%P
 What's going on?
 CN PLACEHOLDER
 Что же это творится?
+¿Qué está pasando?
 
 じゃあ……じゃあ……今さっきまで見ていた夢は……。%K%P
 Then... Then... the dream I had just now...
 CN PLACEHOLDER
 Тогда... тогда... тот сон, что я только что видел...
+Entonces... Entonces... el sueño que acabo de tener...
 
 ──違う！%K%N
 —That's wrong!
 CN PLACEHOLDER
 – Не так!
+―¡No!
 
 ──違うよ！　何言ってんだ、オレは！%K%P
 —That's wrong! What the hell am I saying!?
 CN PLACEHOLDER
 – Всё не так! Что я вообще такое говорю?!
+―¡No, no es eso! ¡¿Qué estoy diciendo?!
 
 ──あれは『夢』なんかじゃない！！%K%N
 —That wasn't a “dream”!!
 CN PLACEHOLDER
 – Это точно был не «сон»!
+―¡¡No fue un “sueño”!!
 
 ──『夢』なんかじゃなくてっ……%K%P
 —There's no way in hell that was a “dream”...
 CN PLACEHOLDER
 – Чёрт возьми, быть не может, что мне это «снилось»...
+―No puede haber sido un “sueño”...
 
 突然！　鼓膜を突き破るような大音響を聞いた！%K%P
 Suddenly, I hear a sound as violent as a gunshot!
 CN PLACEHOLDER
 И тут я услышал громкий звук, который, казалось, пронзил мои барабанные перепонки!
+¡De repente, se oye un ruido fuerte como un disparo!
 
 振り返ると、そこに立っていたのは……%K%N
 I turn around, and standing there, I see...
 CN PLACEHOLDER
 Я обернулся и увидел...
+Me doy la vuelta, y ahí veo a...
 
 立っていたのは……………………………。%K%P
 I see...
 CN PLACEHOLDER
 Увидел...
+Ya veo...
 
 優夏「ど……どういうこと！？」%K%P
 Wh... What's going on!?
 CN PLACEHOLDER
 Да что это такое?!
+¡¿Q-Qué está pasando?!
 
 優夏「どうして……！？」%K%P
 Why...!?
 CN PLACEHOLDER
 Почему?!
+¡¿Por qué...?!
 
 この光景……%T030この光景は、確か……。%K%P
 This scene... it's definitely...
 CN PLACEHOLDER
 Эта сцена... %T030Она точно...
+Esta escena... No hay duda, es...
 
 ふと、オレは腕時計に目をやった。%K%P
 I quickly look at my watch.
 CN PLACEHOLDER
 Я резко взглянул на свои часы.
+Miro enseguida el reloj.
 
 『１日　ＭＯＮ　０９：１９』%K%P
 “1 MON 9:19 A.M.”
 CN PLACEHOLDER
 Первое число, понедельник, 9:19 утра.
+“1 LUN 9:19 A.M.”
 
 ……１日。%K%P
 —1st.
 CN PLACEHOLDER
 ...Первое число.
+―El 1.
 
 ──%T015１日%T015！？！？！？%K%P
 —1st!?!?!?
 CN PLACEHOLDER
 – %T015Первое...%T015число?!
+―¡¡¡¿¿¿El 1 de abril???!!!
 
 誠「そんな……バカな……」%K%P
 That's... impossible...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso es... imposible...
 
 優夏「……？」%K%P
 ...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh...?
 
 （どういうことだ？）%K%P
 (What's the meaning of this?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Qué quiere decir esto?)
 
 （何が起きたんだ？）%K%P
 (What happened?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Qué pasó?)
 
 （どうしてオレは、ここに？）%K%P
 (Why am I here?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Por qué estoy aquí?)
 
 激しく取り乱していた。%K%P
 I don't understand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No lo sé.
 
 思考が断片化して、うまく意識を統一することができない。%K%P
 My mind is thrown into extreme confusion.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tengo la cabeza hecha un lío tremendo.
 
 誠「ご、ごめん、優夏……」%K%P
 S-Sorry, Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+P-Perdón, Yuka...
 
 入り口に立ち塞がった優夏を強引に押し退け、オレはリビングへと踊り出た。%K%P
 I brush past Yuka, and head for the living room.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Paso junto a Yuka y voy a la sala.
 
 億彦「やあ！」%K%P
 Hey!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Hola!
 
 そこには億彦がいた。%K%P
 Okuhiko is already there.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko ya está ahí.
 
 ソファにふんぞり返って、タバコを……%K%P
 He's lounging on the sofa, smoking...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está tirado en el sofá, fumando...
 
 ……タバコを吸っている？%K%P
 ... Smoking a cigarette?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Fumando?
 
 今まで、億彦がタバコを吸っているところなど、１度も見たことがなかった。%K%P
 Up until now, I've never seen Okuhiko in the middle of smoking before.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hasta ahora nunca había visto fumar a Okuhiko.
 
 だが、今はそんなことはどうでもいい！%K%P
 But none of that matters right now!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pero eso ahora no importa!
 
 オレはツカツカと億彦の元へと歩み寄ると、いきなり奴の胸ぐらをつかんで立ち上がらせた。%K%P
 I briskly walk over to Okuhiko, suddenly grab him by the collar, and force him to get up to his feet.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Voy hacia él a paso rápido, lo agarro del cuello de la camisa y lo obligo a levantarse.
 
 億彦「な、なにするんだよ、石原ぁ……」%K%P
 Wh-What the hell are you doing, Ishihara...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Q-Qué diablos haces, Ishihara...?
 
 誠「うるせぇー！　いいから黙ってオレの質問に答えろ！」%K%P
 Shut up! Just shut your mouth and answer my question!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Cállate! ¡Cállate y contesta a lo que te pregunto!
 
 億彦「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「今日は、何日だ？」%K%P
 What's today's date?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué fecha es hoy?
 
 億彦「……えっ？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 誠「今日は何日だって聞いてんだよ！」%K%P
 I'm asking you what today's date is!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Te pregunto qué día es hoy!
 
 億彦「い、石原ぁ……からかってるのかい？」%K%P
 I-Ishihara... Are you joking?
 CN PLACEHOLDER
 RU PLACEHOLDER
+I-Ishihara... ¿Es una broma?
 
 誠「質問に答えろ！！」%K%P
 Answer the goddamn question!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Que contestes, maldición!!
 
 億彦「……４月……１日……だ」%K%P
 ... It's... April... 1st.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Es... 1... de abril...
 
 やっぱり……。%K%P
 As I thought...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me lo imaginaba...
 
 やっぱりそうなのか……。%K%P
 As I thought, that really was it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo que me temía...
 
 だけど……どうして……？%K%P
 But... why...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero... ¿por qué...?
 
 億彦「な、なぁ、石原……いいかげん、放してもらえないかな……」%K%P
 H-Hey, Ishihara... Cut it out and please let me go...
 CN PLACEHOLDER
 RU PLACEHOLDER
+O-Oye, Ishihara... Ya basta. Suéltame, por favor...
 
 億彦の、おびえるような目。%K%P
 Okuhiko's eyes are filled with fear.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko tiene los ojos llenos de miedo.
 
 オレはその目を、キッとにらみつけた。%K%P
 I glare at them.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le clavo la mirada.
 
 億彦「な、なんだよぉ……」%K%P
 Wh-What is it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Q-Qué pasa...?
 
 億彦「僕がいったい、何したって言うんだ……？」%K%P
 What did I do wrong...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué hice yo...?
 
 誠「何した、だと！？」%K%P
 What, you ask!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Que qué hiciste?!
 
 誠「ひとのことを、さんざん………………」%K%P
 Are you seriously telling me that you have no idea...!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Me estás diciendo en serio que no lo sabes...?!
 
 億彦「……？」%K%P
 ...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh...?
 
 誠「なるほどな……」%K%P
 Oh, I get it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, ya entiendo...
 
 誠「そういうことか……」%K%P
 So that's it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, con razón...
 
 誠「こりもせず、またオレのことをだまそうと……」%K%P
 You thought I hadn't learned from experience, so you're trying to deceive me again...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Creíste que no había aprendido la lección, así que estás intentando engañarme otra vez...
 
 誠「そうなんだろっ！？　おいっ！？」%K%P
 Isn't that right!? Huh!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿No es así?! ¡¿Eh?!
 
 億彦「な、な、なんのことだか……僕には……」%K%P
 Wh-Wh-What are you talking about... I...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿D-D-De qué hablas...? Yo...
 
 誠「とぼけんなよ！」%K%P
 Don't play dumb!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No te hagas el tonto!
 
 億彦「わ、わかった……わかったよ……」%K%P
 I-I get it... I get it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y-Ya está bien... Está bien...
 
 億彦「言えばいいんだろ、言えば……」%K%P
 I'll talk, I'll talk...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Voy a hablar, voy a hablar...
 
 億彦「だけどほんとに……だましてなんかいないはずだよ」%K%P
 But honestly... I haven't deceived you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, de verdad... yo no te engañé.
 
 億彦「少なくとも僕は、まだ、だましてない……」%K%P
 At the very least, I haven't deceived you yet...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al menos, todavía no te he engañado...
 
 誠「……まだ？　まだってどういうことだよ！？」%K%P
 ... ‘Yet’? What do you mean by ‘yet’!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿‘Todavía’? ¡¿Cómo que ‘todavía’?!
 
 胸ぐらをつかんだ腕に、さらに力をこめた。%K%P
 I tighten my grip on his collar.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le aprieto más el cuello de la camisa.
 
 億彦「だ、だからぁ、これからだまそうと思ってたことは事実だけれど……」%K%P
 A-As I was saying, it's a fact that I was planning to try to deceive you in the future, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-A ver, es verdad que tenía pensado engañarte más adelante, pero...
 
 億彦「……まだ……実行には移していないってことさ……」%K%P
 ... I still... haven't gotten around to executing it yet...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...todavía... no lo he puesto en marcha...
 
 誠「まわりくどい言い方すんじゃねぇよ！」%K%P
 Quit being so vague!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Habla claro!
 
 誠「全然意味わかんねぇよ！」%K%P
 I don't understand you at all!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No entiendo nada de lo que dices!
 
 億彦「ぼ、ぼくだってわからないよぉ」%K%P
 I-I don't understand either.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y-Yo tampoco entiendo nada.
 
 億彦「だいたい石原は、どうして知ってるんだい？」%K%P
 In the first place, how did you know about it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para empezar, ¿tú cómo te enteraste?
 
 （こ、こいつ……）%K%P
 (D-Damn him...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(M-Maldito...)
 
 （この期に及んで、まだシラを切るつもりか……）%K%P
 (He's planning on still playing dumb this late into the game...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿A estas alturas todavía piensa seguir haciéndose el tonto...?)
 
 ハラワタが煮えくり返っていたが……まあ、いい。%K%P
 My innards feel like they're boiling with rage... Well, whatever.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me hierve la sangre... Bueno, da igual.
 
 こんな奴にかまっていても時間のムダだ。%K%P
 Talking to him is just a waste of time.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hablar con él es una pérdida de tiempo.
 
 （それよりも今は……）%K%P
 (More importantly, right now...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Ahora hay algo más importante...)
 
 オレは億彦を突き飛ばすと、疾風のような素早さで、玄関を飛び出した。%K%P
 I thrust Okuhiko away, and rush out the front door with the swiftness of a gale.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aparto a Okuhiko de un empujón y salgo por la puerta principal como un vendaval.
 
 行き先は決まっている。%K%N
 I've decided on my destination.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya sé adónde voy.
 
 もちろん、ルナビーチだ。%K%P
 Obviously, it's Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A Lunabeach, claro.
 
 いづみさんの安否を、まずは確かめなければならない。%K%P
 First, I've got to confirm Izumi-san's safety.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo primero es comprobar que Izumi-san está bien.
 
 今日は４月１日……%K%N
 Today is April 1st...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hoy es 1 de abril...
 
 ……なんてことを、オレが信じると思ったら大間違いだ。%K%P
 ... I'd have to be a complete idiot to believe that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Tendría que ser un completo idiota para creérmelo.
 
 恐らく真相は、こういうことなんだろう。%K%P
 It's most likely that in reality, things went like this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Seguro que lo que pasó en realidad fue esto.
 
 あのとき……あの崖から落ちたとき、オレは奇跡的に一命を取りとめた。%K%P
 Back then... I managed to miraculously survive falling off that cliff.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aquella vez... me caí por el acantilado, y sobreviví de milagro.
 
 病院に運ばれたか、どうしたのかは知らないが、とにかく、オレは意識不明のまま、何者かの手によってロッジに運ばれた。%K%P
 My unconscious body was taken to the hospital and was afterwards brought back to the lodge somehow by somebody.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me llevaron inconsciente al hospital, y después alguien me trajo de vuelta al albergue.
 
 その後、億彦は……%K%P
 After that, Okuhiko thought...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces Okuhiko pensó...
 
 『オレが意識を取り戻した時に、その日が４月１日であるようなフリをしよう』%K%P
 “When he regains consciousness, I'll pretend as if that day were April 1st.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Cuando recobre el conocimiento, voy a hacer como si fuera 1 de abril.”
 
 ……と、たくらんだ。%K%P
 ... and decided to trick me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...y decidió engañarme.
 
 『今日は４月１日……じゃあオレはまさか、タイムスリップを！？』%K%P
 “Today is April 1st... Then I must have time traveled!”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Hoy es 1 de abril... ¡Entonces, viajé en el tiempo!”
 
 そんなふうにして、オレがうろたえるとでも思ったのだろう。%K%P
 If I didn't have a stronger grasp on my mind, I probably would have thought that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con una mente un poco menos firme, seguro que me lo habría creído.
 
 目的は……わからない。%K%P
 But I don't know his goal...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo que no sé es para qué lo hace...
 
 ただからかっているだけなのか？　それとも何か、別の意図があるのか？%K%P
 Is he just trying to play a prank on me? Or does he have some other intention?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Será solo una broma pesada? ¿O tendrá alguna otra intención?
 
 そう言えば、あの日……億彦はこんなことを言っていた。%K%P
 Now that I think about it, on the 6th... Okuhiko said this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora que lo pienso, el día 6... Okuhiko dijo esto:
 
 億彦「なにも僕らは、石原をからかっていたわけじゃない」%K%P
 It's not like we were doing any of it to ridicule you, Ishihara.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No lo hicimos para burlarnos de ti, Ishihara.
 
 億彦「ある合理的な目的の為に、どうしても、やらざるを得なかったんだ」%K%P
 We were forced to do it for a logical goal.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No nos quedó más remedio. Teníamos un objetivo lógico.
 
 （合理的な、目的……？）%K%P
 (A logical goal...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Un objetivo lógico...?)
 
 まあ、億彦のことだから、どうせ下らない目的なんだろう。%K%P
 Well, knowing Okuhiko, it's probably something stupid.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, tratándose de Okuhiko, seguro que es alguna tontería.
 
 いずれにせよ、億彦は何とかして、オレに『タイムスリップなどという馬鹿げた現象』を信じ込ませようと画策した。%K%P
 At any rate, Okuhiko had planned in some fashion to attempt to make me firmly believe in the ridiculous notion of time travel.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El caso es que Okuhiko planeó de alguna manera hacerme creer en algo tan absurdo como viajar en el tiempo.
 
 ごていねいに、腕時計の日付まで変えて……。%K%P
 He must have carefully changed the date on my watch...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hasta tuvo el cuidado de cambiarme la fecha del reloj...
 
 これまでのことを考えれば、そんな手の込んだことをしていたとしても、何ら不思議ではない。%K%P
 When I think of everything that's happened up until now, I realize that none of it is a mystery, no matter how complex it may seem.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pensándolo así, nada de lo que ha pasado es un misterio, por complicado que parezca.
 
 むしろ、そう考えるのが、最も理にかなっているように思えた。%K%P
 At least, that's the most logical explanation I've got so far.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al menos, por ahora es la explicación más lógica que tengo.
 
 だけど……%K%P
 However...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin embargo...
 
 ……それだけではわからないことがある。%K%P
 ... There's just one thing I still don't know.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Pero hay una cosa que todavía no sé.
 
 そう！　いづみさんのことだ！%K%P
 That's right! Izumi-san!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Eso es! ¡Izumi-san!
 
 オレと同じように、いづみさんも助かったのだろうか？%K%P
 Was Izumi-san saved, just like me?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Se habrá salvado Izumi-san, igual que yo?
 
 （頼む……）%K%P
 (Please...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Por favor...)
 
 （──生きててくれ！　いづみさん！）%K%P
 (—Be alive, Izumi-san!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(―¡Que estés viva, Izumi-san!)
 
 強く念じながら、ルナビーチに向かって走り続けた。%K%P
 I continue to run to Lunabeach while praying with all my heart.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sigo corriendo hacia Lunabeach, rezando con toda mi alma.
 
 と、そのとき……。%K%N
 Suddenly...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y de repente...
 
 道の向こうから、こちらに向かって駆けて来る人影を見つけた。%K%P
 From the opposite end of the road, I spot someone running this way.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Veo a alguien que viene corriendo desde el otro lado de la carretera.
 
 透き通るような白い肌……深いオレンジ色のエプロン……。%K%P
 The person has nearly transparent white skin... and is wearing a deep orange apron...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiene la piel blanca, casi transparente... y lleva un delantal de color naranja intenso...
 
 まさか……！？%K%P
 Is that...!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿No es...?!
 
 誠「い、いづみさん！」%K%P
 I-Izumi-san!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡I-Izumi-san!
 
 いづみ「誠くん！！」%K%P
 Makoto-kun!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Makoto-kun!!
 
 声を震わせながら、いづみさんがオレの胸に飛び込んで来る。%K%P
 As her voice trembles, Izumi-san plunges into my chest.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con la voz temblorosa, Izumi-san se lanza a mis brazos.
 
 オレは、その細い体をしっかりと抱きとめた。%K%P
 I hold her thin body firmly in my arms.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Abrazo con fuerza su cuerpo delgado.
 
 いづみさんの……ぬくもり……。%K%P
 I can feel Izumi-san's... warmth...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento... el calor... de Izumi-san...
 
 やわらかな髪の……香り……。%K%P
 I can smell the scent... of her soft hair...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento el aroma... de su pelo suave...
 
 オレの胸に顔をうずめながら、いづみさんはしくしくと、しくしくと、声を殺して泣いていた。%K%P
 Izumi-san buries her face in my chest as she quietly sobs.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san hunde la cara en mi pecho y solloza en silencio.
 
 今、ここにいるオレの存在を確かめるかのように、強く、激しく、オレの体を抱きしめていた。%K%P
 She embraces my body strongly, intensely, as if to confirm that I really exist right here, right now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me abraza muy fuerte, como para asegurarse de que de verdad estoy aquí, en este momento.
 
 いづみ「誠く〜ん……誠く〜ん……」%K%P
 Makoto-kun... Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun... Makoto-kun...
 
 すすり泣く声の間に、必死になって何かを伝えようとしている。%K%P
 In between her sobs, she desperately tries to tell me something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entre sollozos, intenta desesperadamente decirme algo.
 
 その想いにこたえようと、オレもいづみさんの体をきつく抱き返した。%K%P
 I respond by returning her embrace tightly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo le respondo abrazándola con fuerza.
 
 いづみ「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 いづみ「よかった……」%K%P
 I'm so glad...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué alegría...
 
 いづみ「私……私……」%K%P
 I... I...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo... yo...
 
 いづみ「誠くんが……」%K%P
 I'm so glad that you're...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué alegría que estés...
 
 いづみさんの吐息が、胸にしみた。%K%P
 Izumi-san's breaths permeate through my chest.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento la respiración de Izumi-san en el pecho.
 
 あたたかな吐息……。%K%P
 Those breaths are warm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es una respiración cálida...
 
 生きていることの……証し……。%K%P
 They're the proof... that she's alive...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La prueba... de que está viva...
 
 誠「大丈夫。大丈夫だよ、いづみさん」%K%P
 It's all right. It's all right, Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tranquila. Tranquila, Izumi-san.
 
 誠「そう簡単に、死んでたまるか……」%K%P
 There's no way that I'll die that easily...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo no me muero tan fácilmente...
 
 いづみ「……ごめん……なさい……」%K%P
 ... I'm... so sorry...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Per... dóname...
 
 いづみ「……ごめんな……さい……」%K%P
 ... I'm so... sorry...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Perdó... name...
 
 一陣の春風が吹いた。%K%P
 A gust of spring breeze blows by.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sopla una ráfaga de brisa primaveral.
 
 木々の緑がさらさらと揺れた。%K%P
 The trees all sway in the breeze.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los árboles se mecen con la brisa.
 
 遠く、森のように花をつけた桜並木が見えた。%K%P
 I see cherry blossom petals fall from far away.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A lo lejos veo caer pétalos de cerezo.
 
 海原を吹きわたる風は、桃色に淡く染まっていた。%K%P
 The wind blowing across the sea is dyed pink.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El viento que cruza el mar se tiñe de rosa.
 
 誠「いづみさん……」%K%P
 Izumi-san...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san...
 
 誠「謝ったりなんか、しなくていいよ……」%K%P
 You don't have to apologize for anything...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No tienes que disculparte de nada...
 
 いづみ「だけど……だけど……」%K%P
 But... But...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero... Pero...
 
 誠「オレは、嬉しいから……」%K%P
 I'm just happy...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo estoy feliz...
 
 誠「いづみさんがいてくれるだけで……」%K%P
 ... That you're alive, Izumi-san...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...de que estés viva, Izumi-san...
 
 誠「それだけで……嬉しいから……」%K%P
 That alone... makes me happy...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con eso... me basta para ser feliz...
 
 いづみさんは泣き続けた。%K%P
 Izumi-san continues to cry.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san sigue llorando.
 
 オレの胸の中で、いつまでもいつまでも泣き続けた。%K%P
 She continues to cry in my chest for a long, long time.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llora contra mi pecho durante mucho, mucho tiempo.
 
 その涙がかれるまで、ずっとこうしていようと思った。%K%P
 Until her crying finally ceases, I can only think about this one thing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hasta que por fin deja de llorar, yo solo puedo pensar en una cosa.
 
 今、この瞬間、いづみさんのそばにいられることが、オレにとっては無上の……悦びだったから……。%K%P
 Being by Izumi-san's side right now, in this very moment, is my greatest... joy...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estar ahora mismo al lado de Izumi-san, en este preciso instante, es para mí la mayor... de las alegrías...
 
 ………………。%N…………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 
 いづみさんがようやく落ち着きを取り戻した頃には、すでに太陽は南の空にあった。%K%P
 By the time Izumi-san finally calms down, the sun is already in the southern sky.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando por fin se calma, el sol ya está en lo alto, hacia el sur.
 
 オレといづみさんは、ガードレールにもたれながら、銀色に輝く海を見ていた。%K%P
 Izumi-san and I look out at the shining, silvery sea while hanging on to the guardrail.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san y yo, apoyados en la baranda, miramos el mar plateado y reluciente.
 
 いったい何から話したらいいのかわからない。%K%P
 I don't know what to talk about first, or if it's okay to even speak.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé de qué hablar primero, ni si está bien que diga algo.
 
 聞かなければいけないことが、あまりにも多すぎた。%K%P
 I have way too many things that I need to ask her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tengo demasiadas cosas que preguntarle.
 
 誠「いづみさん？」%K%P
 Izumi-san?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y tú, Izumi-san?
 
 いづみ「……ん？」%K%P
 ... Hmm?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Mmm?
 
 誠「お店……どうしたんですか？」%K%P
 What... about the shop?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y... el local?
 
 ひとまず、当たり障りの無い話から、始めることにした。%K%P
 For now, I decide to just start off with a safe, simple topic.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Decido empezar por algo sencillo, sin riesgos.
 
 いづみ「くるみに、頼んできたの」%K%P
 Kurumi's watching it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo está cuidando Kurumi.
 
 誠「そっかぁ……くるみに……」%K%P
 I see... Kurumi is, huh...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya veo... Kurumi...
 
 いづみ「うん」%K%P
 Yes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí.
 
 誠「でも、いづみさん？」%K%P
 But Izumi-san?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, Izumi-san...
 
 誠「くるみ……学校は？」%K%P
 Doesn't Kurumi... have school soon?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Kurumi... no empezaba ya las clases?
 
 いづみ「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみさんは、押し黙ってしまった。%K%P
 Izumi-san keeps silent.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san no dice nada.
 
 下くちびるをきゅっとかみ、顔をうつむけ、頭をゆっくりと左右に振った。%K%P
 She bites her lower lip and hangs her head down before shaking it slowly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se muerde el labio, baja la cabeza y la mueve despacio de un lado a otro.
 
 いづみ「わからないの……」%K%P
 I don't know...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No lo sé...
 
 誠「……えっ？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 いづみ「あのとき、何が起きたのか……」%K%P
 What happened back then...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué fue lo que pasó aquella vez...?
 
 いづみ「今私達が、どういう状況に置かれているのか……」%K%P
 What kind of situation have we been put in now...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿En qué situación estamos ahora...?
 
 いづみ「全然……わからないの……」%K%P
 I don't know... any of it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No lo sé... No sé nada...
 
 誠「？？？」%K%P
 ???
 CN PLACEHOLDER
 RU PLACEHOLDER
+???
 
 いづみ「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 いづみ「今日が何日か……知ってるでしょ？」%K%P
 You know what day... today is, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tú sabes... qué día es hoy, ¿verdad?
 
 誠「いや……正確にはわからないよ」%K%P
 No... honestly, I don't.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... La verdad es que no.
 
 誠「まだＴＶも、新聞も、見てないし……」%K%P
 I still haven't watched TV or read a newspaper...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todavía no he visto la tele ni leído el periódico...
 
 誠「どれぐらいの間、意識を失ってたのか……」%K%P
 I don't know how long I've been unconscious for...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé cuánto tiempo estuve inconsciente...
 
 いづみ「そう……」%K%P
 I see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya veo...
 
 いづみさんは小さくつぶやくと、オレの左手首をそっとつかんだ。%K%P
 Izumi-san quietly mutters this, and gently takes my left wrist.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo dice en voz baja, y me toma con suavidad la muñeca izquierda.
 
 いづみ「この腕時計……確か日付表示も、あったわよね？」%K%P
 This watch... it shows the date, doesn't it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Este reloj... marca la fecha, ¿verdad?
 
 誠「あ、ああ……あるけど……でも……」%K%P
 Y-Yeah... it does... but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+S-Sí... la marca... pero...
 
 いづみ「何日に、なってる？」%K%P
 What day is it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué día es?
 
 誠「違うんだよ。この日付は、億彦が……」%K%P
 No, wait. If you're talking about the date, Okuhiko...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, espera. Si hablas de la fecha, Okuhiko...
 
 いづみ「億彦くんが？」%K%P
 What about Okuhiko-kun?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué pasa con Okuhiko-kun?
 
 誠「だから億彦が、またオレのことをだまそうとして……」%K%P
 Okuhiko's trying to deceive me again...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko quiere engañarme otra vez...
 
 いづみ「時計の日付を、変えた？」%K%P
 Okuhiko changed the date on your watch?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Okuhiko-kun te cambió la fecha del reloj?
 
 誠「……うん」%K%P
 ... Yeah.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí.
 
 いづみ「それで、億彦くんは、何て言ってたの？」%K%P
 And what did Okuhiko-kun say?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y qué te dijo él?
 
 誠「あいつは認めたよ、あっさりとね……」%K%P
 He quickly admitted it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo admitió enseguida...
 
 誠「オレのことをだまそうと思ってた、って……」%K%P
 He said that he had planned to deceive me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dijo que tenía pensado engañarme...
 
 いづみ「『だまそうと思ってた』……そう言ったのね？」%K%P
 ‘Planned to deceive you’... He said that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Que ‘tenía pensado engañarte’...? ¿Eso dijo?
 
 誠「う、うん……」%K%P
 Y-Yeah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+S-Sí...
 
 いづみ「他には？」%K%P
 Anything else?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y algo más?
 
 誠「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 いづみ「他に億彦くんは、何て言ってた？」%K%P
 Did Okuhiko-kun say anything else?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Okuhiko-kun no dijo nada más?
 
 いづみさんは、まっすぐにオレのことを見つめていた。%K%P
 Izumi-san looks straight at me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san me mira a los ojos.
 
 なんだか、複雑な感情のこもった瞳だった。%K%P
 Her pupils look like they're filled with complex emotions.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En los suyos parece haber una mezcla de emociones.
 
 誠「いづみさん……いったい何が言いたいんだよ？」%K%P
 Izumi-san... just what do you want to say?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san... ¿adónde quieres llegar?
 
 いづみ「いいから……私のことは、ちゃんと後で言うから……」%K%P
 It's fine... I'll tell you about it later...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No importa... Después te lo cuento...
 
 いづみ「だから今は、私の質問に答えて？」%K%P
 So will you answer my question?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Me contestas a lo que te pregunté?
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「億彦くん、何て言ったの？」%K%P
 What did Okuhiko-kun say?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué dijo Okuhiko-kun?
 
 誠「『だまそうと思ってたことは……%N事実だけど……』」%K%P
 ‘It's a fact that I was planning to try to deceive you in the future... but...’
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Es verdad que tenía pensado engañarte más adelante, pero...’
 
 誠「『……まだ……実行には移してない』──そう言ってたよ」%K%P
 ‘... I still... haven't gotten around to executing it yet...’
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘...todavía... no lo he puesto en marcha...’
 
 誠「あとは、よく覚えてない……」%K%P
 I don't remember much of what he said after that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me acuerdo muy bien de lo que dijo después...
 
 誠「だいたいあいつ、言ってることが支離滅裂でっ」%K%P
 In the first place, what he said was completely nonsensi-
 CN PLACEHOLDER
 RU PLACEHOLDER
+Además, todo eso que dijo no tiene ni pies ni cab―
 
 いづみ「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 いづみ「私達……とんでもないことに巻き込まれてしまったのかも、しれないわね？」%K%P
 We might... have been caught up in something unbelievable...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A lo mejor... estamos metidos en algo increíble...
 
 誠「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 いづみ「もし、億彦くんの言ってることが正しいとすれば……」%K%P
 If what Okuhiko-kun said is true, then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si lo que dijo Okuhiko-kun es verdad...
 
 いづみ「この腕時計の日付は、いったい誰が変えたの？」%K%P
 Just who changed the date on your watch?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿quién cambió la fecha de tu reloj?
 
 誠「ちょ、ちょ、ちょっと待ってよ、いづみさん！？」%K%P
 H-H-Hold on, Izumi-san!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡U-U-Un momento, Izumi-san!
 
 誠「まさか億彦の言ってること、信じてるわけじゃ……」%K%P
 You're not saying that you believe what Okuhiko said, are you?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No me estarás diciendo que te crees lo que dijo Okuhiko?
 
 いづみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「……ええ」%K%P
 ... Yes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí.
 
 誠「っ！？　な、なんであんな奴のこと！？」%K%P
 !? W-Why do you trust that bastard!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué?! ¡¿C-Cómo puedes confiar en ese desgraciado?!
 
 いづみ「違うのよ、誠くん」%K%P
 You're wrong, Makoto-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te equivocas, Makoto-kun.
 
 いづみ「私が信じてるのは、億彦くんのことじゃないの」%K%P
 The one I trust isn't Okuhiko-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es en Okuhiko-kun en quien confío.
 
 誠「？？？」%K%P
 ???
 CN PLACEHOLDER
 RU PLACEHOLDER
+???
 
 いづみ「くるみ……」%K%P
 It's Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es en Kurumi...
 
 誠「……えっ？」%K%P
 ... What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Qué?
 
 いづみ「くるみのことを信じてるの」%K%P
 I trust Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo confío en Kurumi.
 
 いづみ「あの子のことは、生まれた時から知ってる……」%K%P
 Ever since she was born, I've known...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo sé desde que nació...
 
 いづみ「絶対に、くるみは嘘をつけるような子じゃないのよ！」%K%P
 That Kurumi was definitely not the kind of girl who would lie!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kurumi no es de las que dicen mentiras!
 
 誠「ごめん……言ってることが、よくわからないんだけど？」%K%P
 I'm sorry... I don't really understand what you're saying.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdón... No entiendo muy bien lo que dices.
 
 いづみ「つまり、くるみの言ってることと、億彦くんの言ってることが、同じだってこと」%K%P
 In other words, what Kurumi said and what Okuhiko-kun said is the same thing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Que lo que dice Kurumi y lo que dice Okuhiko-kun es lo mismo.
 
 いづみ「くるみのことを信じれば、結果的には、億彦くんのことも信じなければならないことになるの」%K%P
 Since I trust Kurumi, I must trust what Okuhiko-kun said too as a result.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como confío en Kurumi, tengo que creer también lo que dice Okuhiko-kun.
 
 誠「……？」%K%P
 ...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh...?
 
 いづみ「まだ、わからない？」%K%P
 You still don't understand?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Todavía no lo entiendes?
 
 誠「いや、それはわかったけど……」%K%P
 No, I do, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, sí lo entiendo, pero...
 
 誠「……でもくるみは……何て言ってたの？」%K%P
 ... But what... did Kurumi say?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿qué fue... lo que dijo Kurumi?
 
 いづみさんは少し考え込んでから、慎重に、言葉を選ぶようにして、こう言った。%K%P
 Izumi-san thinks for a bit, trying to carefully choose her words, and then speaks.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san piensa un momento, como si eligiera las palabras con cuidado, y por fin contesta.
 
 いづみ「今日は……」%K%P
 Today...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Que hoy...
 
 いづみ「……４月%T015……１日」%K%P
 ... is April... 1st.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...es 1... de abril.
 
 いづみ「『１日に決まってるでしょ！』って……そう言ったわ」%K%P
 ‘Today's the 1st, duh!’... That's what she said.
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘¡Hoy es día 1, pues claro!’... Eso dijo.
 
 言葉が、出なかった。%K%P
 I can't speak. The words won't come out of me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No puedo hablar. No me salen las palabras.
 
 のどの奥に何かがつかえて、息を吐き出すことさえできない。%K%P
 It feels like something is blocking my throat, to the point where I can't even breathe.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es como si tuviera algo atascado en la garganta. Ni siquiera puedo respirar.
 
 いづみ「今の誠くんの話から判断すると……」%K%P
 I reached this conclusion from your story...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo pensé por lo que me contaste...
 
 いづみ「きっと億彦くんも、同じことを言ったはず……」%K%P
 And from the fact Okuhiko-kun and Kurumi said the same thing...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque Okuhiko-kun y Kurumi dicen lo mismo...
 
 いづみ「そして……この腕時計の日付も……」%K%P
 And... the date on your watch is...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y además... por la fecha de tu reloj...
 
 いづみさんはそう言って、オレの手首を持ち上げた。%K%P
 Izumi-san says this, and lifts up my wrist.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san me levanta la muñeca.
 
 オレといづみさんの間に、その時計の文字盤がはっきりと見えた。%K%P
 The letters on the watch between Izumi-san and I are clearly visible.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las letras del reloj se ven claramente entre los dos.
 
 『１日……ＭＯＮ……』%K%P
 “1.. MON...”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“1... LUN...”
 
 誠「──いいかげんにしてくれよ！」%K%P
 —Just cut it out already!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Ya basta!
 
 オレは強引に、いづみさんの手を振り払った。%K%P
 I forcefully shake off Izumi-san's hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aparto con brusquedad la mano de Izumi-san.
 
 誠「どうかしてるよ、いづみさん……」%K%P
 What's gotten into you, Izumi-san...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué te pasa, Izumi-san...?
 
 誠「今日が１日だなんて、そんなこと……冷静になって考えてみれば、あり得るわけないだろ！？」%K%P
 Saying today is the 1st... When you think about it calmly, there's no way that it's possible, is it!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Decir que hoy es día 1... Si lo piensas con calma, ¡¿no ves que es imposible?!
 
 いづみ「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「いくら、くるみがそう言ったからって、ただそれだけのことで信じちゃうのなんて絶対オカシイよ！」%K%P
 How can you believe something that crazy just because Kurumi said that?!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Cómo puedes creerte semejante locura solo porque lo diga Kurumi?!
 
 いづみ「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「それとも……………………」%K%P
 Or could it be that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿O será que...?
 
 一瞬、脳裏によぎった疑念。%K%P
 Suspicions instantly flare up in my mind.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De golpe me asalta la sospecha.
 
 誠「……いや、なんでもない」%K%P
 ... No, it's nothing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...No, nada.
 
 すぐに、その考えを打ち消した。%K%P
 I quickly deny these thoughts.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Enseguida la descarto.
 
 『それとも、いづみさんまで、オレのことを、だましてるのか？』%K%P
 She's not still trying to deceive me... right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+No estará intentando engañarme otra vez... ¿verdad?
 
 いづみ「とにかく、１度話を整理して考えたほうがいいわ」%K%P
 Anyway, I think it'd be best if we talked and sorted things out.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De todos modos, creo que lo mejor es que hablemos y pongamos las cosas en orden.
 
 いづみ「今、確かに言えること……客観的な事実だけを１から洗い出すの」%K%P
 Right now, just as you said... everything that I've brought to light has been based off of just one objective fact.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora mismo, como tú dijiste... todo lo que he dicho se basa en un solo hecho objetivo.
 
 いづみ「憶測や希望で判断するのは、とても危険だから……」%K%P
 It's very dangerous to make judgments based off of speculations and hopes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es muy peligroso sacar conclusiones a base de suposiciones y deseos...
 
 誠「ああ。オレだって、いづみさんに聞きたいことが、山ほどあるし……」%K%P
 Yeah. I also have a load of questions for you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Yo también tengo un montón de preguntas que hacerte...
 
 いづみ「ええ……そうよね……そう……」%K%P
 Yes... of course... right...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... Claro... Es verdad...
 
 いづみ「誠くんに話さなくちゃいけないことは、確かにたくさんあるわ」%K%P
 There's certainly a lot of things we need to talk about.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tenemos muchísimo de qué hablar.
 
 いづみ「じゃあ、まず……何から話せばいいかなぁ……？」%K%P
 Then... what should we talk about first...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces... ¿por dónde empezamos...?
 
 すると、そのとき……。%K%P
 Just then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo entonces...
 
 東の方から、こちらに向かって駆けて来る足音が聞こえた。%K%P
 I hear footsteps running from the east towards our direction.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oigo unos pasos que vienen corriendo hacia aquí desde el este.
 
 いづみさんは息を呑み、振り向いた。%K%P
 Izumi-san gasps, and turns around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san contiene el aliento y se da vuelta.
 
 いづみ「くるみ……！？」%K%P
 Kurumi...!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Kurumi...?!
 
 （えっ？　くるみ？）%K%P
 (Huh? Kurumi?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Eh? ¿Kurumi?)
 
 と思った直後、いづみさんはガードレールを乗り越えて、１段低くなった下の地面に身を隠した。%K%P
 Immediately after I think this, Izumi-san leaps over the guardrail and hides on the ground below it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Apenas me da tiempo a pensarlo: Izumi-san salta la baranda y se esconde debajo.
 
 いづみ「早くっ！　隠れて！」%K%P
 Hurry! Hide!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Rápido! ¡Escóndete!
 
 その必死の形相に、思わずオレも、いづみさんの隣に飛び降りてしまった。%K%P
 When I see her desperate expression, I automatically jump down next to Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está tan desesperada que salto a su lado sin pensarlo.
 
 誠「でも、なんでっ」%K%P
 But wh-
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ¿por q―?
 
 いづみ「シーッ！」%K%P
 Shh!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Shh!
 
 いづみさんは人差し指をくちびるにあてた。%K%P
 Izumi-san places her index finger over my lips.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san me pone el dedo índice en los labios.
 
 やがて……%K%P
 Before long...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al poco rato...
 
 オレといづみさんの頭上を、くるみが駆け足で通り過ぎて行く。%K%P
 We hear Kurumi passing by us overhead, running as fast as she can.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oímos pasar a Kurumi por encima de nosotros, corriendo a toda velocidad.
 
 左手にぶらさがっていたのは、銀色の四角いバッグ。%K%P
 Hanging from her left hand is a square, silver bag.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De la mano izquierda le cuelga una bolsa cuadrada y plateada.
 
 （ピザ、か……？）%K%P
 (Is that a pizza...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Será una pizza...?)
 
 しだいに遠ざかって行く足音……。%K%P
 The sound of her footsteps gets fainter and fainter...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El sonido de los pasos se va perdiendo a lo lejos...
 
 その音が完全に聞こえなくなってから……%K%P
 Once we can't hear that sound any more...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando ya no se oye nada...
 
 ……いづみさんとオレは、再び道路に戻った。%K%P
 ... Izumi-san and I go back up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Izumi-san y yo volvemos a subir.
 
 いづみ「ごめんなさい、誠くん」%K%P
 I'm sorry, Makoto-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdona, Makoto-kun.
 
 誠「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 いづみ「私、お店に戻らなきゃ」%K%P
 I have to go back to the shop.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tengo que volver al local.
 
 誠「ちょ、ちょっと待ってよ！」%K%P
 W-Wait a minute!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡E-Espera un momento!
 
 誠「まだなんにも話、聞いてないって！」%K%P
 I haven't asked you anything yet!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Si todavía no te he preguntado nada!
 
 いづみ「それは……あとで話すから」%K%P
 We'll... talk about it later.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo... hablamos después.
 
 誠「じゃあオレも、ルナビーチ行くよ！」%K%P
 Then I'll also go to Lunabeach!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Entonces yo también voy a Lunabeach!
 
 いづみ「ダメ」%K%P
 You can't.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No puedes.
 
 誠「ええっ！？　どうして！？」%K%P
 What!? Why not!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué?! ¡¿Por qué no?!
 
 いづみ「どうしても！」%K%P
 Just do it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Porque no!
 
 いづみ「誠くんはとにかく、いつもと同じように……前の４月１日と同じように、振る舞っていればいいから」%K%P
 Anyway, act normal... it'll be fine if you act the same way you did on the last April 1st.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tú compórtate como si nada... Basta con que hagas lo mismo que el 1 de abril pasado.
 
 誠「な、なんだよ、それ！？　なんでそんなことしなくちゃっ」%K%P
 Wh-What the hell!? Why do I have to-
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿C-Cómo?! ¡¿Por qué tengo que―?!
 
 いづみ「いいから！」%K%P
 Enough!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ya!
 
 いづみ「今は私の言うことを、黙って聞いてちょうだい」%K%P
 Just quiet down and do what I said just now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cálmate y haz lo que te digo.
 
 いづみ「お願いだから…………ね？」%K%P
 Please... okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por favor... ¿Sí?
 
 いづみさんは、最後に優しいほほ笑みを浮かべ、去って行った。%K%P
 Izumi-san gives me one last kind smile, and runs off.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san me dedica una última sonrisa llena de dulzura y se va corriendo.
 
 取り残されたオレは、徐々に小さくなって行くいづみさんの後ろ姿を見つめながら、道の真ん中で、ぼう然と立ち尽くしていた……。%K%P
 Left behind, I stand stock-still and dumbfounded in the middle of the road as I watch Izumi-san slowly disappear...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me quedo plantado en medio de la carretera, sin entender nada, mirando cómo se aleja...
 
 ………………。%N…………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 
 ひとまず、オレはロッジに戻ることにした。%K%P
 For now, I decide to head back to the lodge.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por ahora decido volver al albergue.
 
 いづみさんから話を聞く前に、どうしても確かめておきたいことがあったからだ。%K%P
 Before I hear Izumi-san's story, there's something vital that I must confirm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Antes de escuchar a Izumi-san, hay algo muy importante que tengo que comprobar.
 
 ──今日は、本当に４月１日なのかどうか？%K%P
 —Is today really April 1st?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¿De verdad hoy es 1 de abril?
 
 ──またしてもオレは、億彦にだまされているのか？%K%P
 —Or is Okuhiko tricking me again?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¿O es que Okuhiko me está engañando otra vez?
 
 いや！　何を考えてるんだオレは！？%K%P
 No! Why I am even thinking about this!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No! ¡¿Por qué me lo pregunto siquiera?!
 
 だまされてるに決まってるじゃないか！%K%P
 It's obvious that he's trying to trick me, isn't it!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Está clarísimo que me quiere engañar!
 
 そうじゃなきゃ、こんなこと……他に説明のしようがない。%K%P
 If he isn't, then... there's no other explanation for this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si no... no hay ninguna otra explicación.
 
 それをこれから、証明しに行くのだ。%K%P
 I'm going to go prove it right now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Voy a demostrarlo ahora mismo.
 
 今度こそ、億彦の口から真相を聞き出してやる。%K%P
 This time, I will get the truth out of Okuhiko's own mouth.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esta vez haré que Okuhiko me diga la verdad.
 
 固い決意を胸に、ロッジに向かって歩き始めた……。%K%P
 With firm determination welling up in my chest, I begin walking back to the lodge...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con esa determinación, echo a andar hacia el albergue...
 
 林に囲まれた坂道を登りながら、オレは考えていた。%K%P
 I think over everything while walking up the hill road surrounded by trees.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Subo la cuesta rodeada de árboles, pensando en todo.
 
 いづみ「前の４月１日と同じように、振る舞っていればいいから」%K%P
 It'll be fine if you act the same way you did on the last April 1st.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Basta con que hagas lo mismo que el 1 de abril pasado.
 
 いづみさん、どういうつもりであんなこと言ったんだろう？%K%P
 Just what was Izumi-san thinking when she said that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿En qué estaría pensando Izumi-san cuando me dijo eso?
 
 本気で信じちゃってるのかな？　今日が１日だって……。%K%P
 Does she really believe that today is April 1st...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿De verdad cree que hoy es 1 de abril...?
 
 くるみがそう言ったから？　たったそれだけのことで？%K%P
 Just because Kurumi said it? Is that really enough for her?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Solo porque lo dice Kurumi? ¿De verdad le basta con eso?
 
 オレには理解できなかった。%K%P
 I can't understand that logic.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No entiendo esa lógica.
 
 （だとすると……やっぱり……）%K%P
 (In that case... then is it actually that...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Entonces... ¿no será que...?)
 
 （やっぱりいづみさんも、オレのことをだまそうとして……？）%K%P
 (... Izumi-san is also deceiving me...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...¿Izumi-san también me está engañando...?)
 
 そんなこと、考えたくはないけど……%K%P
 I don't want to think about it, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No quiero pensarlo, pero...
 
 でもどうしても、考えずにはいられなかった。%K%P
 No matter how hard I try, I can't help considering the possibility.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por más que lo intento, no consigo descartar esa posibilidad.
 
 だっていづみさんには『前にオレのことをだましていた』という前科があるわけで……。%K%P
 Because it's a fact that in the past, Izumi-san deceived me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque es verdad que Izumi-san ya me engañó una vez...
 
 億彦とつるんで、オレに嘘をついていたという事実があるわけで……。%K%P
 It's a fact that she lied to me, along with Okuhiko...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es verdad que me mintió, junto con Okuhiko...
 
 誠「はぁ……」%K%P
 Haah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Uf...
 
 思わず、深いため息がこぼれる。%K%P
 Unintentionally, I let out a deep sigh.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se me escapa un suspiro.
 
 いづみさんを信じてやれない自分のことが情けなくもあり……%K%P
 I have no pity for the me who can't trust Izumi-san...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me doy pena a mí mismo por no poder confiar en Izumi-san...
 
 と同時に『もはや、だまされてなるものか！』という頑固な意地もあった。%K%P
 But at the same time, I can't help but be stubborn and remain wary, telling myself that “I won't let myself be deceived again!”
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, a la vez, no puedo evitar ser terco y seguir en guardia, repitiéndome: “¡No me van a volver a engañar!”.
 
 とても、複雑な心境だった……。%K%P
 “Bitten once, shy twice”, huh...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+“El gato escaldado del agua fría huye”, ¿no...?
 
 ちょうど坂の中腹にたどりついた頃、前から元気良く走って来る少女の姿を見つけた。%K%P
 When I get exactly halfway up the hill, I see that same girl from earlier cheerfully running down.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo cuando voy por la mitad de la cuesta, veo a la chica de antes, que baja corriendo muy alegre.
 
 くるみだ。%K%P
 It's Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es Kurumi.
 
 誠「おーいっ！　くるみぃーっ！」%K%P
 Hey! Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye! ¡Kurumi!
 
 遠くから声をかけた。%K%P
 I call out to her from far away.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La llamo desde lejos.
 
 くるみはいったん立ち止まると、小さく会釈をし、再びオレの方に向かって駆け下りて来た。%K%P
 Kurumi temporarily stops, gives me a small bow, then starts running past me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi se detiene un momento, me hace una pequeña reverencia y se dispone a pasar de largo.
 
 誠「くるみ、どうしたんだ？」%K%P
 Kurumi, what's wrong?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi, ¿qué pasa?
 
 誠「ロッジに用事でもあったのか？」%K%P
 Did you have some business at the lodge?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Fuiste al albergue por algo?
 
 くるみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみは黙っていた。%K%P
 Kurumi is silent.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi no dice nada.
 
 何か呆気にとられたかのように、口を半開きにしながら……。%K%P
 She looks taken aback, her jaw dropped...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me mira pasmada, con la boca abierta...
 
 誠「……ん？」%K%P
 ... Hmm?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Mmm?
 
 誠「なんだよ？　なにそんなジロジロ見つめてんだ？」%K%P
 What is it? Why are you staring at me like that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué pasa? ¿Por qué me miras así?
 
 くるみ「あっ……すいません」%K%P
 Ah... sorry.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... Perdón.
 
 くるみ「えーっとぉ……失礼ですけどぉ……」%K%P
 Umm... beg your pardon, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eh... disculpe, pero...
 
 くるみ「どちら様……でしたっけ？」%K%P
 Whom... might you be?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Usted... quién es?
 
 誠「えっ？」%K%P
 What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué?
 
 くるみ「あ、ああ……別に、気にしないで下さいね？」%K%P
 O-Oh... please don't worry about it too much.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-Ah... Por favor, no se lo tome a mal.
 
 くるみ「くるみ、物覚え悪くってぇ……」%K%P
 Kurumi's got a bad memory...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi tiene mala memoria...
 
 くるみ「いっつも人の名前とか、思い出せなくてぇ……」%K%P
 She's always forgetting people's names...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siempre se le olvidan los nombres...
 
 誠「…………冗談、だろ？」%K%P
 ... Are you joking?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Es una broma?
 
 くるみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「ごめんなさいっ！」%K%P
 Sorry!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Perdón!
 
 くるみ「せめて、頭文字だけでも教えてもらえれば、思い出すから！」%K%P
 At the very least, if you just said your initials, Kurumi might remember!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Si le dijera aunque sea sus iniciales, a lo mejor Kurumi se acordaría!
 
 聞いた瞬間、血の気が失せた。%K%P
 The instant I hear that, all blood is drained out of my head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al oírlo, se me va toda la sangre de la cabeza.
 
 クラクラと、軽いめまいさえ覚えた。%K%P
 I feel light headed.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me mareo.
 
 （なんてことだ……）%K%P
 (What is this...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Qué es esto...?)
 
 （最悪じゃないか……）%K%P
 (This is terrible...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Esto es terrible...)
 
 （こんな深刻な事態になっていたとは……）%K%P
 (To think the situation would get so serious...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(No pensé que la situación fuera tan grave...)
 
 誠「もう……いいよ……」%K%P
 That's... fine...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... importa...
 
 そうつぶやくのが精一杯だった。%K%P
 I barely manage to mutter this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Consigo murmurarlo a duras penas.
 
 くるみ「ああ、えーっと、えーっと……」%K%P
 Ah, umm, umm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, eh, eh...
 
 くるみ「ほんとに、ごめんなさいっ！」%K%P
 Kurumi's really sorry!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kurumi lo siente muchísimo!
 
 くるみは深々と一礼すると、逃げるように走り去って行った……。%K%P
 Kurumi gives me a deep bow, and runs away as if she's trying to escape from me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi me hace una gran reverencia y se va corriendo, como si huyera de mí...
 
 これで、いづみさんの言っていたことが、ある意味正しかったということが判明した。%K%P
 This confirms that what Izumi-san said earlier was right to a certain degree.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso confirma que lo que dijo Izumi-san tenía parte de verdad.
 
 くるみのあの態度……あれは明らかに、今日が４月１日であると告げている。%K%P
 Kurumi's behavior... It's clear that to her, today is April 1st.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por cómo actúa Kurumi... está claro que, para ella, hoy es 1 de abril.
 
 しかし、だからと言って『１日であること』が証明されたというわけでは決してない。%K%P
 Nevertheless, this is by no means indisputable proof that today is the 1st.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero eso no es, ni mucho menos, una prueba irrefutable de que hoy sea día 1.
 
 そう……。%K%N
 Right...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No...
 
 『くるみまでもが億彦の仲間』ということも考えられるからだ。%K%P
 There's also the possibility that even Kurumi is in cahoots with Okuhiko.
 CN PLACEHOLDER
 RU PLACEHOLDER
+También es posible que hasta Kurumi esté confabulada con Okuhiko.
 
 いづみさんは『くるみのことを信じてる』と言ったけど、オレには正直……わからない。%K%P
 Izumi-san said to trust Kurumi, but I don't know... if she was being honest.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san dijo que confiara en Kurumi, pero no sé... si ella misma me estaba diciendo la verdad.
 
 ──何が本当なのか？%K%N
 —What's the truth?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¿Cuál es la verdad?
 
 ──どれが事実なのか？%K%P
 —Which is reality?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¿Cuál es la realidad?
 
 可能性は、３つあった。%K%P
 There's three possibilities.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hay tres posibilidades.
 
 １：億彦やくるみが、オレといづみさんに嘘をついている。%K%P
 #1: Okuhiko and Kurumi are lying to Izumi-san and me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+1.- Okuhiko y Kurumi nos mienten a Izumi-san y a mí.
 
 ２：億彦やくるみやいづみさんが、オレだけに嘘をついている。%K%P
 #2: Okuhiko, Kurumi, and Izumi-san are all lying to me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+2.- Okuhiko, Kurumi e Izumi-san me mienten a mí, los tres.
 
 ３：誰も、嘘をついていない。%K%P
 #3: No one is lying.
 CN PLACEHOLDER
 RU PLACEHOLDER
+3.- Nadie miente.
 
 とにかく、こんな所で考えていてもしょうがない。%K%P
 Anyway, standing around here and thinking won't get anything solved.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De todos modos, quedándome aquí a pensar no voy a resolver nada.
 
 億彦に問いただせば、おのずと真相は見えてくるだろう。%K%P
 If I question Okuhiko, then I'll probably be able to see the truth.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si interrogo a Okuhiko, seguro que sabré la verdad.
 
 オレは、ロッジへと続く短い階段を、全力で駆け登って行った……。%K%P
 I run up the short staircase that leads to the lodge as fast as I can.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Subo a toda velocidad la pequeña escalera del albergue.
 
 思い切り、ドアを開け放つ。%K%P
 I violently throw open the door.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Abro la puerta de golpe.
 
 誠「おいっ！　どこだ億彦ーっ！？」%K%P
 Hey! Where are you, Okuhiko!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye! ¡¿Dónde estás, Okuhiko?!
 
 優夏「ちょ、ちょっとぉ……大きな声出さないでよぉ」%K%P
 H-Hey... don't shout.
 CN PLACEHOLDER
 RU PLACEHOLDER
+O-Oye... No grites.
 
 優夏「億彦くんなら、目の前にいるじゃな〜い」%K%P
 If you're looking for Okuhiko-kun, he's right in front of you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si buscas a Okuhiko-kun, lo tienes delante.
 
 確かに、億彦はリビングのソファに座っていた。%K%P
 As she says, Okuhiko is sitting on the sofa.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es verdad: Okuhiko está sentado en el sofá.
 
 目を大きく見開き、ほほをヒクヒクと引きつらせながら……。%K%P
 His eyes widen, and his cheeks tremble as he looks at me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Abre mucho los ojos y le tiemblan las mejillas mientras me mira...
 
 億彦「おいおい……なんだよなんだよぉ……」%K%P
 Hey... what is it...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye... ¿qué pasa...?
 
 億彦「また暴力、ふるうつもりかい……？」%K%P
 You planning on resorting to violence again...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Otra vez piensas recurrir a la violencia...?
 
 誠「それはお前の、返答しだいだな」%K%P
 That depends on your answers.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso depende de lo que contestes.
 
 言いながら、ツカツカと億彦の前に歩み寄った。%K%P
 As I say this, I walk briskly towards Okuhiko.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo digo y voy hacia él a paso rápido.
 
 億彦「おい、誰かぁ〜？　この野蛮人をなんとかしてくれぇ〜っ！」%K%P
 Hey, someone do something about this barbarian!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oigan, que alguien pare a este bárbaro!
 
 と、そのとき……。%K%P
 And, at that time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y en ese momento...
 
 鳩時計の鳴き声。%K%P
 The cuckoo clock goes off.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Canta el reloj de cuco.
 
 と同時に、つけっぱなしにされていたＴＶから、アナウンサーのていねいな声が聞こえてきた。%K%P
 At the same time, I hear the polite voice of the announcer from the TV.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al mismo tiempo, se oye en la tele la voz educada de la presentadora.
 
 声「４月１日月曜日。お昼のニュースです」%K%P
 Today is Monday, April 1st. This is the afternoon news.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hoy es lunes 1 de abril. Estas son las noticias del mediodía.
 
 一瞬、耳を疑った。%K%P
 Her voice instantly reaches my ears.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Su voz llega directo a mis oídos.
 
 『４月１日月曜日』%K%P
 “Monday, April 1st.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Lunes 1 de abril.”
 
 もう１度、頭の中で繰り返す。%K%P
 It repeats once more in my head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vuelve a resonar en mi cabeza.
 
 ふらふらと吸い寄せられるようにして、オレはＴＶの前に近づいて行った。%K%P
 I stagger over to the TV, as if following a siren's call.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me acerco a la tele tambaleándome, como atraído por el canto de una sirena.
 
 旧式の丸みを帯びたブラウン管。%K%P
 I look at the old, round cathode ray tube.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro la vieja pantalla redondeada.
 
 その中に、清楚な身なりをしたアナウンサーが座っている。%K%P
 In it, I see the prim and proper announcer sitting down.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En ella se ve a la presentadora, sentada, muy seria y formal.
 
 画面の左上には白い文字で『４月１日月曜日』とあった。%K%P
 On the upper left corner of the screen, in white font is the words “Monday, April 1st.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la esquina superior izquierda, en letras blancas, pone “Lunes 1 de abril”.
 
 誠「……う、うそだろ……？」%K%P
 ... Y-You're kidding, right...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...E-Es una broma, ¿verdad...?
 
 思わず、つぶやいていた。%K%P
 I unintentionally mutter this aloud.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se me escapa en voz alta.
 
 とっさに、ＴＶの下に視線を向ける。%K%P
 My gaze shifts towards the bottom of the TV.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro debajo de la tele.
 
 数冊の雑誌が入った四角い箱。それ以外には何も無い。%K%P
 There's a square box filled with magazines. Apart from that, there's nothing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hay una caja cuadrada llena de revistas. Aparte de eso, nada.
 
 要するに『ビデオデッキ』なんてものは見当たらなかったのだ。%K%P
 In short, there's no recording devices to be found, like a VCR or anything of the like.
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea que no hay ningún aparato para grabar: ni videocasetera ni nada por el estilo.
 
 もちろん本体にも、そんなものは付いていない。%K%P
 Of course, there's no recording devices built into the TV, either...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y la tele tampoco tiene uno incorporado, claro...
 
 今度は、ＴＶの裏側をのぞき込んだ。%K%P
 Next, I peek at the backside of the TV.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Después miro detrás de la tele.
 
 何も無い……。%K%P
 There's nothing...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nada...
 
 屋外アンテナに接続する為のケーブルさえ、そこには無かった。%K%P
 Not even a cable connected to an outdoor antenna or anything like that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ni siquiera un cable que vaya a una antena exterior.
 
 あるのは、ＴＶの上にちょこんと乗った、室内用の古いアンテナだけ……。%K%P
 There's only an old fashioned indoor antenna on the top of the TV...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Solo hay una de esas viejas antenas de interior encima de la tele...
 
 再び、オレは画面に目を戻した。%K%P
 Once again, I look at the TV screen.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vuelvo a mirar la pantalla.
 
 広い講堂のような所で、真新しいリクルートスーツを着た何百人もの青年が、誰かの説教を退屈そうに聞いている。%K%P
 It has changed to a new scene; a place similar to a wide auditorium, with hundreds of young men wearing brand new formal suits, listening with boredom as some man gives a speech to them.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La imagen cambió. Ahora se ve una especie de gran auditorio, con cientos de jóvenes de traje nuevo que escuchan, aburridos, el discurso de un señor.
 
 （じゃあ……つまりこういうことか？）%K%P
 (Then... in other words...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Entonces... esto quiere decir que...)
 
 （この映像は、今、まさにこの瞬間……公共の電波に乗って流されている、と！？）%K%P
 (This is exactly... what is being broadcast now, at this very instant!?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡¿Es exactamente... lo que están transmitiendo ahora, en este mismo instante?!)
 
 優夏「ね、ねえ、誠？」%K%P
 H-Hey, Makoto?
 CN PLACEHOLDER
 RU PLACEHOLDER
+O-Oye, Makoto...
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「なに、やってるの？」%K%P
 What are you doing?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué haces?
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「そのＴＶが……どうかした？」%K%P
 Is there something wrong... with the TV?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Le pasa algo... a la tele?
 
 誠「なあ、優夏？」%K%P
 Hey, Yuka?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, Yuka...
 
 優夏「ん？」%K%P
 Hmm?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Hmm?
 
 誠「今日は、何日だ？」%K%P
 What's today's date?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué fecha es hoy?
 
 優夏「な、なんでそんなこと、聞くのよ？」%K%P
 Wh-Why are you asking me that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿P-Por qué me preguntas eso?
 
 誠「いいから答えてくれっ！」%K%P
 It's fine, just answer!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Tú contesta!
 
 優夏「……４月……１日……だよ？」%K%P
 ... April... 1st... right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...1 de... abril... ¿no?
 
 誠「遙？」%K%P
 Haruka?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka.
 
 遙「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「今日は、何日だ？」%K%P
 What's today's date?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué fecha es hoy?
 
 遙「４月……１日……」%K%P
 April... 1st...
 CN PLACEHOLDER
 RU PLACEHOLDER
+1 de... abril...
 
 オレは何も言わずに、玄関を飛び出した……。%K%P
 I say nothing, and rush out the front door...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Salgo por la puerta principal sin decir nada...
 
 ロッジの短い階段を飛び降り……%K%P
 I jump down the lodge's short staircase...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bajo de un salto la pequeña escalera del albergue...
 
 林に囲まれた坂道を駆け下り……%K%P
 I descend the hill road surrounded by trees as fast as I can...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bajo a toda velocidad la cuesta rodeada de árboles...
 
 海岸線沿いの道を、わき目もふらずに東へと走って……%K%P
 I run down the road along the coastline without looking aside, and head to the east...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Corro hacia el este por la carretera de la costa, sin mirar a los lados...
 
 ……ようやく、ここにたどり着いた。%K%P
 ... I've finally arrived here.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...y por fin llego.
 
 ここに来れば、きっと誰かいるだろうと思っていた。%K%P
 I figured that people were bound to be around here.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pensé que aquí seguro que habría gente.
 
 案の定、花見目当ての観光客や、展望公園で遊ぶ親子連れの姿がチラホラと見える。%K%P
 As I thought, there are adults here to watch the cherry blossoms fall, while their children that they brought along play at Viewpoint Park.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y así es: en el Parque Mirador hay adultos viendo caer los cerezos, mientras los niños que trajeron juegan.
 
 長い道のりを走り続けたせいで、さすがに息が切れていた。%K%P
 Since I came all this way running nonstop, I'm out of breath.
 CN PLACEHOLDER
 RU PLACEHOLDER
+He venido corriendo sin parar y estoy sin aliento.
 
 けれど、オレには休んでいるヒマなどなかった。%K%P
 But I don't have time to rest.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero no tengo tiempo para descansar.
 
 一刻も早く、真相を突き止めたかったのだ。%K%P
 I want to confirm the truth as soon as possible.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Quiero comprobar la verdad cuanto antes.
 
 オレは、獣のような息づかいをしながら、通りすがりの女性に声をかけた。%K%P
 While panting like a dog, I call out to a young woman.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Jadeando como un perro, me dirijo a una mujer joven.
 
 誠「……すいません……」%K%P
 ... Excuse me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Disculpe...
 
 女「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「今日は……」%K%P
 What's...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué...?
 
 誠「……今日は……何日ですか？」%K%P
 ... What's... today's date?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Qué... qué día es hoy?
 
 その女性は、オレのほうをチラリとイチベツしながらも、何事もなかったかのように、無言で通り過ぎようとした。%K%P
 She glances at me, then walks away as if nothing happened.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me mira un instante y se aleja como si nada.
 
 誠「ちょっと……待ってよ！」%K%P
 Wait... a minute!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Espere... ¡un momento!
 
 言いながら、彼女の腕を強くつかんで引き止める。%K%P
 While saying this, I grab her tightly by the arm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La agarro del brazo con fuerza.
 
 女「や、やめてくださいっ！　放してっ！」%K%P
 P-Please stop! Let me go!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡P-Pare, por favor! ¡Suélteme!
 
 誠「今日は……何日……」%K%P
 What's... today's date...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué... día es hoy...?
 
 女「警察、呼びますよ！？」%K%P
 Do you want me to call the cops!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Quiere que llame a la policía?!
 
 誠「教えてくれたら……放すから……だから……」%K%P
 If you tell me... then I'll... let go...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si me lo dice... la... suelto...
 
 女「１日よ！　４月１日！」%K%P
 It's the 1st! April 1st!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es día 1! ¡1 de abril!
 
 女「もうっ、放してってば！」%K%P
 Just let me go already!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ahora suélteme de una vez!
 
 彼女はオレの腕を振りほどくと、あわてふためくようにして逃げて行った。%K%P
 The girl shakes off my grip before frantically running away.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La mujer se suelta de un tirón y se va corriendo.
 
 振り向くと、何人かの観光客が、いぶかしげな視線でオレのことを見ていた。%K%P
 I turn around, and see several sightseers giving me suspicious glances.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me doy vuelta y veo que varios turistas me miran con desconfianza.
 
 そのうちの１人……。%K%N
 I need to speak to more people...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tengo que preguntarle a más gente...
 
 幼い少年の手を引いた父親の元へと、オレは近づいて行った。%K%P
 I approach a father who is holding his young son's hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me acerco a un padre que lleva de la mano a su hijo pequeño.
 
 誠「すいません……」%K%P
 Excuse me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Disculpe...
 
 誠「……今日は……何日ですか？」%K%P
 ... What's... today's date?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Qué... qué día es hoy?
 
 父「４月……４月１日、だけど？」%K%P
 April... April 1st, I believe?
 CN PLACEHOLDER
 RU PLACEHOLDER
+1... 1 de abril, creo...
 
 そう答えた父親の後ろには、幼い少年の姿が……。%K%P
 Behind the father is his young son...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Detrás del padre está su hijo...
 
 少年は、父親の足にぎゅっとしがみつきながら、こちらをうかがっていた。%K%P
 He's tightly clinging to his father's leg, and looks at me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me mira bien agarrado a la pierna de su papá.
 
 誠「……ねえ？」%K%P
 ... Hey?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Oye...
 
 少年「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 誠「今日は何日か……知ってる？」%K%P
 Do you know... what today's date is?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Tú sabes... qué día es hoy?
 
 少年「えっとぉ……」%K%P
 Umm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm...
 
 少年「うんとぉ……」%K%P
 Err...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Este...
 
 少年「いちにち、だよ？」%K%P
 The 1st?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿El 1?
 
 誠「ありがとう……」%K%P
 Thank you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Gracias...
 
 オレは少年の頭を軽くなでると、展望公園に向かった。%K%P
 I pat the boy on his head, and head for Viewpoint Park.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le doy una palmadita en la cabeza y sigo hacia el Parque Mirador.
 
 広い公園の中を歩きながら、あたりをぐるりと見回してみる。%K%P
 As I walk through the center of the wide park, I try surveying the area.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Camino por el centro del amplio parque, mirando a mi alrededor.
 
 やがて……%K%N
 Before long...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al poco rato...
 
 ……公園の隅に１台の公衆電話を見つけた。%K%P
 ... I spot a public telephone in a corner of the park.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...En un rincón veo un teléfono público.
 
 今はあまり見かけない、黄緑色の古めかしい公衆電話だ。%K%P
 I didn't notice it before, but it's a yellow-green old-fashioned pay phone.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me había fijado antes. Es uno de esos viejos teléfonos de monedas, de color verde amarillento.
 
 すぐにその前へと駆け寄って、オレは受話器をにぎりしめた。%K%P
 I immediately run over to it, and pick up the receiver.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Corro enseguida hacia él y descuelgo.
 
 まずは、仲の良い何人かの友達に電話をかけた。%K%P
 First, I decide to call the friends of people who I'm on good terms with.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Decido empezar por los amigos y conocidos con los que me llevo bien.
 
 その１人１人に向かってオレは『今日は何日だ？』とたずねた。%K%P
 I call them one by one, and ask them for the date.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los llamo uno por uno y les pregunto la fecha.
 
 すると、返って来た答はことごとく%T015『１日に決まってるだろ！？』%K%P
 When I do, the response I get each time is “It's the 1st, duh!”
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y todos me contestan: “¡Es día 1, pues claro!”.
 
 …………………………………………。%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 オレは手元にあった金のほとんどを注ぎ込んで、片っ端から電話をかけていった。%K%N
 I pump nearly all the money I have on hand into the phone to call place after place.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Meto en el teléfono casi todo el dinero que llevo encima y llamo a un sitio tras otro.
 
 ＴＶ局…ラジオ局…電話会社…気象庁…防衛庁…裁判所…役所…警察…病院…教会…寺…神社…学校…。%K%N%N
 TV stations... radio stations... telecommunications companies... the Meteorological Agency... the Japanese Ministry of Defense...%K%PA court... a government office... the police... a hospital... a church... a temple... a shrine... a school.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cadenas de televisión... Emisoras de radio... Compañías telefónicas... La Agencia Meteorológica... El Ministerio de Defensa...%K%PUn juzgado... Una oficina del gobierno... La policía... Un hospital... Una iglesia... Un templo... Un santuario... Una escuela.
 
 もちろん、デタラメな番号にもかけてみた。%K%N
 Of course, I also dial random numbers.
 CN PLACEHOLDER
 RU PLACEHOLDER
+También marco números al azar, por supuesto.
 
 北海道から沖縄まで、全ての都道府県の見ず知らずの他人に聞いてみたのだ。%K%P
 I try asking strangers from nearly every prefectures, to those up north in Hokkaido to those down south in Okinawa.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Les pregunto a desconocidos de casi todas las prefecturas, desde Hokkaido, en el norte, hasta Okinawa, en el sur.
 
 しかし、誰も彼もが当たり前のように、こう答えるだけだった。%K%N%N
 However, everyone replies with this, as if it's obvious.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero todos me contestan lo mismo, como si fuera lo más normal del mundo.
 
 『今日は、４月１日ですよ』%K%N%N
 “Today is April 1st.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Hoy es 1 de abril.”
 
 もはや、疑う余地はなかった。%K%N%N
 There's no more room for doubt.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya no hay lugar a dudas.
 
 今日は──４月１日。%K%N%N
 Today—is April 1st.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hoy... es 1 de abril.
 
 つまりオレは……%K%N
 In other words...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En otras palabras...
 
 本当に……%K%P
 I really...
 CN PLACEHOLDER
 RU PLACEHOLDER
+De verdad...
 
 ……タイムスリップ……%T030したんだ……。%K%P
 ... Time... traveled...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...viajé... en el tiempo...
 

@@ -2,1594 +2,1913 @@
 Suddenly, a clamorous sound echoes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De repente se oye un gran estruendo.
 
 目を開き、ドアの方を見る……。%K%P
 I open my eyes, and look towards the door...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Abro los ojos y miro hacia la puerta...
 
 （い、いづみさん……）%K%P
 (I-Izumi-san...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(I-Izumi-san...)
 
 いづみ「くるみが……」%K%P
 Kurumi's...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi...
 
 いづみ「くるみがいないの！」%K%P
 Kurumi's gone!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kurumi no está!
 
 いづみ「夜中にふと目が覚めて……隣を見たら……」%K%P
 I suddenly woke up in the middle of the night... and when I looked around...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me desperté en plena noche... y cuando miré...
 
 沙紀「くるみちゃんがいなかった……」%K%P
 Kurumi-chan was gone...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y Kurumi-chan ya no estaba...
 
 いづみ「うん……」%K%P
 Yes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí...
 
 いづみ「思いつく所は、ひととおり探してみたんだけど……」%K%P
 I searched alone at first, trying all the places I could think of...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al principio la busqué yo sola, por todos los lugares que se me ocurrieron...
 
 いづみ「お店の中も、月浜の周辺も、全部……」%K%P
 Inside the shop, the area around Moon Beach, all of it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En el local, por Moon Beach, por todas partes...
 
 沙紀「他に、くるみちゃんが行きそうな場所って、分からないの？」%K%P
 Do you know of any other places Kurumi-chan would go?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No se te ocurre algún otro lugar al que haya podido ir Kurumi-chan?
 
 沙紀「なにか、心当たりは……？」%K%P
 Or do you have any clues...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿O alguna pista...?
 
 いづみさんはそっと目を閉じ、静かに首を振った。%K%P
 Izumi-san softly closes her eyes, and gently shakes her head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san cierra los ojos y niega despacio con la cabeza.
 
 沙紀「とにかく、こんなとこでじっとしてても始まらないから……」%K%P
 Anyway, sitting still here won't get anything solved...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, quedándonos aquí sentados no vamos a resolver nada...
 
 言いながら、すっくと立ち上がる沙紀。%K%P
 Saki rises to her feet, standing upright.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki se pone de pie.
 
 沙紀「……早く手分けして、みんなでくるみちゃんを探しましょ？」%K%P
 ... Why don't we all quickly split up and look for Kurumi?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Por qué no nos separamos todos y buscamos a Kurumi-chan?
 
 ぞろぞろと玄関を出て行くみんな。%K%P
 Everyone files out of the door.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todos salen por la puerta.
 
 オレはひとり、ダイニングチェアに腰かけて、朽ち果てた人形のように茫然としていた。%K%P
 Before long, I'm all alone, still sitting on the dining chair as still as a decaying doll.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al poco rato me quedo solo, sentado todavía en la silla del comedor, tan inmóvil como un muñeco viejo.
 
 遙「……行かないの？」%K%P
 ... You're not going?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿No vas?
 
 遙「誠は……探してくれないの？」%K%P
 Makoto... you're not going to help look?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto... ¿no vas a ayudar a buscarla?
 
 遙の肩越しに、いづみさんの姿が小さく見えた。%K%P
 Over Haruka's shoulder, I see Izumi-san's small figure.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por encima del hombro de Haruka veo la figura menuda de Izumi-san.
 
 瞳に溢れんばかりの涙を浮かべている。%K%P
 Her eyes are filled to brim with tears.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiene los ojos llenos de lágrimas.
 
 心配しているのだ……くるみを……。%K%P
 She's worried... about Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está preocupada... por Kurumi...
 
 （オレは……）%K%P
 (What...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Qué...?)
 
 （オレはいったい何をしてるんだ……？）%K%P
 (What the hell am I doing...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Qué diablos estoy haciendo...?)
 
 （こんなところで腐った老木みたいにひとり座って……？）%K%P
 (Why am I just sitting around like an old, rotten tree and doing nothing...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Por qué sigo aquí sentado, sin hacer nada, como un tronco podrido...?)
 
 と、その時……。%K%P
 And, at that time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y en ese momento...
 
 鳩は正確に５回鳴いた。%K%P
 The cuckoo clock chirps five times.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El reloj de cuco canta cinco veces.
 
 そして今日の日付は……？%K%P
 And today's date is...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y hoy es...
 
 誠「４月６日土曜日……」%K%P
 Saturday, April 6th...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sábado, 6 de abril...
 
 誠「４月６日土曜日……」%K%P
 Saturday, April 6th...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sábado, 6 de abril...
 
 誠「４月……%T015６日……%T030土曜日！！！」%K%P
 Saturday... April... 6th!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡Sábado... 6... de abril!!!
 
 脳裏に閃光が走った。%K%P
 A flash runs through my mind.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un destello me atraviesa la mente.
 
 弾かれたように、素早く窓の外を見る。%K%P
 I quickly look out the window.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro enseguida por la ventana.
 
 ──豪雨。%K%P
 —A downpour...
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Un aguacero...
 
 雨雲に覆われた空が薄っすらと明るくなってきていた。%K%P
 The rain clouds covering the whole sky are getting brighter.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las nubes que cubren todo el cielo empiezan a clarear.
 
 （そしてくるみは、どこにいる？）%K%P
 (And just where is Kurumi?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Y dónde está Kurumi?)
 
 （どこに………………いる？？？）%K%P
 (Where... is she???)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿¿¿Dónde... está ella???)
 
 （どこに………………いる？？？）%K
 (Where... is she???)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿¿¿Dónde... está ella???)
 
 くるみを助けに行かない
 Don't go help Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No ir a salvar a Kurumi.
 
 くるみを助けに行く
 Go help Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ir a salvar a Kurumi.
 
 わかってる……。%K%P
 I know...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya lo sé...
 
 そんなこと、考えるまでもない。%K%P
 I don't even need to think about it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ni siquiera necesito pensarlo.
 
 ──くるみはあの神社にいるんだ。%K%P
 —Kurumi's in that shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Kurumi está en el santuario.
 
 ──そして、今日は４月６日土曜日。%K%P
 —And today is Saturday, April 6th.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Y hoy es sábado, 6 de abril.
 
 もうすぐ地震が起きる……。%K%P
 The earthquake will happen soon...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Falta poco para el terremoto...
 
 だけど……だけどオレは、あそこに行くわけにはいかなんだ。%K%P
 But... But there's no way I can go there.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero... Pero yo no puedo ir ahí.
 
 オレと優夏があそこに行ってしまったら……。%K%P
 If Yuka and I go over there...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si Yuka y yo vamos...
 
 ………………。%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 ……優夏？%K%P
 ... Yuka?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Yuka?
 
 優夏は……どこだ？%K%P
 Where's... Yuka?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Dónde... está Yuka?
 
 まさか……。%K%P
 No way...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro que no...
 
 まさか優夏のやつ！！！%K%P
 No way, she couldn't have!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡No me digas que...!!!
 
 ──イスを蹴飛ばして表に飛び出した！%K%P
 —I kick off the chair and rush outside!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Tumbo la silla de una patada y salgo corriendo!
 
 優夏を探す。%K%P
 I look around for Yuka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Busco a Yuka con la mirada.
 
 玄関前に集まったみんなの中に、優夏の姿は無い。%K%P
 I don't see her amongst the others, who are out by the front door.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No está con los demás, que siguen delante de la puerta.
 
 視線を林道の先に移した。%K%P
 I shift my gaze to the tip of the forest path.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro hacia el fondo del camino del bosque.
 
 駆けて行く優夏の小さな後ろ姿が見えた。%K%P
 I see the small retreating figure of Yuka running.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y veo la espalda pequeña de Yuka, que se aleja corriendo.
 
 誠「優夏……」%K%P
 Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka...
 
 気がつくと、オレはいつの間にか走り出していた。%K%P
 When I come to my senses, I find myself running as fast as I can.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando me doy cuenta, ya estoy corriendo lo más rápido que puedo.
 
 疾風のように……。%K%P
 I try to pick up my pace...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Intento ir más deprisa...
 
 沙紀「ちょっと、誠くん！　どこ行くのよぉ！」%K%P
 Hold on, Makoto-kun! Where are you going?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Espera, Makoto-kun! ¡¿Adónde vas?!
 
 後ろで沙紀が叫んでいる。%K%P
 Saki shouts at me from behind.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki me grita desde atrás.
 
 しかし、もはや答えている余裕などない。%K%P
 But there's no longer any time for me to answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ya no hay tiempo para contestarle.
 
 これは一刻を争う事態だ……。%K%P
 This is a race against the clock...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es una carrera contra el reloj...
 
 タイムリミットまで……既に３０分を切っている……。%K%P
 My time limit... is already less than 30 minutes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me quedan... menos de 30 minutos...
 
 ぬかるんだ地面に足元をすくわれながらも、懸命に、全力を振り絞って走り続けた。%K%P
 Although the muddy ground trips me up, I muster all of my strength and keep running.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El suelo embarrado me hace resbalar, pero sigo corriendo con todas mis fuerzas.
 
 歴史が繰り返す……。%K%P
 History is repeating itself...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La historia se está repitiendo...
 
 今、優夏があそこに行ったら、何もかもが変わらない。%K%P
 If Yuka goes over there right now, nothing will change.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si Yuka llega ahí ahora, no habrá cambiado nada.
 
 ４日──くるみは行方不明にはならなかった。%K%P
 Kurumi—she didn't go missing on the 4th.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi... no desapareció el 4.
 
 『歴史が変わった』……オレと優夏はそう思って喜び浮かれていた。%K%P
 “History changed”... Yuka and I were overjoyed with that thought.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“La historia cambió”... Yuka y yo estábamos felices creyendo eso.
 
 だが……。%K%N
 But...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero...
 
 結局、同じことは起こった。%K%P
 In the end, the same thing is happening.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al final está pasando lo mismo.
 
 日付がずれただけで、くるみはやはり失踪した。%K%P
 Kurumi still disappeared. All that's changed is the date.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi desapareció igual. Lo único que cambió fue la fecha.
 
 『ラプラスの悪魔』が微笑んでいる。%K%P
 “Laplace's demon” is smiling.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El “demonio de Laplace” se ríe.
 
 『全ての出来事は初めから何もかも決まっている……偶然ではなく必然的に起こるものなのだ』%K%P
 “Everything which occurs in the world has been predetermined from the beginning... Its occurrence is by no means accidental, but in fact inevitable.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Todo lo que ocurre en el mundo está predeterminado desde el principio. No ocurre por casualidad, sino porque era inevitable.”
 
 歴史は、変えられやしないのか！？%K%P
 So history could never be changed!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿O sea que la historia no se puede cambiar?!
 
 その巨大な流れを前に、為す術は無いのか！？%K%P
 There's no way to change the direction of that giant current!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿No hay forma de desviar el curso de esa corriente gigantesca?!
 
 呑み込まれ、翻弄され、最終的に辿り着く場所は同じ……。%K%P
 It swallowed us up, toyed with us, and finally made us arrive in the same place as last time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nos tragó, jugó con nosotros y, al final, nos arrastró al mismo lugar que la vez pasada...
 
 （どうして……こんなことに……）%K%P
 (Why... did something this...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Por qué... algo así...?)
 
 握りしめた拳は怒りに震えていた。%K%P
 My fists tremble with anger.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me tiemblan los puños de rabia.
 
 神社の長い階段の前で、ようやくオレは優夏に追い着いた。%K%P
 I finally catch up with Yuka in front of the long staircase to the shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por fin alcanzo a Yuka delante de la larga escalera del santuario.
 
 誠「待てよ、優夏！」%K%P
 Wait, Yuka!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Espera, Yuka!
 
 後ろから、ぐっと腕をつかんで振り向かせた。%K%P
 I grab her arm from behind and turn her around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La agarro del brazo y la hago volverse.
 
 優夏「来ないで！」%K%P
 Go away!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Vete!
 
 優夏「お願いだから……来ないで！」%K%P
 Please... go away!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por favor... ¡vete!
 
 優夏「くるみちゃんが……」%K%P
 I've got to...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo tengo que...
 
 優夏「くるみちゃんを……助けなくちゃ……」%K%P
 I've got to... save Kurumi-chan...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tengo que... salvar a Kurumi-chan...
 
 誠「優夏……」%K%P
 Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka...
 
 誠「ダメなんだよ……。行かせるわけにはいかないんだ！」%K%P
 It's hopeless... There's no way I can let you go there!
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... ¡No puedo dejar que vayas ahí!
 
 優夏「だって、くるみちゃんが死んじゃうんだよ……」%K%P
 But Kurumi-chan's going to die...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero Kurumi-chan se va a morir...
 
 誠「でも……あそこに行ったら、また同じことに！」%K%P
 But... if you go there, the same thing will happen!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero... ¡si vas, va a pasar lo mismo!
 
 優夏「わかってるよ……わかってるけど……」%K%P
 I know that... I know that, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo sé... Lo sé, pero...
 
 優夏「くるみちゃんが……」%K%P
 Kurumi-chan will...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi-chan...
 
 誠「……………………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「わかった……」%K%P
 I understand...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está bien...
 
 誠「それならオレが、くるみを助けに行く」%K%P
 In that case, I'll go save Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces voy a salvarla yo.
 
 優夏「ダメ！　絶対に行かせないから……絶対に……」%K%P
 No! I absolutely can't let you... absolutely not...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No! ¡Eso no! ¡Eso no puede ser...!
 
 優夏「誠はここにいて…………」%K%P
 Makoto, stay here...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto, quédate aquí...
 
 優夏「大切な人……もう失いたくないんだよ！」%K%P
 I don't want to lose... another precious person!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No quiero perder... a otra persona que me importa!
 
 大切な……人……。%K%P
 Precious... person...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una persona... que le importa...
 
 優夏「なくしたくないの……」%K%P
 I don't want to lose you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No quiero perderte a ti...
 
 優夏「私のこと……命を懸けてまで……助けようとしてくれた…………誠を……」%K%P
 You went as far... as risking your own life... trying to save... mine...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llegaste hasta... poner tu vida en peligro... para salvar... la mía...
 
 違うよ……。%K%P
 You're wrong...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es así...
 
 それは違うんだよ……優夏……。%K%P
 That's wrong... Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te equivocas... Yuka...
 
 逆なんだ……。%K%P
 It's the opposite...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es al revés...
 
 あのときオレは、一瞬ためらった……。%K%P
 I hesitated for a moment back then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aquella vez dudé un instante...
 
 まず自分のことを考えた……。%K%P
 It's because I thought of myself first...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque pensé primero en mí...
 
 だから優夏を救えなかったんだ……。%K%P
 That's why I couldn't save Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso no pude salvarla...
 
 優夏を殺したのは………………。%K%P
 I killed Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A Yuka... la maté yo...
 
 優夏「お願い……お願いだから……」%K%P
 Please... Please...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por favor... Por favor...
 
 オレは答えなかった。%K%P
 I don't answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No contesto.
 
 何も語らぬまま、優夏の肩を押し退けて、階段の前へと歩み寄る。%K%P
 Without a word, I brush past Yuka's shoulder, and walk up to the front of the staircase.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin decir nada, paso junto a Yuka y me paro al pie de la escalera.
 
 殴りつけるような雨の中……。%K%P
 The rain beats on me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La lluvia me golpea...
 
 雨音は、世界中を包み込んで重々しく響きわたっていた。%K%P
 The sound of the heavy rainfall drowns out all other noise.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El ruido del aguacero ahoga todos los demás.
 
 ──イスを蹴飛ばして表に飛び出した！%K%P
 —I kick off the chair and rush outside!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Tumbo la silla de una patada y salgo corriendo!
 
 沙紀「ちょっと、誠くん！　どこ行くのよぉ！」%K%P
 Hold on, Makoto-kun! Where are you going!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Espera, Makoto-kun! ¡¿Adónde vas?!
 
 もはや答えている余裕などない。%K%P
 But there's no longer any time for me to answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ya no hay tiempo para contestarle.
 
 これは一刻を争う緊急事態なのだ。%K%P
 This is a race against the clock.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es una carrera contra el reloj.
 
 （くるみはどこにいる？）%K%P
 (Where's Kurumi?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Dónde está Kurumi?)
 
 ──決まってるじゃないか！%K%P
 —That's obvious, isn't it!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Es evidente!
 
 ──あの神社だ！%K%P
 —That shrine!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡En el santuario!
 
 そして、今日は４月６日土曜日。%K%P
 And today is Saturday, April 6th.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y hoy es sábado, 6 de abril.
 
 もうすぐ地震が起きる。%K%P
 The earthquake will happen soon.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Falta poco para el terremoto.
 
 そのとき、神社の中にくるみがいたら……！？%K%P
 What if Kurumi's in the shrine at that time...!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Y si en ese momento Kurumi está dentro del santuario...?!
 
 タイムリミットまで……既に３０分を切っている……。%K%P
 My time limit... is already less than 30 minutes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me quedan... menos de 30 minutos...
 
 ぬかるんだ地面に足元をすくわれながらも、懸命に、全力を振り絞って走り続けた。%K%P
 Although the the muddy ground trips me up, I muster all of my strength and keep running.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El suelo embarrado me hace resbalar, pero sigo corriendo con todas mis fuerzas.
 
 優夏「誠！　誠！」%K%P
 MAKOTO! MAKOTO!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡MAKOTO! ¡MAKOTO!
 
 後ろで優夏が叫んでいる。%K%P
 I hear Yuka shouting from behind.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oigo a Yuka gritar detrás de mí.
 
 優夏が何を言おうとしているのか、オレは知っていた。%K%P
 I already know what Yuka's trying to say.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya sé lo que me quiere decir.
 
 歴史が繰り返す……。%K%P
 History is repeating itself...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La historia se está repitiendo...
 
 今オレがあそこに行ったら、何もかもが変わらない。%K%P
 If I go over there right now, nothing will change.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si voy ahí ahora, no habrá cambiado nada.
 
 ４日──くるみは行方不明にはならなかった。%K%P
 Kurumi—she didn't go missing on the 4th.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi... no desapareció el 4.
 
 『歴史が変わった』……オレと優夏はそう思って喜び浮かれていた。%K%P
 “History changed”... Yuka and I were overjoyed with that thought.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“La historia cambió”... Yuka y yo estábamos felices creyendo eso.
 
 だが……。%K%N
 But...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero...
 
 結局、同じことは起こった。%K%P
 In the end, the same thing is happening.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al final está pasando lo mismo.
 
 日付がずれただけで、くるみはやはり失踪した。%K%P
 Kurumi still disappeared. All that's changed is the date.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi desapareció igual. Lo único que cambió fue la fecha.
 
 『ラプラスの悪魔』が微笑んでいる。%K%P
 “Laplace's demon” is smiling.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El “demonio de Laplace” se ríe.
 
 『全ての出来事は初めから何もかも決まっている……偶然ではなく必然的に起こるものなのだ』%K%P
 “Everything which occurs in the world has been predetermined from the beginning... Its occurrence is by no means accidental, but in fact inevitable.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Todo lo que ocurre en el mundo está predeterminado desde el principio. No ocurre por casualidad, sino porque era inevitable.”
 
 歴史は、変えられやしないのか！？%K%P
 So history could never be changed!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿O sea que la historia no se puede cambiar?!
 
 その巨大な流れを前に、為す術は無いのか！？%K%P
 There's no way to change the direction of that giant current!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿No hay forma de desviar el curso de esa corriente gigantesca?!
 
 呑み込まれ、翻弄され、最終的に辿り着く場所は同じ……。%K%P
 It swallowed us up, toyed with us, and finally made us arrive in the same place as last time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nos tragó, jugó con nosotros y, al final, nos arrastró al mismo lugar que la vez pasada...
 
 だとしても……。%K%N
 Even if that's so...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero aun así...
 
 だとしても……。%K%P
 Even if that's so...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero aun así...
 
 オレは行かねばならない！！%K%P
 I must go there!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Tengo que ir!!
 
 かつて命を懸けて、人々を救った少年がいた……。%K%P
 If that boy that I supposedly resemble could risk his life to save Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si aquel chico, el que dicen que se parece a mí, arriesgó la vida para salvar a Yuka...
 
 その少年に、オレは似ていると言う……。%K%P
 Then so can I!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Entonces yo también puedo!
 
 （これが……運命というものなのか？）%K%P
 (Is this... what you call destiny?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Será esto... lo que llaman destino?)
 
 神社の長い階段の前に着いた。%K%P
 I arrive at the long staircase that leads to the shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llego a la larga escalera que sube al santuario.
 
 息もつかずに、階段へと駆け寄って行く。%K%P
 Without stopping to take a breath, I begin to rush towards the staircase.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin parar ni a tomar aire, me lanzo hacia ella.
 
 すると……%K%P
 Just then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo entonces...
 
 ？？「待って！」%K%P
 Wait!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Espera!
 
 ……後ろから、急に腕をつかまれた。%K%P
 ... Someone suddenly grabs my arm from behind.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Alguien me agarra del brazo por detrás.
 
 振り向く間もなく、階段の前に立ちはだかったのは……。%K%P
 Without giving me time to turn around, that person blocks my way to the staircase. It's...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin darme tiempo a volverme, se pone delante y me cierra el paso. Es...
 
 誠「優夏……」%K%P
 Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka...
 
 優夏「行かないで！」%K%P
 Don't go!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No vayas!
 
 優夏「お願いだから……行かないで！」%K%P
 Please... don't go!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por favor... ¡no vayas!
 
 誠「くるみは……くるみはこの神社にいるんだ」%K%P
 Kurumi's... Kurumi's in this shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi... Kurumi está en este santuario.
 
 誠「だから行かなくちゃ……いけないんだ……」%K%P
 So I've got to... go...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que tengo que... ir...
 
 誠「くるみを……助けなくちゃ……」%K%P
 I've got... to save Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tengo que... salvarla...
 
 優夏「ダメ！　絶対に行かせないから……絶対に……」%K%P
 No! I absolutely can't let you... absolutely not...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No! ¡Eso no! ¡Eso no puede ser...!
 
 誠「どいてくれよ、優夏……。もう時間が無いんだ……」%K%P
 Get out of the way, Yuka... There's no time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Quítate, Yuka... No hay tiempo...
 
 優夏「あそこに行ったら、また同じことになるんだよ……？」%K%P
 If you go in there, things will turn out the same way again...!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si entras ahí, ¡va a pasar lo mismo otra vez...!
 
 優夏「何もかも変わらない……」%K%P
 Nothing will change...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nada cambiará...
 
 優夏「自由な世界に帰れないんだよ！」%K
 We won't be able to return to the free world!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Y no podremos volver al mundo libre!
 
 オレはもう過去には戻らない
 I can't go back to the past again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No podemos volver más al pasado.
 
 オレには次のチャンスがある
 We'll have another chance.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todavía podemos tener otra oportunidad.
 
 誠「ああ……わかってるよ……」%K%P
 Yeah... I get it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... Está bien...
 
 誠「確かに今のままじゃ、そうだよな……」%K%P
 Certainly, that much is true right now...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Seguramente tienes razón...
 
 誠「でも……」%K%P
 But...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero...
 
 オレはポケットから鈴を取り出した。%K%P
 I take the bell out of my pocket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saco la campana del bolsillo.
 
 冷たい感触が指先に沁みてくる。%K%P
 Its cool texture seeps into my fingertips.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento su frío en la punta de los dedos.
 
 その鈴を…オレは地面に…落とした。%K%P
 I drop... the bell... on the ground.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La dejo... caer... al suelo.
 
 そして……%K%P
 And then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces...
 
 ……思い切り、鈴を踏み潰した。%K%P
 ... With all of my strength, I stomp on it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...La piso con todas mis fuerzas.
 
 粉々に砕けた金属片が、水たまりの中で輝いている……。%K%P
 The smashed pieces of metal shine in a puddle...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los pedazos de metal brillan en un charco...
 
 まるで星屑のように……。%K%P
 They're like stardust...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parecen polvo de estrellas...
 
 無限ループの鎖は、今この瞬間、引き千切られたのだ。%K%P
 In this very instant, I can tear off the chains of the infinite loop.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En este instante rompo las cadenas del bucle infinito.
 
 誠「……これで終わりだ」%K%P
 ... This is the end.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Se acabó.
 
 優夏「……誠……」%K%P
 ... Makoto...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Makoto...
 
 誠「オレはもう２度と、戻らない……」%K%P
 I can't go back again...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya no puedo volver...
 
 誠「過去には……戻らない……」%K%P
 I can't... go back to the past...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya no puedo... volver al pasado...
 
 誠「全て……終わらせるんだ……」%K%P
 I will end... everything here...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aquí... le voy a poner fin a todo...
 
 誠「だからっ」%K%P
 So—
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que―
 
 優夏「やだよぉ……」%K%P
 No...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No...
 
 優夏「こんなの、やだよぉ！」%K%P
 I don't want that!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No quiero eso!
 
 優夏「もういやなの……。こんなの……いやなのぉ！」%K%P
 No more... I don't... want this!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya no... ¡ya no quiero...!
 
 優夏「大切な人……もう失いたくないんだよぉ！」%K%P
 I don't want to lose... another precious person!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No quiero perder... a otra persona que me importa!
 
 大切な……人……。%K%P
 A precious... person...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una persona... que le importa...
 
 優夏「なくしたくないの……」%K%P
 I don't want to lose you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No quiero perderte a ti...
 
 優夏「私のこと……命を懸けてまで……助けようとしてくれた…………誠を……」%K%P
 You went as far... as risking your own life... trying to save... mine...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llegaste hasta... poner tu vida en peligro... para salvar... la mía...
 
 違うよ……。%K%P
 You're wrong...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es así...
 
 それは違うんだよ……優夏……。%K%P
 That's wrong... Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te equivocas... Yuka...
 
 逆なんだ……。%K%P
 It's the opposite...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es al revés...
 
 あのときオレは、一瞬ためらった……。%K%P
 I hesitated for a moment back then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aquella vez dudé un instante...
 
 まず自分のことを考えた……。%K%P
 It's because I thought of myself first...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque pensé primero en mí...
 
 だから優夏を救えなかったんだ……。%K%P
 That's why I couldn't save Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso no pude salvarla...
 
 優夏を殺したのは………………。%K%P
 I killed Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A Yuka... la maté yo...
 
 優夏「お願い……お願いだから……」%K%P
 Please... Please...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por favor... Por favor...
 
 オレは答えなかった。%K%P
 I don't answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No contesto.
 
 何も語らぬまま、優夏の肩を押し退けて……%K%P
 Without a word, I brush past Yuka's shoulder, and walk up to the staircase...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin decir nada, paso junto a Yuka y voy hacia la escalera...
 
 ……そして１歩、前に踏み出したその時だった。%K%P
 ... And then, just before I can take a single step...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Y justo antes de dar el primer paso...
 
 優夏「好きなの……」%K%P
 I love you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te amo...
 
 優夏「ずっと前から……好きだったの……」%K%P
 I've loved you... all this time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te quiero... desde siempre...
 
 優夏「確かにあの男の子のことが忘れられなくて、私はこの神社へ行った。だけど……」%K%P
 It's true that I went to this shrine because I couldn't forget that boy. But...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es verdad que fui a ese santuario porque no podía olvidar a ese chico. Pero...
 
 優夏「だけど、違うんだって気づいたの……。その想いとは、違うんだって……」%K%P
 But I realized it was wrong... That feeling was wrong...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero me di cuenta de que estaba equivocada... No era eso lo que sentía...
 
 優夏「誠のこと、好きだったの……」%K%P
 Makoto, I love you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te quiero, Makoto...
 
 優夏「最初から、すべてが始まったあの瞬間から、誠のことが大好きだったんだよぉ！！」%K%P
 From the beginning, from that moment where everything began, I've loved you!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Te quise desde el principio, desde el momento en que todo empezó!!
 
 殴りつけるような雨……。%K%P
 The rain beats against me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La lluvia me golpea...
 
 雨音は、世界中を包み込んで重々しく響きわたっていた。%K%P
 The sound of rainfall drowns out all other noise.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El ruido de la lluvia ahoga todos los demás.
 
 オレの心を、慰めるように……。%K%P
 Those words comfort me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esas palabras me consuelan...
 
 その言葉を聞けただけで、もう十分だった。%K%P
 Just hearing those words alone is enough.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con haberlas oído me basta.
 
 もう十分……。%K%P
 They're enough...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me basta...
 
 オレはかつての少年のように、キザなセリフは言えないけれど……。%K%P
 But unlike that boy, I'm not going to say a pretentious line...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero yo no soy como aquel chico: no pienso decir ninguna frase cursi...
 
 誠「ああ……わかってるよ……」%K%P
 Yeah... I get it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... Está bien...
 
 誠「だけど、大丈夫だ……」%K%P
 But it's all right...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero no pasa nada...
 
 誠「オレには、次のチャンスがあるから……」%K%P
 Because I'll get another chance...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque voy a tener otra oportunidad...
 
 誠「だからっ」%K%P
 That's why—
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso―
 
 優夏「ダメ！　絶対に行かせないから……絶対に……」%K%P
 No! I absolutely can't let you... absolutely not...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No! ¡Eso no! ¡Eso no puede ser...!
 
 優夏「誠はここにいて…………」%K%P
 Makoto, stay here...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto, quédate aquí...
 
 優夏「大切な人……もう失いたくないんだよ！」%K%P
 I don't want to lose... another precious person!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No quiero perder... a otra persona que me importa!
 
 大切な……人……。%K%P
 Precious... person...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una persona... que le importa...
 
 優夏「なくしたくないの……」%K%P
 I don't want to lose you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No quiero perderte a ti...
 
 優夏「私のこと……命を懸けてまで……助けようとしてくれた…………誠を……」%K%P
 You went as far... as risking your own life... trying to save... mine...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llegaste hasta... poner tu vida en peligro... para salvar... la mía...
 
 違うよ……。%K%P
 You're wrong...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es así...
 
 それは違うんだよ……優夏……。%K%P
 That's wrong... Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te equivocas... Yuka...
 
 逆なんだ……。%K%P
 It's the opposite...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es al revés...
 
 あのときオレは、一瞬ためらった……。%K%P
 I hesitated for a moment back then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aquella vez dudé un instante...
 
 まず自分のことを考えた……。%K%P
 It's because I thought of myself first...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque pensé primero en mí...
 
 だから優夏を救えなかったんだ……。%K%P
 That's why I couldn't save Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso no pude salvarla...
 
 優夏を殺したのは………………。%K%P
 I killed Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A Yuka... la maté yo...
 
 優夏「お願い……お願いだから……」%K%P
 Please... Please...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por favor... Por favor...
 
 オレは答えなかった。%K%P
 I don't answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No contesto.
 
 何も語らぬまま、優夏の肩を押し退けて、階段の前へと歩み寄る。%K%P
 Without a word, I brush past Yuka's shoulder, and walk up to the front of the staircase.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin decir nada, paso junto a Yuka y me paro al pie de la escalera.
 
 殴りつけるような雨の中……。%K%P
 The rain beats on me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La lluvia me golpea...
 
 雨音は、世界中を包み込んで重々しく響きわたっていた。%K%P
 The sound of the heavy rainfall drowns out all other noise.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El ruido del aguacero ahoga todos los demás.
 
 止めた足を再び振り上げた。%K%P
 I move my still legs again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Doy un paso con las piernas, que no me querían responder.
 
 優夏「誠！！」%K%P
 MAKOTO!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡MAKOTO!!
 
 階段を、全力で駆けあがっていく……。%K%P
 I begin to run up the staircase at full speed...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y empiezo a subir la escalera a toda velocidad...
 
 濡れた石段に足を滑らせ、ヒザをぶつけたって痛みなんかなかった。%K%P
 I slip on the wet stone steps, falling on my knees, but there's no pain at all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Resbalo en los escalones mojados y caigo de rodillas, pero no me duele nada.
 
 階段を登り切ったオレは、風のように境内を駆け抜ける。%K%P
 I reach the top of the stairs and and run like the wind past the shrine's grounds.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llego arriba y cruzo como el viento el recinto del santuario.
 
 優夏「待って！」%K%P
 WAIT!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡ESPERA!
 
 その声に振り向いた。%K%P
 I turn towards that voice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me vuelvo hacia la voz.
 
 優夏がオレを追いかけて来ている。%K%P
 Yuka's come chasing after me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka viene corriendo detrás de mí.
 
 誠「来るな！」%K%P
 Stay away!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No vengas!
 
 誠「おまえはここに残って……」%K%P
 Stay here...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Quédate aquí...
 
 しかし、優夏はオレの言葉も聞かず、オレを追い越して神社の中へと飛び込んでしまった。%K%P
 But Yuka ignores me and runs past me, plunging into the shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero no me hace caso: pasa corriendo a mi lado y se mete en el santuario.
 
 誠「優夏！」%K%P
 Yuka!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Yuka!
 
 まわりを見回すが、くるみの姿は見当たらない。%K%P
 I survey my surroundings, but I don't see Kurumi anywhere.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro a mi alrededor, pero Kurumi no está por ninguna parte.
 
 ──優夏は！？%K%P
 —Where's Yuka!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¿Y Yuka?!
 
 優夏は今、正面の壁の小さな穴をくぐり抜けようとしている。%K%P
 Right now, Yuka's trying to go through the small hole in the front wall.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está intentando pasar por el pequeño agujero de la pared del fondo.
 
 誠「おいっ！　優夏！」%K%P
 Hey! Yuka!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye! ¡Yuka!
 
 オレの制止を振り切って、優夏は穴の向こうへと消えていった。%K%P
 Ignoring my shouts, Yuka disappears beyond the hole.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin hacer caso de mis gritos, Yuka desaparece por el agujero.
 
 結局、オレ達は再び来てしまった。%K%P
 In the end, we've arrived here again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y así, los dos volvemos a estar aquí.
 
 くるみはここにもいなかった。%K%P
 Kurumi isn't here either.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi tampoco está.
 
 優夏だけが、何かを訴えるような目でオレの方を見ていた。%K%P
 Only Yuka looks towards me, with eyes that seem to be asking me something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka me mira como si quisiera preguntarme algo.
 
 ──バキッ！%K%P
 —CRASH!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡CRAC!
 
 ──メキメキメキッ！%K%P
 —Rumble rumble!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡BRUMMM!
 
 傾いだ神社の壁……じりじりとオレ達に押し迫る。%K%P
 The slanting shrine's wall... slowly draws near us.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La pared inclinada del santuario... se nos viene encima despacio.
 
 優夏の肩越しには、細かい木屑を巻き上げながら、太い柱が弓なりにしなっている。%K%P
 Over the panicked Yuka's shoulder, I see segments of the thick pillars breaking up into small wood chips as they blow up in the air.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por encima del hombro de Yuka, que está aterrada, veo cómo los gruesos pilares se parten y saltan en astillas por el aire.
 
 次の瞬間、ごう音を響かせて崩れ落ちる神社……。%K%P
 In the next instant, I hear the sound of the shrine crumbling...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al instante siguiente oigo cómo el santuario se derrumba...
 
 ──どうする！？%K%P
 —What should I do!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¿Qué hago?!
 
 一瞬のためらいが脳裏をよぎる……。%K%P
 My mind hesitates for a moment as I think this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por un instante dudo...
 
 オレは再びためらった。%K%P
 I'm hesitating again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estoy dudando otra vez.
 
 自分の身の安全を、今この瞬間に考えた。%K%P
 In this very instant, I'm thinking about my own body's safety.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora mismo estoy pensando en salvarme yo.
 
 もう遅い……。%K%P
 It's too late...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya es tarde...
 
 全ては手遅れだった。%K%P
 It's all too late.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya es demasiado tarde.
 
 同じ過ちを……オレは……。%K%P
 I've fucked up... again...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo arruiné... otra vez...
 
 とても……寒かった……。%K%P
 I'm so... cold...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tengo... frío...
 
 全身が、痺れて動かない。%K%P
 My whole body has gone numb. I can't move.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tengo todo el cuerpo entumecido. No puedo moverme.
 
 不思議なことに、痛みはなかった。%K%P
 Strangely, there's no pain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo raro es que no me duele nada.
 
 口の中に錆びた鉄の味があるだけ……。%K%P
 All there is is the taste of rusty iron in my mouth...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Solo siento en la boca un sabor a hierro oxidado...
 
 それ以外の一切の感覚は完全に麻痺している。%K%P
 All of my other senses are completely paralyzed.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los demás sentidos no me responden.
 
 と、突然襲って来た強烈な吐き気。%K%P
 Suddenly, I am assaulted with severe nausea.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De pronto me vienen unas náuseas terribles.
 
 ドッと全てを吐き出した。%K%P
 I throw it all up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vomito.
 
 血だ……。%K%P
 Blood...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es sangre...
 
 それも、溺れそうな程に大量の、血……。%K%P
 I threw so much blood that I could drown in it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vomito tanta que podría ahogarme en ella...
 
 血はとどまることなく、がぶがぶがぶがぶと溢れ流れた。%K%P
 The blood won't stop, as it overflows in my mouth and guzzles down my throat.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La sangre no para: me llena la boca y me baja por la garganta.
 
 どうも、それは口以外の部分からも流れているらしかった。%K%P
 It seems I'm bleeding from other parts besides my mouth.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que no sangro solo por la boca.
 
 首か？%K%P
 My neck?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Será el cuello?
 
 首の動脈が、切れたのか？%K%P
 Did I cut an artery in my neck?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Me corté una arteria?
 
 血は、開け放たれた蛇口の水のように、容赦なく流れていく。%K%P
 The blood begins to flow out of me relentlessly, like a faucet that's been left on full blast.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La sangre me sale a chorros, como de una llave abierta al máximo.
 
 徐々に薄れていく意識……。%K%P
 My consciousness slowly begins to fade...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Poco a poco voy perdiendo el conocimiento...
 
 目を細め、ぼんやりとかすんだ視界に焦点を合わせた。%K%P
 I close my eyes partly, and focus my faint, dim field of vision.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entrecierro los ojos y trato de enfocar la vista, que apenas me responde.
 
 目の前に……%K%P
 Right in front of me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo delante de mí...
 
 ……優夏が横たわっている。%K%P
 ... lies Yuka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...está Yuka, tirada.
 
 重く垂れ下がったその手の平が見えた。%K%P
 I can see her heavily dangling palm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le veo la mano, que cuelga sin fuerzas.
 
 その上に、小さな光の欠片（かけら）……。%K%P
 On top of it is a small fragment of light...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y en ella, un pequeño destello...
 
 ──鈴。%K%P
 —The bell.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―La campana.
 
 オレは最期の力を振り絞り、虫のように這って、優夏の傍らへとすり寄った。%K%P
 I muster the last of my strength to crawl like an insect over to Yuka's side.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con las últimas fuerzas que me quedan, me arrastro como un insecto hasta ella.
 
 腕の中に、ぬるぬると血に濡れた肌の感触……。%K%P
 In my arms, I feel Yuka's skin is wet with slippery blood...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La abrazo, y siento su piel resbaladiza de sangre...
 
 透き通るような優夏の白い頬……。%K%P
 Yuka's cheeks are ghastly pale, almost transparent...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiene las mejillas pálidas, casi transparentes...
 
 それはあたかも、ガラス細工の人形のようだった。%K%P
 As if she were a doll made of glass.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como si fuera una muñeca de cristal.
 
 優夏「朝日……見れなかったね……」%K%P
 We couldn't... see the sunrise...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No pudimos... ver el amanecer...
 
 かすれた声が、虚しく宙をただよう。%K%P
 Her hoarse voice fills this empty void.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Su voz ronca se pierde en el vacío.
 
 やがて優夏の手の平から……%K%P
 Before long, from Yuka's palm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al poco rato, de la mano de Yuka...
 
 ……鈴は落ちた。%K%P
 ... the bell falls.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...cae la campana.
 
 その瞬間……%K%P
 In that instant...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En ese instante...
 
 ──光は、失われた。%K%N
 —All light fades.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Se apaga toda la luz.
 
 ──オレは全てを、失ってしまった。%K%P
 —I've lost everything.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Lo perdí todo.
 
 優夏「私も、誠と一緒にいく……」%K%P
 I'll go with you, too...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo también voy contigo...
 
 ──えっ！？%K%P
 —Huh!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¿Eh?!
 
 優夏の手の平には鈴があった。%K%P
 In Yuka's palm is her bell.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka tiene en la mano la campana.
 
 ……優夏は……%K
 ... Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Yuka...
 
 　……その鈴を……%K%N
 ... throws...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...tira...
 
 ……海に……%K
 ... the bell...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...la campana...
 
 　……放った……。%K%P
 ... into the sea...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...al mar...
 
 と同時に、ごう音を響かせて崩れ落ちる神社……。%K%P
 At the same time, I hear the sound of the shrine crumbling...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al mismo tiempo, oigo cómo el santuario se derrumba...
 
 『優夏を必ず守ってみせる！』%K%P
 “I will definitely protect Yuka!”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“¡Voy a proteger a Yuka, pase lo que pase!”
 
 ──その刹那、迷いなどなかった！！%K%P
 —I don't hesitate for an instant!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¡No dudo ni un instante!!
 
 オレは渾身の力を込めて大地を蹴り上げ、優夏に飛びかかった！%K%P
 With all of my strength, I kick off the ground and leap towards her!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Tomo impulso y salto hacia ella con todas mis fuerzas!
 
 そのまま地面に押し倒すつもりが……%K%P
 Like that, I push down on the ground and jump...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me impulso contra el suelo y salto...
 
 ……その勢いは、オレ達を宙へと舞い上がらせた。%K%P
 ... With that force, we flutter around up in midair.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Y con ese impulso, los dos volamos por el aire.
 
 『時を止めたいなら、時間を壊せばいい』%K%N
 “If you want to stop time, then it's all right to destroy time.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Si quieres detener el tiempo, puedes destruirlo.”
 
 『時から逃れたいなら、羽ばたけばいい』%K%P
 “If you want to escape from time, it's all right to flap your wings.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Si quieres escapar del tiempo, basta con batir las alas.”
 
 『縛られたままじゃ、自由にはなれない』%K%N
 “If you stay tied down, you can't be free.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Si sigues atado, no puedes ser libre.”
 
 『自由になりたいなら怖れてはいけない』%K%P
 “If you want to be free, then you mustn't be afraid.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Si quieres ser libre, no debes tener miedo.”
 
 オレと優夏は抱き合ったまま、漆黒の海原に向かって落ちて行った……。%K%P
 Yuka and I embrace each other as we fall down towards the black sea...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka y yo caemos abrazados hacia el mar negro...
 
 優夏の放った鈴の音を、耳元でかすかに聞きながら……。%K%P
 As I hear the faint sound of the bell Yuka threw away close to my ears...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y cerca del oído me parece oír, muy débil, el sonido de la campana que tiró Yuka...
 

@@ -1,0 +1,534 @@
+text area offset and size:
+0xCF0
+0x21B5
+0x40
+Se acerca la noche.%K%P
+
+0x4C
+La oscuridad se me va acercando de a poco, sin%Navisar.%K%P
+
+0x58
+Ahora mismo estoy sentado contra la pared del faro.%K%P
+
+0x64
+Siento el fr„Bo del faro en la espalda...%K%P
+
+0x70
+Un dolor caliente y punzante me recorre las plantas%Nde los pies.%K%P
+
+0x7C
+Aun as„B, no tengo ganas de moverme.%K%P
+
+0x88
+(„GQu„A deber„Ba hacer ahora...?)%K%P
+
+0x94
+(„GQu„A es lo que va a pasar...?)%K%P
+
+0xA0
+Incluso ahora, mi mente est„@ perdida en la confusi„Cn.%K%P
+
+0xAC
+Harukag„GQu„A haces en un lugar como este?h%K%P
+
+0xDC
+Levanto la cara y veo a Haruka parada frente a m„B.%K%P
+
+0xE8
+Harukag„GPas„C algo?h%K%P
+
+0xF4
+Makotog... „GPor qu„A lo dices?h%K%P
+
+0x100
+HarukagPorque... est„@s p„@lido...h%K%P
+
+0x10C
+Makotog„GDe verdad...?h%K%P
+
+0x118
+HarukagS„B.h%K%P
+
+0x124
+MakotogBueno... pasaron muchas cosas.h%K%P
+
+0x130
+Harukag„GMuchas cosas?h%K%P
+
+0x13C
+MakotogS„B...h%K%P
+
+0x150
+Haruka junta las cejas ante mi respuesta.%K%P
+
+0x15C
+Harukag„GMakoto?h%K%P
+
+0x168
+Makotog„GMm?h%K%P
+
+0x174
+Harukag„GNo ser„Ba mejor que no lo pensaras tanto?h%K%P
+
+0x180
+Makotog... „GEh?h%K%P
+
+0x18C
+HarukagPor m„@s que lo pienses, solo puedes%Nenfrentar las cosas cuando llegas a ese punto...h%K%P
+
+0x198
+HarukagSi ya pas„C, nadie puede cambiarlo. Si es algo%Nque va a pasar en el futuro, nadie sabe qu„A ser„@...%N„Gno?h%K%P
+
+0x1A4
+No pude esconder mi inquietud.%K%P
+
+0x1B0
+Es como si me leyera la mente sin ning„Dn problema...%K%P
+
+0x1C4
+HarukagLa gente suele arrepentirse de lo que pas„C,%Npensando que debi„C haber hecho esto en vez de%Naquello...h%K%P
+
+0x1D0
+HarukagPero „Gno crees que no tiene sentido%Npreocuparse por eso?h%K%P
+
+0x1DC
+Makotog........h%K%P
+
+0x1E8
+HarukagCon el futuro pasa lo mismo...h%K%P
+
+0x1F4
+HarukagAlegrarse cuando sientes que va a pasar%Nalgo bueno, o asustarse cuando sientes que va a%Npasar algo malo, es algo muy peque„Eo y sin%Nimportancia...h%K%P
+
+0x200
+HarukagCreo que hacer eso no sirve de nada.h%K%P
+
+0x20C
+Makotog........h%K%P
+
+0x220
+Harukag„GNo es mejor concentrarse en el presente, en%Nla realidad que est„@s viviendo ahora, en este mismo%Ninstante?h%K%P
+
+0x22C
+HarukagAl final, el pasado qued„C atr„@s y el futuro es%Nincierto, „Gno?h%K%P
+
+0x240
+HarukagEso es todo...h%K%P
+
+0x24C
+Despu„As de decir eso, Haruka se calla.%K%P
+
+0x258
+Pero no necesita decir m„@s para que la entienda.%K%P
+
+0x264
+MakotogGracias... Haruka.h%K%P
+
+0x270
+Me pongo de pie.%K%P
+
+0x27C
+En la oscuridad, empieza a brillar un solo hilo de luz.%K%P
+
+0x288
+No s„A por qu„A Haruka dijo todo eso.%K%P
+
+0x294
+Quiz„@s pens„C que me estaba preocupando por algo%Nsin importancia al ver mi cara de preocupaci„Cn.%K%P
+
+0x2A0
+Pero para m„B, esas palabras se volvieron una%Nsalvaci„Cn.%K%P
+
+0x2AC
+\„GQu„A debo hacer ahora?%K%P
+
+0x2B8
+Gracias a Haruka, por fin pude encontrar la%Nrespuesta.%K%P
+
+0x2C4
+MakotogGracias...h%K%P
+
+0x2D0
+Le doy las gracias una vez m„@s.%K%P
+
+0x2E4
+Haruka parece un poco avergonzada y desv„Ba la%Nmirada hacia un lado.%K%P
+
+0x308
+Por encima del hombro de Haruka veo la reja de fierro.%K%P
+
+0x314
+Varios tubos de fierro delgados quedaron%Nterriblemente doblados, y otros del lado del mar%Ncayeron al oc„Aano.%K%P
+
+0x33C
+Miro m„@s all„@, hacia el inmenso mar...%K%P
+
+0x348
+El sonido de la brisa marina me llega a los o„Bdos...%K%P
+
+0x3AC
+Me separo de Haruka en el Parque Mirador y voy a%NLunabeach.%K%P
+
+0x3B8
+„GQu„A es lo que tengo que hacer ahora?%K%P
+
+0x3C4
+Cuando lo pienso, es simple.%K%P
+
+0x3D0
+\Tengo que estar al lado de Izumi-san.%K%P
+
+0x3DC
+No tiene nada que ver con mis presentimientos ni%Nnada por el estilo.%K%N
+
+0x3E8
+El pasado y el futuro no importan.%K%P
+
+0x3F4
+Solo quiero estar al lado de Izumi-san.%K%P
+
+0x400
+Ahora, en este mismo instante, no quiero nada m„@s%Nque pasar tiempo con Izumi-san.%K%P
+
+0x454
+Makotog„HIzumi-san!h%K%P
+
+0x460
+Abro la puerta y la llamo con mi voz de siempre.%K%P
+
+0x46C
+Pero Izumi-san...%K%P
+
+0x49C
+IzumigAh...h%K%P
+
+0x4B0
+IzumigMakoto-kun...h%K%P
+
+0x4BC
+... sigue con la misma expresi„Cn deca„Bda que ten„Ba al%Nmediod„Ba, la expresi„Cn de alguien muy pensativo.%K%P
+
+0x4C8
+(„GSeguir„@ pensando... en el juego de cartas...?)%K%P
+
+0x4D4
+Makotog„GIzumi-san?h%K%P
+
+0x4E0
+Izumig„GEh?h%K%P
+
+0x4EC
+Makotog„GTe puedo ayudar?h%K%P
+
+0x4F8
+Izumig„GAyudar...?h%K%P
+
+0x504
+MakotogHago lo que me pidas, como lavar los platos o%Nlimpiar.h%K%P
+
+0x518
+IzumigPero... eso ya est„@ todo hecho.h%K%P
+
+0x524
+IzumigHoy... cerr„A el local m„@s temprano que de%Ncostumbre.h%K%P
+
+0x530
+MakotogYa veo... as„B que ya terminaste...h%K%P
+
+0x544
+IzumigAh...h%K%P
+
+0x550
+IzumigPero hay algo en lo que me gustar„Ba que me%Nayudaras...h%K%P
+
+0x55C
+Makotog„GEh? „GQu„A pasa?h%K%P
+
+0x568
+IzumigS„B...h%K%P
+
+0x57C
+Izumig... „GSabes qu„A?h%K%P
+
+0x5D8
+Todo alrededor qued„C envuelto en la oscuridad.%K%P
+
+0x5E4
+Como el sol no sali„C ni una vez en todo el d„Ba, hace%Nun poco de fr„Bo sentado en la terraza.%K%P
+
+0x5F0
+Frente a m„B, sobre la mesa, hay un plato ya vac„Bo,%Ncon solo unas pocas manchas de comida.%K%P
+
+0x5FC
+As„B es: eso en lo que Izumi-san gquer„Ba ayudah era%Ngcomerse su comidah.%K%P
+
+0x608
+Despu„As de cerrar el local, Kurumi se fue diciendo%Nque iba gde visita al albergueh, sin comer lo que%NIzumi-san le prepar„C, as„B que a Izumi-san le sobr„C%Ndemasiado.%K%P
+
+0x61C
+KurumigKurumi y Yuka-san lo est„@n pasando bien%Nconversando, la verdad...h%K%P
+
+0x628
+Kurumig... As„B que Kurumi se queda a dormir aqu„B esta%Nnoche, „Gya?h%K%P
+
+0x63C
+Kurumi dijo eso por tel„Afono.%K%P
+
+0x648
+Bueno, en este caso, me dej„C bastante contento.%K%P
+
+0x654
+Porque significa que puedo comer el guiso de%Npescado estilo bullabesa que cocin„C Izumi-san...%K%P
+
+0x660
+Y adem„@s...%K%N
+
+0x66C
+Kurumi no va a volver aqu„B...%K%P
+
+0x678
+O sea...%K%N
+
+0x684
+Izumi-san y yo vamos a estar aqu„B solos todo el%Ntiempo...%K%P
+
+0x698
+Izumig„GMakoto-kun?h%K%P
+
+0x6A4
+Makotog„GS„B?h%K%P
+
+0x6C8
+IzumigE... Eh...h%K%P
+
+0x6D4
+Su expresi„Cn solo muestra preocupaci„Cn.%K%P
+
+0x6E0
+Todo este tiempo, desde ese incidente, Izumi-san ha%Ntenido una expresi„Cn oscura y deca„Bda.%K%P
+
+0x6EC
+Makotog„GQu„A pasa?h%K%P
+
+0x6F8
+Izumig........h%K%P
+
+0x704
+Makotog........h%K%P
+
+0x710
+Izumig........h%K%P
+
+0x71C
+Makotog„G?h%K%P
+
+0x74C
+IzumigMakoto-kun...h%K%P
+
+0x758
+Suena grave, como si hablara directo desde el%Ncoraz„Cn.%K%P
+
+0x764
+IzumigMant„An la calma y esc„Dchame.h%K%P
+
+0x770
+Makotog„G„G„G???h%K%P
+
+0x77C
+IzumigYo... Desde entonces... he estado pensando en%Neso...h%K%P
+
+0x788
+Makotog... „GgEntoncesh?h%K%P
+
+0x794
+IzumigS„B, as„B es... Todo este tiempo... desde el juego de%Ncartas...h%K%P
+
+0x7A0
+IzumigY entonces... se me ocurri„C.h%K%P
+
+0x7AC
+IzumigDe alguna forma... siento que lo entiendo.h%K%P
+
+0x7B8
+Makotog........h%K%P
+
+0x7C4
+IzumigLos presentimientos...h%K%P
+
+0x7D0
+Makotog„GQu„A...?h%K%P
+
+0x7DC
+IzumigMakoto-kun, tus presentimientos...h%K%P
+
+0x7E8
+IzumigSeguramente son...h%K%P
+
+0x7F4
+Makotog„HE-Espera un momento!h%K%P
+
+0x808
+Izumig„G...?h%K%P
+
+0x814
+MakotogIzumi-san, ya basta de eso.h%K%P
+
+0x820
+Izumig„GgYa bastah...?h%K%P
+
+0x82C
+MakotogYa me cans„A de estos presentimientos.h%K%P
+
+0x838
+MakotogDecid„B no preocuparme por ellos y dejar de%Ncreer en ellos.h%K%P
+
+0x84C
+Izumig... „GQu„A?h%K%P
+
+0x858
+MakotogYa no voy a pensar en tonter„Bas como los%Npresentimientos.h%K%P
+
+0x864
+MakotogNadie conoce el futuro...h%K%P
+
+0x870
+MakotogAunque hasta ahora hubiera tenido cien%Npresentimientos acertados, no hay forma de saber si%Nel siguiente tambi„An lo ser„@...h%K%P
+
+0x87C
+Makotog... „GNo es as„B?h%K%P
+
+0x888
+MakotogLo importante es el ahora, el momento que%Ntenemos frente a los ojos...h%K%P
+
+0x894
+En este mismo momento...%K%N
+
+0x8A0
+... estoy con Izumi-san.%K%P
+
+0x8B4
+Izumig„HTe equivocas, Makoto-kun! No es eso lo que...h%K%P
+
+0x8C0
+Makotog„HTe dije que ya basta!h%K%P
+
+0x8CC
+Makotog„HEsas cosas ya no tienen nada que ver%Nconmigo!h%K%P
+
+0x8E0
+IzumigPero...h%K%P
+
+0x8EC
+Makotog„HLo digo en serio!h%K%P
+
+0x8F8
+MakotogLo digo en serio, Izumi-san...h%K%P
+
+0x904
+Makotog... Por favor... basta...h%K%P
+
+0x910
+MakotogDeja de hablar... de presentimientos...h%K%P
+
+0x91C
+Izumig........h%K%P
+
+0x928
+Makotog........h%K%P
+
+0x94C
+...%N...%N...%K%P
+
+0x958
+El silencio contin„Da.%K%P
+
+0x964
+Izumi-san baja la cabeza; parece que sigue%Npreocupada por algo.%K%P
+
+0x970
+La expresi„Cn de Izumi-san me aprieta el pecho.%K%P
+
+0x97C
+Makotog„HVamos, hablemos de otra cosa!h%K%P
+
+0x988
+Izumig........h%K%P
+
+0x994
+Makotog„HHablemos de algo interesante!h%K%P
+
+0x9A0
+MakotogComo... por ejemplo...h%K%P
+
+0x9AC
+Izumig........h%K%P
+
+0x9B8
+Makotog„HAh, ya s„A! „GQu„A tal si hablamos de las%Nestrellas?h%K%P
+
+0x9CC
+Izumig... „GLas estrellas?h%K%P
+
+0x9D8
+MakotogS„B. Al final, parece que sabes much„Bsimo de%Nestrellas.h%K%P
+
+0x9E4
+MakotogDime m„@s nombres de estrellas que no%Nconozca, y cosas de R„Agulo y Pinoci„Cn.h%K%P
+
+0x9F8
+IzumigNo es gPinoci„Cnh...h%K%P
+
+0xA04
+Izumig... Es Proci„Cn.h%K%P
+
+0xA10
+Cuando Izumi-san dice eso, se le dibuja una leve%Nsonrisa.%K%P
+
+0xA1C
+Al ver esa expresi„Cn, me decido a„Dn m„@s y sigo%Nhablando.%K%P
+
+0xA44
+MakotogAh, claro, claro.h%K%P
+
+0xA50
+MakotogEs Proci„Cn, no Pinoci„Cn.h%K%P
+
+0xA5C
+MakotogBueno, cualquiera de las dos sirve...h%K%P
+
+0xA68
+MakotogNo, eso no sirve... no sirve para nada.%NDefinitivamente no.h%K%P
+
+0xA74
+MakotogProci„Cn, Proci„Cn, Proci„Cn... „HListo, ya me lo%Naprend„B!h%K%P
+
+0xA80
+MakotogEntonces, sobre Pinoci„Cn...h%K%P
+
+0xA94
+Izumig„HProci„Cn!h%K%P
+
+0xAA0
+Izumi-san sonr„Be.%K%N
+
+0xAAC
+Volvi„C su sonrisa amable.%K%P
+
+0xAB8
+Izumig... De acuerdo.h%K%P
+
+0xAC4
+IzumigEntonces, „Ghablamos...h%K%P
+
+0xAD8
+Izumig... de las estrellas?h%K%P
+
+0xAE4
+Le respondo con una gran sonrisa.%K%P
+
+0xAF0
+Makotog„HS„B!h%K%P
+
+0xAFC
+Asiento con energ„Ba, como un ni„Eo...%K%P
+

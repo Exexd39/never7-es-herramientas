@@ -1,0 +1,363 @@
+[1]
+EN: “Although the sunlight is strong, it's only the start of spring, so it'll be a bit cold to go outside with just a bathing suit on.”
+JP: 『いくら陽射しが強いとは言え、さすがに水着１枚で外に出るのはちょっとつらい』%K%P
+
+[2]
+EN: “If we go to the poolside, it'd probably be best to dive straight for the water.”
+JP: 『プールサイドに出たら、真っ先に水に飛び込んだ方がいいだろう』%K%P
+
+[3]
+EN: ... At least, I was thinking that, but to my surprise, it's actually warm outside.
+JP: ……と思っていたが、予想に反して、外気は嘘みたいな暖かさだった。%K%P
+
+[4]
+EN: It's not as hot as it would be in the summer, but it's pleasantly warm.
+JP: かと言って夏のように汗ばむ程の暑さでもなく、%Nいたって快適な温度、といった感じだ。%K%P
+
+[5]
+EN: The hedges surrounding the perimeter probably help keep out the wind.
+JP: 周りに張り巡らされた垣根が、防風林の役割を果してくれているからかもしれない。%K%P
+
+[6]
+EN: Wooow, this really nice weather we're having, huh?!
+JP: 億彦「いやぁ〜、しっかし良い天気でよかったねぇ〜！」%K%P
+
+[7]
+EN: Suddenly, Okuhiko looks at the radiant sun while saying an expression you'd expect from an enka singer.
+JP: ふいに億彦が、まぶしげに太陽を見つめながら、演歌歌手のような言い回しでそう言った。%K%P
+
+[8]
+EN: Anyway, I think we ought to thank Yuka-chan.
+JP: 億彦「それに、優夏ちゃんにも感謝しなくちゃいけないなぁ〜」%K%P
+
+[9]
+EN: Huh? ... Why me?
+JP: 優夏「え？　%W……なんで私に？」%K%P
+
+[10]
+EN: Didn't you say it over the phone before we went to the Camp?
+JP: 億彦「だって、合宿前の電話連絡で、言ってくれたじゃないか？」%K%P
+
+[11]
+EN: ‘Make sure to bring your swimsuit!’
+JP: 億彦「『必ず水着を持参すること！』ってさ」%K%P
+
+[12]
+EN: R-Right...
+JP: 優夏「あ、%Wああ……」%K%P
+
+[13]
+EN: No matter how close the ocean is, there's no way you can go swimming in it in this season, so I was a little curious why you said to bring one.
+JP: 億彦「いくら海のそばだからって言っても、この季節じゃ泳ぐわけにもいかないし、なんで『水着持参』なんだろう？って、ちょっと不思議に思ってたんだ」%K%P
+
+[14]
+EN: T-That's true...
+JP: 優夏「そ、%Wそうだよねぇ……」%K%P
+
+[15]
+EN: But now it all makes sense. To think there would be a heated pool here...
+JP: 億彦「けれど、これで納得がいったよ。まさか温水プールがあるとはねぇ〜」%K%P
+
+[16]
+EN: ...
+JP: 優夏「…………」%K%P
+
+[17]
+EN: I see. I probably wouldn't have brought mine either if she hadn't told us to.
+JP: 誠「なるほど。確かに優夏に言われなけりゃ、水着なんか絶対持って来なかったもんな」%K%P
+
+[18]
+EN: Right. And this is why!
+JP: 億彦「そう。そういうこと！」%K%P
+
+[19]
+EN: But Yuka, how did you know that there was a heated pool here?
+JP: 誠「だけど優夏、なんで近くに温水プールがあるなんて知ってたんだ？」%K%P
+
+[20]
+EN: Well... that is...
+JP: 優夏「それは…%W%Wその……」%K%P
+
+[21]
+EN: ?
+JP: 誠「？」%K%P
+
+[22]
+EN: ... I didn't know.
+JP: 優夏「……知らなかった」%K%P
+
+[23]
+EN: Huh?
+JP: 誠「へ？」%K%P
+
+[24]
+EN: I didn't know there was a heated pool!
+JP: 優夏「温水プールがあるなんて知らなかったの！」%K%P
+
+[25]
+EN: What!!? Could it be that you actually said ‘bring your swimsuits’ so that you could swim in the ocean?
+JP: 沙紀「えっ！？　%W%Wってことはひょっとして、海で泳ぐために『水着持参』って言ってたの、優夏？」%K%P
+
+[26]
+EN: Well... Because this is so far south, I just assumed it'd already be beach going season here...
+JP: 優夏「だって……%Wここってけっこう南の方だし、もうとっくに海開きしてるもんだとばっかり……」%K%P
+
+[27]
+EN: Ha ha ha ha ha ha♪
+JP: 沙紀「はははははっ♪」%K%P
+
+[28]
+EN: Why are you laughing?
+JP: 優夏「なんで笑うのよぉ」%K%P
+
+[29]
+EN: Hey, Yuka? Didn't you know that the temperature of the ocean is about one or two months behind the air temperature?
+JP: 沙紀「ねえ、優夏？　海水の温度っていうのはね、空気の温度よりも１ヶ月から２ヶ月ぐらい遅れて暖かくなるのよ？」%K%P
+
+[30]
+EN: Huh? ... Is... that right?
+JP: 優夏「え？　%W%W……そう%W%W…なの？」%K%P
+
+[31]
+EN: It is! In other words, right now, the ocean is in the middle of its coldest season of the year!
+JP: 沙紀「そうなの！　つまりぃ、今は『１年の中で最も海水の温度が冷たくなる時期』っていうわけ！」%K%P
+
+[32]
+EN: Wow, you're well informed, aren't you, Saki-chan?
+JP: いづみ「へぇ〜、よく知ってるじゃない、沙紀ちゃん？」%K%P
+
+[33]
+EN: Izumi-san praises her almost as if she was a child.
+JP: 子供を誉めるときのような優しい口調で、いづみさんが言う。%K%P
+
+[34]
+EN: Going into the ocean during this season would be suicidal.
+JP: 沙紀「この時期に海に入るなんて、自殺行為だよ」%K%P
+
+[35]
+EN: Saki proudly adds this, encouraged by Izumi-san's praise.
+JP: いづみさんに誉められたせいか、沙紀は少し鼻を高くしてそう付け加えた。%K%P
+
+[36]
+EN: Well, either way, I'd say everything still turned out well...
+JP: 億彦「まあどっちにしろ、結果的には良かったわけだから……」%K%P
+
+[37]
+EN: So I'm grateful to Yuka-chan.
+JP: 億彦「僕は優夏ちゃんに、感謝してるよ？」%K%P
+
+[38]
+EN: As he flips his long hair, Okuhiko sends Yuka a flirtatious glance.
+JP: 御自慢の長い髪をかき上げながら、億彦は優夏に流し目を送った。%K%P
+
+[39]
+EN: Ah... the sun's brilliant rays are bathing us in it's light... It's filling my soul with a fiery heat!
+JP: 億彦「ああ……さんさんと降り注ぐこの太陽の恵み……何だか心がバーニングヒートさっ！」%K%P
+
+[40]
+EN: As he says these ridiculous words, he spreads his arms and lifts his face towards the sky...
+JP: 今度は両手を広げ、天を仰ぎながら、訳のわからないセリフを……。%K%P
+
+[41]
+EN: Well then, adios, amigos!
+JP: 億彦「それじゃあ諸君、アディオ〜ス！」%K%P
+
+[42]
+EN: Okuhiko leaves us with these words, and he suddenly begins running towards the poolside, diving in...
+JP: 億彦はそう言い残すと、いきなりプールサイドを駆け出して、水面に向かって飛び込んだ。%K%P
+
+[43]
+EN: ... With a “magnificent” belly dive...
+JP: が、華麗なる腹打ちダイブ……。%K%P
+
+[44]
+EN: A sheet of water shoots up into the air as he pathetically crashes into the pool.
+JP: 『パチン』という痛々しい音とともに、豪快な水しぶきが舞い上がる。%K%P
+
+[45]
+EN: He dived like a clumsy, elementary school girl who can't swim.
+JP: それはまるで、カナヅチの女子小学生のように不格好な飛び込みだった。%K%P
+
+[46]
+EN: However, this isn't nearly as comical... Rather, it's just sad.
+JP: ただし、女子小学生のような愛らしさは、そこには微塵も無かったけれど……。%K%P
+
+[47]
+EN: I look at the analog clock on the wall of the hotel, whose hands are pointing to exactly noon.
+JP: ふと、ホテルの壁にかけられたアナログ時計を見ると、針はちょうど正午を指し示していた。%K%N
+
+[48]
+EN: The weather is as good as ever.
+JP: 天気は、相変わらず良い。%K%P
+
+[49]
+EN: Everyone else is scattered around the pool, idly passing the time and having fun.
+JP: みんなはプール内のアチコチへと散り、思い思いの事をしながら、それぞれに楽しんでいるようだ。%K%P
+
+[50]
+EN: Well then, I will...
+JP: さて、オレは……%K
+
+[51]
+EN: Get a drink.
+JP: 喉が渇いた
+
+[52]
+EN: Swim recklessly.
+JP: がむしゃらに泳ぎまくりたい
+
+[53]
+EN: I want to go on the slide.
+JP: 何だか滑りたい気分
+
+[54]
+EN: Dive like a dolphin.
+JP: イルカのような潜水を
+
+[55]
+EN: I head over to the drink stand in order to quench my thirst.
+JP: 喉が渇いたので売店で何か飲み物を調達することにした。%K%P
+
+[56]
+EN: On my way there, I see Saki lying down on a deck chair.
+JP: 売店に向かう途中、デッキチェアに横たわる沙紀の姿が目に映った。%K%P
+
+[57]
+EN: I have the urge to swim recklessly.
+JP: とにかく、がむしゃらに泳ぎまくりたくなった。%K%P
+
+[58]
+EN: I don't know why, but my body is just itching to do so.
+JP: 何故だか体中がウズウズする。%K%P
+
+[59]
+EN: Is it because it's spring...?
+JP: 春だからだろうか……？%K%P
+
+[60]
+EN: Whatever the reason, I think this is what Okuhiko meant when he said, “My soul is filled with a fiery heat.”
+JP: 『心がバーニングヒートさ』と言った億彦の気持ちが、何となく分かったような気がする。%K%P
+
+[61]
+EN: I immediately dive underwater.
+JP: オレは早速、水中へと飛び込んだ。%K%P
+
+[62]
+EN: Without losing my diving speed, I start crawling up to the surface.
+JP: 飛び込んだスピードを殺さないように、すぐに水面へと浮上してクロールを始める。%K%P
+
+[63]
+EN: Rustling water begins to flow from my head to my toes.
+JP: 頭の先からつま先へ、さらさらと水が流れていく。%K%P
+
+[64]
+EN: I swim from end to end, then do a quick turn without taking a breather...
+JP: 端から端まで泳ぎ切り、息つく間もなくクイックターン……。%K%P
+
+[65]
+EN: Even I'm surprised at how nimble my body is.
+JP: 自分でも驚くほどに体が軽い。%K%P
+
+[66]
+EN: It feels like I'm smoothly gliding along on the water's surface.
+JP: まるで水面の上をつるつると滑っているような感覚だった。%K%P
+
+[67]
+EN: FWAAH!
+JP: 誠「プハーッ！」%K%P
+
+[68]
+EN: When I return to the start point, I gasp for air.
+JP: スタート地点へと戻り、大きく息を吐き出す。%K%P
+
+[69]
+EN: When I casually look up, I see someone looking down upon me from the high edge of the pool.
+JP: そして何気なく上方を見上げると、一段高くなったプールの縁で、誰かがオレのことを見下ろしていた。%K%P
+
+[70]
+EN: For some reason, I get the urge to go down the slide.
+JP: 何だか滑り出したい気分になった。%K%P
+
+[71]
+EN: I'm pretty sure I saw it right by the pool.
+JP: なぜかというと、先ほど遊泳用のプールの脇に、ウォータースライダー……つまり、滑り台を見つけたからだ。%K%P
+
+[72]
+EN: I used to love them as a kid.
+JP: 思えば、子供のころはよく滑ったものだ。%K%P
+
+[73]
+EN: That time... back when I still did things without thinking about them...
+JP: あの頃……、まだ何も考えずに過ごすことのできたあの頃、%K%P
+
+[74]
+EN: ... Back when I thought of only having fun...
+JP: 楽しいことだけ考えていられたあの頃、%K%P
+
+[75]
+EN: ... Back when I thought I could do anything when I grew up...
+JP: 大きくなったら何でも出来ると思いこんでいたあの頃……。%K%P
+
+[76]
+EN: That time is very nostalgic to me...
+JP: あの頃の自分が、むしょうに懐かしい……。%K%P
+
+[77]
+EN: ... All right! I decide to act on my childish impulses and go down the slide!
+JP: ……よし！　童心に返った気持ちで、いっちょ滑ってみるか！%K%P
+
+[78]
+EN: Thankfully, there aren't any kids around right now.
+JP: 幸いなことに、今は滑り台周辺に子供の姿が見えない。%K%P
+
+[79]
+EN: If there were, it'd have been too embarrassing to try.
+JP: これならあまり恥かしく思うこともないだろう。%K%P
+
+[80]
+EN: ... I finally arrive at the slide.
+JP: ……滑り台のところまで、やってきた。%K%P
+
+[81]
+EN: For now, I will become a dolphin...!
+JP: オレはその時、イルカになった……！%K%P
+
+[82]
+EN: I take a deep breath, and dive into the pool.
+JP: 口いっぱいに空気を吸いこみ、プールの中へ%N飛び込む。%K%P
+
+[83]
+EN: I barely avoid hitting the bottom of the pool at the last second, and I swim towards the opposite end of the pool.
+JP: そのままプールの底ギリギリまで潜り、反対側のプールの端目指して泳ぎ出す。%K%P
+
+[84]
+EN: ...
+JP: ………………………………。%K%P
+
+[85]
+EN: Air leaks out of my mouth, becoming bubbles.
+JP: オレの口からボコボコッと空気の泡が吐き出される。%K%P
+
+[86]
+EN: While continuing to hold my breath, I try to make it to the other side without breathing.
+JP: オレは息の続くうちにと、一気に端まで泳いでしまうことにした。%K%P
+
+[87]
+EN: ... Made it!
+JP: ………………………………。%W%W%W到着っ！%K%P
+
+[88]
+EN: I rise to the surface.
+JP: オレは水面まで浮かび上がる。%K%P
+
+[89]
+EN: Splash!!!
+JP: サバァァァッ！！！%K%P
+
+[90]
+EN: Aaaah!
+JP: 誠「プハァァァッ！」%K%P
+
+[91]
+EN: I take in a deep breath of air as my face shoots out of the water.
+JP: 水中から顔を出すと、オレは新鮮な空気を胸一杯吸い込む。%K%P

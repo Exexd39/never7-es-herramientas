@@ -1,0 +1,327 @@
+text area offset and size:
+0x828
+0x1498
+0x80
+Al final, no pude dormir nada despu„As de eso.%K%P
+
+0x8C
+Quedarme en mi habitaci„Cn se volvi„C insoportable, as„B%Nque fui a Lunabeach a esperar a que abriera.%K%P
+
+0x98
+En todo caso, quiero ver la sonrisa de Izumi-san lo%Nantes posible.%K%P
+
+0xA4
+Me paro frente al local y abro la puerta de golpe.%K%P
+
+0x100
+IzumigAh... Makoto-kun...h%K%P
+
+0x10C
+Izumi-san est„@ aqu„B, como esperaba.%K%N
+
+0x118
+Se le dibuja una sonrisa.%K%P
+
+0x124
+Pero...%K%N
+
+0x130
+... No es su sonrisa amable de siempre.%K%P
+
+0x13C
+Es una sonrisa forzada y poco natural.%K%P
+
+0x150
+Izumig„GPor qu„A llegaste tan temprano?h%K%P
+
+0x15C
+MakotogNo... eh...h%K%P
+
+0x168
+Titubeo.%K%P
+
+0x174
+„GDeber„Ba decirle la verdad?%K%P
+
+0x180
+Al final, a Izumi-san le cont„A lo de mi sue„Eo durante la%NPrueba de Valor.%K%P
+
+0x18C
+Pero decirle gIzumi-san, t„D eras la de mi sue„Eoh, o...%K%P
+
+0x198
+gIzumi-san, puede que ma„Eana mueras.h%K%P
+
+0x1A4
+\„HNi loco puedo decirle eso!%K%P
+
+0x1B8
+Izumig„GEh?h%K%P
+
+0x1C4
+Izumi-san me mira con una expresi„Cn inquieta.%K%P
+
+0x1D0
+Bajo la cabeza para evitar su mirada.%K%P
+
+0x1E4
+IzumigBueno, ya que viniste hasta aqu„B, si„Antate.h%K%P
+
+0x1F0
+IzumigComo ves, no hay clientes...h%K%P
+
+0x1FC
+Makotog........h%K%P
+
+0x210
+IzumigAh, m„@s que gcomo vesh, „Gser„Ba mejor decir%Ngcomo siempreh?h%K%P
+
+0x21C
+Izumi-san lo dice mientras se pasa la mano derecha%Npor el pelo.%K%P
+
+0x254
+Como Izumi-san insiste, me siento en una silla de la%Nterraza.%K%P
+
+0x260
+Trae dos tazas de t„A y se sienta frente a m„B.%K%P
+
+0x26C
+El cielo que veo por encima de su hombro est„@%Ncubierto de nubes espesas.%K%P
+
+0x280
+Izumig„GMakoto-kun...?h%K%P
+
+0x28C
+Makotog„G?h%K%P
+
+0x298
+Izumig„GYa tomaste desayuno?h%K%P
+
+0x2A4
+IzumigSi no, „Gquieres que te prepare algo?h%K%P
+
+0x2B0
+Niego con la cabeza en silencio.%K%P
+
+0x2BC
+En esta situaci„Cn, no creo que pueda tragar nada.%K%P
+
+0x2D0
+IzumigEntonces... ya s„A, „Gqu„A tal una partida de%Ncartas?h%K%P
+
+0x2DC
+Makotog... „GCartas?h%K%P
+
+0x2F0
+Sin responderme, Izumi-san se levanta y va hacia el%Nmostrador.%K%P
+
+0x2FC
+Al rato...%K%P
+
+0x310
+IzumigUn cliente se las olvid„C ayer.h%K%P
+
+0x31C
+... Izumi-san vuelve con una baraja de cartas,%Nhablando con una voz extra„Eamente aguda.%K%P
+
+0x330
+Izumig„GA qu„A jugamos?h%K%P
+
+0x33C
+Makotog........h%K%P
+
+0x348
+Izumig„GQu„A tal Presidente?h%K%P
+
+0x354
+Makotog........h%K%P
+
+0x360
+Izumig„GO qu„A tal la Solterona?h%K%P
+
+0x374
+IzumigAh... pero solo somos dos, as„B que seguro no va%Na ser divertido.h%K%P
+
+0x380
+Izumi-san sigue sonriendo.%K%P
+
+0x38C
+Pero cuando miro esa sonrisa, siento un dolor sordo%Nen el coraz„Cn.%K%P
+
+0x398
+(„GSer„Ba mejor dec„Brselo... despu„As de todo...?)%K%P
+
+0x3A4
+(Contarle todo lo que vi...)%K%P
+
+0x3B0
+(Si no lo hago... „Gpasar„@ lo peor...?)%K%P
+
+0x3D4
+IzumigMakoto-kun...h%K%P
+
+0x3E0
+Izumi-san deja las cartas suavemente sobre la mesa.%K%P
+
+0x3EC
+IzumigAl final, no deb„B hab„Artelo dicho...h%K%P
+
+0x3F8
+Makotog„GEh...?h%K%P
+
+0x40C
+IzumigLo que te dije ayer...h%K%P
+
+0x418
+IzumigSi hubiera sabido que todo se pondr„Ba tan%Ninc„Cmodo, no lo habr„Ba dicho...h%K%P
+
+0x424
+IzumigPerd„Cn, Makoto-kun...h%K%P
+
+0x430
+MakotogNo, no digas eso...h%K%P
+
+0x43C
+IzumigEn el pasado siempre fue as„B...h%K%P
+
+0x448
+IzumigNunca pens„A que ser„Ba una molestia para las%Npersonas que me gustaban... y no pod„Ba evitar...%Nenamorarme de ellas, por m„@s que quisiera...h%K%P
+
+0x454
+MakotogIzumi-san... te equivocas...h%K%P
+
+0x460
+MakotogNo eres ninguna moles...h%K%P
+
+0x46C
+IzumigEst„@ bien... de verdad...h%K%P
+
+0x478
+IzumigDe verdad est„@ bien...h%K%P
+
+0x484
+IzumigPara empezar, yo no ten„Ba las condiciones.h%K%P
+
+0x490
+„GCondiciones...?%K%P
+
+0x49C
+IzumigNo tengo las condiciones para enamorarme... de%Nti.h%K%P
+
+0x4A8
+Makotog„GQu„A condiciones...?h%K%P
+
+0x4B4
+Izumig... Lo siento mucho.h%K%P
+
+0x4C0
+Makotog„G?h%K%P
+
+0x4CC
+IzumigDe verdad... lo siento...h%K%P
+
+0x4E0
+Con eso, Izumi-san se calla.%K%P
+
+0x4EC
+Baja la mirada y recorre con el dedo los bordes de%Nlas cartas.%K%P
+
+0x4F8
+Yo...%K%N
+
+0x520
+No s„A qu„A deber„Ba hacer.%K%P
+
+0x52C
+Lo que siente Izumi-san lleg„C a mi coraz„Cn.%K%P
+
+0x538
+Pero antes de poder responder a esos sentimientos,%Nhay algo en lo que tengo que pensar primero.%K%P
+
+0x544
+Ahora mismo no tengo tiempo para pensar en nada%Nm„@s.%K%P
+
+0x550
+(\„HAl final, no deber„Ba contarle eso!)%K%P
+
+0x55C
+Eso es lo que me dice mi instinto.%K%P
+
+0x568
+No s„A si Izumi-san cree lo que le dije de mis%Npresentimientos o no, pero, en todo caso, si le%Ncontara lo del gsue„Eoh, seguro se asustar„Ba.%K%P
+
+0x574
+Anoche, bajo el cielo estrellado, Izumi-san dijo esto:%K%P
+
+0x580
+gR„Agulo sigue brillando incluso ahorah...%K%P
+
+0x58C
+No quiero poner m„@s triste a Izumi-san.%K%P
+
+0x598
+MakotogIzumi-san...h%K%P
+
+0x5A4
+Makotog„GJugamos... a las cartas?h%K%P
+
+0x5B8
+Izumi-san levanta la cabeza despacio.%K%P
+
+0x5C4
+Tiene los ojos llenos de l„@grimas.%K%P
+
+0x5D0
+Makotog„GY? „GJugamos?h%K%P
+
+0x5E4
+Izumi-san asiente levemente.%K%P
+
+0x5F8
+Al hacerlo, le caen l„@grimas de los ojos.%K%P
+
+0x604
+Caen sobre la mesa...%K%P
+
+0x610
+Con los hombros temblando, Izumi-san se seca una y%Notra vez el rastro de las l„@grimas con la palma.%K%P
+
+0x61C
+Pero, por m„@s que lo haga, nuevas l„@grimas%Nreemplazan a las anteriores...%K%P
+
+0x628
+(Izumi-san...)%K%P
+
+0x634
+(„HYo la voy a proteger!)%K%P
+
+0x640
+(„HPase lo que pase, la voy a proteger s„B o s„B hasta el%Nfinal!)%K%P
+
+0x64C
+(„HYa no voy... a creer en presentimientos!)%K%P
+
+0x658
+(„HAs„B Izumi-san no tendr„@ nada de qu„A preocuparse!)%K%P
+
+0x664
+S„B... Lo recuerdo claramente.%K%P
+
+0x670
+Las palabras de Izumi-san la noche de la Prueba de%NValor...%K%P
+
+0x67C
+gEst„@ bien... porque no tienes nada de qu„A%Npreocuparte, Makoto-kun...h%K%P
+
+0x688
+Nunca voy a olvidar la amabilidad y la calidez con%Nque me envolvi„C esa vez.%K%P
+
+0x694
+Al venir aqu„B, por fin pude darme cuenta.%K%P
+
+0x6A0
+Izumi-san es una persona irreemplazable para m„B,%Nalguien muy importante...%K%P
+
+0x6E8
+...%N...%N...%K%P
+

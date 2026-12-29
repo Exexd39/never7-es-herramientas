@@ -1,0 +1,639 @@
+[1]
+EN: Haruka's words make me kind of uneasy.
+JP: 遙の言葉を聞いて、何だかオレまで%N不安になってきた。%K%P
+
+[2]
+EN: It's not rare for people to have headaches.
+JP: 頭痛なんてものは、現代においてはそう珍しい症状とは言えない。%K%P
+
+[3]
+EN: Normally, I think I'd probably be able to just shrug off Haruka's concern.
+JP: 普段なら、遙の言っていたことも、あっさりと聞き流してしまっていただろうと思う。%K%P
+
+[4]
+EN: However...
+JP: けれど……。%K%P
+
+[5]
+EN: I suddenly remember the “bell” I found on the beach last night.
+JP: オレはふと、昨日の晩、この浜で拾った『鈴』のことを思い出していた。%K%P
+
+[6]
+EN: —What if that dream really was a premonition?
+JP: ──もしもあの夢が、予知だとしたら？%K%P
+
+[7]
+EN: —And what if that the girl in that dream was Kurumi?
+JP: ──あの夢に出てきた女の子が、くるみだったとしたら？%K%P
+
+[8]
+EN: I violently shake my head in order to drive these unpleasant delusions away.
+JP: オレは頭を振り、良からぬ妄想を追い払った。%K%P
+
+[9]
+EN: (I'm probably overthinking this because I'm a little nervous.)
+JP: （それはちょっと神経質になり過ぎってもんだろう）%K%P
+
+[10]
+EN: (It was only one or two nightmares...)
+JP: （たかが悪夢のひとつやふたつぐらいで……）%K%P
+
+[11]
+EN: These thoughts still don't make me any less worried.
+JP: とは思いながらも、やはりくるみのことが気にならないわけじゃない。%K%P
+
+[12]
+EN: If I go to the pool in this state, I won't be able to stop thinking about this and have fun.
+JP: このままプールに行ったところで、何もかも忘れて思いっ切り浮かれ騒ぐということは、どうも出来そうになかった。%K%P
+
+[13]
+EN: All right, I've got it!
+JP: 誠「よしっ、分かった！」%K%P
+
+[14]
+EN: My mind is already set.
+JP: 既にオレの心は決まっていた。%K%P
+
+[15]
+EN: I'll go back and check up on Kurumi once more.
+JP: 誠「オレがもう一度、くるみの様子を見て来るよ」%K%P
+
+[16]
+EN: Haruka silently looks into my eyes.
+JP: 遙は黙ったまま、オレの瞳を見つめている。%K%P
+
+[17]
+EN: Then if she seems okay, I'll also head to the pool afterwards.
+JP: 誠「それで大丈夫そうだったら、後からオレもプールに行く」%K%P
+
+[18]
+EN: I'll...
+JP: 遙「私も……」%K%P
+
+[19]
+EN: I'll go with you too.
+JP: 遙「私もついてく」%K%P
+
+[20]
+EN: No, I'll be fine without you. Just go with the others to the pool.
+JP: 誠「いや、遙はいいよ。遙は、みんなと一緒にプールに行っててくれ」%K%P
+
+[21]
+EN: Kurumi might not like it if there's too many of us.
+JP: 誠「そんなに大袈裟にすると、くるみも嫌がるかもしれないから」%K%P
+
+[22]
+EN: ...
+JP: 遙「…………」%K%P
+
+[23]
+EN: For a moment, Haruka seems to be silently pondering my words...
+JP: 遙はしばらくの間、じっと考え込んでいたようだったが……%K%P
+
+[24]
+EN: All right, I understand.
+JP: 遙「うん、分かった」%K%P
+
+[25]
+EN: ... Before long, she answers, and quietly lets go of my wrist.
+JP: ……やがてそう答えて、オレの手首から手の平をすっと離した。%K%P
+
+[26]
+EN: Well then, I'm going. Will you explain this to the others for me?
+JP: 誠「じゃ、オレは行くから。みんなに説明しといてくれな？」%K%P
+
+[27]
+EN: ... Y-Yes.
+JP: 遙「…%Wう…%Wうん」%K%P
+
+[28]
+EN: I give Haruka a reassuring nod, and start going back the way I came.
+JP: オレは遙がうなずくのを見届けてから、すぐに来た道を戻り始めた。%K%N
+
+[29]
+EN: As I take several steps, I hear Yuka's voice from far away.
+JP: 数歩進んだところで、遠くから優夏の声を聞いた。%K%P
+
+[30]
+EN: I can't make out what she's saying.
+JP: 声は聞こえたが、何を言っているのかはさっぱり分からない。%K%P
+
+[31]
+EN: I guess I should respond..
+JP: オレはとりあえず……%K%P
+
+[32]
+EN: Go ahead without me!
+JP: 誠「先に行っててくれぇー！」%K%P
+
+[33]
+EN: ... I shout at the top of my lungs, but I don't think anyone could hear me despite my volume.
+JP: ……と大声を張り上げたが、きっとその声さえも、みんなには届いていないのだろうと思う。%K%P
+
+[34]
+EN: The thundering roar of the monstrous ocean drowns out my voice.
+JP: 轟々たる怪物の雄叫びが、辺り一面の音という音を、無惨にも全てかき消してしまっていたのだった。%K%P
+
+[35]
+EN: I return to Lunabeach.
+JP: ルナビーチに帰って来た。%K%P
+
+[36]
+EN: I take a roundabout path from the direction of Moon Beach to go to the restaurant.
+JP: 月浜の方から正面玄関へと回り込む。%K%P
+
+[37]
+EN: Well, I was “thinking” of trying that, but just as I approach the establishment...
+JP: いや、回り込もうと思ったそのときだった……。%K%P
+
+[38]
+EN: The door opens, and someone from inside comes out.
+JP: ドアが開き、誰かが中から出て来た。%K%P
+
+[39]
+EN: (Kurumi...!?)
+JP: （くるみ……！？）%K%P
+
+[40]
+EN: Before I can call out to her, Kurumi runs out onto the paved road, and turns west.
+JP: 声をかける間もなく、くるみは舗装道路に%N飛び出して、西の方へと駆けて行ってしまった。%K%P
+
+[41]
+EN: It's almost as if she's chasing after a fugitive or something.
+JP: その一連の動作は、まるで何者かに追われている逃亡者のように素早かった。%K%P
+
+[42]
+EN: Of course, Kurumi doesn't notice me standing by the wall of the shop.
+JP: もちろんくるみは、店の壁際に立っていたオレのことには気づいていない。%K%P
+
+[43]
+EN: I stare at Kurumi with astonishment.
+JP: オレは走って行くくるみの後ろ姿を見つめながら、呆気に取られていた。%K%P
+
+[44]
+EN: (Kurumi... even though she said... that she had a headache...)
+JP: （くるみ……頭が痛いって……%Nそう言ってたのに……）%K
+
+[45]
+EN: Go to the pool.
+JP: プールに行く
+
+[46]
+EN: Go follow Kurumi.
+JP: くるみの後を追う
+
+[47]
+EN: Well, it looks like she's feeling better, so there's no need to worry.
+JP: まっ、だけどあの元気そうな様子からすると、心配する必要もなさそうだな。%K%P
+
+[48]
+EN: I should go to the pool now.
+JP: やっぱりオレも、プールに行こう。%K%P
+
+[49]
+EN: I chase after the others, who are way ahead of me...
+JP: オレは、先に行ったみんなの後を追った……。%K%P
+
+[50]
+EN: I instantly chase after Kurumi...
+JP: オレは迷わずくるみの後を追いかけた……。%K%P
+
+[51]
+EN: The distance between me and Kurumi is almost 110 yards.
+JP: オレとくるみの距離は、１００ｍほど開いている。%N
+
+[52]
+EN: If I shout, she might be able to hear me.
+JP: 大声を出せば、聞こえない距離ではない。%K%P
+
+[53]
+EN: But... I don't try to.
+JP: だが……オレはあえてそうしなかった。%K%P
+
+[54]
+EN: (If she's able to run this fast, then she probably lied about having a headache...)
+JP: （あれだけの速度で走っていられるってことは、恐らく『頭が痛い』というのは嘘だろう）%K%P
+
+[55]
+EN: (Then... What was her real reason for not wanting to go to the pool that would make her stoop to lying?)
+JP: （じゃあ、嘘をついてまで、プールを断った理由は何だ？）%K%P
+
+[56]
+EN: I don't know, but for now, there's no doubting the fact that Kurumi has a secret that she's not telling us.
+JP: それはわからないが、とにかく、オレ達に言えないような秘密をくるみが持っていることに間違いはないだろう。%K%P
+
+[57]
+EN: I won't be able to discover her secret if I try talking to her now...
+JP: 今声をかけてしまったら、その秘密を知ることはできない。%K%P
+
+[58]
+EN: (This doesn't feel very good...)
+JP: （ちょっと、悪趣味かな……）%K%P
+
+[59]
+EN: (I know I shouldn't just go peeking at people's secrets...)
+JP: （人の秘密を覗き見ようとするなんて……）%K%P
+
+[60]
+EN: Still, my curiosity is getting the better of me...
+JP: そう思いながらも、やはりオレの中の好奇心を抑えることはできなかった……。%K%N
+
+[61]
+EN: ... Before long, Kurumi slows down to a walking pace.
+JP: ……やがて、くるみは走るのをやめ、歩き始めた。%K%P
+
+[62]
+EN: Of course she's exhausted; she's been running non-stop since leaving Lunabeach.
+JP: これだけの距離を走り続けたのだから、疲れるのは当たり前だった。%K%P
+
+[63]
+EN: Even though I have more stamina, I also can't help but pant...
+JP: 男のオレでさえ、ハァハァと息を切らしているのだから……。%K%P
+
+[64]
+EN: Like this, I'm able to maintain a fixed distance between me and Kurumi, so I continue to tail her.
+JP: オレは、つかず離れず、くるみとの距離を一定に保ったまま、尾行を続ける。%K%N
+
+[65]
+EN: I feel like a petty detective...
+JP: ちょっとした探偵気取りだった……。%K%P
+
+[66]
+EN: ... Without warning, Kurumi suddenly turns left onto a side street and disappears.
+JP: ……ほどなく、くるみは左側に伸びた脇道へと姿を消した。%K%N
+
+[67]
+EN: I lose sight of her, so I also jog over to that side road...
+JP: 見失ってはなるまいと、オレも小走りにその脇道へと駆け寄る……。%K%P
+
+[68]
+EN: I see a long row of cherry blossom trees.
+JP: そこは桜並木だった。%K%P
+
+[69]
+EN: (To think there'd be cherry blossoms blooming here...)
+JP: （こんなところに桜が咲いてたのか……）%K%P
+
+[70]
+EN: This is an unexpected surprise, but now isn't the time to be watching the cherry blossoms.
+JP: 意表を突かれたが、今は桜なんか眺めている場合ではない。%K%N
+
+[71]
+EN: Because I ran to the side road, I'm too close to Kurumi.
+JP: 少し走ったせいで、くるみに近寄り過ぎていた。%K%N
+
+[72]
+EN: She's walking underneath a nearby tree.
+JP: 数本先の木の下を、くるみは歩いている。%K%P
+
+[73]
+EN: Suddenly, as if she heard my footsteps, Kurumi draws to a halt and starts turning.
+JP: 突然、『ん？』とくるみが振り向く素振りを見せた。%K%P
+
+[74]
+EN: Before she can turn around, I quickly hide behind a nearby tree...
+JP: 振り向く前に、慌てて近くの木の陰に隠れるオレ……。%K%N
+
+[75]
+EN: While hiding behind the back of the trunk of the tree...
+JP: 桜の木の幹に背中をつけながら……%K%P
+
+[76]
+EN: (Should I really be doing this?)
+JP: （ほんとにこんなことしてていいのか？）%K%P
+
+[77]
+EN: ... I ponder this.
+JP: ……しばし自問自答する。%K%N
+
+[78]
+EN: But I've come this far already. I can't go back now.
+JP: だが、ここまで来てしまったのだ。%N後戻りはできない。%K%P
+
+[79]
+EN: ...???
+JP: ？？？%K%N
+
+[80]
+EN: Well... it's not that I can't go back, but I really want to figure out what's Kurumi's secret.
+JP: 後戻り……できなくはないが、やっぱりくるみの秘密を、どうしても知りたかったのだ。%K%P
+
+[81]
+EN: Drawing strength from my newfound determination, I resume the pursuit...
+JP: オレは新たに決意を固め、追跡を再開した……。%K%P
+
+[82]
+EN: Past the cherry blossom trees, I come across a park with a great view.
+JP: 桜並木を抜けると見晴らしの良い公園に出た。%K%N
+
+[83]
+EN: At the entrance of the park is a sign with the words, “Viewpoint Park” written on it.
+JP: 公園の入り口の看板には『展望公園』と%N書かれている。%K%P
+
+[84]
+EN: Right now, Kurumi is leaning on one of the handrails on the side of the park...
+JP: くるみは今、展望公園の手すりにヒジをついて……%K%P
+
+[85]
+EN: ... and gazing out beyond the vast ocean.
+JP: ……海の彼方を眺めている。%K%N
+
+[86]
+EN: For some reason, looking at that lonely figure of hers is making me feel a sharp pain in my heart.
+JP: 何か、見ているオレの方まで切なくさせるような、寂しい背中だった。%K%N
+
+[87]
+EN: The sea breeze rustles her hair...
+JP: 潮風になびく幼い前髪……。%K%P
+
+[88]
+EN: Her large eyes become transparent as the blue sea is reflected off of them.
+JP: 透き通った大きな瞳には、海の青が映えていた。%K%P
+
+[89]
+EN: What could Kurumi be looking at beyond the silvery sea?
+JP: 銀色に輝く海の向こうに、くるみはいったい、何を見ているのだろうか？%K%P
+
+[90]
+EN: The spring sky before me looks like it's happily embracing the world...
+JP: 世界を優しく包み込むように広がった春色の大空……。%K%N
+
+[91]
+EN: The endless azure sea looks like it goes on out forever...
+JP: どこまでも果てしなく続く紺碧の海原……。%K%P
+
+[92]
+EN: Kurumi stands alone in that magnificent scenery, looking very small, frail, and transient.
+JP: そんな雄大な景色の中にぽつんとたたずむくるみの姿は、とても小さく、かよわく、はかないようにも見えた。%K%P
+
+[93]
+EN: I want to run up to her from behind and embrace her tightly to take away all of her sorrow.
+JP: 後ろから駆け寄って、思わずぎゅっと抱きしめてしまいたくなるような、そんな愁いを帯びている。%K%P
+
+[94]
+EN: (Is this... Kurumi's... secret?)
+JP: （これが……くるみの秘密……なのか？）%K%P
+
+[95]
+EN: (What reason did she have that made her lie to us so she could come here?)
+JP: （オレ達に嘘をついてまでして、ここに来なければならなかった理由は何なのだろう？）%K%P
+
+[96]
+EN: There's no way I can call out to her.
+JP: 声なんか、かけられる筈はなかった。%K%N
+
+[97]
+EN: Is it possible that I saw something that I shouldn't have seen?
+JP: オレはひょっとして、見てはいけないものを見てしまったのではないだろうか？%K%P
+
+[98]
+EN: That the normally cheerful girl has secret feelings deep down that she won't tell anyone...
+JP: 普段、あんなにも明るく見える少女の中には、実は誰にも言えぬ密かな想いが……%K%P
+
+[99]
+EN: Ah...!
+JP: くるみ「あっ……」%K%P
+
+[100]
+EN: Why...? You definitely went to the pool, didn't you...?
+JP: くるみ「どうして……？　確かプールに行ったんじゃ……」%K%P
+
+[101]
+EN: When I wasn't paying attention, Kurumi had turned around.
+JP: 気がつくと、くるみは振り向いていた。%K%P
+
+[102]
+EN: I was absolutely dumbfounded by seeing Kurumi looking the way she was that before I knew it, I was standing still, staring at her.
+JP: 思いもよらぬくるみの姿に、ただただ茫然とし、オレはいつの間にかくるみのすぐ後ろに立ち尽くしていたのだ。%K%P
+
+[103]
+EN: I completely forgot to hide myself.
+JP: 隠れることなど、すっかりと忘れてしまっていた。%K%P
+
+[104]
+EN: N-No... I was a little worried, so...
+JP: 誠「い、いや……ちょっと心配で……」%K%P
+
+[105]
+EN: So I tried going back to Lunabeach... but because you weren't there...
+JP: 誠「心配で、ルナビーチに戻ってみたら……くるみ、いなかったから……」%K%P
+
+[106]
+EN: I'm lying, since saying something like, “The truth is, I secretly followed you here,” wouldn't exactly be a smart thing to say in this situation.
+JP: オレは誤魔化した。『実はこっそりつけてたんだ』なんて、言える状況ではないと思ったからだ。%K%P
+
+[107]
+EN: So you came here looking?
+JP: くるみ「それで、探しに来たの？」%K%P
+
+[108]
+EN: Yeah...
+JP: 誠「ああ……」%K%P
+
+[109]
+EN: ...
+JP: くるみ「……」%K%P
+
+[110]
+EN: ...
+JP: 誠「……」%K%P
+
+[111]
+EN: ...
+JP: くるみ「……」%K%P
+
+[112]
+EN: ...
+JP: 誠「……」%K%P
+
+[113]
+EN: An awkward silence hangs around in the air...
+JP: 重苦しい沈黙が流れる……。%K%P
+
+[114]
+EN: However...
+JP: が、しかし……。%K%P
+
+[115]
+EN: Geez♪ You didn't even need to worry at all♪
+JP: くるみ「もう♪　心配なんかしなくってもいいのにぃ♪」%K%P
+
+[116]
+EN: ... Huh?
+JP: 誠「……え？」%K%P
+
+[117]
+EN: Because that was a lie♪
+JP: くるみ「だってぇ、嘘だったんだも〜ん♪」%K%P
+
+[118]
+EN: A lie?
+JP: 誠「嘘？」%K%P
+
+[119]
+EN: Kurumi lied about having a headache.
+JP: くるみ「頭が痛いって言ったの、嘘だったの」%K%P
+
+[120]
+EN: ...
+JP: 誠「……」%K%P
+
+[121]
+EN: The truth is... Kurumi was a little embarrassed...
+JP: くるみ「本当は……ちょっと、恥ずかしかったから……」%K%P
+
+[122]
+EN: But keep this a secret, okay?
+JP: くるみ「だけど、このことはナイショだよ？」%K%P
+
+[123]
+EN: ... S-Sorry. I don't really understand what you're saying...
+JP: 誠「……ご、ごめん。意味がよく、わからないんだけど……」%K%P
+
+[124]
+EN: ... T-That's... Kurumi can't say it.
+JP: くるみ「……そ、そんなこと……言わせないでよぉ」%K%P
+
+[125]
+EN: ???
+JP: 誠「？？？」%K%P
+
+[126]
+EN: ... She was too embarrassed to wear a swimsuit!
+JP: くるみ「……水着になるのが、恥ずかしかったの！」%K%P
+
+[127]
+EN: Because, everyone's... everyone's... are big...
+JP: くるみ「だってぇ、みんな、みんな……おっきいし……」%K%P
+
+[128]
+EN: Big... what do you mean?
+JP: 誠「大きいって……何が？」%K%P
+
+[129]
+EN: Their breasts.
+JP: くるみ「胸」%K%P
+
+[130]
+EN: Breasts?
+JP: 誠「胸？」%K%P
+
+[131]
+EN: Only Kurumi's are like a kid's, so...
+JP: くるみ「くるみだけ、子供ちゃんだからぁ……」%K%P
+
+[132]
+EN: Could it be that you're actually worried about your figure?
+JP: 誠「もしかして、スタイルのこと、気にしてるのか？」%K%P
+
+[133]
+EN: Geez!! Don't say it so bluntly!
+JP: くるみ「もうっ！　はっきり言わないでよぉ！」%K%P
+
+[134]
+EN: Hahahahaha!
+JP: 誠「はははははっ」%K%P
+
+[135]
+EN: Don't laugh!!
+JP: くるみ「笑うなぁ〜！」%K%P
+
+[136]
+EN: There's no reason for you to worry about that at all, right?.
+JP: 誠「そんなこと、気にするようなことじゃないじゃないかぁ」%K%P
+
+[137]
+EN: ???
+JP: くるみ「？？？」%K%P
+
+[138]
+EN: After all, it's not just you, right? I think that Haruka's probably flat herself, don't you think?
+JP: 誠「そんなの、くるみだけじゃないだろ？　オレが思うに、遙だって、たぶん胸ないぞ？」%K%P
+
+[139]
+EN: Don't say flat!
+JP: くるみ「胸ないって言うなぁ〜！」%K%P
+
+[140]
+EN: Kurumi does have some breasts!
+JP: くるみ「くるみだって、ちゃんと胸ぐらいありますよぉ〜だ！」%K%P
+
+[141]
+EN: Hey, hey! That's different from what you said earlier...
+JP: 誠「おいおいっ、さっきと言ってることが違うだろうが……」%K%P
+
+[142]
+EN: ...
+JP: くるみ「…………」%K%P
+
+[143]
+EN: ... Well, anyway, I don't think it's something you should worry about.
+JP: 誠「……まっ、とにかく、そんな気にすることじゃないと思うけどな、オレは」%K%P
+
+[144]
+EN: Even though you said ‘flat’ just now...
+JP: くるみ「今『胸ない』って言ったくせにぃ……」%K%P
+
+[145]
+EN: But in your case, even if you are flat, I don't think there's anything to criticize about your figure because you have long legs.
+JP: 誠「胸なんかなくったって、くるみの場合、足が長いから、スタイルとしては申し分ないと思うぞ？」%K%P
+
+[146]
+EN: So you really do think Kurumi's flat...
+JP: くるみ「やっぱり胸ないって思ってるんだ……」%K%P
+
+[147]
+EN: And besides, what about in the future? Your breasts are going to get big...
+JP: 誠「それに、くるみはこれからだろ？　胸がおっきくなるのは……」%K%P
+
+[148]
+EN: In the future, your breasts are definitely going to get bigger and bigger!
+JP: 誠「これからどんどこどんどこでっかくなるって、きっと！」%K%P
+
+[149]
+EN: You think so?
+JP: くるみ「……そっかなぁ？」%K%P
+
+[150]
+EN: That's right. So there's nothing to worry about!
+JP: 誠「そうだよ。だから心配することなんかないって！」%K%P
+
+[151]
+EN: Kurumi tilts her head, acting like she's thinking about something...
+JP: くるみは少し斜めの方を向いて、何か考えるような仕草を見せ……%K%P
+
+[152]
+EN: All right, got it.
+JP: くるみ「うん。わかった」%K%P
+
+[153]
+EN: ... And mutters this.
+JP: ……そうつぶやいた。%K%P
+
+[154]
+EN: Kurumi knows she said it earlier, but could you keep this a secret from everyone?
+JP: くるみ「だけど、さっきも言ったけど、このことはみんなにはナイショだからね？」%K%P
+
+[155]
+EN: Yeah.
+JP: 誠「ああ」%K%P
+
+[156]
+EN: I smile while giving her a deep nod.
+JP: 微笑みながら、オレは深くうなずいた。%K%P
+
+[157]
+EN: All right then, how about we go back?
+JP: 誠「さっ、それじゃあ、帰ろうか？」%K%P
+
+[158]
+EN: I start to walk as Kurumi trots over to my side.
+JP: オレが歩き出すと、くるみはちょこちょこと小走りになって、オレの傍について来た。%K%P
+
+[159]
+EN: I glance at Kurumi's face from the side.
+JP: そのくるみの横顔をチラッとうかがう。%K%P
+
+[160]
+EN: All traces of loneliness in her expression seem to have disappeared.
+JP: あの海を眺めていたときの寂しさは、もはや跡形もなく拭い去られていた。%K%P

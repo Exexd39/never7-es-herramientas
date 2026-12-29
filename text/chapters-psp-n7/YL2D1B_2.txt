@@ -2,389 +2,467 @@
 No good... huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+No se pudo, ¿eh?
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 オレは意気消沈し、うつむいてしまった。%K%P
 I hang my head down in misery.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Agacho la cabeza, hundido.
 
 優夏「見てたよ、こっから……」%K%P
 I saw what happened...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya vi lo que pasó...
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「だから呼び止めたのにぃ……」%K%P
 Even though I tried to tell you to stop...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y eso que intenté decirte que pararas...
 
 誠「知ってたのか？」%K%P
 You knew?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ya lo sabías?
 
 優夏「いづみさんが前に言ってたじゃない。『沖の方が%N荒れてるから、漁船が出れない』って……」%K%P
 Izumi-san said it before, didn't she? ‘Because a storm's coming from the sea, the fishing boats can't go out’...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san lo dijo la otra vez, ¿no? ‘Viene una tormenta por el mar, así que los barcos de pesca no pueden salir’...
 
 優夏「『熱帯低気圧の移動速度が遅いから、%N１週間ぐらいはダメかも』……そうも言ってた」%K%P
 ‘Because the migration velocity of the tropical cyclone is slow, it'll be like this for about a week’... she also said something like that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘El ciclón tropical avanza despacio, así que seguirá así como una semana’... Algo así dijo también.
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「誠ぉ……」%K%P
 Makoto...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto...
 
 呼びかけられ、顔をあげた。%K%P
 When she calls out to me, I lift my face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me llama por mi nombre, y levanto la cara.
 
 優夏「そんなに落ち込むことないってば！」%K%P
 Don't get so down!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No te desanimes tanto!
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「私さっき、これは無限ループかもしれないって、%Nそう言ったよね？」%K%P
 Earlier, I said that this might be an infinite loop, didn't I?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hace un rato dije que esto podría ser un bucle infinito, ¿verdad?
 
 優夏「永遠に、何度も何度も繰り返してるんだって……」%K%P
 One that would repeat countless times for all eternity...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Uno que se repite incontables veces, por toda la eternidad...
 
 優夏「それはね？　たぶん、前回と、その前の時で、同じ行動をとってきたからだと思うの」%K%P
 But you know what? I think that it's probable that we took the exact same actions last time and the time before that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ¿sabes qué? Lo más probable es que la vez pasada y la anterior hayamos hecho exactamente lo mismo.
 
 優夏「つまり、同じ歴史をずっとたどって%Nしまったから……」%K%P
 In other words, the same events always played themselves out...
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea, que siempre pasaban las mismas cosas...
 
 優夏「どうしてそんなふうになっちゃったのか……誠、%Nわかる？」%K%P
 Why did things happen that way... Makoto, do you know why?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Sabes por qué, Makoto?
 
 オレは静かに首を振る。%K%P
 I shake my head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Niego con la cabeza.
 
 優夏「私達の記憶があいまいだったからだよ！」%K%P
 Because our memories were vague!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Porque nuestros recuerdos eran borrosos!
 
 優夏「時々、何かが起こる直前に、予知まがいのことを%N体験することはあったけど……結局そんなもの、何の役にも立たなかった……」%K%P
 At times, just before something happened, we would experience a ‘premonition’... But in the end, they were useless...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A veces, justo antes de que pasara algo, teníamos una ‘premonición’... Pero al final no nos servían de nada...
 
 優夏「でも、今回は違うの」%K%P
 But this time is different.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero esta vez es diferente.
 
 誠「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 優夏「私達にはしっかりとした記憶が残ってる……でしょ？」%K%P
 We have reliable memories this time... right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esta vez nuestros recuerdos son claros... ¿verdad?
 
 優夏「だとしたら、たとえこの島から逃げ出すことが%Nできないとしても、歴史を変えることなんて簡単なことだよ！」%K%P
 If that's the case, then even if we can't run away from this island, changing history will be easy!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Entonces, aunque no podamos escapar de la isla, cambiar la historia será fácil!
 
 誠「そう……かな？」%K%P
 Are you... for real?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Lo dices... en serio?
 
 優夏「そうだよぉ！」%K%P
 Of course!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Por supuesto!
 
 優夏「現に今日の朝だって、微妙に歴史は%N変わってたじゃない？」%K%P
 Actually, this morning, you subtly changed history, didn't you?
 CN PLACEHOLDER
 RU PLACEHOLDER
+De hecho, esta mañana cambiaste un poquito la historia, ¿no?
 
 優夏「例えば、私が料理を作らなかったから、誠のお腹は空いたままだった」%K%P
 For example, because I didn't cook, you were still hungry.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por ejemplo, como yo no cociné, tú te quedaste con hambre.
 
 優夏「誠はお腹が空いてるから、ピザを横取りする作戦を思いついた」%K%P
 Because you were hungry, you planned on stealing the pizza.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como tenías hambre, planeaste robar la pizza.
 
 優夏「そしたら億彦くんの行動が変わって……最終的には遙が『朝倉』だって嘘をつくことになった……」%K%P
 Then Okuhiko-kun's actions changed... and finally, it was Haruka who lied that her name was ‘Asakura’...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces cambió lo que hizo Okuhiko-kun... ¡y al final fue Haruka quien mintió y dijo que se llamaba ‘Asakura’!
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「誠、バタフライ効果って知ってる？」%K
 Makoto, do you know what the butterfly effect is?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto, ¿sabes qué es el efecto mariposa?
 
 知ってる
 Yeah.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí.
 
 知らない
 No.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No.
 
 誠「……ああ」%K%P
 ... Yeah.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí.
 
 誠「『ブラジルでチョウが羽ばたくと、数週間後に%Nテキサスで竜巻が起こる』っていうやつだろ？」%K%P
 It's the question of ‘Does the flap of a butterfly's wings in Brazil set off a tornado in Texas?’, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eso de ‘el aleteo de una mariposa en Brasil provoca un tornado en Texas’?
 
 誠「要するに『小さな小さな微少な変化が、巨大な%N現象にまで影響を及ぼす』って意味だ」%K%P
 In short, it means ‘A tiny little microscopic change could affect even an enormous phenomenon’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En resumen, que ‘un cambio diminuto, microscópico, puede afectar hasta a un fenómeno enorme’.
 
 誠「日本で言うところの『風が吹けばオケ屋が儲かる』にも、ちょっと似てるよな？」%K%P
 It's kinda like the Japanese expression ‘When the wind blows, the barrel makers profit’, isn't it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea, como el dicho japonés: ‘Cuando sopla el viento, los toneleros hacen negocio’, ¿no?
 
 誠「……いや」%K%P
 ...No.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Solo era curiosidad...
 
 優夏「『ブラジルでチョウが羽ばたくと、数週間後に%Nテキサスで竜巻が起こる』%N──それがバタフライ効果」%K%P
 ‘Does the flap of a butterfly's wings in Brazil set off a tornado in Texas?’—That's the butterfly effect.
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘¿Puede el aleteo de una mariposa en Brasil provocar un tornado en Texas?’: ese es el efecto mariposa.
 
 優夏「要するに『小さな小さな微少な変化が、巨大な%N現象にまで影響を及ぼす』って意味なの」%K%P
 In short, it means ‘A tiny little microscopic change could affect even an enormous phenomenon’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En resumen, que ‘un cambio diminuto, microscópico, puede afectar hasta a un fenómeno enorme’.
 
 誠「ふーん……」%K%P
 Hmm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vaya...
 
 誠「何だか、日本で言うところの『風が吹けばオケ屋が儲かる』に、ちょっと似てるな？」%K%P
 It's kinda like the Japanese expression ‘When the wind blows, the barrel makers profit’, isn't it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea, como el dicho japonés: ‘Cuando sopla el viento, los toneleros hacen negocio’, ¿no?
 
 誠「これは大昔の話だけど……風が吹くと土埃が舞って目に入り、目の不自由な人が増える」%K%P
 This is a very old story... once, when the wind blew, dust flew up into people's eyes, increasing the number of blind people.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es un cuento muy viejo... Sopla el viento, el polvo se mete en los ojos de la gente y aumenta el número de ciegos.
 
 誠「目の不自由な人は三味線で生計を立てようと%Nするから、三味線を作るのに必要な猫の皮の需要が%N増える」%K%P
 Those blind people tried to make a living as shamisen players, and as a result, the demand for catskin, necessary to make more shamisens, increased.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los ciegos se ganan la vida tocando el shamisen, y como hacen falta más shamisen, hace falta más piel de gato.
 
 誠「猫が減るとネズミが増え、増えたネズミはオケを%Nかじってダメにしてしまう」%K%P
 With less cats, the number of rats increased, and so they chewed on barrels, requiring more to be made.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hay menos gatos, así que hay más ratas, y las ratas roen los toneles, y hay que hacer más.
 
 誠「……で、最終的に、オケ屋が儲かって喜ぶ、%Nと……」%K%P
 ... So in the end, the barrel makers profited...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Y al final, los toneleros hacen negocio...
 
 優夏「そう！　だからそういうことなのよ！」%K%P
 Yes! That's exactly it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sí! ¡Es justo eso!
 
 優夏「歴史だって、小さな小さな微少な出来事の%N積み重ねなわけじゃない？」%K%P
 It's not like history is immune to the accumulation of small, microscopic events, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y la historia tampoco es inmune a la suma de muchos sucesos pequeñitos, ¿verdad?
 
 優夏「だから、ほんのちょっとした変化を加えただけでも、現実が１８０度方向転換するようなことだって、起こり得るんだよぉ」%K%P
 So even if we just increase the number of small, trifling changes, it should be possible for reality to take a 180.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que, con solo ir sumando cambios pequeños y triviales, la realidad podría dar un giro de 180 grados.
 
 誠「……なるほどな……」%K%P
 I see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya veo...
 
 優夏「歴史は、きっと変わる」%K%P
 History will definitely change!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡La historia va a cambiar, seguro!
 
 優夏「ううん。私達が変えるのよ！」%K%P
 No. WE will change history!
 CN PLACEHOLDER
 RU PLACEHOLDER
+No. ¡Nosotros VAMOS A CAMBIAR la historia!
 
 誠「……これが、最後のチャンス、ってことか……」%K%P
 ... This is our last chance...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Es nuestra última oportunidad...
 
 優夏「え？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 誠「もしも、もしも万が一、今度の４月６日に%N同じ出来事が起こったとしたら……」%K%P
 If, by any chance, the same events occur on this April 6th...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si por casualidad este 6 de abril vuelve a pasar lo mismo...
 
 誠「そしたらオレ達は、もう２度と、このループから%N脱け出すことはできないかもしれない」%K%P
 Then we might never be able to get another chance to break out of this loop again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Quizá nunca más tengamos otra oportunidad de romper este bucle.
 
 優夏「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 誠「だってそうだろ？」%K%P
 Isn't that right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No es así?
 
 誠「次の１日の朝、目覚めた時に、オレ達が記憶を%N持っていられるって保証なんか、どこにもないん%Nだから！」%K%P
 When we wake up on the next morning of the 1st, there's no guarantee that we'll have our memories, right!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Quién nos garantiza que, cuando despertemos el próximo día 1, vamos a conservar los recuerdos?!
 
 優夏「……うん。……確かに……そうかもね……」%K%P
 ... Yeah... That certainly... might happen...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí... La verdad es que... podría pasar...
 
 誠「オレ達で歴史を変える──もちろんオレだって%N賛成だ！」%K%P
 We'll change history—of course I agree with you there!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vamos a cambiar la historia. ¡En eso estoy de acuerdo contigo, claro!
 
 誠「だけど……どちらかが勝手な行動を取ったら、%N全部が台無しになるぞ？　わかってるよな？」%K%P
 But... either way, if we act selfishly, then it'll all go to nothing. Understand?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero... si actuamos cada uno por su cuenta, todo se irá al traste. ¿Entiendes?
 
 優夏「うん……」%K%P
 Yeah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí...
 
 誠「繰り返すけど、これが最後のチャンスなんだ！」%K%P
 Even though we can repeat things, this is our last chance!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Aunque las cosas puedan repetirse, esta es nuestra última oportunidad!
 
 誠「だからもう、あんなバカなマネはしないでくれ……」%K%P
 So don't pull a stunt like you did last time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que no hagas una locura como la vez pasada...
 
 誠「今ここで、誓ってくれ……」%K%P
 Swear it right here, right now...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Júralo aquí y ahora...
 
 誠「あの神社には、何がどうなろうと、決して近づかないと……」%K%P
 No matter what happens, never go near that shrine again...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pase lo que pase, no vuelvas a acercarte a ese santuario...
 
 優夏「……わかった……誓うよ……」%K%P
 ... Got it... I swear it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Está bien... Lo juro...
 
 誠「『約束は絶対に守ること』──優夏自身が、あの手紙に書いた言葉だ」%K%P
 ‘Promises must definitely be kept’—That's what you wrote in your letter.
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Las promesas se cumplen sin falta’. Eso escribiste en tu carta.
 
 誠「今の誓い……忘れるなよ？」%K%P
 Don't forget this vow... okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+No olvides este juramento... ¿sí?
 
 優夏は真剣な眼差しで、ゆっくりと深くうなずいた。%K%P
 Yuka gives me a serious stare, and nods.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka me mira muy seria y asiente.
 
 そして、きゅっと噛みしめたくちびるを、静かに開き……%K%P
 And then, she opens her tightly shut mouth...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces abre la boca, que tenía apretada...
 
 優夏「一緒に、見ようね？」%K%P
 Let's see it together.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Veámoslo juntos.
 
 優夏「４月７日の朝日を……一緒に……」%K%P
 Let's see the sunrise of April 7th... together.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Veamos el amanecer del 7 de abril... juntos.
 
 ……そうつぶやいた。%K%P
 ... And mutters this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...murmura.
 

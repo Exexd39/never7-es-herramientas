@@ -2,699 +2,839 @@
 Makoto... Makoto...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto... Makoto...
 
 オレを呼ぶ声がする……誰だ？%K%P
 Someone's calling my name... who is it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Alguien está diciendo mi nombre... ¿Quién es?
 
 この声は……遙？%K%P
 Is that... Haruka's voice?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Es... la voz de Haruka?
 
 遙「誠！　誠っ！」%K%P
 Makoto! Makoto!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Makoto! ¡Makoto!
 
 うぅ……もう少し寝かせてくれぇ〜。%K%P
 Ugh... let me sleep a little longer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ugh... déjame dormir un poco más.
 
 オレは寝返りを打って抵抗した。%K%P
 As I try to turn over in my sleep, I am met with resistance.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando intento darme vuelta en la cama, algo me lo impide.
 
 遙「ねぇ、誠っ！　誠ってば！」%K%P
 Hey, Makoto! Makoto!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, Makoto! ¡Makoto!
 
 遙がオレの肩をつかんでグイグイと揺する。%K%P
 Haruka grabs my shoulders and rocks them back and forth.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka me agarra de los hombros y me sacude de un lado a otro.
 
 わ、わかった……。起きるよ、起きるから……。%K%P
 I-I get it... I'm up, I'm up...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y-Ya entendí... Ya me levanto, ya me levanto...
 
 って、わぁっ！%K%P
 Wh-Whoa!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡E-Eh...!
 
 上体を起こして、目を開ければ、そこには遙の……顔！？%K%P
 When I raise my upper body and open my eyes, I see, mere inches away from me, Haruka's... face!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando me incorporo y abro los ojos, a unos centímetros de mí veo... ¡¿la cara de Haruka?!
 
 遙「キャッ……！」%K%P
 Kyaa...!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kyaa...!
 
 痛たたたた……。%K%Nモロに額をぶつけた。%K%P
 Owww...%K%NWe bump our foreheads into each other.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Auuu...%K%NNos chocamos las frentes.
 
 目の前に星が飛び散る。%K%P
 I can see stars flying around me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Veo estrellitas volando a mi alrededor.
 
 遙「痛い……」%K%P
 Ow...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay...
 
 遙も痛そうに額をさすっている。%K%P
 Haruka frowns as she nurses her sore forehead.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka frunce el ceño mientras se soba la frente adolorida.
 
 誠「……な、なにやってるんだよ、遙」%K%P
 ... Wh-What were you doing, Haruka?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Q-Qué estabas haciendo, Haruka?
 
 遙「誠……なかなか起きないから……」%K%P
 Makoto... you were having trouble waking up, so...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto... te costaba despertar, así que...
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 と、オレはここでようやく、この日の朝の会話を思い出した。%K%P
 I finally remember the last time we had this conversation.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora recuerdo que la vez pasada tuvimos esta misma conversación.
 
 遙「『眠り姫』……読んだことある？」%K%P
 Have you ever read... ‘Sleeping Beauty’?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Alguna vez leíste... ‘La Bella Durmiente’?
 
 誠「グリムは『いばら姫』──『眠り姫』はぺロー……だったよな？」%K%P
 The Grimm Brothers' story was ‘Briar Rose’—and ‘Sleeping Beauty’ was by Perrault... right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+El cuento de los hermanos Grimm es ‘Rosa de Espino’, y ‘La Bella Durmiente’ la escribió Perrault... ¿no?
 
 遙「よく知ってるのね。そうなのよ……話は同じだけど。それで、何百年もの間、ずっと眠っているお姫様がいたでしょ？」%K%P
 You're well informed. That's right... but the story is the same. There was this princess who slept for hundreds of years, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuánto sabes. Así es... Pero es la misma historia. Había una princesa que durmió por cientos de años, ¿verdad?
 
 誠「ああ。それで、目覚めさせるために王子様がやって来て、お姫様に……」%K%P
 Yeah, that's right. And then, a prince finally came to the princess in order to wake her up, and then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, así es. Y entonces, por fin llegó un príncipe a despertar a la princesa, y luego...
 
 遙「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 遙「起きたなら、釣りに行こ」%K%P
 Now that you're awake, let's go fishing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya que despertaste, vamos a pescar.
 
 遙の中で、オレはもう釣りに行くものと決まっているようだ。%K%P
 It seems that to Haruka, it's already been decided that I'm to go fishing with her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que para Haruka ya está decidido que voy a ir a pescar con ella.
 
 まだ何も言っていないのだが……。%K%P
 Even though I still haven't said anything...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque yo todavía no he dicho nada...
 
 とは言え、オレは急いで支度を始める。少しでも長く、遙との時間を共有したいからだ。%K%P
 Nonetheless, I quickly begin to get ready, since I want to spend as much time with Haruka as possible.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De todas formas, empiezo a prepararme rápido, porque quiero pasar con ella todo el tiempo posible.
 
 そんなオレを、遙はじっと見ていた。%K%P
 Haruka firmly watches me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka me mira fijamente.
 
 誠「遙……。オレ、これから着替えるんだけど……」%K%P
 Haruka... I'm going to change my clothes soon...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka... me voy a cambiar de ropa ahora...
 
 遙「うん」%K%P
 Right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí.
 
 誠「……裸になるんですけど……」%K%P
 ... I'll be naked, so, uh...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Voy a estar desnudo, así que, eh...
 
 遙「う、うん……。玄関で待っているから……」%K%P
 R-Right... I'll be waiting by the front door...
 CN PLACEHOLDER
 RU PLACEHOLDER
+S-Sí... Te espero en la puerta principal...
 
 誠「遙……」%K%P
 Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka...
 
 遙「……なに？」%K%P
 ... What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Qué?
 
 誠「『眠り姫』では、お姫様の方から王子様にキスしちゃダメなんだ」%K%P
 It was the prince that kissed the princess in ‘Sleeping Beauty’, not the other way around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En ‘La Bella Durmiente’, el que da el beso es el príncipe a la princesa, no al revés.
 
 遙「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「……それだけだ」%K%P
 ... That's it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Nada más.
 
 遙「うん、わかった」%K%P
 Yes, I understand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, entendido.
 
 誠「他の誰にもそんな起こし方するんじゃないぞ」%K%P
 I wouldn't try to wake up anyone else with that method.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mejor no despiertes a nadie más de esa manera.
 
 遙「……誠以外には、そんな起こし方しないよ」%K%P
 ... You're the only one I'd ever wake up with that method.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Tú eres el único al que despertaría así.
 
 振り向かずにそう言い残すと、遙は足早に去って行った。%K%P
 Turning around, Haruka quickly leaves with those words.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo dice, da media vuelta y se va enseguida.
 
 誠「……え？%W%W%W　今、なんて……？」%K%P
 Huh...? Did she just say...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh...? ¿Acaba de decir...?
 
 ……と言うわけで、オレ達は、またしてもこの防波堤を訪れることになったのだった。%K%P
 ... And so, we've arrived at this pier once again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Y así, otra vez estamos en el muelle.
 
 今日で、一体何度目になるのだろうか？%K%N
 How many times have we come here, counting today?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cuántas veces hemos venido, contando la de hoy?
 
 オレは指折り数えてみた……。%K%P
 I try counting with my fingers...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las cuento con los dedos...
 
 １%W・２%W・３%W・４%W・５%W・６……。%K%N
 1, 2, 3, 4, 5, 6...
 CN PLACEHOLDER
 RU PLACEHOLDER
+1, 2, 3, 4, 5, 6...
 
 ６度目……%W%Wオレにとっては６度目だ。%K%N
 6 times... This is my sixth time.
 CN PLACEHOLDER
 RU PLACEHOLDER
+6 veces... Esta es la sexta.
 
 当然、遙にとってはまだ３度目なのだけれど。%K%P
 Of course, to Haruka, this is just the 3rd time.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro que para Haruka es apenas la tercera.
 
 遙「ほら、こんなに大きいのが釣れたよ♪」%K%P
 Look, I caught a really big one this time!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Mira, esta vez pesqué uno enorme!
 
 満面の笑みをたたえながら、無邪気に話しかけてくる遙。%K%P
 Haruka brightly exclaims this. She's all smiles today.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...exclama Haruka, animada. Hoy no deja de sonreír.
 
 その表情は晴れやかに澄み渡っていたが、天候の方は、それとは対照的に鈍く曇っていた。%K%P
 Her smile is bright and clear, a heavy contrast to the dark clouds hanging overhead.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Su sonrisa es luminosa y limpia, todo lo contrario de los nubarrones que tenemos encima.
 
 そして、オレの心の中も、それとまるっきり同じだった。%K%P
 In my heart, I'm exactly the same.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo, por dentro, estoy igual que ella.
 
 遙と一緒にいることは楽しい。%K%N
 I'm having fun being together with Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me divierte estar con Haruka.
 
 けれど、胸の片隅には依然暗雲が立ち込めている。%K%P
 However, dark clouds still shroud the corners of my heart.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero unas nubes negras me cubren todavía un rincón del corazón.
 
 オレは、遙とくるみの違いについて、いまだ答えを出せずに苦悶していたのだ……。%K%P
 I'm still anguishing because I still haven't found the decisive difference between Haruka and Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sigo angustiado, porque aún no encuentro la diferencia decisiva entre Haruka y Kurumi...
 
 遙「あ、またかかったみたい♪」%K%P
 Ah, looks like I got another bite♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, parece que picó otro♪
 
 そんなオレの不安をよそに、遙はすこぶる上機嫌だった。%K%P
 While I'm feeling uneasy, Haruka is in an extremely good mood.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al contrario que yo, Haruka está de muy buen humor.
 
 キラキラと輝く笑顔が、とてもまぶしい。%K%P
 Her smile is very dazzling and radiant.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiene una sonrisa radiante, deslumbrante.
 
 誠「なんか……%W%W%W幸せそうだな、遙？」%K%P
 Haruka... you seem pretty happy.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka... te ves muy contenta.
 
 思わず、そんな言葉を口にしていた。%K%P
 I say this spontaneously.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo digo sin pensar.
 
 遙「だって……私、誠といると楽しいから……。%Nいままで、他の人といてこんなことなかったよ」%K%P
 Well, that's because... it's fun being with you... Up until now, I've never done things like this with another person.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que... me divierto contigo... Nunca había hecho estas cosas con nadie.
 
 遙「だからそんな悲しい顔をしないで……%W%W誠が悲しいと、私も悲しいんだから……%W%W本当だよ。%W%W%W私には誠しかいないんだから……%W%W誠しか……」%K%P
 So don't make that sad face... When you're sad, I'm sad too... It's true. I only have you, Makoto... only you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que no pongas esa cara triste... Si tú estás triste, yo también... De verdad. Yo solo te tengo a ti, Makoto... solo a ti...
 
 思いがけぬ答だった。%K%N
 I wasn't expecting that answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me esperaba esa respuesta.
 
 オレの顔には、いつの間にか不安の色があらわれていたのだろう。%K%P
 I must have accidentally let my anxiety show.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se me debió de notar la ansiedad.
 
 敏感な遙は、そんな些細な表情の変化さえ見逃さなかった。%K%P
 And Haruka, being as sensitive as she is, must have sensed my subtle shift in mood instantly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y Haruka, tan sensible como es, captó al instante ese cambio mínimo.
 
 浮かない様子のオレのことを見て、遙は悲しい顔をした。%K%P
 Haruka frowns when she sees how unhappy I look.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al verme así, se le ensombrece la cara.
 
 オレは、遙の心までも曇らせてしまったようだ。%K%P
 It seems I've made Haruka grow gloomy.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que la puse triste.
 
 すると……遙はふいに、オレの肩にもたれかかった来た。%K%P
 And then... Haruka suddenly leans over on my shoulders.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces... Haruka se recuesta en mi hombro.
 
 心地よい重さが、肩にかかる。%K%P
 I feel her comfortable weight against me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento su peso, agradable.
 
 遙という存在の貴さを、オレはひしひしと感じていた。%K%P
 My senses become sharply more aware of how precious the existence known as Haruka is.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y siento con más fuerza que nunca lo valiosa que es Haruka para mí.
 
 （オレは、何をしてるんだろう……？）%K%P
 (What the hell am I doing...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Qué diablos estoy haciendo...?)
 
 （遙のことを守ろうとして……逆に遙を傷つけてるんじゃないのか？）%K%P
 (I'm trying to protect Haruka... but instead, all I'm doing is hurting her, right?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Quiero protegerla... y lo único que hago es lastimarla.)
 
 （こんなにもオレのことを想ってくれてるのに……%Kオレは結局の所、遙に何もしてやれていないんじゃないのか？）%K%P
 (Even though she's thinking of me so much... in the end, is there nothing I can do for Haruka?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Con todo lo que ella piensa en mí... ¿de verdad no puedo hacer nada por ella?)
 
 ──！？%K%P
 —!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―?!
 
 その瞬間、オレの中で、パチンと何かが弾け飛んだ。%K%P
 Suddenly, something inside me bursts open loudly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De pronto, algo se abre de golpe en mi interior.
 
 『くるみになくて、遙にあるもの』%K%N
 “Something that Haruka has that Kurumi doesn't.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Algo que Haruka tenga y Kurumi no.”
 
 %W%W%W%Wそれは、考えてみれば単純なことだった。%K%P
 When I think about it, it's so simple.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pensándolo bien, era muy sencillo.
 
 そう……%W%Wそれは『遙のオレに対する想い』%K%N
 That's right... It's “the feelings Haruka has for me.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso es... “Lo que Haruka siente por mí.”
 
 そして『オレが遙を好きだということ』%K%P
 And also, “The love I have for Haruka.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y también “lo que yo siento por Haruka”.
 
 オレにとって遙は、かけがえのない貴重な存在なのだ。%K%P
 To me, Haruka is a precious existence that can't be replaced.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para mí, Haruka es alguien valioso, a quien nadie puede reemplazar.
 
 遙が遙だから、オレは彼女を愛しいと想っているのだ。%K%P
 Because Haruka is Haruka, I truly love her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La amo de verdad porque Haruka es Haruka.
 
 遙の代わりになるものなんて、この世界に１つも在りはしないのだ！%K%P
 There is not a single thing or person that exists in this world who could replace Haruka!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No hay nada ni nadie en este mundo que pueda reemplazarla!
 
 オレは遙をそっと抱き寄せると、自然とくちびるを重ねていた。%K%P
 I gently embrace Haruka, and spontaneously kiss her on her lips.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La abrazo con suavidad y, sin pensarlo, la beso en los labios.
 
 あたたかい……%W%W%W遙の体温……%W%W%Wやわらかなくちびる……。%K%P
 Haruka's soft lips... her body temperature... they're so warm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sus labios suaves... el calor de su cuerpo... es tan cálida...
 
 誠「オレは、遙が好きなんだ……」%K%P
 Haruka, I love you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka, te amo...
 
 誠「ずっと……%W%Wそう、ずっと前から……%Wんっ」%K%P
 All this time... Yes, I've loved you all this... mmm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todo este tiempo... Sí, todo este tiempo te he am... mmm.
 
 オレの告白は、途中でさえぎられてしまった。%K%N
 My confession is interrupted midway.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mi confesión queda a medias.
 
 遙が、再びくちびるに触れてきたからだ。%K%P
 I feel Haruka kissing my lips again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento los labios de Haruka sobre los míos otra vez.
 
 ふたりだけの時間がゆっくりと過ぎて行く……。%K%P
 Our time slowly passes by...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El tiempo pasa despacio...
 
 ……やがて……遙はそっとささやいた。%K%P
 ... Before long... Haruka gently whispers this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Al rato... Haruka me susurra con dulzura.
 
 遙「私も誠が好き。大好き！」%K%P
 I love you too. I love you so much!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo también te amo. ¡Te amo muchísimo!
 
 誠「遙……」%K%P
 Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka...
 
 誠「なあ、遙……よく聞いてくれ……」%K%P
 Say, Haruka... listen carefully...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, Haruka... Escúchame bien...
 
 遙「……？　……なに？」%K%P
 ...? ... What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿...? ... ¿Qué?
 
 誠「遙、前に『心がない』って言ってたよな？」%K%P
 Earlier, you said ‘I have no heart’, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Antes dijiste ‘no tengo corazón’, ¿verdad?
 
 遙「……うん」%K%P
 ... Yes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí.
 
 誠「でも心がないなら、人を好きになることなんかできない筈だ……」%K%P
 But if you don't have a heart, then you shouldn't be able to fall in love with someone...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero si no tuvieras corazón, no podrías enamorarte de nadie...
 
 誠「ってことは……遙が『オレを好きだ』って言うのは嘘ってことになる……」%K%P
 Which means... you lied when said you loved me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea que... me mentiste cuando dijiste que me amabas...
 
 遙「……そんなこと……%W%Wそんなことない！%W%W%N私、誠が本当に好きなの！！」%K%P
 ... That's not... That's not true! I really do love you!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Eso no... ¡Eso no es verdad! ¡¡De verdad te amo!!
 
 誠「じゃあ遙には、ちゃんと心があるってことじゃないのか？」%K%P
 Well then, doesn't that mean you really do have a heart?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, ¿no quiere decir eso que sí tienes corazón?
 
 遙「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 戸惑うような表情で視線をそらす遙。%K%P
 With a bewildered expression, Haruka averts her gaze from me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka aparta la mirada, desconcertada.
 
 誠「なあ、遙……」%K%P
 Say, Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, Haruka...
 
 誠「自分に嘘をつくなよ……」%K%P
 Don't lie to yourself...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No te mientas a ti misma...
 
 誠「そもそも遙は、生まれた時から、優しい心を持ってたんだ」%K%P
 Since the day you were born, you've had a kind heart.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Desde el día en que naciste, siempre has tenido un corazón bondadoso.
 
 誠「釣った魚を逃がしてやるのだって、それは遙に優しい心があるからできることなんだと思う……」%K%P
 You let go of the fish that you catch because you can feel for them...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si sueltas los peces que pescas, es porque te dan lástima...
 
 （そうじゃなきゃ、命懸けで子犬を助けたりなんか……）%K%P
 (If you didn't, you wouldn't have risked your life to save that puppy...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Si no, no habrías arriesgado la vida para salvar a ese cachorrito...)
 
 誠「なのに遙は、自分自身を偽ってるんだ」%K%P
 Even so, you deceive yourself.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y aun así, te engañas.
 
 誠「『心がない』なんて言って、自分の気持ちを誤魔化してる……」%K%P
 Saying things like ‘I have no heart’... That's just you deceiving your own feelings...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dices cosas como ‘no tengo corazón’... pero solo estás engañando a tus propios sentimientos...
 
 遙「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「『人とは違う……他にも代わりがいる価値の無い存在……』」%K%P
 ‘I'm different from humans... I'm a worthless existence that's a replacement for another...’
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Soy distinta de los humanos... No valgo nada, solo soy el reemplazo de otra persona...’
 
 誠「……それは、遙自身が作り上げた虚像……妄想なんだよ……」%K%P
 ... That's a pretense you made up yourself... Nothing more than a delusion...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Eso te lo inventaste tú misma... No es más que una ilusión...
 
 遙「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「いいか、遙？」%K%P
 Listen, Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Escucha, Haruka.
 
 誠「遙の代わりになる人間なんか、この世に１人もいやしないんだ！」%K%P
 There's not a single person in this world who could ever replace you!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No hay nadie en el mundo que pueda reemplazarte!
 
 誠「オレは、遙が遙だから、好きなんだ！」%K%P
 I love you because you are who you are!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Te amo porque eres tú!
 
 誠「遙は、オレにとって、%N他の何ものにも代えられない、世界でたった１つの大切な存在なんだよ！！」%K%P
 To me, you are the most important existence in the whole world, someone that can never be replaced by anything else!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Para mí, eres la persona más importante del mundo, y nadie podrá reemplazarte jamás!!
 
 遙「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「だから……%W%Wもう２度と……%W%W%W言わないでくれ……」%K%P
 So... never... say that again...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Así que... nunca más... digas eso...
 
 誠「心がないとか……%W%W価値がないとか……%W%Wそんなこと……」%K%P
 That you have no heart... or that you're worthless... Never say those things again...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Que no tienes corazón... o que no vales nada... No vuelvas a decirlo...
 
 遙「………………うん……」%K%P
 ... Yes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí...
 
 ここで、オレの唇は三度ふさがることになった。%K%P
 With that, we decide to kiss for a third time.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y nos besamos por tercera vez.
 
 いつの間にか、遙の瞳からは大粒の涙がこぼれ落ちていた。%K%P
 Before I knew it, large teardrops had started falling from Haruka's eyes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin que me diera cuenta, a Haruka le empezaron a caer lágrimas enormes.
 
 涙でぐしゃぐしゃになった遙の顔は……%Nとてもきれいだった。%K%P
 Haruka's face, soggy with tears... is absolutely beautiful.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Su cara, empapada de lágrimas... es preciosa.
 
 ……そう、何かの呪縛から解き放たれたような安息の表情。%K%P
 ... Yes, it's a peaceful expression that looks like she's been released from a curse.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Tiene una expresión serena, como si se hubiera librado de una maldición.
 
 これが本当の遙……%K%N
 This is the true Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esta es la Haruka de verdad...
 
 ……これが『遙』なんだ……。%K%P
 ... This is “Haruka”...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Esta es “Haruka”...
 
 オレの頬に、遙の涙が熱く沁みていた……。%K%P
 My cheeks are warm from Haruka's tears...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento en las mejillas el calor de sus lágrimas...
 
 それからの遙の変わり様と言ったら、それはもう筆舌に尽くし難いものがあった。%K%P
 If I were to say anything about the change in Haruka after that, all I can say is that it's beyond description.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El cambio de Haruka después de aquello fue... indescriptible.
 
 遙「え？　それでどうしたの？」%K%P
 Huh? And then what happened?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Y luego qué pasó?
 
 みんな「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 以前とは比べ物にならないほど豊かになった遙の表情に、誰もが驚きを隠せない。%K%P
 When they see how cheerful Haruka's expression is and how she practically can't be compared to her past self, no one can hide their surprise.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al verla tan alegre, tan distinta a la de antes, nadie puede disimular su sorpresa.
 
 億彦「石原ぁ〜。お前遙ちゃんに何をしたんだ？%Nあの遙ちゃんがあんなふうに笑うなんて……。くそう、本当ならその役目はオレの筈だったんだぞ」%K%P
 Ishihara, what did you do to her? I've never thought I'd see Haruka-chan of all people smile like that... Dammit, if it's true, then that should have been my role!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ishihara, ¿qué le hiciste? Nunca pensé que vería sonreír así justamente a Haruka-chan... ¡Maldición, ese papel me tocaba a mí!
 
 みんなとの会話をする中でも、終始オレの様子をうかがっている遙。%K%P
 Even when the others are in the middle of talking, Haruka's eyes are solely focused on me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque hablen los demás, Haruka solo tiene ojos para mí.
 
 オレと視線が合うと、これまでにない晴れやかな微笑みを送ってくる。%K%P
 When our eyes meet, I give her a broad grin.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nuestras miradas se encuentran, y le sonrío de oreja a oreja.
 
 そして、そんな遙に微笑み返すオレ。%K%P
 Haruka smiles at it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka me devuelve la sonrisa.
 
 オレは、最高に満ち足りた気分だった……。%K%P
 I feel happier than I ever have in my entire life...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nunca en la vida había sido tan feliz...
 

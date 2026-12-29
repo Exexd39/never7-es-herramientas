@@ -1,0 +1,411 @@
+text area offset and size:
+0xE90
+0x2060
+0x134
+\„HToc, toc! „HToc, toc!%K%NAlguien est„@ tocando la puerta.%K%P
+
+0x140
+(Mmm... Mmm`...)%K%P
+
+0x14C
+(„GQui„An vendr„Ba... tan tarde en la noche...?)%K%P
+
+0x158
+Me levanto de la cama mientras me froto los ojos de%Nsue„Eo.%K%P
+
+0x180
+Siguen tocando.%K%N
+
+0x18C
+Camino hasta la puerta y la abro.%K%P
+
+0x3B0
+\„HPum!%K%P
+
+0x3BC
+Makotog„H„G?!h%K%P
+
+0x3E4
+Es Haruka.%K%N
+
+0x3F0
+Parece que se golpe„C la frente con la puerta, porque%Nahora se la est„@ frotando con una sonrisa%Navergonzada.%K%P
+
+0x3FC
+MakotogAh... „GFui yo el que hizo eso reci„An?h%K%P
+
+0x410
+HarukagNo, no es eso. Estaba un poco medio%Ndormida...h%K%P
+
+0x41C
+Makotog„GEn serio? Tocabas bastante fuerte para%Nalguien que estaba gmedio dormidah...h%K%P
+
+0x430
+HarukagAh, e-eso...h%K%P
+
+0x43C
+Se queda callada.%K%P
+
+0x448
+Haruka est„@ actuando medio raro ahora.%K%N
+
+0x454
+Es obvio que tiene alg„Dn apuro.%K%N
+
+0x460
+Seguro se qued„C callada porque ve que no le cre„B y%Nahora no sabe qu„A decir.%K%P
+
+0x46C
+MakotogPerd„Cn. Solo te estaba molestando.h%K%P
+
+0x480
+Harukag„GgMolestandoh?h%K%P
+
+0x48C
+MakotogS„B, exacto.h%K%P
+
+0x498
+Harukag... Ya veo.h%K%P
+
+0x4A4
+Makotog„GY qu„A pasa?h%K%P
+
+0x4B0
+HarukagOlv„Bdalo.h%K%P
+
+0x4BC
+Makotog„GEh? „GPor qu„A me dices que lo olvide si%Nviniste hasta aqu„B...?h%K%P
+
+0x4C8
+HarukagBueno, parec„Ba que estabas profundamente%Ndormido.h%K%P
+
+0x4D4
+MakotogBueno, s„B... es muy tarde y valoro mi sue„Eo.h%K%P
+
+0x4E0
+HarukagYa veo... que yo no pueda dormir no significa%Nque los dem„@s tampoco...h%K%P
+
+0x4EC
+MakotogClaro. Despertar as„B a la gente se considera%Nde mala educaci„Cn, „Gsabes?h%K%P
+
+0x500
+HarukagLo... siento.h%K%P
+
+0x50C
+MakotogMm... bueno, si lo entiendes, est„@ bien.h%K%P
+
+0x518
+HarukagEntonces, buenas noches.h%K%P
+
+0x52C
+Cuando Haruka me da la espalda, por impulso la llamo%Npara que se detenga.%K%P
+
+0x538
+Makotog„HO-Oye! „HEspera!h%K%P
+
+0x54C
+Harukag„GEh?h%K%P
+
+0x558
+MakotogNo puedes dormir, „Gverdad? Adem„@s, „Gno%Nten„Bas algo que quer„Bas decirme?h%K%P
+
+0x564
+HarukagReci„An te dije buenas noches. Y t„D tambi„An%Ndijiste que estabas profundamente dormido.h%K%P
+
+0x570
+Las palabras de Haruka me arden como una%Ncachetada. Me quedo mir„@ndola, sin palabras.%K%P
+
+0x57C
+Makotog........h%K%P
+
+0x590
+Harukag„GNo es esto lo que llamas gmolestarh?h%K%P
+
+0x59C
+Haruka se da vuelta y me regala una sonrisa amplia y%Ntraviesa.%K%P
+
+0x5A8
+Est„@ radiante.%K%NEs la primera vez que le veo una expresi„Cn as„B.%K%P
+
+0x5B4
+MakotogCaptas las cosas demasiado r„@pido...h%K%P
+
+0x5C0
+Al ver lo avergonzado que estoy, Haruka se tapa la%Nboca y suelta una risita. Yo suspiro.%K%P
+
+0x5CC
+Makotog„GY qu„A pasa?h%K%P
+
+0x5E0
+HarukagHay un favor que quiero pedirte...h%K%P
+
+0x5EC
+„GHaruka... quiere pedirme un favor?%K%N„GQu„A podr„@ ser?%K%P
+
+0x5F8
+HarukagE-Eh... Anoche tampoco pod„Ba dormir. As„B que%Nsal„B a caminar sola... y vi shiranui. Creo que eran como%Nlas 4:30 de la ma„Eana...h%K%P
+
+0x604
+Makotog„GShiranui? „GTe refieres a fuegos fatuos?h%K%P
+
+0x610
+HarukagS„B, shiranui... Eran muy bonitos... Por eso%Npensaba ir a verlos otra vez esta noche.h%K%P
+
+0x61C
+Makotog„GY quieres que vaya contigo?h%K%P
+
+0x628
+Harukag... S„B.h%K%P
+
+0x634
+Bueno, no veo por qu„A no. Enciendo la luz de mi reloj%Npara ver la hora.%K%P
+
+0x640
+MakotogClaro, pero apenas es la 1:00. „GNo es muy%Ntemprano? Creo que lo mejor ser„Ba dormir un poco%Nm„@s, aunque sea un rato.h%K%P
+
+0x64C
+MakotogSeguro que ma„Eana tambi„An va a ser un d„Ba%Najetreado... Si quieres, te presto mi reloj.h%K%P
+
+0x658
+HarukagNo, estoy bien. Entonces te dejo dormir un%Nrato y despu„As vengo a despertarte.h%K%P
+
+0x664
+MakotogBueno. Voy a dejar la puerta sin seguro para%Nque puedas despertarme si sigo dormido.h%K%P
+
+0x670
+HarukagMuy bien, entendido. Es una promesa.h%K%P
+
+0x67C
+Makotog... Es una promesa.h%K%P
+
+0x6AC
+Al o„Br esas palabras, una sonrisa aparece en los%Nlabios de Haruka. Satisfecha, sale de la habitaci„Cn.%K%P
+
+0x6B8
+A las 4:30, „Geh?...%K%NPongo la alarma del reloj a esa hora y me desplomo%Nen la cama...%K%P
+
+0x738
+La alarma de mi reloj...%K%NAl escuchar ese sonido, me despierto de inmediato.%K%NY, al mismo tiempo...%K%P
+
+0x760
+... escucho que tocan la puerta.%K%P
+
+0x794
+Harukag... „GEst„@s despierto?h%K%P
+
+0x7A0
+Lo pregunta despacio, en voz baja.%K%P
+
+0x7AC
+Makotog„HAh... estoy despierto! „HEspera un momento!h%K%P
+
+0x7B8
+Harukag... Bueno.h%K%P
+
+0x7C4
+Me levanto r„@pido de la cama y salgo a la sala de%Nestar, donde me espera Haruka...%K%P
+
+0x820
+Suelto un suspiro en la sala vac„Ba y silenciosa.%K%N
+
+0x82C
+Desde el altillo se escuchan los ronquidos de%NOkuhiko.%K%P
+
+0x838
+MakotogBueno, „Gvamos?h%K%P
+
+0x844
+Lo pregunto asintiendo, y Haruka hace lo mismo.%K%P
+
+0x858
+Estiro la mano hacia la manija de la puerta principal.%K%N
+
+0x874
+Y, en ese momento...%K%P
+
+0x880
+Okuhikog„HOye! „HEspera!h%K%P
+
+0x88C
+... De repente, Okuhiko grita con una voz atronadora.%K%N
+
+0x898
+Cuando levanto la vista, sorprendido...%K%P
+
+0x914
+OkuhikogEsto est„@ mal... No... tengo... suficiente...%Nenerg„Ba... ... Zzz...h%K%P
+
+0x928
+Okuhikog„HEnerg„Ba Neutrino, encendido! ...%N„HTrans`formaci„Cn! ... „HListo! ... Zzz...h%K%P
+
+0x93C
+OkuhikogPor fin apareciste, Misterioso Hombre%NAspiradora de Alta Tecnolog„Ba... Ugh... Me est„@...%Naspirando... ... Zzz...h%K%P
+
+0x950
+OkuhikogBuen trabajo... Zzz...h%K%P
+
+0x964
+Okuhikog„HOye! ... „HNi„Eo! ... „HB„@jate del escenario! ... „HOye,%Nbasta! ... „HNo... me bajes... el cierre! ... Zzz...h%K%P
+
+0x978
+... Parece que solo est„@ hablando dormido.%K%P
+
+0x984
+(Uf... „GQu„A clase de sue„Eo estar„@ teniendo...?)%K%P
+
+0x990
+Ignoro a Okuhiko y abro la puerta principal...%K%P
+
+0xA04
+Haruka y yo empezamos a bajar lado a lado por el%Ncamino de la colina que lleva a la costa.%K%N
+
+0xA10
+En el camino, Haruka murmura de repente.%K%P
+
+0xA24
+HarukagSon tan bonitas...h%K%P
+
+0xA30
+Haruka mira el cielo nocturno con una sonrisa en los%Nlabios.%K%P
+
+0xA68
+Yo tambi„An miro el cielo.%K%P
+
+0xA74
+Est„@ completamente cubierto de estrellas.%K%N
+
+0xA80
+Brillan con fuerza y su luz cae como lluvia sobre la%Ntierra.%K%P
+
+0xA9C
+Mis ojos se vuelven hacia Haruka.%K%P
+
+0xAA8
+Su cara, mientras mira las estrellas, tiene una belleza%Nfresca y transparente.%K%N
+
+0xAB4
+Es como si todas las cosas sucias con las que el%Nmundo la carg„C empezaran a disiparse con la luz de%Nlas estrellas...%K%P
+
+0xAC0
+Ah„B es cuando me doy cuenta.%K%N\„GQu„A significa Haruka para m„B...?%K%P
+
+0xACC
+Ese pensamiento me aprieta el coraz„Cn.%K%PLos recuerdos del tiempo que pas„A con Haruka aqu„B%Nestos „Dltimos d„Bas me pasan por la mente.%K%P
+
+0xAD8
+Al principio, sent„Ba que era solo una ni„Ea que no%Nsab„Ba c„Cmo manejarse en el mundo.%K%P
+
+0xAE4
+Es cierto... A veces sent„Ba que era como su padre.%K%N
+
+0xAF0
+No, incluso ahora sigo sintiendo ganas de protegerla.%K%P
+
+0xAFC
+Pero „Ges realmente eso?%K%N
+
+0xB08
+„GDe verdad es solo eso...?%K%P
+
+0xB40
+Cuando Haruka y yo llegamos a la costa, las estrellas%Ntitilan con una intensidad preciosa, como si hubieran%Nllegado al momento de la noche en que brillan m„@s.%K%P
+
+0xB54
+Frente al mar, Haruka mira el cielo estrellado como si%Nanhelara formar parte de „Al.%K%N
+
+0xB60
+Su cara se ve inquieta, y siento que se est„@%Nobligando a sonre„Br.%K%P
+
+0xB6C
+Es como si estuviera viendo el fondo del coraz„Cn de%NHaruka.%K%P
+
+0xB78
+Empiezo a sentirme un poco culpable, as„B que desv„Bo%Nla mirada hacia el mar.%K%N
+
+0xB84
+En ese momento...%K%P
+
+0xB90
+Incontables luces con tonos rojos y amarillos se%Nelevan sobre la superficie del agua.%K%N
+
+0xB9C
+Se acercan a nosotros y luego se alejan flotando,%Nparpadeando.%K%P
+
+0xBA8
+Parecen luci„Arnagas gigantes flotando sobre el%Nagua, meci„Andose de un lado a otro en l„Bnea recta.%K%P
+
+0xBB4
+Makotog„GE-Esto es...?h%K%P
+
+0xBC0
+Harukag... Shiranui.h%K%P
+
+0xBCC
+HarukagSe mueven como si guiaran a los marineros en%Nsus barcos. Nadie sabe de d„Cnde vienen ni por qu„A%Nse mecen as„B. Por eso se llaman shiranui, o gfuego%Ndesconocidoh...h%K%P
+
+0xBD8
+MakotogGuau...h%K%P
+
+0xBE4
+MakotogPero, si no me equivoco... „Glos shiranui no son%Nluces de la costa que se refractan de forma anormal%Npor el aire fr„Bo sobre el agua? Por eso parece que%Ncambian de forma, „Gno?h%K%P
+
+0xBF0
+HarukagNo es as„B...h%K%P
+
+0xBFC
+Makotog„GgNo es as„Bh...? Pero seguro que t„D ya lo%Nsab„Bas. Eres mucho m„@s inteligente que yo, despu„As%Nde t...h%K%P
+
+0xC08
+Harukag„HNo es as„B...!h%K%P
+
+0xC14
+MakotogHaruka...h%K%P
+
+0xC20
+HarukagNo tiene nada que ver con ser inteligente.h%K%P
+
+0xC2C
+Makotog........h%K%P
+
+0xC38
+HarukagNo es as„B.h%K%P
+
+0xC44
+Makotog........h%K%P
+
+0xC50
+HarukagNadie sabe por qu„A se encienden.h%K%P
+
+0xC5C
+Makotog........h%K%P
+
+0xC68
+HarukagNadie lo sabe.h%K%P
+
+0xC74
+Makotog........h%K%P
+
+0xC80
+HarukagSiempre va a ser un misterio...h%K%P
+
+0xC8C
+Makotog„GPor eso... son shiranui?h%K%P
+
+0xC98
+HarukagS„B... Por eso son shiranui...h%K%P
+
+0xCA4
+Fresca y transparente...%K%N
+
+0xCB0
+Haruka de verdad transmite esa sensaci„Cn.%K%P
+
+0xCBC
+Tiene algo que la gente normal no tiene.%K%N
+
+0xCC8
+No s„A si tiene que ver con que sea un clon, pero lo%Ncreo.%K%P
+
+0xCD4
+(Es como si Haruka viniera de un universo paralelo%Nmuy lejano...)%K%P
+

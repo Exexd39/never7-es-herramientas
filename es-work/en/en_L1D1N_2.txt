@@ -1,0 +1,803 @@
+[1]
+EN: “Then let's sneak in and check it out!”
+JP: 『じゃあ、その温水プールとやらを見に行こう！』%K%N
+
+[2]
+EN: ... To tell the truth, I was the one who said that, as an icebreaker.
+JP: ……と真っ先に切り出したのは、何を隠そうこのオレ自身だった。%K%P
+
+[3]
+EN: Nearly everyone agrees, but there's still one person who relentlessly protests.
+JP: みんなはおおむね賛成だったが、ひとりだけ執拗に反対し続けた人物がいる。%K%P
+
+[4]
+EN: There, now you've seen it, right? Now let's hurry on back!
+JP: いづみ「ほら、もう見たでしょ？　早く戻ろうよ！」%K%P
+
+[5]
+EN: Izumi-san's hesitation is a little surprising.
+JP: いづみさんが尻込みするとは、ちょっと意外だった。%K%P
+
+[6]
+EN: Then again, I'm also surprised that the others all agreed to this.
+JP: そしてまた、他のみんなが一様に賛成意見だったことも、実はオレにとっては意外だったのである。%K%P
+
+[7]
+EN: I only meant that proposal as a joke.
+JP: オレは、ほとんど冗談のつもりでさっきの提案をしたのだ。%K%P
+
+[8]
+EN: Even so, to think we'd actually be doing this...
+JP: なのに、まさか本当にこれが実行されてしまうとは……。%K%P
+
+[9]
+EN: Somehow, this is a lot easier than I thought it'd be.
+JP: 優夏「なんか、思ったよりも楽勝だったね？」%K%P
+
+[10]
+EN: Yuka says this.
+JP: と優夏。%K%P
+
+[11]
+EN: Although she's whispering, I can tell she's excited.
+JP: 小声ながらも、その心のたかぶりようは手に取るように伝わってきた。%K%P
+
+[12]
+EN: Well? What did I tell you?
+JP: 誠「な？　言っただろ？」%K%P
+
+[13]
+EN: I respond proudly.
+JP: オレは誇らし気にそう返した。%K%P
+
+[14]
+EN: This pool doesn't have a fence.
+JP: このプールには、フェンスというものが無い。%K%P
+
+[15]
+EN: Instead, it's surrounded by hedges, so after we found a gap, it was extremely easy for us to sneak in.
+JP: 代わりに巡らされていたのはただの生け垣で、その隙間を抜けることによって、オレ達はいとも簡単に内部へと侵入することができたのだった。%K%P
+
+[16]
+EN: Fortunately, there's no one else here except for us...
+JP: しかも好都合なことに、オレ達以外の人の姿は全く見当たらなかった……。%K%P
+
+[17]
+EN: Ah! I know!
+JP: 優夏「あっ！　そうだ！」%K%P
+
+[18]
+EN: Yuka's voice rises, as if she's just thought of something.
+JP: 何か思いついたように、優夏が声をあげた。%K%P
+
+[19]
+EN: ???
+JP: 誠「？？？」%K%P
+
+[20]
+EN: I'll go get my swimsuit!♪
+JP: 優夏「水着、持って来よっ♪」%K%P
+
+[21]
+EN: W-What!?
+JP: 誠「は、%W%Wはいっ！？」%K%P
+
+[22]
+EN: After all, we broke in successfully, so it'd be a complete waste if we didn't go swimming.
+JP: 優夏「だって、せっかく侵入に成功したんだもん。泳がなくっちゃ、もったいないでしょ？」%K%P
+
+[23]
+EN: ...
+JP: 誠「……」%K%P
+
+[24]
+EN: Well then, I'll go back to the lodge and get my swimsuit... tell the others for me!
+JP: 優夏「じゃ、私、ロッジに帰って水着取って来るから……みんなにそう伝えといて！」%K%P
+
+[25]
+EN: Hey! Yuka, wait!
+JP: 誠「……おいっ！　待てよ、優夏！」%K%P
+
+[26]
+EN: Yuka leaves the pool without hearing me...
+JP: オレの言葉も聞かずに、優夏はプールを出て行ってしまった……。%K%P
+
+[27]
+EN: (“I'll go back to the lodge”...)
+JP: （『ロッジに帰って』って……）%K%P
+
+[28]
+EN: Easier said than done. I think a round trip will take nearly an hour...
+JP: 簡単に言うけど、あの距離だと往復に１時間近くかかるような気がするが……。%K%P
+
+[29]
+EN: Does she think we're just going to stay here that long?
+JP: オレ達に『それまでここにいろ』ってこと%Nなんだろうか？%K%P
+
+[30]
+EN: Man... that Yuka... She's so selfish sometimes...
+JP: ったく……勝手だよなぁ……優夏のやつ……。%K%P
+
+[31]
+EN: ... As I'm thinking, Saki comes over.
+JP: ……と思っている所へ現れたのは、沙紀だった。%K%P
+
+[32]
+EN: Suddenly, she starts talking to me.
+JP: 沙紀はいきなり、こんなことを言い始めた。%K%P
+
+[33]
+EN: It seems that all Japanese hotels are the same.
+JP: 沙紀「しょせん日本のホテルなんて、%Nこんなもんよねぇ」%K%P
+
+[34]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[35]
+EN: The manager here clearly doesn't understand the beauty of Moon Beach...
+JP: 沙紀「ここの経営者はわかってないのよ、月浜の美しさっていうのが……」%K%P
+
+[36]
+EN: Saki's eyes are so passionate that they're scary.
+JP: 沙紀の視線は、怖いぐらいに真摯（しんし）だった。%K%P
+
+[37]
+EN: No matter how hard humans try, they can't match up to natural beauty.
+JP: 沙紀「いくら人間があがいてみたところで、%N自然の美しさには到底及ばないもの」%K
+
+[38]
+EN: “You're right.”
+JP: 『そうだね』
+
+[39]
+EN: “You think so?”
+JP: 『そうかなぁ？』
+
+[40]
+EN: You're right.
+JP: 誠「そうだね」%K%P
+
+[41]
+EN: For the time being, I'll agree with her.
+JP: とりあえず、オレは言葉を合わせた。%K%P
+
+[42]
+EN: Aren't I...? These things are nothing more than worldly recreational facilities. Glad you get it.
+JP: 沙紀「そうでしょ？　……こんなもの、単なる俗悪な娯楽施設よ。誠くん、わかってるじゃない」%K%P
+
+[43]
+EN: Satisfied, Saki leaves me with those words.
+JP: 沙紀は満足そうにそう言い残してオレのそばを離れた。%K%P
+
+[44]
+EN: However, the truth is...
+JP: だが、しかし本当は……%K%P
+
+[45]
+EN: You think so?
+JP: 誠「そうかなぁ？」%K%P
+
+[46]
+EN: Of course. These things are nothing more than crappy recreational facilities.
+JP: 沙紀「そうよ。%N……こんなもの、単なる俗悪な娯楽施設でしょ？」%K%P
+
+[47]
+EN: Saki leaves me with those words.
+JP: 沙紀はそう言い残してオレのそばを離れた。%K%P
+
+[48]
+EN: I can't really sympathize with her.
+JP: 彼女の言っていたことは、オレにはあまり共感できない。%K%P
+
+[49]
+EN: All I can think of is how romantic this is, quite uncharacteristic of me.
+JP: むしろ『こういうのって、なんかロマンチックだよな』などと、柄にも無いことを思ったりしていた。%K%P
+
+[50]
+EN: By romantic, I mean the pool... The lights at the bottom of it make the water look like it's glowing.
+JP: 今、目の前にある光景……プールの底に埋め込まれたライトのせいで、まるで水そのものが蒼白く輝いているように見える。%K%P
+
+[51]
+EN: The scattering bundle of lights that shine to the sky from the bottom of the pool make it closely resemble the gates to Heaven.
+JP: 水底から天に向かって拡散した光の束は、天国への門さえも彷彿とさせた。%K%P
+
+[52]
+EN: The tips of light passing through the water are like a dazzling, expanding country of light...
+JP: その水をくぐり抜けた先には、まばゆいばかりの光の国が広がっているんじゃないだろうか、と……。%K%P
+
+[53]
+EN: Well, I guess this is nice...
+JP: 億彦「まっ、こういうのもアリかな……」%K%P
+
+[54]
+EN: Okuhiko suddenly appears and says this, but he speaks in a somewhat affected tone.
+JP: ふいに現れた億彦が、何やら気取った言い方をする。%K%P
+
+[55]
+EN: Thanks to that, I am brought back to reality.
+JP: お陰でオレは、たちまち現実の世界へと連れ戻されることとなった。%K%P
+
+[56]
+EN: Well? Now do you understand what Kurumi meant?
+JP: くるみ「ね？　くるみの言いたかったこと、わかってくれたでしょ？」%K%P
+
+[57]
+EN: This time, Kurumi speaks...
+JP: 今度はくるみか……。%K%P
+
+[58]
+EN: I respond to her question with a smile.
+JP: オレは微笑みを浮かべてそれに答えた。%K%P
+
+[59]
+EN: —Wait, where's Haruka...?
+JP: ──ところで遙は……？%K%P
+
+[60]
+EN: Glancing around, I quickly spot Haruka.
+JP: 視線をさまよわせることもなく、すぐに遙は見つかった。%K%P
+
+[61]
+EN: She's sitting alone by the poolside, dipping her feet in the water.
+JP: プールサイドにひとり、ちょこんと腰をかけて、つま先を水に浸していた。%K%P
+
+[62]
+EN: Every time she moves her slender legs, she creates tiny ripples that spread.
+JP: その細い足を動かすたびに、小さな波紋が広がっていく。%K%P
+
+[63]
+EN: The flickering, wavering light reflects and shines on Haruka's entire body.
+JP: 遙の全身に、ゆらゆらと揺らめく光の影が映えていた。%K%P
+
+[64]
+EN: I slowly walk towards her, as if I'm being drawn in.
+JP: オレは吸い寄せられるようにして、ゆっくりと彼女の元へと歩み寄った。%K%P
+
+[65]
+EN: I say nothing and silently sit down next to her.
+JP: 何も言わず、彼女の隣に静かに座る。%K%P
+
+[66]
+EN: With the exception of the sound of splashing water, we are wrapped up in stillness.
+JP: ぴちゃぴちゃというしずくの音だけが、静寂の中へと呑み込まれていく。%K%P
+
+[67]
+EN: Geez, c'mon, try and catch Kurumi!
+JP: くるみ「もう、ほら、おいでってばぁ！」%K%P
+
+[68]
+EN: Hold on Kurumi, don't shout.
+JP: いづみ「ちょっとくるみ、大きな声出さないでよっ」%K%P
+
+[69]
+EN: On the opposite side of the pool, the two happy sisters are playing together...
+JP: プールサイドの向かい側では、仲むつまじい姉妹のじゃれ合い……。%K%P
+
+[70]
+EN: As I think, the gentle evening breeze brushes against my skin...
+JP: 時折、思いついたように通り過ぎる%N穏やかな夜風……。%K%P
+
+[71]
+EN: It's filled with the scent of spring...
+JP: 春らしい埃の匂いをはらんだ穏やかな夜風……。%K%P
+
+[72]
+EN: And Haruka... her nearly transparent figure, bathed by the pale light, is beautiful.
+JP: そして……青い光を浴びた遙の姿は、透き通るように美しかった。%K
+
+[73]
+EN: Ask her, “Does this feel good?”
+JP: 『気持ちいい？』オレはそう尋ねた
+
+[74]
+EN: Say nothing, just look at Haruka's face.
+JP: 何も言わず、遙の顔を見つめた
+
+[75]
+EN: Does this feel good?
+JP: 誠「気持ちいい？」%K%P
+
+[76]
+EN: I ask this as I glance at her tiptoes, soaked in the water.
+JP: 水に浸った彼女のつま先を見つめながら、オレはそう尋ねた。%K%P
+
+[77]
+EN: ... Yes.
+JP: 遙「……うん」%K%P
+
+[78]
+EN: With that one word, my heart tightens up.
+JP: そのひと言が、オレの心をきゅっとしめつける。%K%P
+
+[79]
+EN: Up until now, there hasn't been a single ounce of warmth in her voice.
+JP: そこには、今までの彼女の言葉には無かった温もりの響きがあった。%K%P
+
+[80]
+EN: This might be the first time I've felt something like this from Haruka.
+JP: オレは、今初めて、遙の温度というものに触れたのかもしれない。%K%P
+
+[81]
+EN: ... I don't know why, but my heart is filled with emotion.
+JP: ……何故だかわからないが、胸がつまるような想いだった。%K%P
+
+[82]
+EN: When I realize my mind is in a flutter, I turn my gaze across the water's surface.
+JP: そんなどぎまぎした心を悟られまいとして、オレは視線を彼方の水面（みなも）へと遠く離した。%K%P
+
+[83]
+EN: I say nothing and just look at Haruka's face.
+JP: オレは何も言わず、遙の顔を見つめた。%K%P
+
+[84]
+EN: She doesn't seem to notice I'm sitting next to her, as she continues to dip her tiptoes in the water.
+JP: 遙はオレが隣にいることなど、気にすることもなく、つま先を水に浸しつづけている。%K%P
+
+[85]
+EN: Splash, splash...
+JP: ぴちゃぴちゃ……。%K%P
+
+[86]
+EN: Gazing at her face from the side, I suddenly notice there's something different in the way she's carrying herself.
+JP: 遙の横顔を眺めているうちに、ふと、彼女の表情が今までと少し違うことに気づく。%K%P
+
+[87]
+EN: How do I put it in words...
+JP: なんて言えばいいんだろう……。%K%P
+
+[88]
+EN: It's like she's broken free of her bonds... as if she's attained enlightenment...
+JP: しがらみから吹っ切れたかのような……。何かを悟りきったかのような……。%K%P
+
+[89]
+EN: Those sad eyes... her pupils are like an optical illusion that I feel like I'm being sucked into.
+JP: 悲しそうな瞳……。オレはそんな彼女の瞳に吸い込まれるかのような錯覚を覚える。%K%P
+
+[90]
+EN: ... This feels good.
+JP: 遙「……気持ちいい」%K%P
+
+[91]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[92]
+EN: I am caught off-guard by her sudden statement.
+JP: 突然の彼女の言葉に戸惑うオレ。%K%P
+
+[93]
+EN: I don't quite know how to reply. ... Well, it's more than that.
+JP: 返す言葉が思いつかない。%K……いや、そうではない。%K%P
+
+[94]
+EN: With those words, my heart has tightened up.
+JP: 彼女のひと言が、オレの心をきゅっと%Nしめつけたのだ。%K%P
+
+[95]
+EN: Up until now, there hasn't been a single echo of warmth in her words.
+JP: そこには、今までの彼女の言葉には無かった温もりの響きがあった。%K%P
+
+[96]
+EN: This might be the first time I've seen something like this from Haruka.
+JP: オレは、今初めて、遙の温度というものに触れたから戸惑ったのかもしれない。%K%P
+
+[97]
+EN: ... I don't know why, but my heart is filled with emotion.
+JP: ……何故だかわからないが、胸がつまるような想いだった。%K%P
+
+[98]
+EN: When I realize my mind is in a flutter, I turn my gaze across the water's surface.
+JP: そんなどぎまぎした心を悟られまいとして、オレは視線を彼方の水面（みなも）へと遠く離した。%K%P
+
+[99]
+EN: The shimmering lights dance before my eyes, blurring them.
+JP: 蒼白い光が、にじむように目の奥へと広がる。%K%P
+
+[100]
+EN: The swaying water makes me dizzy.
+JP: 揺れる水面に、ふらふらとめまいを覚えた。%K%P
+
+[101]
+EN: The country of light... feels like it could swallow me up at any time...
+JP: 光の国……まるで今にも吸い込まれてしまいそうで……。%K%P
+
+[102]
+EN: My field of vision slowly begins to grow hazy...
+JP: 徐々に視界がかすんでいく……。%K%P
+
+[103]
+EN: A drifting sense of fatigue wraps up my body.
+JP: たゆたうような倦怠感が、体中を包み込む。%K%P
+
+[104]
+EN: My consciousness becomes faint.
+JP: 意識が朦朧（もうろう）としてきた。%K%P
+
+[105]
+EN: (... Just where... am I...?)
+JP: （……オレはいったい……どこに……？）%K%P
+
+[106]
+EN: Suddenly, I come to my senses.
+JP: ふと我に返った。%K%P
+
+[107]
+EN: On the opposite side of the pool, Izumi-san and Kurumi are still playing with each other.
+JP: 対面のプールサイドでは、相変わらずいづみさんとくるみがじゃれあっていた。%K%P
+
+[108]
+EN: Hey! If you don't cut it out, I'll get mad!
+JP: いづみ「こらっ！　いい加減にしないと怒るわよ！」%K%P
+
+[109]
+EN: Heh heh, catch Kurumi if you can!
+JP: くるみ「へへ〜ん、こっこまでおいでぇ〜♪」%K%P
+
+[110]
+EN: Kurumi stands close by the pool's edge, egging Izumi-san on.
+JP: 水際スレスレに立って挑発するくるみ。%K%P
+
+[111]
+EN: Izumi-san, trying to catch Kurumi, begins to carefully close the distance between them.
+JP: いづみさんはそのくるみを捕まえようと、慎重な足取りでジリジリと距離を縮めていく。%K%P
+
+[112]
+EN: Soon enough...
+JP: やがて……%K%P
+
+[113]
+EN: There, I've got you now!
+JP: いづみ「ほら、捕まえたっ！」%K%P
+
+[114]
+EN: ... Izumi-san finally grabs Kurumi by her sleeve.
+JP: ……いづみさんの腕が、遂にくるみの袖をつかんだ。%K%P
+
+[115]
+EN: —Just then, at that exact moment!
+JP: ──するとその瞬間！%K%P
+
+[116]
+EN: The ground suddenly begins to shake.
+JP: 突然、大地が揺れ始めた。%K%P
+
+[117]
+EN: The calm surface of the water is disturbed by ripples that begin to violently form.
+JP: 穏やかだった水面が、たちまちかき乱されて細波に震える。%K%P
+
+[118]
+EN: The bundle of light shatters into pieces as it scatters out in all directions.
+JP: 光の束はバラバラに砕けて、四方八方へと飛散した。%K%P
+
+[119]
+EN: By the time I notice it, it's already too late.
+JP: 『あっ！』と気がついたときにはもう遅かった。%K%P
+
+[120]
+EN: A giant sheet of water shoots up as Izumi-san falls into the pool.
+JP: 大きな水しぶきをあげ、いづみさんは%Nプールに落ちた。%K%P
+
+[121]
+EN: Only Kurumi remains on the poolside, looking like she sacrificed Izumi-san to save herself (is this what you'd call “determination”?).
+JP: くるみは…これはしたたかと言うのだろうか？…いづみさんを犠牲にした形で、ちゃっかり自分だけプールサイドに生き残っていた。%K%P
+
+[122]
+EN: Izumi-san's face, sticking out of the pool's surface, has an expression like that of a scared stiff little kid...
+JP: 水面に顔を出したいづみさんは、まるで小さな子供のように、ひどく脅え切った表情を浮かべていた……。%K%P
+
+[123]
+EN: Suddenly, I come to my senses.
+JP: ふと我に返った。%K%P
+
+[124]
+EN: On the opposite side of the pool, Izumi-san and Kurumi are playing with each other.
+JP: 対面のプールサイドでは、いづみさんとくるみがじゃれあっている。%K%P
+
+[125]
+EN: (What!?)
+JP: （えっ！？）%K%P
+
+[126]
+EN: Hey! If you don't cut it out, I'll get mad!
+JP: いづみ「こらっ！　いい加減にしないと怒るわよ！」%K%P
+
+[127]
+EN: Heh heh, catch Kurumi if you can!
+JP: くるみ「へへ〜ん、こっこまでおいでぇ〜♪」%K%P
+
+[128]
+EN: Kurumi stands close by the pool's edge, egging Izumi-san on.
+JP: 水際スレスレに立って挑発するくるみ。%K%P
+
+[129]
+EN: (It's happening again...)
+JP: （まただ……）%K%P
+
+[130]
+EN: I understand it now.
+JP: オレは直感で悟った。%K%P
+
+[131]
+EN: (This is the same thing that happened earlier...)
+JP: （また、あの時と同じことが起きてる……）%K%P
+
+[132]
+EN: (It's the same thing that happened when Haruka fell down on Moon Beach...)
+JP: （月浜で、遙が転んだ時と同じことが……）%K%P
+
+[133]
+EN: As I'm thinking all of this, Izumi-san begins to carefully close the distance between her and Kurumi.
+JP: そう思っている間にも、いづみさんは慎重な足取りで、ジリジリとくるみとの距離を詰めていく。%K%P
+
+[134]
+EN: I quickly call out to her.
+JP: その光景を前にして、とっさにオレは%Nこう叫んでいた。%K%P
+
+[135]
+EN: Don't do it, Izumi-san!
+JP: 誠「ダメだよ、いづみさん！」%K%P
+
+[136]
+EN: Izumi-san glances in my direction.
+JP: いづみさんがチラッとこちらに目を向けた。%K%P
+
+[137]
+EN: However, soon enough, she looks back at Kurumi, her legs still in motion.
+JP: しかしすぐに視線を元に戻し、その足を決して止めようとはしない。%K%P
+
+[138]
+EN: Izumi-san!
+JP: 誠「いづみさん！」%K%P
+
+[139]
+EN: Kurumi!
+JP: 誠「くるみ！」%K%P
+
+[140]
+EN: I try raising my voice even more, but it doesn't seem like either of them can hear me.
+JP: 一段と声を張り上げてみたが、全く相手にされていないようだ。%K%P
+
+[141]
+EN: This isn't working out.%K%NI have to give them a more general warning. With that, I...
+JP: これじゃ、らちがあかない。%K%Nただの普通の警告としか取ってもらえないんだ。%K%Nならばと……%K
+
+[142]
+EN: “Izumi-san, an earthquake's coming!!”
+JP: 『いづみさん、地震が来るんだよ！！』
+
+[143]
+EN: Run over to them.
+JP: ２人の元へ駆け寄った
+
+[144]
+EN: This isn't working out.%K%NI have to give them a more general warning. With that, I...
+JP: これじゃ、らちがあかない。%K%Nただの普通の警告としか取ってもらえないんだ。%K%Nならばと……%K%P
+
+[145]
+EN: Izumi-san, an earthquake's coming!!
+JP: 誠「いづみさん、地震が来るんだよ！！」%K%P
+
+[146]
+EN: ... try shouting.
+JP: ……そう叫んでみた。%K%P
+
+[147]
+EN: Hearing my words, Kurumi turns towards me.
+JP: その言葉を聞いて、くるみがクルリと振りかえる。%K%P
+
+[148]
+EN: But by taking that chance...
+JP: しかしその隙を突いて……%K%P
+
+[149]
+EN: There, I've got you now!
+JP: いづみ「ほら、捕まえたっ！」%K%P
+
+[150]
+EN: ... Izumi-san finally... grabs Kurumi by the sleeve.
+JP: ……いづみさんは遂に……くるみの袖を%Nつかんでしまった。%K%P
+
+[151]
+EN: I already know what's going to happen...
+JP: 全てわかっていたことだ……。%K%P
+
+[152]
+EN: The ground shakes, the pool ripples, and the lights fly around in random directions.
+JP: 大地は揺れ、水面は波立ち、光は出鱈目な方向へと飛び散る。%K%P
+
+[153]
+EN: By now, it's too late...
+JP: この瞬間にはもう手遅れで……。%K%P
+
+[154]
+EN: A giant sheet of water shoots up as Izumi-san falls into the pool.
+JP: 大きな水しぶきがあがり、いづみさんはプールに落ちるのだ。%K%P
+
+[155]
+EN: Her face emerges from the pool... with a frightened look on it. Absolutely nothing has changed from what I saw...
+JP: 水面に顔を出したいづみさん……ひどく脅え切ったその表情も、ついさっき見たものと、何ひとつ変わる所は無い。%K%P
+
+[156]
+EN: ... Soon enough, the ground calms down...
+JP: ……やがて、大地は落ち着きを取り戻し……%K%N
+
+[157]
+EN: ... The surface of the pool is once again still.
+JP: ……水面に、再び静寂が訪れた。%K%P
+
+[158]
+EN: Izumi-san has climbed out of the pool, and is completely soaked from head to toe.
+JP: プールサイドにあがったいづみさんは、頭の天辺から足の先までびしょびしょに濡れ尽くしているようだ。%K%P
+
+[159]
+EN: The completely dry Kurumi, and the utterly soaked Izumi-san...
+JP: 見事に生き残ったくるみと、まんまとやられてしまったいづみさん……。%K%P
+
+[160]
+EN: The sisters stare at each other's faces...
+JP: 姉妹はお互いに顔を見合わせ……%K%P
+
+[161]
+EN: ... And suddenly, they begin to laugh.
+JP: ……そして、いきなり弾かれたように声をたてて笑い始めた。%K%P
+
+[162]
+EN: Their happy laughter feels like a testament of their relationship.
+JP: その幸せそうな笑い声が、彼女達の関係を如実に物語っているような気がする。%K%P
+
+[163]
+EN: Those two continue to laugh with no signs of stopping...
+JP: いつ果てるともなく、笑い続ける２人……。%K%P
+
+[164]
+EN: (Haah... Oh brother...)
+JP: （はぁ……やれやれだ……）%K%P
+
+[165]
+EN: I let out a sigh, and face the other side of the pool.
+JP: オレはため息を洩らしつつ、反対側のプールサイドへと向かった。%K%P
+
+[166]
+EN: If they continue like this, their laughter may reach the sun.
+JP: このまま放っておいたら、日が昇るまで笑い続けているかもしれない。%K%P
+
+[167]
+EN: Their two voices reverberate off the wall of the hotel, resounding louder and louder.
+JP: ２人の声はホテルの壁に反射して、高く高く響き渡っていた。%K%P
+
+[168]
+EN: As a result, we soon hear a security guard shouting as loud as thunder...
+JP: 当然の結果として、その直後、オレ達は雷鳴のような警備員の怒鳴り声を聞くはめになったのだった……。%K%P
+
+[169]
+EN: I run towards them.
+JP: オレは２人の元へ駆け寄った。%K%P
+
+[170]
+EN: I know what's going to happen. This is probably... Anyway, I have to save them!
+JP: オレは知っている。たぶんこれは……。%Nだから助けなきゃいけない！%K%P
+
+[171]
+EN: Izumi-san slowly approaches Kurumi.
+JP: くるみの元へジリジリと寄るいづみさん。%K%P
+
+[172]
+EN: ... Will I make it?
+JP: ……間に合うのか？%K%P
+
+[173]
+EN: Izumi-san, wait!!
+JP: 誠「いづみさん、待って！！」%K%P
+
+[174]
+EN: I shout.
+JP: オレは叫ぶ。%K%P
+
+[175]
+EN: Kurumi, prepare yourself!
+JP: いづみ「くるみ、観念しなさい！」%K%P
+
+[176]
+EN: But Izumi-san doesn't hear me.
+JP: しかし、オレの言葉はいづみさんに届いていない。%K%P
+
+[177]
+EN: Kurumi, an earthquake's coming! Get away from the pool right now!
+JP: 誠「くるみ、地震が来るんだよ！　すぐにプールから離れろ！」%K%P
+
+[178]
+EN: This time, I shout at Kurumi.
+JP: 今度はくるみに向かって叫ぶ。%K%P
+
+[179]
+EN: Huh? What did... you say?
+JP: くるみ「え？　今……なんて？」%K%P
+
+[180]
+EN: Kurumi's attention shifts from Izumi-san to me.
+JP: くるみの注意が、いづみさんからオレに移る。%K%P
+
+[181]
+EN: ... But, at that moment!
+JP: ……と、その時！%K%P
+
+[182]
+EN: There, I've got you now!
+JP: いづみ「ほら、捕まえたっ！」%K%P
+
+[183]
+EN: ... Izumi-san finally... grabs Kurumi by the sleeve.
+JP: ……いづみさんは遂に……くるみの袖を%Nつかんでしまった。%K%P
+
+[184]
+EN: I already know what's going to happen...
+JP: 全てわかっていたことだ……。%K%P
+
+[185]
+EN: The ground shakes, the pool ripples, and the lights fly around in random directions.
+JP: 大地は揺れ、水面は波立ち、光は出鱈目な方向へと飛び散る。%K%P
+
+[186]
+EN: By now, it's too late...
+JP: この瞬間にはもう手遅れで……。%K%P
+
+[187]
+EN: A giant sheet of water shoots up as Izumi-san falls into the pool.
+JP: 大きな水しぶきがあがり、いづみさんはプールに落ちるのだ。%K%P
+
+[188]
+EN: Her face emerges from the pool... with a frightened look on it. Absolutely nothing has changed from what I saw...
+JP: 水面に顔を出したいづみさん……ひどく脅え切ったその表情も、ついさっき見たものと、何ひとつ変わる所は無い。%K%P
+
+[189]
+EN: ... Soon enough, the ground calms down...
+JP: ……やがて、大地は落ち着きを取り戻し……%K%N
+
+[190]
+EN: ... The surface of the pool is once again calm.
+JP: ……水面に、再び静寂が訪れた。%K%P
+
+[191]
+EN: (Hah... Oh brother...)
+JP: （はぁ……やれやれだ……）%K%P
+
+[192]
+EN: I let out a sigh, and run over to where Izumi fell.
+JP: オレはため息を洩らしつつ、いづみさんの落ちた所まで駆け寄った。%K%P
+
+[193]
+EN: Izumi-san has climbed out of the pool, and is completely soaked from head to toe.
+JP: プールサイドにあがったいづみさんは、頭の天辺から足の先までびしょびしょに濡れ尽くしている。%K%P
+
+[194]
+EN: The dry Kurumi, and the soaked Izumi-san...
+JP: 見事に生き残ったくるみと、まんまとやられてしまったいづみさん……。%K%P
+
+[195]
+EN: The sisters stare at each other's faces...
+JP: 姉妹はお互いに顔を見合わせ……%K%P
+
+[196]
+EN: ... And suddenly, they begin to laugh.
+JP: ……そして、いきなり弾かれたように声をたてて笑い始めた。%K%P
+
+[197]
+EN: Their happy laughter feels like a testament of their relationship.
+JP: その幸せそうな笑い声が、彼女達の関係を如実に物語っているような気がする。%K%P
+
+[198]
+EN: Those two continue to laugh with no signs of stopping...
+JP: いつ果てるともなく、笑い続ける２人……。%K%P
+
+[199]
+EN: If they continue like this, their laughter may reach the sun.
+JP: このまま放っておいたら、日が昇るまで笑い続けているかもしれない。%K%P
+
+[200]
+EN: Their two voices reverberate off the wall of the hotel, resounding loudly and loudly.
+JP: ２人の声はホテルの壁に反射して、高く高く響き渡っていた。%K%P
+
+[201]
+EN: As a result, we soon hear a security guard shouting as loud as thunder...
+JP: 当然の結果として、その直後、オレ達は雷鳴のような警備員の怒鳴り声を聞くはめになったのだった……。%K%P

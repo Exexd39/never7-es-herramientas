@@ -2,549 +2,659 @@
 ... Are you awake?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Estás despierto?
 
 ドアをノックする音と誰かの声で、オレは目を覚ました。%K%P
 I am awakened by the sound of the door being knocked and someone's voice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me despiertan unos golpes en la puerta y una voz.
 
 （遙、か……？？？）%K%P
 (Is that Haruka...???)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿¿¿Será Haruka...???)
 
 （やっぱり外に行きたいのかな……？）%K%P
 (So she really does want to go outside...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿De verdad tiene tantas ganas de salir...?)
 
 誠「あ、開いてるよ……」%K%P
 Yeah, it's open...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, está abierto...
 
 ？？「うん」%K%P
 Okay.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está bien.
 
 誠「あっ……！」%K%P
 Ah...!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah...!
 
 誠「……く、%W%Wくるみ！？」%K%P
 ... K-Kurumi!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡¿K-Kurumi?!
 
 くるみ「そうでーす！　くるみでーす！！」%K%P
 That's right! It's Kurumi!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sí! ¡¡Es Kurumi!!
 
 誠「ど、どうしたんだよ……？%Nこんな時間に……突然……」%K%P
 What is it...? Coming in so suddenly... at this time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué pasa...? Así, de repente... y a estas horas...
 
 くるみ「えっ！　お兄ちゃん忘れちゃったのぉ？　お昼に『遊びに来るよぉ〜』って言ったじゃない」%K%P
 What!? Did you forget, Onii-chan? At noon, Kurumi said she was coming over to visit, didn't she?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué?! ¿Se te olvidó, Onii-chan? Kurumi te dijo a mediodía que iba a venir a visitarte, ¿no?
 
 くるみ「ほらっ、お兄ちゃん達もうすぐ帰っちゃうでしょ。だから、もっと遊んでおきたいなーと思って」%K%P
 See, you and the others are going back very soon. So Kurumi thought she wanted have more fun with you all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que ya falta poco para que se vayan todos. Y Kurumi quería jugar un poco más con ustedes.
 
 確かに言われてみれば、そんなことを言われたような気もするが……。%K%P
 Certainly, now that she mentions it, I feel that she did say that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora que lo dice, creo que sí me dijo algo así...
 
 誠「……そう言えば、そうだったな。それで、何して遊ぶんだ？」%K%P
 ... Now that I think about it, you're right. So then, do you want to play something?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ahora que lo pienso, es verdad. Entonces, ¿quieres que juguemos a algo?
 
 くるみ「え〜っ？　何でもいいの？」%K%P
 Huh? Can we play anything?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿A lo que sea?
 
 誠「……あんまり、ムチャなのは勘弁だけど」%K%P
 ... If it's something too extreme, then please cut me a break.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Si es algo muy bruto, ten piedad de mí.
 
 くるみ「くるみ、ほんと言うと、お兄ちゃんとおしゃべりしたかっただけなんだけど……それなら、何か考えちゃおっかな」%K%P
 To be honest, Kurumi just wanted to talk to you, Onii-chan... But if you say so, then Kurumi wonders if she should think up something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La verdad es que Kurumi solo quería hablar contigo, Onii-chan... Pero, si tú lo dices, Kurumi va a pensar en algo.
 
 誠「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 思わず目が点になる。%K%N
 I'm stunned.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me quedo pasmado.
 
 寝起きで頭がぼうっとしていたオレは、くるみの言葉を上手く理解することができなかった。%K%P
 As my mind is still in a daze from waking up, I'm unable to understand Kurumi's words very well.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todavía estoy medio dormido, y me cuesta entender lo que dice.
 
 くるみ「それじゃぁ……えっとねぇ……」%K%P
 Well then... umm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A ver... eh...
 
 何やら考えている素振りを見せつつ、くるみはベッドに腰かけたオレの隣に座ってきた。%K%P
 Kurumi sits down on the bed next to me, acting like she's deep in thought.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi se sienta en la cama, a mi lado, y se pone a pensar.
 
 肩が触れ合うほどの距離……くるみは心なしか頬を染めている。%K%P
 She's so close to me that our shoulders are almost touching each other... Kurumi is blushing a little.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está tan cerca que casi nos tocamos los hombros... Kurumi se ha puesto un poco roja.
 
 ──と、その時！%K%P
 —And at that time!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Y en ese momento...!
 
 半開きになっていたドアの外で、何かが床にたたきつけられる音がした。%K%P
 From outside the partly open door, I hear the sound of something striking the floor.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...al otro lado de la puerta entreabierta se oye que algo cae al suelo.
 
 くるみ「えっ、えっ、なに？」%K%P
 Huh? Huh? What was that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Eh? ¿Qué fue eso?
 
 オレは素早く立ち上がり、ドアを開いた。%K%P
 I quickly stand up, and open the door.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me levanto enseguida y abro la puerta.
 
 しかしリビングに人影はない。%K%N
 But there's no one in the living room.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero en la sala no hay nadie.
 
 部屋の中をぐるりと見回してから、視線を床に向けた。%K%P
 I survey the entire room, then my gaze turns to the floor.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro por toda la sala y luego bajo la vista al suelo.
 
 オレの部屋の前……%K%N
 There's something in front of my room...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hay algo delante de mi puerta...
 
 そのドアの下に落ちていたものは……%K%N
 Lying at the foot of the door is...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo que está ahí tirado es...
 
 ──『鎮痛薬』だった。%K%P
 —“Aspirin”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...una caja de “aspirinas”.
 
 かなり強く投げつけられたようで、箱のかどがつぶれてしまっている。%K%P
 The box of medicine seems to have been thrown considerably hard, as it's smashed.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está aplastada, como si alguien la hubiera tirado con mucha fuerza.
 
 （……まさか……）%K%P
 (... It couldn't be...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...No me digas que...)
 
 キリキリと痛むような胸騒ぎを覚えた。%K%P
 I feel uneasiness strike me like pain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento una punzada de inquietud.
 
 すぐに遙の部屋の前に駆け寄り、その扉をたたいた。%K%P
 I immediately rush over to the front of Haruka's room, and knock on her door.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Corro enseguida al cuarto de Haruka y llamo a la puerta.
 
 激しくノックを繰り返すが、返事はない。%K%P
 I knock again, harder this time, but there's no response.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vuelvo a llamar, más fuerte, pero no contesta.
 
 誠「遙！　遙！　いないのか！？」%K%P
 Haruka! Haruka! Are you there!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Haruka! ¡Haruka! ¡¿Estás ahí?!
 
 ？？「誠……」%K%P
 Makoto...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Makoto...
 
 ふいに背後から声をかけられ、振り返った。%K%P
 Suddenly, I hear someone calling me from behind, so I turn around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De repente me llaman por detrás, y me doy vuelta.
 
 優夏「あれ〜、何やってんの？%N遙ならさっき『散歩に行く』って外に出てったよ？」%K%P
 Huh, what are you doing? If you're looking for Haruka, she just went outside, saying she was going to take a walk.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Qué haces? Si buscas a Haruka, acaba de salir. Dijo que iba a caminar.
 
 誠「！！！！！」%K%P
 !!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+!!!
 
 優夏「何だか泣いてたみたいだけど……%W%Wあっ……あんたが遙をいじめたんでしょ！？」%K%P
 It seemed like she was crying... Ah... you were mean to Haruka, weren't you!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Creo que iba llorando... Ah... ¡le hiciste algo feo a Haruka, ¿verdad?!
 
 優夏「しっかりしなさいよねぇ……もう……遙は純粋なんだから」%K%P
 Get a hold of yourself... Geez... Haruka is pure, you know.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Compórtate, ¿sí? Ay... Haruka es muy inocente, ¿sabes?
 
 誠「おい、優夏……遙は……そ、外に……！？」%K%P
 Hey, Yuka... Haruka... w-went outside...!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, Yuka... Haruka... ¡¿s-salió...?!
 
 優夏「だ〜か〜ら〜今言ったでしょ？　外に……%W%Wあっ、待ちなさいよ！」%K%P
 Didn't. I. Just. Say. That? She went outside... Ah, hold it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Te. Lo. Acabo. De. Decir! Que salió... ¡Ah, espera!
 
 とっさに優夏を押し退けて走り出していた。%K%P
 I immediately brush Yuka aside and start running.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aparto a Yuka y echo a correr.
 
 リビングを駆け抜け、玄関のドアを力任せに開け放つ。%K%P
 I rush through the living room, and fling open the front door with all of my strength.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Atravieso la sala y abro de golpe la puerta principal.
 
 転がるように表に飛び出した。%K%P
 I rush outside faster than a bullet.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Salgo disparado como una bala.
 
 そのまま流れるように坂道へと向かう。%K%P
 And like that, I head towards the hill road.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y corro hacia el camino de la colina.
 
 すると……%K%P
 Just then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo entonces...
 
 くるみ「待って！　待ってよ、お兄ちゃん！　どこ行くの！　くるみをおいてかないで！！」%K%P
 Wait! Wait, Onii-chan! Where are you going!? Don't leave Kurumi alone!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Espera! ¡Espera, Onii-chan! ¡¿Adónde vas?! ¡¡No dejes sola a Kurumi!!
 
 ……猛然と駆けていたオレの背中に、くるみの声が聞こえた。%K%P
 ... As I run fiercely, I hear Kurumi's voice from behind me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Mientras corro a toda velocidad, oigo la voz de Kurumi detrás de mí.
 
 振り向くと、そこには、心配そうな目でオレを見つめるくるみの姿があった。%K%N
 When I turn around, I see Kurumi standing there, staring at me with concerned eyes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me doy vuelta y la veo ahí de pie, mirándome preocupada.
 
 しかしオレには、そこで立ち止まる余裕などなかった。%K%P
 But there's no time for me to be loafing around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero no tengo tiempo que perder.
 
 誠「遙を探して来る！」%K%P
 I'm going to look for Haruka!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Voy a buscar a Haruka!
 
 くるみ「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 誠「すぐに戻るから、くるみはロッジで待ってろ！」%K%P
 I'll be back soon, so wait in the lodge!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Vuelvo enseguida, espérame en el albergue!
 
 強く言い残して、オレは闇の世界へと飛び込んで行った……。%K%P
 I plunge into the darkness after leaving her with those words...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo digo y me lanzo a la oscuridad...
 
 ひょっとして、遙は自分のオリジナルがくるみだということを知っているのだろうか……？%K%P
 Could it be that Haruka knows that Kurumi is her Original...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Será que Haruka sabe que Kurumi es su Original...?
 
 もしそうなら……。%K%N
 If that's true...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si es así...
 
 もしそうなら……%N遙はひどく傷ついたに違いない！%K%P
 If that's true, then... Haruka must have been really hurt!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si es así... ¡debe de estar muy dolida!
 
 頭が痛かった筈のオレが、そのくるみと２人っきりで部屋のベッドに座っていたのだから……。%K%P
 She saw me, who was supposed to have a headache, all alone with Kurumi, who was sitting really close to me on the bed...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vio que yo, que supuestamente tenía dolor de cabeza, estaba a solas con Kurumi, los dos sentados muy juntos en la cama...
 
 不吉な予感が脳裏をよぎる。%K%P
 An ominous presentiment crosses my mind.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me viene un mal presentimiento.
 
 時が経つにつれ、胸の中のざわめきはどんどんと果てしなくふくらんでいった。%K%P
 As time passes, the stirring in my heart swells more and more, to the point where it feels endless.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuanto más tiempo pasa, más crece esa agitación en el pecho.
 
 遙……。%K%N遙は今……どこに……？%K
 Haruka...%K%NWhere is she... right now...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka...%K%N¿Dónde está... ahora...?
 
 姫ヶ浜
 Princess Beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Princess Beach.
 
 月浜
 Moon Beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Moon Beach.
 
 展望公園
 Viewpoint Park.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parque Mirador.
 
 神社
 The shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El santuario.
 
 ここには遙の姿は見あたらない……一体、何処に行ってしまったというんだ……！？%K%P
 Haruka's nowhere to be found here... Just where could she have gone...!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka tampoco está aquí... ¡¿Adónde habrá ido...?!
 
 無事で、無事でいてくれさえすれば良いのだが……。%K
 Please, please be safe...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por favor, por favor, que esté bien...
 
 誠「遙！　遙！　いるなら返事をしてくれ！！」%K%P
 Haruka! Haruka! If you're there, please answer me!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Haruka! ¡Haruka! ¡¡Si estás ahí, contéstame, por favor!!
 
 オレは大声で叫びながら、あたりを探し回った。しかし、依然として遙の姿は見えない……。%K
 I scream this out while searching about the vicinity. But I still don't see Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Busco por los alrededores gritando su nombre. Pero no la veo por ninguna parte...
 
 ダメだ……。やはり遙はいなかった……。%K%P
 It's useless... Haruka isn't here after all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es inútil... No está aquí...
 
 こうなったら島中の全ての場所を、片っ端から探して行くしかないだろう。%K%P
 If it's come to this, then I have no choice but to search every square meter of the island.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya que estamos en esto, no me queda más que recorrer la isla palmo a palmo.
 
 とにかくオレは、じっとしていることに耐えられなかった……。%K%P
 Anyway, I can't bear standing still like this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No soporto quedarme aquí parado...
 
 月浜
 Moon Beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Moon Beach.
 
 展望公園
 Viewpoint Park.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parque Mirador.
 
 神社
 The shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El santuario.
 
 ここには遙の姿は見あたらない……一体、何処に行ってしまったというんだ……！？%K%P
 Haruka's nowhere to be found here... Just where could she have gone...!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka tampoco está aquí... ¡¿Adónde habrá ido...?!
 
 無事で、無事でいてくれさえすれば良いのだが……。%K
 Please, please be safe...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por favor, por favor, que esté bien...
 
 誠「遙！　遙！　いるなら返事をしてくれ！！」%K%P
 Haruka! Haruka! If you're there, please answer me!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Haruka! ¡Haruka! ¡¡Si estás ahí, contéstame, por favor!!
 
 オレは大声で叫びながら、あたりを探し回った。しかし、依然として遙の姿は見えない……。%K
 I scream this out while searching about the vicinity. But I still don't see Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Busco por los alrededores gritando su nombre. Pero no la veo por ninguna parte...
 
 ダメだ……。やはり遙はいなかった……。%K%P
 It's useless... Haruka isn't here after all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es inútil... No está aquí...
 
 こうなったら島中の全ての場所を、片っ端から探して行くしかないだろう。%K%P
 If it's come to this, then I have no choice but to search every square inch of the island.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya que estamos en esto, no me queda más que recorrer la isla palmo a palmo.
 
 とにかくオレは、じっとしていることに耐えられなかった……。%K%P
 Anyway, I can't bear standing still like this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No soporto quedarme aquí parado...
 
 姫ヶ浜
 Princess Beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Princess Beach.
 
 展望公園
 Viewpoint Park.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parque Mirador.
 
 神社
 The shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El santuario.
 
 ここには遙の姿は見あたらない……一体、何処に行ってしまったというんだ……！？%K%P
 Haruka's nowhere to be found here... Just where could she have gone...!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka tampoco está aquí... ¡¿Adónde habrá ido...?!
 
 無事で、無事でいてくれさえすれば良いのだが……。%K
 Please, please be safe...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por favor, por favor, que esté bien...
 
 誠「遙！　遙！　いるなら返事をしてくれ！！」%K%P
 Haruka! Haruka! If you're there, please answer me!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Haruka! ¡Haruka! ¡¡Si estás ahí, contéstame, por favor!!
 
 オレは大声で叫びながら、あたりを探し回った。しかし、依然として遙の姿は見えない……。%K
 I scream this out while searching about the vicinity. But I still don't see Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Busco por los alrededores gritando su nombre. Pero no la veo por ninguna parte...
 
 ダメだ……。やはり遙はいなかった……。%K%P
 It's useless... Haruka isn't here after all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es inútil... No está aquí...
 
 こうなったら島中の全ての場所を、片っ端から探して行くしかないだろう。%K%P
 If it's come to this, then I have no choice but to search every square inch of the island.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya que estamos en esto, no me queda más que recorrer la isla palmo a palmo.
 
 とにかくオレは、じっとしていることに耐えられなかった……。%K%P
 Anyway, I can't bear standing still like this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No soporto quedarme aquí parado...
 
 姫ヶ浜
 Princess Beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Princess Beach.
 
 月浜
 Moon Beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Moon Beach.
 
 神社
 The shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El santuario.
 
 ここには遙の姿は見あたらない……一体、何処に行ってしまったというんだ……！？%K%P
 Haruka's nowhere to be found here... Just where could she have gone...!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka tampoco está aquí... ¡¿Adónde habrá ido...?!
 
 無事で、無事でいてくれさえすれば良いのだが……。%K
 Please, please be safe...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por favor, por favor, que esté bien...
 
 誠「遙！　遙！　いるなら返事をしてくれ！！」%K%P
 Haruka! Haruka! If you're there, please answer me!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Haruka! ¡Haruka! ¡¡Si estás ahí, contéstame, por favor!!
 
 オレは大声で叫びながら、あたりを探し回った。しかし、依然として遙の姿は見えない……。%K
 I scream this out while searching about the vicinity. But I still don't see Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Busco por los alrededores gritando su nombre. Pero no la veo por ninguna parte...
 
 ダメだ……。やはり遙はいなかった……。%K%P
 It's useless... Haruka isn't here after all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es inútil... No está aquí...
 
 こうなったら島中の全ての場所を、片っ端から探して行くしかないだろう。%K%P
 If it's come to this, then I have no choice but to search every square inch of the island.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya que estamos en esto, no me queda más que recorrer la isla palmo a palmo.
 
 とにかくオレは、じっとしていることに耐えられなかった……。%K%P
 Anyway, I can't bear standing still like this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No soporto quedarme aquí parado...
 
 姫ヶ浜
 Princess Beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Princess Beach.
 
 月浜
 Moon Beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Moon Beach.
 
 展望公園
 Viewpoint Park.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parque Mirador.
 

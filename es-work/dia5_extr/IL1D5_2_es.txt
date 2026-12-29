@@ -1,0 +1,357 @@
+text area offset and size:
+0x7C0
+0x180C
+0x74
+Al poco rato, llegamos al Parque Mirador.%K%P
+
+0x80
+Izumi-san est„@ parada junto a la baranda de%Nseguridad, mirando el mar.%K%P
+
+0x8C
+La brisa suave del mar pasa junto a Izumi-san y le%Nmece el pelo.%K%P
+
+0x98
+Lo „Dnico que se escucha alrededor es el rugido%Ntranquilo de las olas, que de vez en cuando rompen%Nal pie del cabo.%K%P
+
+0xA4
+Izumi-san no ha dicho ni una palabra desde que%Nllegamos al parque...%K%P
+
+0xBC
+(No lo entiendo... „GQu„A espera Izumi-san tray„Andome%Nhasta un lugar como este?)%K%P
+
+0xC8
+(„GSer„@ mejor que se lo pregunte directamente...?)%K%P
+
+0xD4
+Me acerco despacio a Izumi-san.%K%P
+
+0xF8
+IzumigMakoto-kun...h%K%P
+
+0x104
+Makotog„H„GS-S„B...?!h%K%P
+
+0x110
+Izumi-san abre la boca justo cuando me paro detr„@s%Nde ella.%K%P
+
+0x11C
+IzumigAunque nos dimos el trabajo de venir corriendo,%Nel viento volvi„C a pasar de fresco a fr„Bo, „Gno?h%K%P
+
+0x128
+MakotogT... Tienes raz„Cn.h%K%P
+
+0x134
+Es cierto. Todo el sudor que solt„A corriendo se me%Nenfri„C por completo.%K%P
+
+0x140
+IzumigPero... tal como pensaba...h%K%P
+
+0x14C
+(Tal como pensaba... „Gqu„A?)%K%P
+
+0x158
+IzumigTal como pensaba... hoy es...h%K%P
+
+0x164
+(„GHoy es qu„A?)%K%P
+
+0x170
+IzumigHace un poco de fr„Bo, pero, tal como pensaba,%Nhoy...h%K%P
+
+0x17C
+Makotog„G...?h%K%P
+
+0x190
+IzumigHoy es el d„Ba en que las estrellas est„@n m„@s%Nhermosas.h%K%P
+
+0x19C
+Suelta un suspiro de asombro.%K%P
+
+0x1B8
+Makotog„GEh? „GLas estrellas?h%K%P
+
+0x1C4
+IzumigQu„A bueno que vinimos, „Gno?h%K%P
+
+0x1D0
+Makotog... „HAh!h%K%P
+
+0x214
+Un manto de estrellas cuelga sobre m„B.%K%P
+
+0x220
+Las estrellas brillan como gemas sobre un terciopelo%Nnegro azabache.%K%P
+
+0x22C
+No... no solo gemas... diamantes de los m„@s puros...%NNunca hab„Ba visto algo tan radiante en toda mi vida.%K%P
+
+0x238
+Este cielo estrellado es de verdad cautivador.%K%P
+
+0x244
+Se siente como si me jalara el alma hacia los cielos...%Ncomo si me atrajera hacia arriba... As„B de incre„Bble es.%K%P
+
+0x250
+IzumigGracias... por lo de hoy.h%K%P
+
+0x25C
+Makotog„G...?h%K%P
+
+0x268
+IzumigPor lo de Kurumi.h%K%P
+
+0x274
+MakotogC-Claro...h%K%P
+
+0x280
+Izumi-san se da vuelta despacio.%K%P
+
+0x294
+IzumigSi t„D y los dem„@s no hubieran estado aqu„B...%Nquiz„@s todav„Ba no la habr„Ba encontrado.h%K%P
+
+0x2A0
+MakotogPara nada... est„@s exagerando.h%K%P
+
+0x2AC
+Me da un poco de verg„Fenza recibir tantos elogios.%K%P
+
+0x2B8
+MakotogEn fin, aunque no la hubi„Aramos buscado, „Gno%Ncrees que igual habr„Ba vuelto sana y salva?h%K%P
+
+0x2C4
+MakotogAl final, Kurumi es sorprendentemente%Nsensata...h%K%P
+
+0x2D0
+Izumig........h%K%P
+
+0x2DC
+Izumi-san baja la cabeza.%K%P
+
+0x2E8
+„GQu„A pasa?%K „GDije algo que no deb„Ba?%K%P
+
+0x2F4
+Izumig... Eh, „GMakoto-kun...?h%K%P
+
+0x300
+Makotog„GS„B...?h%K%P
+
+0x30C
+IzumigKurumi tiene la costumbre de andar vagando...h%K%P
+
+0x318
+IzumigDe vez en cuando sale de repente y vuelve al%Nrato.h%K%P
+
+0x324
+IzumigPor eso... esta vez me preocup„A...h%K%P
+
+0x330
+MakotogPero igual vuelve sola, „Gno? Digo, hasta%Nahora siempre lo ha hecho, „Gno?h%K%P
+
+0x33C
+IzumigHasta ahora... s„B. Pero... Pero „Gsabes?h%K%P
+
+0x348
+Makotog„G?h%K%P
+
+0x354
+Izumig... No... no es nada... No te preocupes.h%K%P
+
+0x360
+Makotog........h%K%P
+
+0x36C
+No me atrevo a preguntarle qu„A quiere decir.%K%P
+
+0x378
+Siento que si lo hiciera, estar„Ba negando su sonrisa.%K%P
+
+0x394
+Izumig... De todas formas, han pasado muchas cosas%Nen estos cuatro d„Bas.h%K%P
+
+0x3A0
+MakotogTienes raz„Cn...h%K%P
+
+0x3AC
+Izumi-san y yo empezamos a conversar, recordando%Ntodo lo que ha pasado hasta ahora.%K%P
+
+0x3D4
+\Kurumi tray„Andonos la pizza por error.%K%N
+
+0x3E0
+\Cuando vine a Lunabeach con los dem„@s.%K%N
+
+0x3EC
+\Saki entrando a gritar y reclamar.%K%P
+
+0x3F8
+\Cuando fuimos todos a la piscina.%K%N
+
+0x404
+\Ir a pescar con Haruka, y el enojo de Saki.%K%N
+
+0x410
+\Enterarme de que Haruka era un clon.%K%P
+
+0x41C
+\La Prueba de Valor.%K%N
+
+0x428
+\La parrillada.%K%N
+
+0x434
+\Y... sobre los dem„@s.%K%P
+
+0x440
+Una por una, Izumi-san enumera las virtudes y los%Ndefectos de cada uno.%K%P
+
+0x44C
+(Ha estado poniendo atenci„Cn...)%K%P
+
+0x458
+Me impresiona.%K%P
+
+0x464
+Yo soy alguien con prejuicios, as„B que no habr„Ba%Npodido sacar conclusiones tan objetivas.%K%P
+
+0x470
+IzumigY luego... est„@s t„D, Makoto-kun.h%K%P
+
+0x47C
+Por fin lleg„C mi turno.%K%P
+
+0x488
+IzumigTienes una excelente capacidad para actuar...%NLo demostraste cuando buscabas a Kurumi.h%K%P
+
+0x494
+Makotog........h%K%P
+
+0x4A0
+IzumigPero, aunque no eres tonto, eres malo para%Nentender los sentimientos de la gente...h%K%P
+
+0x4AC
+Makotog........h%K%P
+
+0x4B8
+IzumigA veces, tus comentarios breves y sin%Nimportancia terminan lastimando a otros...h%K%P
+
+0x4C4
+Makotog„GD-De verdad...?h%K%P
+
+0x4D0
+IzumigCreo que ese es seguramente tu peor defecto.h%K%P
+
+0x4DC
+No termino de entenderlo ni de aceptarlo.%K%N
+
+0x4E8
+„GQue no entiendo las emociones de los dem„@s?%K%N
+
+0x4F4
+„GDe verdad? Yo intentaba ser bastante%Ncomprensivo...%K%P
+
+0x500
+MakotogHablas como una persona mayor.h%K%P
+
+0x50C
+IzumigNo es gcomoh. De verdad soy mayor.h%K%P
+
+0x518
+MakotogBueno, ya tienes 22 a„Eos...h%K%P
+
+0x524
+Izumig„HAh! „HMira, a eso me refiero!h%K%P
+
+0x530
+Makotog... Ah.h%K%P
+
+0x53C
+IzumigSon comentarios as„B los que lastiman a todos.h%K%P
+
+0x548
+Makotog........h%K%P
+
+0x554
+IzumigLas palabras pueden ser el origen de las%Ncat„@strofes... „GVerdad, Makoto-kun?h%K%P
+
+0x560
+Makotog... Lo tendr„A en cuenta.h%K%P
+
+0x56C
+No ten„Ba idea... No ten„Ba idea de que lastimaba a los%Ndem„@s...%K%P
+
+0x578
+Que me lo digan tan directo de verdad es un golpe.%K%P
+
+0x594
+IzumigPero...h%K%P
+
+0x5A0
+Makotog„G...?h%K%P
+
+0x5AC
+Izumi-san me mira a los ojos.%K%N
+
+0x5B8
+No puedo apartar la mirada.%K%P
+
+0x5C4
+IzumigPero... parece que, a pesar de esa personalidad%Ntan complicada que tienes...h%K%P
+
+0x5D0
+IzumigMe enamor„A de ti...h%K%P
+
+0x5F8
+Mi coraz„Cn da un vuelco.%K%P
+
+0x604
+Las palabras de Izumi-san van de mis o„Bdos a mi%Ncerebro...%K%N
+
+0x610
+... Y luego siento como si se esparcieran por todo mi%Ncuerpo a trav„As de los nervios.%K%P
+
+0x61C
+Poco a poco, la sangre se me calienta cada vez%Nm„@s.%K%P
+
+0x628
+„H„GIzumi-san... me ama?!%K%N
+
+0x634
+No lo sab„Ba...%K%N
+
+0x640
+No me di cuenta para nada...%K%P
+
+0x64C
+Izumi-san lo dijo hace un rato: gEres malo para%Nentender los sentimientos de la gente...h.%K%N
+
+0x658
+Esas palabras se me clavan hondo en el coraz„Cn%Ncomo un pu„Eal.%K%P
+
+0x68C
+MakotogLo siento, Izumi-san... Yo...h%K%P
+
+0x698
+MakotogNunca... me di cuenta de lo que sent„Bas...h%K%P
+
+0x6B4
+IzumigNo tienes que disculparte.h%K%P
+
+0x6C0
+IzumigAl final, fui yo la que se enamor„C por su cuenta...h%K%P
+
+0x6CC
+Izumig... As„B que, por favor... Por este breve tiempo,%Nd„Ajame amarte...h%K%P
+
+0x6D8
+„GEsto es lo que se siente... ser amado... por otra%Npersona?%K%N
+
+0x6E4
+No, quiz„@s no sea eso.%K%P
+
+0x6F0
+No me est„@ amando una gpersonah...%K%N
+
+0x6FC
+\Quiz„@s me est„@ amando... una gdiosah.%K%P
+

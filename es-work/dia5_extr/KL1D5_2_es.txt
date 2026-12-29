@@ -1,0 +1,1377 @@
+text area offset and size:
+0x2110
+0x5F65
+0x5C
+De repente me despierto.%K%P
+
+0x68
+Me qued„A dormido sin darme cuenta...%K%P
+
+0x74
+Mi reloj marca g11:38 A.M.h.%K%P
+
+0x80
+Es mucho m„@s tarde que la hora en que me despierto%Nnormalmente.%K%P
+
+0xC0
+No hay nadie en la sala de estar.%K%P
+
+0xCC
+„GAd„Cnde se habr„@n ido todos?%K%P
+
+0xD8
+Me lavo la cara, me cepillo los dientes, me cambio de%Nropa y salgo.%K%P
+
+0xE4
+Mi destino es obvio.%K%P
+
+0xF0
+\Voy a Lunabeach.%K%P
+
+0x130
+Con el cielo tan nublado, cuesta creer que anoche%Nestuviera tan estrellado.%K%P
+
+0x13C
+Varias capas de nubes cubren el cielo por completo...%Npero no parecen nubes de lluvia.%K%P
+
+0x148
+El cielo gris me est„@ empezando a deprimir.%K%P
+
+0x154
+En todo caso, este clima es desagradable.%K%P
+
+0x1A4
+El viento est„@ extra„Eamente quieto.%K%P
+
+0x1B0
+Los „@rboles no se mecen y los p„@jaros no cantan.%NEs como si el tiempo se hubiera congelado.%K%P
+
+0x1BC
+El sol est„@ tapado por nubes gruesas, as„B que ni%Nsiquiera hago sombra.%K%P
+
+0x1D8
+Kurumig„HAh, Onii-chan!ôh%K%P
+
+0x200
+A mitad del camino, veo a Kurumi corriendo hacia m„B%Ndesde m„@s adelante.%K%P
+
+0x214
+Kurumig„GIbas a alguna parte?h%K%P
+
+0x220
+MakotogS-S„B... algo as„B...h%K%P
+
+0x22C
+Ni loco le digo que iba a Lunabeach.%K%P
+
+0x238
+Si Kurumi termina viniendo conmigo, no voy a poder%Npedirle a Izumi-san el resto de la historia.%K%P
+
+0x244
+Es fundamental que la enga„Ee para que se vaya.%K%P
+
+0x250
+KurumiggAlgo as„Bh... dices...h%K%P
+
+0x264
+KurumigAh... „Gser„@ que vas a ver a Onee-chan otra%Nvez?h%K%P
+
+0x270
+Me impacta que lo haya adivinado...%K%P
+
+0x27C
+MakotogN-No... Hoy solo pensaba salir a caminar...h%K%P
+
+0x288
+MakotogMira, este clima... no est„@ bueno, pero a veces%Nme gusta caminar bajo el cielo nublado. Raro, „Gno?h%K%P
+
+0x294
+KurumiggRaroh...h%K%P
+
+0x2A0
+MakotogM„@s importante, „Gad„Cnde pensabas ir t„D? En%Nel albergue no hay nadie.h%K%P
+
+0x2AC
+Kurumig„HKurumi vino a ver a Onii-chan!h%K%P
+
+0x2B8
+Makotog„GA m„B?h%K%P
+
+0x2DC
+KurumigS„B. Prometiste que la pr„Cxima vez vendr„Bas sin%Nfalta a ver el sumo de cangrejos, „Gno?h%K%P
+
+0x2E8
+Ah... Ahora que lo dice, ayer lo dije en este mismo%Ncamino.%K%P
+
+0x2FC
+KurumigS„B. Ayer Kurumi intent„C invitarte a ver el sumo%Nde cangrejos...h%K%P
+
+0x308
+Ah... ahora que lo pienso, ayer Kurumi se fue corriendo%Nenojada de repente por alguna raz„Cn...%K%P
+
+0x314
+Fue en este mismo camino, seguro...%K%P
+
+0x320
+Kurumig„HAs„B que vamos a ver el sumo de cangrejos!ôh%K%P
+
+0x32C
+MakotogNo, pero... tengo que ir a dar un pase...h%K%P
+
+0x338
+Kurumig„GUn paseo? No es que le hayas prometido a%Notra persona salir a caminar, „Go s„B?h%K%P
+
+0x344
+MakotogB-Bueno, eso es cierto, pero...h%K%P
+
+0x350
+KurumigEntonces no hay ning„Dn problema, „Gno?h%K
+
+0x20D0
+S„B, lo hay.
+
+0x20DC
+Tienes raz„Cn.
+
+0x390
+Makotog„HS„B hay un problema! Hoy de verdad tengo%Nganas de caminar. Me dije que lo har„Ba, as„B que tengo%Nque hacerlo.h%K%P
+
+0x39C
+MakotogSi no lo hago, creo que me voy a arrepentir%Nde verdad...h%K%P
+
+0x3B0
+Kurumig„HEntonces Kurumi va contigo`!ôh%K%P
+
+0x3BC
+Makotog........h%K%P
+
+0x3C8
+Kurumig........h%K%P
+
+0x3D4
+Makotog........h%K%P
+
+0x3E0
+Kurumig........h%K%P
+
+0x3EC
+Makotog... Bueno, era broma. En realidad no hay ning„Dn%Nproblema de nada`h%K%P
+
+0x3F8
+Kurumig„HJeje!ô „HEntonces est„@ decidido!h%K%P
+
+0x40C
+MakotogNo hay ning„Dn problema... creo.h%K%P
+
+0x418
+Kurumig„GCierto?h%K%P
+
+0x42C
+Kurumig„HVamos, vamos, a ver el sumo de cangrejos!ôh%K%P
+
+0x440
+Kurumi me agarra del brazo y baja dando saltitos por%Nel camino de la colina...%K%P
+
+0x44C
+En todo caso, „Gpor qu„A Kurumi est„@ tan alegre?%K%P
+
+0x458
+No le veo ni rastro de la soledad que mostraba%Nanoche mirando el mar.%K%P
+
+0x464
+„GSe le pas„C con una noche de sue„Eo?%K%P
+
+0x470
+No, imposible.%K%P
+
+0x47C
+Esa cicatriz no apareci„C ayer.%K%P
+
+0x488
+„GSer„@ que guarda la soledad bien encerrada en el%Nfondo del coraz„Cn?%K%P
+
+0x494
+„GSe est„@ esforzando demasiado en parecer%Nalegre...?%K%P
+
+0x4A0
+Al pensarlo, empiezo a preguntarme si la risa pura de%NKurumi tambi„An es completamente falsa...%K%P
+
+0x4F8
+Kurumig„HTe tengo!ôh%K%P
+
+0x504
+No han pasado ni cinco minutos desde que llegamos%Na Princess Beach y Kurumi ya atrap„C un cangrejo.%K%P
+
+0x510
+Makotog„HOye! „HNo te vayas a caer!h%K%P
+
+0x51C
+Kurumi se agarra del borde de una roca y se asoma%Na una zanja mientras yo la llamo desde lejos.%K%P
+
+0x528
+Kurumig„HNo pasa nada!h%K%P
+
+0x534
+Kurumi act„Da como una ni„Ea despreocupada.%K%P
+
+0x540
+KurumigOye, Se„Eor Cangrejo. „GJuegas a piedra, papel%No tijera con Kurumi?h%K%P
+
+0x54C
+KurumigListos, ya, piedra, papel o tijera... „HPiedra!h%K%P
+
+0x558
+Kurumig„HYupi, Kurumi gan„C`!ôh%K%P
+
+0x564
+(Es como si... la Kurumi de anoche fuera falsa...)%K%P
+
+0x570
+(„GSer„@... que eso fue un sue„Eo? Al final, estaba medio%Nborracho...)%K%P
+
+0x57C
+Mirando a Kurumi actuar con tanta inocencia, empiezo%Na considerar en serio esa posibilidad.%K%P
+
+0x588
+Una cicatriz en la espalda, „Geh?...%K%P
+
+0x594
+Kurumig„GEh?h%K%P
+
+0x5A0
+Makotog„GMm? „GQu„A pasa?h%K%P
+
+0x5AC
+KurumigNo... „Hno es nada!h%K%P
+
+0x5B8
+Makotog„G?h%K%P
+
+0x5C4
+Kurumig„HKurumi acaba de recoger algo un poco%Ninteresante!h%K%P
+
+0x5D0
+Makotog„GAlgo interesante?h%K%P
+
+0x5DC
+De repente, Kurumi salta de las rocas a la arena y%Ncorre hacia m„B.%K%P
+
+0x5F0
+Makotog„GQu„A es eso tan interesante?h%K%P
+
+0x5FC
+Kurumig„GLo quieres ver?h%K%P
+
+0x608
+MakotogS„B...h%K%P
+
+0x614
+KurumigEntonces puedes... „Hsi le ganas a Kurumi en%Npiedra, papel o tijera!ôh%K%P
+
+0x620
+Makotog„GEh?h%K%P
+
+0x62C
+Kurumig„HVamos`!ô Piedra, papel o tijera...h%K%P
+
+0x638
+Makotog„HYa!h%K%P
+
+0x644
+Kurumi estira la tenaza del cangrejo.%K%P
+
+0x650
+... Por cierto, yo saqu„A papel.%K%P
+
+0x664
+Kurumig„HYupi, gan„C el Se„Eor Cangrejo`!ô „GVerdad que%Nes divertido, Cangrejo Sumo? „GEst„@s contento?h%K%P
+
+0x670
+Kurumi le habla feliz al cangrejo. Ay, no le pongas%Nnombre...%K%P
+
+0x67C
+Makotog... Yo... saqu„A papel.h%K%P
+
+0x688
+KurumigTal como dijo Kurumi, no lo puedes ver,%NOnii-chan.h%K%P
+
+0x694
+Kurumi se guarda el galgo interesanteh en el bolsillo.%K%P
+
+0x6BC
+\„G„G„GEh???%K%P
+
+0x6C8
+Reci„An me pareci„C escuchar algo...%K%P
+
+0x6D4
+Kurumig„HOye, Onii-chan! „HAp„Drate, vamos a ver el sumo%Nde cangrejos!h%K%P
+
+0x6E0
+MakotogS-S„B...h%K%P
+
+0x6F4
+...%N...%N...%K%P
+
+0x708
+Kurumig„HListos! ... „HYa!h%K%P
+
+0x714
+Al poco rato, los dos cangrejos empiezan a luchar%Nsobre una roca plana que sirve de ring.%K%P
+
+0x720
+Kurumi hace de „@rbitra y yo soy el p„Dblico.%K%P
+
+0x72C
+Kurumig„HVamos, vamos!h%K%P
+
+0x738
+Kurumi y yo contenemos la respiraci„Cn, expectantes.%K%P
+
+0x744
+Kurumig„H„HVAMOOOS!!h%K%P
+
+0x750
+... „HEl cangrejo chico empuja al grande con sus%Ntenazas peque„Eas!%K%P
+
+0x75C
+Kurumig„HFuera del ring! „HGana Cangrejo Sumo!ôh%K%P
+
+0x768
+Un momento, „Gese es el cangrejo que me gan„C en%Npiedra, papel o tijera hace un rato?%K Supongo que%Nponerle nombre fue buena idea para distinguirlos.%K%P
+
+0x774
+Kurumi acaricia por igual al cangrejo ganador y al%Nperdedor.%K%P
+
+0x780
+Despu„As suelta al cangrejo perdedor mientras se%Ndespide de „Al con tristeza...%K%P
+
+0x78C
+... Es una escena bastante agradable.%K%P
+
+0x798
+(Deber„Ba estar bien si le pregunto a Izumi-san por%Nesa historia esta noche...)%K%P
+
+0x7A4
+Lo pienso para mis adentros.%K%P
+
+0x7B0
+No me estoy rindiendo, solo lo dejo para despu„As.%K%P
+
+0x7BC
+Solo quiero mirar a Kurumi tal como est„@ ahora para%Nsiempre.%K%P
+
+0x7C8
+La sonrisa de Kurumi parece la de un „@ngel...%K%P
+
+0x7D4
+... Esa sonrisa angelical borr„C todo rastro de inquietud%Nde mi coraz„Cn.%K%P
+
+0x7E0
+Algo empez„C a brotar dentro de m„B; ahora por fin me%Ndoy cuenta de qu„A es.%K%P
+
+0x7EC
+Son mis ganas... de cuidar a Kurumi para siempre...%K%P
+
+0x844
+Despu„As de casi una hora, el sumo de cangrejos%Ntermin„C.%K%P
+
+0x850
+Fue una victoria espl„Andida para el Se„Eor Cangrejo%NSumo.%K%P
+
+0x85C
+Como premio, le damos al cangrejo un a„Eo de algas%Nenvolvi„Andoselas en las tenazas y lo devolvemos al%Nmar...%K%P
+
+0x868
+Ahora que por fin puedo descansar, de repente me%Nataca el hambre.%K%P
+
+0x874
+Ahora que lo pienso, todav„Ba no he comido nada hoy.%K%P
+
+0x880
+MakotogUgh, tengo tanta hambre...h%K%P
+
+0x88C
+Lo murmuro, quej„@ndome.%K%P
+
+0x8A0
+KurumigJi, ji, ji, ji, ji...h%K%P
+
+0x8AC
+Makotog„GEh?h%K%P
+
+0x8B8
+KurumigKurumi pens„C que esto iba a pasar...h%K%P
+
+0x8C4
+Makotog„G?h%K%P
+
+0x8D8
+Kurumig„HTar„@n!ô „HEs un Kurumilagro KuruKuru!ôh%K%P
+
+0x8E4
+Kurumi abre una canasta que ten„Ba en las manos.%K%P
+
+0x8F0
+Makotog„HGuau! „H„GSon onigiris?!h%K%P
+
+0x904
+Kurumig„HJeje!ôh%K%P
+
+0x910
+Makotog„H„GLos hizo Izumi-san otra vez?!h%K%P
+
+0x91C
+Kurumi niega con la cabeza.%K%P
+
+0x928
+Makotog„H„GO sea que los hiciste t„D, Kurumi?!h%K%P
+
+0x934
+Kurumi asiente orgullosa.%K%P
+
+0x940
+Makotog„HAh, gracias! Bueno, entonces voy de%Ninmediato... „HA comer!ôh%K%P
+
+0x94C
+Le doy un mordisco.%K%P
+
+0x958
+„Nam, „Eam... „Eam, „Eam... „Eam, „Eam...%K%P
+
+0x964
+„GEh? „GQu„A es esta textura?%K%P
+
+0x970
+Sobre la lengua tengo algo como granitos peque„Eos...%K%P
+
+0x97C
+Cuando los muerdo, siento una textura granulada%Nexquisita...%K%P
+
+0x988
+Tiene un sabor justo de salado, con un aroma a orilla%Nde mar que se me esparce por toda la boca...%K%P
+
+0x994
+Nunca hab„Ba probado algo as„B, „Hpero est„@ tan rico%Nque siento que me mor„B y me fui al cielo!%K%P
+
+0x9A0
+MakotogKurumi... „Gqu„A... tienen estos?h%K%P
+
+0x9AC
+KurumigCaviar.h%K%P
+
+0x9B8
+MakotogAh... caviar... por eso est„@ tan rico...h%K%P
+
+0x9C4
+MakotogUn momento, „H„GCAVIAR?! „H„GUno de los tres%Nmanjares m„@s grandes del mundo?!h%K%P
+
+0x9D0
+KurumigAs„B es.h%K%P
+
+0x9DC
+Makotog„GEs de verdad?h%K%P
+
+0x9E8
+Kurumig„HClaro!ô Estaba en el refrigerador del local, as„B%Nque Kurumi sac„C un poco prestadoôh%K%P
+
+0x9F4
+Makotog„GIzumi-san lo sabe?h%K%P
+
+0xA00
+KurumigNop.h%K%P
+
+0xA0C
+MakotoggNoph... „Gy est„@ bien eso? El caviar es%Ncar„Bsimo, „Gno?h%K%P
+
+0xA18
+KurumigNo pasa nada, no pasa nada. Onee-chan no%Nes de las que se dan cuenta...h%K%P
+
+0xA24
+MakotogAunque digas que no se va a dar cuenta,%Nparece que usaste bastante. „GCu„@nto caviar%Nusaste?h%K%P
+
+0xA30
+KurumigUn frasco. „HKurumi us„C el frasco completo!ôh%K%P
+
+0xA3C
+Makotog........h%K%P
+
+0xA48
+KurumigPero si Kurumi se deshace del frasco,%Nentonces Onee-chan no se va a dar cuenta de%Nnada, „Gno?h%K%P
+
+0xA54
+Izumi-san... tu hermana es incre„Bble...%K%P
+
+0xA60
+KurumigAh... Oye, „GOnii-chan?h%K%P
+
+0xA6C
+KurumigCuando terminemos de comer, „Gquieres hacer%Nalgo divertido?h%K%P
+
+0xA78
+Makotog„G„G„GAlgo divertido???h%K%P
+
+0xB1C
+Con el hambre saciada, descansamos un rato y%Ndespu„As caminamos hacia el Parque Mirador.%K%P
+
+0xB28
+g„GQuieres hacer algo divertido?h. Vinimos aqu„B porque%Ndecid„B hacerle caso a Kurumi.%K%P
+
+0xB34
+Pero, como siempre, no me dio ning„Dn detalle.%K%P
+
+0xB40
+gVa a ser m„@s divertido descubrirlo cuando lleguesh,%Ndijo...%K%P
+
+0xB4C
+........%K%P
+
+0xB58
+Mientras caminamos por el camino rodeado de%Ncerezos, Kurumi me pregunta algo de repente.%K%P
+
+0xB6C
+Kurumig„GOye? „GCu„@l es tu sue„Eo, Onii-chan?h%K%P
+
+0xB78
+Mi sue„Eo, „Geh?...%K%P
+
+0xB84
+MakotogTengo algo vago, pero nada en especial que%Nse pueda llamar un sue„Eo claro...h%K%P
+
+0xB90
+KurumigMm...h%K%P
+
+0xB9C
+Makotog„GY el tuyo?h%K%P
+
+0xBB0
+KurumigEl sue„Eo de Kurumi...h%K%P
+
+0xBBC
+Kurumig„HEs ser esposa!ôh%K%P
+
+0xBC8
+Makotog........h%K%P
+
+0xBDC
+KurumigAh... Kurumi apuesta a que te parece bastante%Naburrido y com„Dn, „Gno?h%K%P
+
+0xBE8
+MakotogNo, no me lo parece...h%K%P
+
+0xBF4
+MakotogMe... parece bonito. Suena muy de chica...h%K%P
+
+0xC00
+Kurumig„HJiji!ôh%K%P
+
+0xC14
+KurumigKurumi siempre ha querido una familia c„@lida.h%K%P
+
+0xC20
+KurumigEs que, en su familia, pap„@ y mam„@ no hacen%Nm„@s que investigar, as„B que casi nunca vuelven a%Ncasa...h%K%P
+
+0xC2C
+MakotogYa veo...h%K%P
+
+0xC38
+KurumigSer esposa... tener una familia c„@lida... Qu„A%Nsue„Eo tan com„Dn...h%K%P
+
+0xC44
+KurumigPero, aunque sea gcom„Dnh, Kurumi cree que es%Nalgo que da mucha felicidad...h%K%P
+
+0xC50
+Makotog........h%K%P
+
+0xC5C
+KurumigCuando el esposo de Kurumi vuelva agotado%Ndel trabajo, primero le va a dar un plato de sopa%Ncalientita.h%K%P
+
+0xC68
+KurumigLe va a preparar un ba„Eo caliente... y le va a%Nservir una taza de sake tibio...h%K%P
+
+0xC74
+KurumigNuestros hijos se van a meter entre los dos, y%Na todos nos va a salir una sonrisa c„@lida...h%K%P
+
+0xC80
+Makotog........h%K%P
+
+0xC8C
+KurumigEn verano, vamos a dejar las ventanas%Nabiertas y toda la familia va a ver un partido%Nnocturno en la tele mientras escuchamos las%Ncampanillas de viento...h%K%P
+
+0xC98
+KurumigEn invierno, nos vamos a meter bajo el kotatsu%Ny vamos a ver comerciales de remedios para el%Nresfr„Bo mientras comemos mandarinas...h%K%P
+
+0xCA4
+Comerciales de remedios para el resfr„Bo, „Geh?...%K%P
+
+0xCB0
+KurumigNo vamos a necesitar nada especial... Solo%Nd„Bas comunes... como una familia muy sencilla y%Ncom„Dn...h%K%P
+
+0xCBC
+KurumigEn la noche, Kurumi va a hundir la cara en el%Npecho c„@lido de su esposo... y va a dormir%Nprofundamente...h%K%P
+
+0xCC8
+KurumigCon solo eso, Kurumi va a ser feliz...h%K%P
+
+0xCD4
+Makotog... S„B. Eso s„B que es felicidad. Algo as„B es la%Nverdadera felicidad... seguramente.h%K%P
+
+0xCE0
+Kurumi me escucha y me regala una sonrisa un poco%Navergonzada.%K%P
+
+0xCEC
+Los p„Atalos de cerezo revolotean y caen, y uno se%Nposa en la punta de la nariz de Kurumi.%K%P
+
+0xCF8
+Kurumi se lo quita suavemente con la punta del dedo%Nmientras vuelve a sonre„Br avergonzada.%K%P
+
+0xD14
+KurumigOye, „GOnii-chan?h%K%P
+
+0xD20
+Makotog„GMm?h%K%P
+
+0xD2C
+Kurumig... Tu pecho... „Ges c„@lido?h%K%P
+
+0xD38
+Makotog... „GEh?h%K%P
+
+0xD44
+Kurumig........h%K%P
+
+0xD50
+Makotog........h%K%P
+
+0xD5C
+Kurumig........h%K%P
+
+0xD68
+Makotog........h%K%P
+
+0xD74
+Kurumig„HVamos, apur„Amonos a hacer ese galgo%Ndivertidoh!ôh%K%P
+
+0xD88
+Kurumi me arrastra de la mano y me lleva hacia el%NParque Mirador...%K%P
+
+0xD94
+Por alguna raz„Cn, aunque el cielo est„@ gris, tengo el%Ncoraz„Cn despejado como un cielo azul en un d„Ba de%Nsol...%K%P
+
+0xE30
+Kurumi y yo llegamos al Parque Mirador y nos dejamos%Ncaer sentados sobre las baldosas.%K%P
+
+0xE3C
+Entonces Kurumi mete la mano al fondo de la canasta%Nvac„Ba y saca algo despacio.%K%P
+
+0xE48
+Es algo delgado y cuadrado envuelto en pl„@stico.%K%P
+
+0xE54
+Makotog„GQu„A es eso?h%K%P
+
+0xE68
+Kurumig„HTar„@n!ô „HEs la Magia KuruKuru de Kurumi!ôh%K%P
+
+0xE74
+Makotog„GEh?h%K%P
+
+0xE80
+KurumigO-R-I-G-A-M-I... Es origami.h%K%P
+
+0xE8C
+Makotog„GY qu„A vamos a hacer con eso?h%K%P
+
+0xE98
+Kurumig„GgQu„Ah? ... „GNo es obvio lo que se hace con%Norigami?h%K%P
+
+0xEA4
+MakotogC-Claro...h%K%P
+
+0xEB0
+KurumigOnii-chan, „Gsabes doblar origami?h%K
+
+0x20E8
+Solo s„A doblar grullas.
+
+0x20F4
+No s„A.
+
+0xEF0
+MakotogSi es doblar grullas, eso s„B s„A.h%K%P
+
+0xEFC
+Kurumig„GQu„A? „GEso es lo mejor que sabes hacer?h%K%P
+
+0xF08
+Makotog„GNo basta con que sepa doblar grullas?h%K%P
+
+0xF1C
+Kurumig„HNo basta! ... Supongo que eres nivel 3 con 514%Nde experiencia.h%K%P
+
+0xF28
+Makotog„G?h%K%P
+
+0xF3C
+MakotogNo s„A.h%K%P
+
+0xF50
+Kurumig„H„GQu„A?! „H„GEn estos tiempos de crisis hay%Nalguien que no sabe doblar origami?! „HImposible!h%K%P
+
+0xF5C
+„GQu„A demonios tiene que ver el origami con la crisis?%K%P
+
+0xF70
+Kurumig„HMuy bien, entonces Kurumi te va a ense„Ear!h%K%P
+
+0xF7C
+MakotogP-Por favor...h%K%P
+
+0xF90
+........%K%P
+
+0xF9C
+Y as„B empieza la clase de Origami B„@sico de la%NProfesora Kurumi.%K%P
+
+0xFB0
+KurumigY esto lo haces aqu„B, y lo doblas as„B...h%K%P
+
+0xFBC
+Makotog„GA-As„B?h%K%P
+
+0xFD0
+Kurumig„HMal! „HNo uses el pliegue de monta„Ea, usa el%Npliegue de valle!h%K%P
+
+0xFDC
+MakotogAh, „Gas„B?h%K%P
+
+0xFE8
+Kurumig„HNo! „HPrimero lo das vuelta y doblas solo el lado%Nizquierdo como valle!h%K%P
+
+0xFF4
+Makotog........h%K%P
+
+0x1000
+El origami es muy dif„Bcil...%K%P
+
+0x100C
+Doblo, doblo... doblo, doblo... doblo, doblo... pliego,%Npliego...%K%P
+
+0x1018
+\Rrrriiip.%K%P
+
+0x102C
+Kurumig„HAaah! „H„GPor qu„A est„@ completamente roto?!h%K%P
+
+0x1038
+MakotogNo, no es que haya querido...h%K%P
+
+0x1044
+KurumigAy, por favor... „HToma!h%K%P
+
+0x1050
+Kurumi saca una hoja nueva de origami y me la pasa.%K%P
+
+0x1064
+Kurumig„HEmpezamos de nuevo desde el principio!h%K%P
+
+0x1078
+La Profesora Kurumi es sorprendentemente estricta...%K%P
+
+0x10F4
+Makotog„HListo! „HEst„@ terminado!h%K%P
+
+0x1108
+Kurumig„HA ver!h%K%P
+
+0x1114
+Makotog„HTar„@n!ô „HEs una Obra Maestra MakoMako de%NMakoto!ôh%K%P
+
+0x1120
+Kurumig........h%K%P
+
+0x112C
+Makotog„GY? Me qued„C bastante bien, „Gno crees?h%K%P
+
+0x1138
+KurumigMm... „Gun 62 de 100?h%K%P
+
+0x1144
+KurumigLa cola est„@ totalmente chueca.h%K%P
+
+0x1150
+La Profesora Kurumi de verdad es estricta.%K%P
+
+0x115C
+MakotogPero para un principiante como yo, es%Ndemasiado dif„Bcil hacer una buena tortuga de la%Nnada.h%K%P
+
+0x1168
+KurumigBueno, Kurumi supone que es cierto. Parece%Nque hasta los expertos a veces fallan con las%Ntortugas...h%K%P
+
+0x1174
+KurumigDicen que entre los fan„@ticos del origami se%Ntarda unos tres a„Eos en perfeccionar el durazno y%Nel casta„Eo, y unos ocho a„Eos la tortuga...h%K%P
+
+0x1180
+Makotog........h%K%P
+
+0x118C
+Por cierto, „Gqu„A ha estado haciendo Kurumi?%NPensando en eso, la miro...%K%P
+
+0x1198
+Makotog„HGuau! „H„GCu„@ndo hiciste tantos...?!h%K%P
+
+0x11A4
+En apenas diez minutos, Kurumi dobl„C un mont„Cn de%Norigamis distintos.%K%P
+
+0x11B0
+Adem„@s, todos est„@n doblados con tanta precisi„Cn%Nque no queda ni un mil„Bmetro de espacio donde se%Njuntan los bordes del papel.%K%P
+
+0x11BC
+Es un genio...%K%P
+
+0x11D0
+Kurumig„GNo es incre„Bble?h%K%P
+
+0x11DC
+Kurumi lo dice orgullosa.%K%P
+
+0x11E8
+Mientras lo dice, tomo uno con cuidado entre los%Ndedos.%K%P
+
+0x11F4
+Makotog„GQu„A es esto?h%K%P
+
+0x1200
+KurumigUn escarabajo rinoceronte.h%K%P
+
+0x120C
+Makotog„GY esto?h%K%P
+
+0x1218
+KurumigEl Rey Girado.h%K%P
+
+0x1224
+Makotog........h%K%P
+
+0x1230
+KurumigY este es gTakeda Shingenh, este es una%NgCampanillah, este es la gCumbre de Okinawah...h%K%P
+
+0x123C
+Guau, s„B que hay variedad...%K%P
+
+0x1248
+(Un momento, „Gla Cumbre de Okinawa...?)%K%P
+
+0x1254
+Makotog... Ah... pero, „GKurumi? Queda uno m„@s, „Gno?h%K%P
+
+0x1260
+KurumigAh, „Geste?h%K%P
+
+0x126C
+Mientras lo dice, Kurumi toma el „Dltimo que queda y lo%Npone en la palma de su mano.%K%P
+
+0x1278
+MakotogEste origami arrugado... „Gqu„A es?h%K%P
+
+0x1284
+KurumigEste es...h%K%P
+
+0x1298
+Kurumig... Onii-chan.h%K%P
+
+0x12A4
+Makotog„GEh?h%K%P
+
+0x12B0
+Kurumig„HEste es Onii-chan cuando sonr„Be!h%K%P
+
+0x12BC
+Makotog........h%K%P
+
+0x12D0
+Kurumig„HJeje!ôh%K%P
+
+0x12DC
+Makotog... „HN-No se parece a m„B...! „HSe mire por donde se%Nmire, no se parece nada a m„B! „H„GCierto?!h%K%P
+
+0x12E8
+Makotog„HNi se acerca a lo genial que se ve Takeda%NShingen!h%K%P
+
+0x12F4
+KurumigNo s„A... A Kurumi le parece que s„B te pareces...h%K%P
+
+0x1308
+KurumigBueno, da igual...h%K%P
+
+0x131C
+KurumigKurumi te lo regala... „Hcomo recuerdo!ôh%K%P
+
+0x1328
+Kurumi pone ga m„Bh en la palma de mi mano.%K%P
+
+0x1334
+KurumigEs un regalito humilde de Kurumi...h%K%P
+
+0x1340
+Esta cara sonriente y arrugada...%K%P
+
+0x134C
+Un origami que dobl„C la misma Kurumi...%K%P
+
+0x1358
+(... De verdad no se parece a m„B...)%K%P
+
+0x1364
+Aunque pienso eso...%K%P
+
+0x1370
+MakotogG-Gracias...h%K%P
+
+0x1384
+... murmuro esas palabras y guardo con cuidado ga%Nm„Bh en el bolsillo.%K%P
+
+0x1390
+A Kurumi se le dibuja una sonrisa y me mira con%Ncari„Eo...%K%P
+
+0x140C
+Despu„As de eso, Kurumi y yo seguimos doblando%Norigami por una hora.%K%P
+
+0x1418
+Sin darme cuenta, la inocencia infantil de Kurumi se me%Nest„@ pegando.%K%P
+
+0x1424
+Usamos todo el origami: los papeles negros, los%Nplateados y los dorados.%K%P
+
+0x1430
+Pero queda una hoja de origami blanca...%K%P
+
+0x143C
+Kurumi pone todas las figuras terminadas en la%Ncanasta vac„Ba, como una monta„Ea.%K%P
+
+0x1448
+Cierra la tapa y, con un clic, baja el broche.%K%P
+
+0x1454
+Y entonces, sin decir nada, Kurumi toma el „Dltimo papel%Nblanco y empieza a doblarlo.%K%P
+
+0x1460
+Me quedo callado y miro en silencio sus manos%Nh„@biles.%K%P
+
+0x1474
+Kurumig„HListo!ôh%K%P
+
+0x1480
+Es un avi„Cn de papel blanco.%K%P
+
+0x148C
+No est„@ doblado al estilo tradicional, sino con un%Nm„Atodo „Dnico al estilo Kurumi.%K%P
+
+0x1498
+Kurumig„HKurumi lo va a llamar Kurumi Unidad 17!h%K%P
+
+0x14A4
+Makotog„GUnidad 17?h%K%P
+
+0x14B0
+KurumigS„B. Kurumi pas„C d„Bas y noches investigando e%Ninvestigando para encontrar la mejor forma de%Ndoblarlo para que vuele lo m„@s lejos posible.h%K%P
+
+0x14BC
+Makotog„GO sea que esta es la Versi„Cn 17?h%K%P
+
+0x14C8
+Kurumig„HAs„B es!ôh%K%P
+
+0x14D4
+KurumigAh... pero este m„Atodo de doblado es un%Nsecreto. No se lo puedes contar a nadie, por nada%Ndel mundo.h%K%P
+
+0x14E0
+KurumigKurumi tampoco se lo ha contado a nadie%Ntodav„Ba, as„B que...h%K%P
+
+0x14EC
+MakotogS„B... entiendo.h%K%P
+
+0x14F8
+Al escuchar mi respuesta, Kurumi asiente levemente y%Nse pone de pie en silencio.%K%P
+
+0x1504
+Camina hacia la baranda.%K%P
+
+0x1510
+Yo tambi„An me levanto y la sigo...%K%P
+
+0x151C
+KurumigOye, mira.h%K%P
+
+0x1528
+Kurumi dice eso...%K%P
+
+0x1534
+Kurumig„HVamos!ôh%K%P
+
+0x1558
+... y lanza el avi„Cn de papel al cielo.%K%P
+
+0x1564
+La Unidad 17 planea en l„Bnea recta... volando sobre el%Nmar sin viento...%K%P
+
+0x1570
+Sin fin... sin fin... volando sin fin y sin destino...%K%P
+
+0x157C
+Es como si dibujara una l„Bnea recta y blanca...%K%P
+
+0x1588
+Poco a poco empiezo a perder de vista el avi„Cn, que%Nse hace cada vez m„@s peque„Eo...%K%P
+
+0x1594
+Solo veo sus alas triangulares, y al poco rato no es%Nm„@s que un punto... ni siquiera veo ondas en el agua.%K%P
+
+0x15A8
+Kurumig„GViste?h%K%P
+
+0x15BC
+Kurumi est„@ feliz.%K%P
+
+0x15C8
+No s„A por qu„A, pero yo tambi„An me pongo feliz.%K%P
+
+0x15D4
+... Kurumi y yo nos tomamos de la mano sin pensarlo y%Nsalimos del Parque Mirador, el parque donde la Unidad%N17 hizo su primer y „Dltimo vuelo.%K%P
+
+0x1648
+Kurumig„GVerdad que hoy fue divertido?h%K%P
+
+0x1654
+Vamos de vuelta a Lunabeach.%K%P
+
+0x1660
+KurumigFue un d„Ba ultrabueno, „Gno?h%K%P
+
+0x166C
+MakotogTienes raz„Cn.h%K%P
+
+0x1678
+KurumigOnii-chan, „Gt„D tambi„An te divertiste?h%K%P
+
+0x1684
+MakotogClaro.h%K%P
+
+0x1690
+Respondo con una sonrisa.%K%P
+
+0x16A4
+Kurumig„HYupi!ôh%K%P
+
+0x16B0
+No hay viento, pero por estas nubes ahora hace fr„Bo.%K%P
+
+0x16BC
+Pero en la mano solo siento calor.%K%P
+
+0x16C8
+Es el calor de Kurumi.%K%P
+
+0x16D4
+KurumigOye, „GOnii-chan?h%K%P
+
+0x16E0
+Makotog„GMm?h%K%P
+
+0x16EC
+KurumigKurumi... quiere mostrarte algo, „Gya?h%K%P
+
+0x16F8
+Makotog„GMostrarme algo?h%K%P
+
+0x170C
+KurumigSi eres t„D, Onii-chan, entonces te lo puede%Nmostrar...h%K%P
+
+0x1720
+Kurumi dice eso y de repente me lleva a un matorral al%Ncostado del camino.%K%P
+
+0x1768
+Makotog„GQ-Qu„A pasa...? „GPor qu„A me trajiste aqu„B de%Nrepente...?h%K%P
+
+0x177C
+Kurumi no responde.%K%P
+
+0x1788
+Se queda callada... y, por alguna raz„Cn, se da vuelta%Ny me da la espalda.%K%P
+
+0x179C
+Makotog„G„G„G???h%K%P
+
+0x17A8
+Justo entonces...%K%P
+
+0x17B4
+Fuuush...%K%P
+
+0x17C0
+\De repente, Kurumi se levanta toda la ropa de la%Nparte de arriba hasta el cuello...%K%P
+
+0x17CC
+Ahora puedo ver... la peque„Ea espalda de Kurumi.%K%P
+
+0x17F4
+Y en ella est„@ esa profunda... gcicatrizh.%K%P
+
+0x1800
+(Kurumi...)%K%P
+
+0x180C
+Por instinto doy un paso atr„@s.%K%P
+
+0x1818
+Porque su cicatriz es tan...%K%P
+
+0x1824
+... horrible...%K%P
+
+0x1830
+No, no debo apartar la vista.%K%P
+
+0x183C
+(Esto es la valent„Ba de Kurumi.)%K%P
+
+0x1848
+(Es la prueba de que conf„Ba en m„B.)%K%P
+
+0x1854
+Me armo de valor y miro la cicatriz.%K%P
+
+0x1860
+Para ser sincero, es una cicatriz que da pena con%Nsolo verla.%K%P
+
+0x186C
+L„Bneas de cicatrices en zigzag, puntiagudas...%Nmuch„Bsimas l„Bneas as„B recorren su espalda peque„Ea%Ny estrecha.%K%P
+
+0x1878
+Unos bultos „@speros sobresalen de forma antinatural%Nen la superficie, por lo dem„@s suave, de su piel%Ndesnuda.%K%P
+
+0x1884
+Es una mancha de color violeta rojizo...%K%P
+
+0x1890
+No transmite nada m„@s que una tristeza muy fuerte.%K%P
+
+0x189C
+No s„A qu„A decir.%K%P
+
+0x18A8
+No encuentro las palabras.%K%P
+
+0x18B4
+gNo es para tantoh... gNo te preocupesh...%K%P
+
+0x18C0
+\„HNo!%K%P
+
+0x18CC
+„HEsas no son las palabras que Kurumi quiere o„Br!%K%P
+
+0x18D8
+Pero „Gqu„A le digo...?%K%P
+
+0x18E4
+Fuuush...%K%P
+
+0x18F0
+Kurumi se baja la ropa.%K%P
+
+0x18FC
+Se da vuelta para mirarme.%K%P
+
+0x1908
+KurumigEst„@ bien... no tienes que decir nada...h%K%P
+
+0x1914
+KurumigSolo tienes que pensar gKurumi fue ego„Bsta%Npor querer mostr„@rmelah...h%K%P
+
+0x1920
+Makotog........h%K%P
+
+0x192C
+KurumigCon solo verla... basta...h%K%P
+
+0x1938
+Kurumi...%K%P
+
+0x1944
+KurumigBueno, „Gvolvemos r„@pido?h%K%P
+
+0x1988
+KurumigRuun, ruun, ruun, Kurumi-chan`, ran, ran, ran,%NOnii-chan`ôh%K%P
+
+0x1994
+Kurumi volvi„C a ser como era hace unos minutos...%K%P
+
+0x19A0
+Como si nada hubiera pasado...%K%P
+
+0x19AC
+Qu„A... Qu„A...%K%P
+
+0x19B8
+\„H„GQu„A demonios estoy haciendo?!%K%P
+
+0x19C4
+Aunque Kurumi me la mostr„C con valent„Ba...%K%P
+
+0x19D0
+Aunque confi„C en m„B...%K%P
+
+0x19DC
+„H„GPor qu„A estoy tan deca„Bdo?!%K%P
+
+0x19E8
+„HLa cicatriz no tiene nada que ver!%K%P
+
+0x19F4
+Kurumi es Kurumi, „H„Gno?!%K%P
+
+0x1A00
+Pens„A que quer„Ba cuidarla para siempre, „H„Gcierto?!%K%P
+
+0x1A0C
+„H„GEntonces qu„A deber„Ba hacer ahora?!%K%P
+
+0x1A18
+„H„GNo deber„Ba actuar normal, como siempre?!%K%P
+
+0x1A24
+No voy a... lastimar m„@s a Kurumi...%K%P
+
+0x1A30
+Makotog„GKurumi...?h%K%P
+
+0x1A44
+Kurumig„GMm? „GQu„A pasa, Onii-chan?h%K%P
+
+0x1A50
+MakotogKurumi, te encantan las casas embrujadas y%Nesas cosas, „Gno?h%K%P
+
+0x1A5C
+Kurumig„GEh?h%K%P
+
+0x1A68
+Makotog... „GLas odias?h%K%P
+
+0x1A7C
+Kurumig„HNop!ô „HA Kurumi le encantan!ôh%K%P
+
+0x1A88
+Makotog„HMuy bien! „HEntonces, cuando volvamos al%Ncontinente, vamos a un parque de diversiones!h%K%P
+
+0x1A9C
+Kurumig„H„GEh?! „GVas a llevar a Kurumi?h%K%P
+
+0x1AA8
+MakotogS„B...h%K%P
+
+0x1ABC
+Kurumig„HYupiii`!ôh%K%P
+
+0x1AD0
+Kurumig„GEn serio?h%K%P
+
+0x1ADC
+MakotogEn serio.h%K%P
+
+0x1AE8
+Kurumig„HNo me vayas a decir gse me olvid„Ch cuando%Nllegue el momento! No lo har„@s, „Gcierto?h%K%P
+
+0x1AF4
+MakotogNo lo har„A.h%K%P
+
+0x1B00
+KurumigEntonces, hagamos una promesa de me„Eique.h%K%P
+
+0x1B0C
+Kurumi saca su me„Eique delgado y lo entrelaza con el%Nm„Bo...%K%P
+
+0x1B18
+KurumigPromesa-de-me„Eique Si-mientes...ôh%K%P
+
+0x1B24
+KurumigAh... „Gqu„A hacemos si mientes?h%K%P
+
+0x1B30
+Makotog... „GQu„A crees t„D?h%K%P
+
+0x1B3C
+KurumigA ver...h%K%P
+
+0x1B48
+KurumigSi mientes, le das un beso en la mejilla a Kurumi...%N„Gya?h%K%P
+
+0x1B54
+Darle un beso en la mejilla...%K%P
+
+0x1B60
+... Siento el pecho caliente.%K%P
+
+0x1B6C
+MakotogS„B... entendido.h%K%P
+
+0x1B78
+Asiento con fuerza al responder.%K%P
+
+0x1B8C
+........%K%P
+
+0x1B98
+De regreso... Kurumi y yo caminamos hasta Lunabeach%Ncon los me„Eiques entrelazados...%K%P
+
+0x1C2C
+Nos juntamos con Izumi-san y cenamos en%NLunabeach.%K%N%N
+
+0x1C38
+gY entonces, el Se„Eor Cangrejo Sumo...ôh%K%N%N
+
+0x1C4C
+Kurumi le cuenta emocionada a Izumi-san lo que pas„C%Nhoy.%K%N
+
+0x1C58
+Izumi-san la escucha en silencio, sonriendo con%Ndulzura.%K%P
+
+0x1C6C
+Qu„A cena tan alegre...%K%N
+
+0x1C78
+No hay ni una pizca de tristeza...%K%N
+
+0x1C84
+Ni en la m„Dsica que sale de la rocola...%K%N
+
+0x1C90
+Ni en el rugido de las olas, que van y vienen sin parar%Npor la orilla...%K%N
+
+0x1C9C
+Ni en la sopa de ma„Bz casera de Izumi-san...%K%N
+
+0x1CA8
+Ni en la cara de Kurumi... Ni en la cara de Izumi-san...%K%P
+
+0x1CB4
+... Todo es c„@lido.%K%N
+
+0x1CC0
+Estoy completamente embriagado por el ambiente%Nagradable de esta calidez como de sol.%K%P
+
+0x1CD4
+gPor cierto, „GKurumi?h%K%N%N
+
+0x1CE0
+g„GMm?h%K%N%N
+
+0x1CEC
+g„GSabes qu„A pas„C con el caviar del refrigerador?h%K%N%N
+
+0x1CF8
+g........h%K%N%N
+
+0x1D04
+g........h%K%P
+

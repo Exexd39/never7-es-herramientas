@@ -2,314 +2,377 @@
 I open the door to Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Abro la puerta de Lunabeach.
 
 優夏、遙、くるみ、億彦、そして……いづみさん。%K%P
 Standing there are Yuka, Haruka, Kurumi, Okuhiko... and Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahí están Yuka, Haruka, Kurumi, Okuhiko... e Izumi-san.
 
 みんなの視線が、いっせいにオレのほうを向いた。%K%P
 Everyone's gazes are focused on me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todos me miran.
 
 誠「あ、ああ……えーっと……」%K%P
 A-Ah... Umm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-Ah... Eh...
 
 くるみ「あっ！　さっきの！」%K%P
 Oh! You're the guy from earlier!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah! ¡Tú eres el de antes!
 
 誠「……えっ？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 くるみ「あのときは、どうもすいませんでした」%K%P
 Kurumi's very sorry about back then.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi siente mucho lo de antes.
 
 くるみ「まさか、お姉ちゃんの知り合いだなんて、知らなかったから……」%K%P
 She didn't know that you were an acquaintance of Onee-chan's...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sabía que conocías a Onee-chan...
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「『誠くん』って言うんでしょ？」%K%P
 It's ‘Makoto-kun’, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Makoto-kun’, ¿verdad?
 
 くるみ「大丈夫！　もう、ちゃ〜んと覚えたんだからぁ！」%K%P
 Don't worry! Kurumi remembers now!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Tranquilo! ¡Kurumi ya se acuerda!
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「お姉ちゃんの学校の、学生さんなんだよね？」%K%P
 You're one of the students at Onee-chan's school, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eres alumno de la universidad de Onee-chan, ¿verdad?
 
 誠「？？？」%K%P
 ???
 CN PLACEHOLDER
 RU PLACEHOLDER
+???
 
 あっ、そうか……。%K%N
 Oh, right...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, cierto...
 
 いづみさんは、オレの大学の卒業生だから……。%K%P
 Izumi-san is a graduate from my college...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san es egresada de mi universidad...
 
 誠「……まあ、そういうことに、なるのかな」%K%P
 ... Well, that's pretty much right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Bueno, más o menos, sí.
 
 億彦「でも先生？　ほんとにいいの？」%K%P
 But is it really all right, Professor?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Pero de verdad le parece bien, profesora?
 
 ──先生！？%K%P
 —Professor!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¿Profesora?!
 
 億彦の視線を慎重にたどると、そこには……%K%P
 I carefully follow Okuhiko's gaze, which is fixed on...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sigo con cuidado la mirada de Okuhiko, y está mirando a...
 
 いづみ「ええ、だってしょうがないわよ」%K%P
 Yes, since there's nothing that can be done about it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Ya no tiene remedio.
 
 ……い、いづみさん！？%K%P
 ... I-Izumi-san!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡¿I-Izumi-san?!
 
 いづみ「億彦くん、言っちゃったんでしょ？」%K%P
 After all, you spilled the beans, right, Okuhiko?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al fin y al cabo, tú te fuiste de la lengua, ¿no, Okuhiko-kun?
 
 億彦「だ、だけど、やむを得なかったんだよ、あの時は！」%K%P
 B-But, it was unavoidable at that time!
 CN PLACEHOLDER
 RU PLACEHOLDER
+P-Pero ¡en ese momento no me quedó más remedio!
 
 億彦「石原が、暴力なんて卑怯な手段で、僕のことを脅すからさぁ」%K%P
 Ishihara threatened me! Using such a cowardly method like violence-
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ishihara me amenazó! ¡Usó algo tan cobarde como la violen―!
 
 いづみ「いいのよ、もう」%K%P
 It's fine now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya está, no importa.
 
 いづみ「済んでしまったことを、とやかく言っても仕方ないから……」%K%P
 What's done is done, after all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo hecho, hecho está...
 
 いづみさんはそう言って、オレのほうをチラリと見た。%K%P
 Izumi-san says this, and looks at me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san lo dice y me mira.
 
 笑顔だった……。%K%N
 She's smiling...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está sonriendo...
 
 しかし、それはどこかぎこちない作り笑顔のように見えた。%K%P
 But it's a fake, awkward smile.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero es una sonrisa falsa, forzada.
 
 優夏「ちょ、ちょっと待ってよ……どういうことなの！？」%K%P
 H-Hold on... What do you mean!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+U-Un momento... ¡¿Qué quiere decir eso?!
 
 優夏「言っちゃったって……億彦くん、まさかあのこと言っちゃったの？」%K%P
 You let it out... Okuhiko-kun, you're not talking about ‘that’, are you?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Que se fue de la lengua... Okuhiko-kun, no estarás hablando de ‘aquello’, ¿verdad?
 
 億彦「違うよ、そうじゃないんだ」%K%P
 No, that's not it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, no es eso.
 
 億彦「君達は何も……知らないんだよ」%K%P
 None of you... know anything.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ustedes... no saben nada.
 
 優夏「？？？」%K%P
 ???
 CN PLACEHOLDER
 RU PLACEHOLDER
+???
 
 遙「？？？」%K%P
 ???
 CN PLACEHOLDER
 RU PLACEHOLDER
+???
 
 くるみ「？？？」%K%P
 ???
 CN PLACEHOLDER
 RU PLACEHOLDER
+???
 
 億彦「ああ、もう、なんて説明したらいいのかなぁ〜」%K%P
 Ah, damn, how should I explain this?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, diablos, ¿cómo lo explico?
 
 億彦「要するにね？　僕らは……」%K%P
 In short, the two of us...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En pocas palabras, nosotros dos...
 
 億彦「──君達全員を、だまそうとしてたんだ」%K%P
 —Were trying to deceive all of you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―los estábamos engañando a todos ustedes.
 
 遙「……全員？」%K%P
 ... All of us?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿A todos nosotros?
 
 億彦「ああ、そうだ」%K%P
 Yeah, that's right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, eso es.
 
 億彦「昔から言うだろ？」%K%P
 As Sun Tzu once said...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya lo dijo Sun Tzu...
 
 億彦「『敵をあざむくにはまず味方から』ってね」%K%P
 ‘In order to deceive your enemies, first deceive your allies.’
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Para engañar al enemigo, primero hay que engañar a los aliados.’
 
 億彦「君達は、恐らく何も知らなかっただろうけど……僕らの協力者に……なる予定だったのさ」%K%P
 It's likely none of you knew anything, but... we had planned for you to become... our assistants.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Seguro que ustedes no sabían nada, pero... teníamos pensado que fueran... nuestros asistentes.
 
 優夏「協力者って……何の？」%K%P
 Assistants... for what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Asistentes... de qué?
 
 億彦「だからぁ……」%K%P
 I mean...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pues...
 
 億彦「この『実験』の、協力者だよ！」%K%P
 You were to be our assistants for this ‘experiment’!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡nuestros asistentes en este ‘experimento’!
 
 …………%T015実…………%T015験…………？？？%K%P
 ... Exper... iment...???
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿¿¿Expe... rimento...???
 
 誠「おい……なんだよ……それ……」%K%P
 Hey... what the hell... is that...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye... ¿Qué diablos... es eso...?
 
 誠「……なに言ってんだよ……億彦」%K%P
 ... What the hell are you saying... Okuhiko?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿De qué diablos estás hablando... Okuhiko?
 
 誠「どういうことだよ……」%K%P
 What do you mean...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué quieres decir...?
 
 誠「……先生って……なんでいづみさんが先生なんだよ」%K%P
 ... ‘Professor’... Why are you calling Izumi-san ‘Professor’?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...‘Profesora’... ¿Por qué llamas ‘profesora’ a Izumi-san?
 
 誠「実験って……何なんだよ……」%K%P
 What the hell... is this experiment...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué diablos... es ese experimento...?
 
 誠「──何なんだよ！！　──実験って！！」%K%P
 —What is this fucking experiment!!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¡¿Qué mierda de experimento es ese?!!
 
 足がガタガタと震えていた。%K%P
 My legs are trembling.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me tiemblan las piernas.
 
 次から次へと意味不明な事実を知らされ、オレの心は崩壊寸前だった。%K%P
 I don't even know what I'm shouting, but I don't care; my head feels like it's going to explode.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ni siquiera sé qué estoy gritando, pero me da igual. Siento que me va a estallar la cabeza.
 
 いづみ「誠くん……ちょっと」%K%P
 Makoto-kun... come with me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun... ven conmigo.
 
 小さくささやきながら、いづみさんはオレの手の平をにぎりしめた。%K%P
 Izumi-san takes my hand tightly as she mutters this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san me lo susurra y me aprieta fuerte la mano.
 
 じんわりと、そのぬくもりがしみてくる。%K%P
 Gradually, her gentle warmth permeates through me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Poco a poco, su calor va penetrando en mí.
 
 誠「いづみさん……」%K%P
 Izumi-san...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san...
 
 そのまま、いづみさんはオレの手を引いて、ルナビーチのドアを開いた……。%K%P
 Just like that, Izumi-san takes me by hand, and opens the door to Lunabeach...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y así, de la mano, Izumi-san abre la puerta de Lunabeach...
 
 ………………。%N…………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 

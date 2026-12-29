@@ -1,0 +1,163 @@
+[1]
+EN: Well then, goodnight, Izumi-san, Kurumi-chan.
+JP: 優夏「それじゃあ、いづみさん、くるみちゃん、おやすみなさい」%K%P
+
+[2]
+EN: Goodnight. Please be careful on your way back, okay?
+JP: いづみ「うん。気をつけて帰ってね？」%K%P
+
+[3]
+EN: Izumi-san's gentle self returns.
+JP: いづみさんは、いつもの優しい表情を%N取り戻していた。%K%P
+
+[4]
+EN: Bye bye♪
+JP: くるみ「バイバァ〜イ♪」%K%P
+
+[5]
+EN: Kurumi has also stopped whining, and I see no signs of her being in a bad mood.
+JP: くるみも、ぶぅぶぅ文句を言ってたわりには、全く機嫌が悪そうには見えない。%K%P
+
+[6]
+EN: Well then, see you later.
+JP: 誠「じゃあ、また」%K%P
+
+[7]
+EN: Once everyone finishes saying their goodbyes, the two sisters disappear into the shop.
+JP: それぞれに挨拶を交わし終えた後、２人の姉妹は扉の奥へと消えていった。%K%P
+
+[8]
+EN: Or so I think...
+JP: と思ったら……。%K%P
+
+[9]
+EN: Oh!! Almost forgot!
+JP: くるみ「あっ！　忘れてた！」%K%P
+
+[10]
+EN: Kurumi comes out again, throwing open the door with all her might...
+JP: ドアが思い切り開け放たれて、%N再びくるみの登場……。%K%P
+
+[11]
+EN: You know what? Kurumi remembered there's something she had to tell you!
+JP: くるみ「あのね？　そう言えば、伝えなきゃいけないことがあったの！」%K%P
+
+[12]
+EN: ???
+JP: みんな「？？？」%K%P
+
+[13]
+EN: Saki-san... wants to see Okkun.
+JP: くるみ「沙紀さん……おっくんに会いたがってたよ？」%K%P
+
+[14]
+EN: Okkun?
+JP: 誠「おっくん？」%K%P
+
+[15]
+EN: Okkun?
+JP: 優夏「おっくん？」%K%P
+
+[16]
+EN: Okkun?
+JP: 遙「おっくん？」%K%P
+
+[17]
+EN: Who's Okkun?
+JP: 億彦「おっくん、って？」%K%P
+
+[18]
+EN: Okuhiko-kun.
+JP: くるみ「億彦くんのこと」%K%P
+
+[19]
+EN: ... Huh?
+JP: 億彦「……………………へ？」%K%P
+
+[20]
+EN: By the way, Kurumi has also decided to call Makoto-kun ‘Onii-chan’ from now on♪
+JP: くるみ「ちなみに、誠くんのことは『お兄ちゃん』って呼ぶことに決めたから♪」%K%P
+
+[21]
+EN: Onii-chan?
+JP: 億彦「お兄ちゃん？」%K%P
+
+[22]
+EN: Onii-chan?
+JP: 優夏「お兄ちゃん？」%K%P
+
+[23]
+EN: Onii-chan?
+JP: 遙「お兄ちゃん？」%K%P
+
+[24]
+EN: Onii-chan!?
+JP: 誠「お兄ちゃん！？」%K%P
+
+[25]
+EN: Wh-Wh-Wh-Why do you have to call me ‘Onii-chan’!?
+JP: 誠「な、%Wな、%Wな、%Wなんでオレがくるみに『お兄ちゃん』なんて呼ばれなきゃならないんだよ！？」%K%P
+
+[26]
+EN: Because Kurumi doesn't have an older brother.
+JP: くるみ「だってくるみ、お兄ちゃんいないから」%K%P
+
+[27]
+EN: So because you don't have an older brother, you've just decided to call me ‘Onii-chan’?
+JP: 誠「くるみにお兄ちゃんがいないことは、%Nオレがお兄ちゃんと呼ばれることの理由にはならないだろ？」%K%P
+
+[28]
+EN: Of course!
+JP: くるみ「なるもん！」%K%P
+
+[29]
+EN: A girl who doesn't have a brother could call someone who is like a brother, ‘Onii-chan’!
+JP: くるみ「お兄ちゃんがいない人は、%Nお兄ちゃんっぽい人のことを、%Nお兄ちゃんって呼んでもいいんだもん！」%K%P
+
+[30]
+EN: ‘Someone who is like a brother’? ... Me?
+JP: 誠「お兄ちゃんっぽい人？　……オレが？」%K%P
+
+[31]
+EN: Yeah. To Kurumi, Onii-chan is the most big brother-like person she has! Got it?
+JP: くるみ「うん。くるみの中では、お兄ちゃんが一番お兄ちゃんっぽい人なの！　分かった？」%K%P
+
+[32]
+EN: ... Got... it.
+JP: 誠「……分かっ%W%W…た」%K%P
+
+[33]
+EN: Before I realize it, I'm following her lead.
+JP: 気がつくと、そんな言葉を口にしていた。%K%P
+
+[34]
+EN: For some mysterious reason, when she keeps calling me, “Onii-chan, Onii-chan”, I really feel like an older brother.
+JP: 何故か『お兄ちゃん』『お兄ちゃん』と連呼されることによって、本当にお兄ちゃんのような気がしてきてしまうのだから不思議だ。%K%P
+
+[35]
+EN: Could this be that so-called power of suggestion that I've heard about?
+JP: これも一種の暗示効果というやつなのだろうか？%K%P
+
+[36]
+EN: Geez, none of this really matters!
+JP: くるみ「もう、そんなことはどうでもいいんだって！」%K%P
+
+[37]
+EN: Anyway, now you know, Okkun.
+JP: くるみ「それよりもおっくん？　ちゃんと伝えたからね？」%K%P
+
+[38]
+EN: ... Huh? What do you mean?
+JP: 億彦「……え？　何が？」%K%P
+
+[39]
+EN: Kurumi just told you! Saki-san wants to see you, Okkun... That's what Kurumi means!
+JP: くるみ「さっきの話！　沙紀さんが、おっくんに会いたがってたって……そのこと！」%K%P
+
+[40]
+EN: Huh? Saki-chan... wants me!?
+JP: 億彦「は？　沙紀ちゃんが……僕にぃ！？」%K%P
+
+[41]
+EN: That's right... she wants O-K-K-U-N♪
+JP: くるみ「そう……お・っ・く・ん・に♪」%K%P

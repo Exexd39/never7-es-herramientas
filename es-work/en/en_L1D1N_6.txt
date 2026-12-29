@@ -1,0 +1,291 @@
+[1]
+EN: We decide to walk down Moon Beach instead of the paved road.
+JP: 舗装道路には出ず、月浜を歩いて帰ることになった。%K%P
+
+[2]
+EN: As I am the last one to leave the shop, I follow the others from behind.
+JP: 一番最後に店を出たオレは、みんなの後を追うようにして歩いている。%K%P
+
+[3]
+EN: At the head are Yuka and Saki, who are talking about stories from their past.
+JP: 先頭の優夏と沙紀は、懐かしい想い出話に華を咲かせていた。%K%P
+
+[4]
+EN: Okuhiko, true to his skirt-chaser nature, looks at Haruka's face again and again while attempting to strike up a conversation.
+JP: 億彦は、冴えないナンパ師みたいに、遙の横顔をチラチラと見ながら、一生懸命に何か話かけている。%K%P
+
+[5]
+EN: ... Just then, I stop walking.
+JP: ……ふと、オレは足を止めた。%K%P
+
+[6]
+EN: At the beach, I come across a group of lights coming from sea fireflies.
+JP: 波打ち際に、海ホタルの光の群を見つけたのだ。%K%P
+
+[7]
+EN: Every time the waves break, the blue lights brighter than neon begin to casually extend seawards...
+JP: 波が砕けるたびに、ネオンよりも鮮やかな青い光が、ふわりと海に広がっていく……。%K%P
+
+[8]
+EN: The moonlight sways on the surface of the charming black sea.
+JP: 黒く艶めいた海面には月光が揺れていた。%K%P
+
+[9]
+EN: The blue lights' boisterous dance, and the swaying moonlight...
+JP: 青い光の乱舞と、月明かりの揺らめき……。%K%P
+
+[10]
+EN: That romantic scene takes my breath away.
+JP: その幻想的な光景に、オレは思わず息を呑んだ。%K%P
+
+[11]
+EN: The sea breeze is warm, atypical for a night in April...
+JP: 潮風は、４月というのが嘘みたいに暖かかった……。%K%P
+
+[12]
+EN: I feel like I could watch this forever, but as I'm staring, the others are getting farther and farther away from me.
+JP: いつまでも見とれていたい気分だったが、そうしている間にも、他のみんなとの距離はどんどんと開いていく。%K%P
+
+[13]
+EN: As I stare at the sea, I start walking again.
+JP: オレは海を見つめながら、再び足を前に伸ばした。%K%P
+
+[14]
+EN: Several steps later, another source of light shines into my field of vision.
+JP: 数歩あるいた所で、今度は別の光が視界の中に飛び込んで来た。%K%P
+
+[15]
+EN: It's a cold, stinging light...
+JP: 刺すような、冷たく尖った光……。%K%P
+
+[16]
+EN: —What is it?
+JP: ──何だろう？%K%P
+
+[17]
+EN: I stagger towards the source of the light as if it's inviting me.
+JP: ふらふらと誘われるようにして、その光の元へと足を運ぶ。%K%P
+
+[18]
+EN: It's lying on top of the wave soaked sand.
+JP: それは、波に濡れた砂の上に転がっていた。%K%P
+
+[19]
+EN: I lean down and pick up the light...
+JP: 屈み込んで、光を拾う……。%K%P
+
+[20]
+EN: —!!!
+JP: ──！！！%K%P
+
+[21]
+EN: It's that... “bell”...
+JP: 『鈴』……%W%W%Wだ……。%K%P
+
+[22]
+EN: Suddenly, a shiver crawls up my spine.
+JP: たちまち、悪寒がオレを襲った。%K%P
+
+[23]
+EN: Goosebumps form all over my entire body, and my heart violently jumps up and down.
+JP: 全身に鳥肌が立ち、心臓が飛び跳ねるように暴れ出す。%K%P
+
+[24]
+EN: (It's... impossible...)
+JP: （そんな……バカな……）%K%P
+
+[25]
+EN: This is... This is... definitely what I saw in my dream...
+JP: これは……これは……確かにあの夢で見た……。%K%P
+
+[26]
+EN: The bell in my palm has a freezing cold metal texture...
+JP: 手の平に、凍りつくような金属の感触……。%K%P
+
+[27]
+EN: It has a light crimson string...
+JP: 淡くくすんだ紅（くれない）のひも……。%K%P
+
+[28]
+EN: ... There's no mistaking it!
+JP: ……間違いない！%K%P
+
+[29]
+EN: But why the hell is it here!?
+JP: だが、どうしてこんなところに！%K%P
+
+[30]
+EN: I've looked at something that shouldn't have been seen... I'm captured by feelings of intense guilt.
+JP: 見てはいけないものを見てしまった……激しい罪悪感にとらわれる。%K%P
+
+[31]
+EN: I have to hide this truth.
+JP: この事実を隠蔽しなければならない。%K%P
+
+[32]
+EN: —Right now!
+JP: ──今すぐに！%K%P
+
+[33]
+EN: Frightened to death, my body shakes as I throw the bell towards the sea.
+JP: 気が動転したオレは、震えながらその鈴を海に放り投げた。%K%P
+
+[34]
+EN: I want to quickly run away from this reality.
+JP: １秒でも早く、現実から逃れたかったのだ。%K%P
+
+[35]
+EN: The bell flies in an arc before it sinks into the dark ocean...
+JP: 鈴は放物線を描いて飛んで行き、黒い海の中へと沈んでいった……。%K%P
+
+[36]
+EN: My body won't stop trembling.
+JP: それでもなお、体の震えは治まらない。%K%P
+
+[37]
+EN: A scene passes through my mind...
+JP: 脳裏をよぎる光景……。%K%P
+
+[38]
+EN: —The hopeless nightmare from this morning...
+JP: ──今朝の絶望的な悪夢……。%K%P
+
+[39]
+EN: I shake my head to erase that image from my mind.
+JP: オレは頭を振って、その光景を拭い去った。%K%P
+
+[40]
+EN: (There's no way... something like that will happen...)
+JP: （そんなこと……ある筈がない……）%K%P
+
+[41]
+EN: (Absolutely not... absolutely not...)
+JP: （絶対に……絶対に……）%K%P
+
+[42]
+EN: I repeat these words to myself again and again like a spell.
+JP: 呪文のように繰り返しながら、自分自身に言い聞かせる。%K%P
+
+[43]
+EN: (It just happens to resemble... the bell from that dream...)
+JP: （ただ似てただけなんだ……夢で見たあの鈴に……）%K%P
+
+[44]
+EN: (No, even if it was the same bell, so what...?)
+JP: （いや、たとえ同じ鈴だったとしても、だから何だって言うんだ……）%K%P
+
+[45]
+EN: (There's nothing to be scared of, right...?)
+JP: （脅えることなんか、何もないだろ……？）%K%P
+
+[46]
+EN: I feverishly run down the sandy beach.
+JP: オレは砂浜を走った。%K%P
+
+[47]
+EN: I can't stop.
+JP: 無我夢中で駆け抜けた。%K%P
+
+[48]
+EN: Though my feet are tripped up by the sand, I keep on running.
+JP: 砂に足を取られ、よろめきながらも走り続けた。%K%P
+
+[49]
+EN: The ominous ring of the bell echoes through my head...
+JP: 頭の中では不気味な鈴の音が鳴り響いていた……。%K%P
+
+[50]
+EN: As soon as I return to my room, I crash down on the bed, crawl under the sheets, and close my eyes.
+JP: 部屋に帰ったオレは、ベッドにもぐり込み、%N布団をかぶって目を閉じた。%K%P
+
+[51]
+EN: I want to fall asleep right now...
+JP: 早く眠ってしまいたい……。%K%P
+
+[52]
+EN: By tomorrow morning, I'll definitely forget all of this ever happened.
+JP: 明日の朝になれば、きっと全部忘れてるだろう。%K%P
+
+[53]
+EN: However, the sound of my heart pounding loudly in my ears hinders me from sleeping.
+JP: しかし、耳元でドクンドクンと脈打つ鼓動が、オレの眠りを容赦なく妨げた。%K%P
+
+[54]
+EN: (What if all the strange events that I've experienced today were really premonitions...?)
+JP: （今日オレが体験した奇妙な出来事の全てが、もしも本当に予知なのだとしたら……）%K%P
+
+[55]
+EN: (If that's the case... was that dream... a prophetic dream?)
+JP: （だとしたら……あの夢は……%N予知夢ってことなのか？）%K%P
+
+[56]
+EN: For argument's sake, let's say that's true. Then just who was... the girl in my dream?
+JP: 仮にそうだとすると、夢で見た女の子は……%W%W……誰なんだ？%K%P
+
+[57]
+EN: —Yuka?
+JP: ──優夏？%K%P
+
+[58]
+EN: —Haruka?
+JP: ──遙？%K%P
+
+[59]
+EN: —Saki?
+JP: ──沙紀？%K%P
+
+[60]
+EN: —Kurumi?
+JP: ──くるみ？%K%P
+
+[61]
+EN: —Izumi-san?
+JP: ──いづみさん？%K%P
+
+[62]
+EN: Just which one of those five was it...?
+JP: その５人のうちの誰かなのか……？%K%P
+
+[63]
+EN: Saturday, April 6th—on that day, which one of them will... die...?
+JP: ４月６日土曜日%N──その中の誰かが……死んでしまう……？%K%P
+
+[64]
+EN: —No!
+JP: ──違う！%K%P
+
+[65]
+EN: Why the hell am I thinking such bullshit...!?
+JP: 何バカなことを考えてるんだ、オレは……。%K%P
+
+[66]
+EN: There's something wrong with me...
+JP: どうかしてる……。%K%P
+
+[67]
+EN: I'm thinking like this just because I had three or four weird things happen to me by coicidence...
+JP: 偶然が、３つや４つ続いたぐらいでそんなことを考えるなんて……。%K%P
+
+[68]
+EN: Of course! It's just a coincidence!
+JP: そう！　偶然なんだ！%K%N
+
+[69]
+EN: Everything's nothing more than a simple coincidence...
+JP: 全ては単なる偶然に過ぎない……。%K%P
+
+[70]
+EN: A simple... coincidence...
+JP: 偶然に……%W%W過ぎない……。%K%P
+
+[71]
+EN: ...
+JP: ……………………。%K%P
+
+[72]
+EN: The night feels like an eternity.
+JP: 夜がとても長く感じた。%K%P
+
+[73]
+EN: I finally fall asleep as dawn approaches...
+JP: ようやく眠りについたのは、空が明るくなり始めた頃だった……。%K%P

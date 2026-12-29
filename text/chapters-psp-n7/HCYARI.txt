@@ -2,434 +2,521 @@
 I exit the shop.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Salgo del local.
 
 遙はそこに、ちょこんと待っていた。%K%P
 Haruka is silently waiting there.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka me espera ahí, en silencio.
 
 誠「そんじゃ、行きますかぁ」%K%P
 Well then, ready to go?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, ¿vamos?
 
 遙「うん……」%K%P
 Yes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí...
 
 踏み出した足から、ガクッと力が抜けるのをオレは感じた。どうしてこの子はこういう気のない反応をするのかなぁ……。%K%P
 As we walk, I find myself being overwhelmed by Haruka's indifference.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Echamos a andar. Su indiferencia me deja sin palabras.
 
 いづみ「ちょっと待って！」%K%P
 Wait a minute!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Un momento!
 
 店の中から、いづみさんが走り出してきた。%K%P
 I watch as Izumi-san comes running out of the shop.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san sale corriendo del local.
 
 いづみ「ごめん。%W言い忘れてたんだけど、お店のわきに自転車があるから、それ、使って」%K%P
 Sorry. I forgot to tell you that there's a bike by the side of the shop. Please use it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdona. Se me olvidó decirte que al lado del local hay una bicicleta. Úsenla, si quieren.
 
 誠「自転車、あるんですか？」%K%P
 A bike? Is that really necessary?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Una bicicleta? ¿Hace falta?
 
 いづみ「歩いて行ってもそんなに時間かからないけど、%Wほら、荷物が荷物だから」%K%P
 Well, even though it's not far on foot, you still have a lot to bring back, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+No está lejos, pero a la vuelta van a traer muchas cosas, ¿no?
 
 誠「そうか。１０キロの米持って歩くのって、ちょっとしんどいもんな」%K%P
 True. Carrying 22 pounds of rice while walking does seem like a pain...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es verdad. Venir andando con 10 kilos de arroz debe de ser una tortura...
 
 いづみ「鍵はついてるから。%W%Wじゃあ、よろしくね？」%K%P
 The key's attached to it. Well then, you two take care.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiene la llave puesta. Bueno, vayan con cuidado.
 
 誠「はい」%K%P
 Will do.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Gracias.
 
 いづみさんの後ろ姿を見送って、オレは店のわきへ足を進めた。%K%P
 I politely wait for Izumi-san to leave before I walk towards the side of the shop.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Espero a que Izumi-san entre y voy al costado del local.
 
 その時だ。%Kサーッと風を切るように自転車が走り出してきた。遙だった。%K%P
 Just then... The bike starts moving, then quickly goes flying off. It's Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo entonces... la bicicleta se pone en marcha y sale disparada. Es Haruka.
 
 誠「え？　%W%W遙、いつの間に？」%K%P
 Huh? Haruka, when did you-
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? Haruka, ¿cuándo te―?
 
 遙は返事もせず、止まりもしない。%K%P
 She doesn't reply or stop.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me contesta ni se detiene.
 
 誠「待てよ、こら！　%Wったく……！」%K%P
 Hey, wait up! Man...!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, espera! ¡Rayos...!
 
 オレは反射的に走り出した。%K%P
 I instinctively start to run after her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Echo a correr detrás de ella.
 
 自転車を漕ぐ遙の姿が既に遠ざかり始めていた。オレは必死で走るスピードを上げた。%K%P
 Haruka is getting farther away, despite my efforts to catch up. I desperately run faster.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por más que me esfuerzo, Haruka se aleja. Desesperado, corro todavía más rápido.
 
 とても追いつけそうにない。遙の方も、ますますスピードを上げているのだ。%K%P
 However, she's pedaling way too hard for me to keep up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero pedalea tan fuerte que no hay manera de alcanzarla.
 
 誠「おいっ、遙！　%W%W待てって言ってるだろ！」%K%P
 Hey, Haruka! I told you to wait!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, Haruka! ¡Que esperes!
 
 オレが大声を張り上げると、遙はようやくブレーキをかけてくれた。%K%P
 After that outburst, Haruka finally hits the brakes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al oírme gritar, Haruka por fin frena.
 
 やがて追い着いたオレに、遙はひと言……。%K%P
 I catch up to her, but then she says...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La alcanzo, y entonces me dice...
 
 遙「自分のことは自分でするから……」%K%P
 I can take care of this by myself...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Puedo ir yo sola...
 
 ……これには、さすがにオレもあきれた。%K%P
 ... Her words shock me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sus palabras me dejan helado.
 
 誠「だからって、置いてかれた身になってみろよ」%K%P
 You know, it kinda kills the purpose of me inviting you along if you go on without me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, si te vas sin mí, ¿para qué te invité?
 
 遙「……自分のことは、自分ですれば？」%K%P
 ... I can do this by myself.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Puedo hacerlo yo sola.
 
 誠「あのなあ、遙？%N自転車は１台しかないんだぞ？　わかるか、この意味？」%K%P
 Listen up, Haruka. There's only one bike. Do you understand what that means?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Escucha, Haruka. Solo hay una bicicleta. ¿Entiendes lo que eso significa?
 
 遙「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「だからぁ……」%K%P
 That's why...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso...
 
 遙「じゃ、%W乗れば？」%K%P
 Then do you want to get on?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, ¿te subes?
 
 誠「はい！？」%K%P
 Huh!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué?!
 
 遙「荷台に１人くらいなら乗れると思う」%K
 I think you might be able to fit on the luggage carrier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Creo que cabes en la parrilla.
 
 『そういうわけにはいかないよ』
 “Thanks, but I don't think I should.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Gracias, pero mejor no.”
 
 『よろしくお願いします』
 “Sounds like a plan... I guess.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Bueno... Está bien.”
 
 誠「そういうわけにはいかないよ」%K%P
 Thanks, but I don't think I should.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Gracias, pero mejor no.
 
 遙「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「逆の立場ならわかるけど……」%K%P
 Try to understand my position. I was the one who-
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ponte en mi lugar. Fui yo el que te―
 
 遙「じゃ、%W仕方ないね」%K%P
 Nevermind, then.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, nada.
 
 そう言って、遙はなんと、自転車をまた漕ぎ出そうとした。%K平然と、である。%Kオレは慌てて自転車の荷台に飛びついた。%K%P
 She gets ready to pedal again, wearing a calm expression. (Well, even if I DID invite her...) Swallowing my pride, I quickly jump onto the bike's luggage carrier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se prepara para pedalear otra vez, tan tranquila. (Y eso que la invité YO...) Me trago el orgullo y salto a la parrilla de la bicicleta.
 
 遙「何？　%W乗るの？」%K%P
 What? Are you going to ride?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué? ¿Te subes?
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 遙「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「はい……%W%W乗らせていただきます……」%K%P
 Yes... I'll take you up on your offer...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... Acepto la oferta...
 
 誠「よろしくお願いします……」%K%P
 Sounds like a plan... I guess.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno... Está bien.
 
 言っていて、自分が嫌になってきた。%K%P
 I say this reluctantly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...digo, de mala gana.
 
 （何でこうならなきゃならないんだ？）%K%P
 (Why does it have to be this way?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Por qué tiene que ser así?)
 
 ──と、言うわけで、遙の漕ぐ自転車の荷台に、オレはちんまりと座っている。%K%P
 —And so, Haruka pedals the bike while I sit on the luggage carrier, barely fitting.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Y así, Haruka va pedaleando, y yo voy atrás, encogido en la parrilla.
 
 若干の情けなさと、悔しさと、あと……%W少しだけ切なさがあった。%K%P
 This is a little pathetic and annoying, and... just a little bit sad.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es un poco patético, un poco molesto... y un poquito triste.
 
 （こんな近くにいるのに、ずいぶんと遠くに感じる女の子もいるものなんだな……）%K%P
 (We're so close, and yet she feels so distant...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Estamos tan cerca, y sin embargo la siento tan lejos...)
 
 そんなふうにオレは思っていた。%K%P
 It bothers me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me gusta nada.
 
 地面に置かれたドデカイ買い物袋を、オレは自転車のカゴの中へ押し込んだ。%K%P
 I cram the large grocery bag into the bike's basket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Meto la enorme bolsa de la compra en la cesta de la bicicleta.
 
 そのとたん、前輪が頼りなさげな形にグニャリと歪んだ。なにしろ１０キロの米だ。%K%P
 Just then, the front wheel begins to bend under the weight of the rice. Figures. We did buy 22 pounds of it, after all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al instante, la rueda delantera se tuerce, sin fuerzas. Claro, son 10 kilos de arroz.
 
 そんなことには目もくれず、遙はすっと自転車にまたがった。またしても、平然と、%Wである。%K%P
 Without giving me a glance, Haruka heads straight for the bike again, with the same composure as earlier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin mirarme siquiera, Haruka va derecho a la bicicleta, tan tranquila como antes.
 
 誠「ちょっと待て」%K%P
 Hold on.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Espera.
 
 遙「早く乗って」%K%P
 Hurry up and get on.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sube, rápido.
 
 いくらなんでも、またそういうわけには行かないだろう。この自転車の状態だぞ。%K%P
 No matter what, I can't let her handle the bike this time. Not with the bike in this condition.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esta vez no puedo dejar que la maneje ella. No con la bicicleta en este estado.
 
 それに、遙は女の子なのだ。ちょっと得体のしれないところがあると言っても……。%K%P
 And besides, Haruka's a girl. Even if she has an unusual side to her, it's my duty as a man to help her in a situation like this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Además, Haruka es una chica. Será un poco rara, pero mi deber como hombre es ayudarla...
 
 遙「帰らないの？」%K%P
 Are you staying?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Te quedas?
 
 誠「次はオレの番じゃないか」%K%P
 Isn't it my turn?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No me toca a mí?
 
 思わずオレはそう言っていた。%K%P
 I imminently ask this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...le pregunto enseguida.
 
 遙「え？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 誠「オレの番だって言ったんだよ。今度はオレの番」%K%P
 Yeah. This time, I'll pedal. Okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Ahora pedaleo yo, ¿de acuerdo?
 
 オレは遙をどかして、自転車のハンドルを握った。遙を振り返り、荷台を指し示す。%K%P
 I help Haruka off the bike, and then grab its handles. Haruka turns around to face the luggage carrier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La ayudo a bajarse y agarro el manubrio. Ella da la vuelta y se pone junto a la parrilla.
 
 誠「人間、助け合わなきゃな？」%K%P
 People have to help each other out, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hay que ayudarse unos a otros, ¿no?
 
 あとあと大変なことになるのがわかっていながら、オレはついカッコつけてしまった。%K%P
 This might come back to bite me in the ass later on, but who cares?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Puede que luego me arrepienta, pero ¿qué más da?
 
 遙「助け、%W%W合う……」%K%P
 Help each other... out...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ayudarse... unos a otros...
 
 誠「とにかく乗れよ」%K%P
 Right. Anyway, get on.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso es. Anda, sube.
 
 遙はコクンとうなづいた。強情に見えて妙に素直なところもあるんだな。%K%P
 Haruka nods. She seems stubborn, but she can also be surprisingly obedient.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka asiente. Parece terca, pero a veces es sorprendentemente obediente.
 
 荷台に横座りになった遙をチラリと見て、オレは微笑ましい気持ちになっていた。%K%P
 I glance at Haruka, whose legs are dangling off one side of the bike, and I feel warm inside.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La miro. Va sentada de lado, con las piernas colgando. Me da una sensación cálida.
 
 が、オレはやっぱり後悔していた。%W何をって、遙を荷台に乗せてしまったことをだ。%K%P
 Looks like it really did come back to bite me in the ass. That is, letting Haruka ride on the luggage carrier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tal como me temía, me arrepentí. Me arrepentí de haberla subido atrás.
 
 細身の遙の体重は、かなり軽いはずだ。%Nしかし１０キロの米は伊達じゃなかった。オレの大腿筋への負荷は、尋常じゃないほど苛烈なものとなっていた。%K%P
 She's petite, and doesn't weigh much, but those 22 pounds of rice sure do. My thigh muscles are burning... Is this much pain even normal?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es menuda y no pesa mucho, pero esos 10 kilos de arroz sí que pesan. Me arden los muslos... ¿Es normal que duela tanto?
 
 遙「私、降りようか？」%K%P
 Should I get off?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Me bajo?
 
 オレの腰をしっかりとつかみながら、後ろに座った遙が声をかけてくる。%K%P
 Haruka firmly grabs my waist from behind, waiting for an answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Agarrada a mi cintura con fuerza, Haruka espera mi respuesta.
 
 誠「いや、いい」%K%P
 No, I'm fine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, estoy bien.
 
 カチンときた。ここで後に引けるか。つい意地を張ってしまった。%K%P
 I hear a clink. That can't be good, but I can't just give up now!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso me pica el orgullo. ¡Ahora sí que no me echo atrás!
 
 遙「私が降りたほうが合理的だと思う」%K%P
 I think it would be logical for me to do so.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Creo que lo lógico es que me baje.
 
 合理的だぁ。ふざけんな。%K%P
 Logical? Screw that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Lógico? Al diablo con la lógica.
 
 誠「いいんだって！　ここでやめるわけに行くか！」%K%P
 I said I'm fine! There's no way I'm stopping here!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Te digo que estoy bien! ¡No pienso parar aquí!
 
 遙「どうして怒ってるの？」%K%P
 Why are you angry?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué te enojas?
 
 誠「どうしてもだ！%W　やるって言ったんだから、やるんだよ、絶対に……！」%K%P
 Enough already! Look, I said I would do this, so I'm definitely doing it...!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Basta ya! ¡Dije que lo iba a hacer, y lo voy a hacer...!
 
 遙「……そうなんだ」%K%P
 ... I see.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ya veo.
 
 オレはチラッと後ろに目を向けた。遙がどんな顔をしているのか、急に気になったのだ。%K%P
 Curious, I try to get a glimpse of her facial expression.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me da curiosidad y trato de mirarle la cara.
 
 その瞬間、つぶれた後輪がズルズルと滑ってドリフト状態になった。%K%P
 However, just then, the rear wheel slips and collapses from the pressure.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y justo entonces, la rueda trasera cede bajo el peso y se desliza.
 
 遙「危ない！」%K%P
 Look out!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Cuidado!
 
 そう言うなり、遙はぎゅっとオレの背中にしがみついてきた。小さな２つの膨らみが感じられる。体中がカッと熱くなっていた……。%K%P
 Haruka clings to me with all her might. I feel two soft objects bulge against me. My whole body then burns up with extreme heat...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka se agarra a mi espalda con todas sus fuerzas. La siento pegada a mí, y de pronto me arde todo el cuerpo...
 

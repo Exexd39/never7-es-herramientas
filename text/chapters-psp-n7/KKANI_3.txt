@@ -2,629 +2,755 @@
 And so, in order to prepare for the barbecue, it's been decided that I'll go to the shopping district to go buy some things.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que, para los preparativos de la barbacoa, me toca ir de compras al barrio comercial.
 
 買わなければならないものは『牛肉、ピーマン、玉ネギ、油、ビール』と大量にある。%K%P
 The things I must buy are a large quantity of: beef, green peppers, onions, oil, and beer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tengo que comprar, en grandes cantidades: carne de res, pimientos, cebollas, aceite y cerveza.
 
 これだけの荷物を持って、商店街から歩いて帰るのは容易じゃない。%K%P
 Carrying all of that on the way back while walking would not be an easy task.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Volver caminando con todo eso no va a ser nada fácil.
 
 そこで、いづみさんに断って自転車を%N借りることにした。%K%P
 That's why Izumi-san decided to let me borrow her bicycle.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso Izumi-san me prestó su bicicleta.
 
 サドルにまたがり、ペダルに足をかけ、いざ出発……%K%P
 I sit in the saddle, put my feet on the pedals, and go on my way...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me siento en la bicicleta, pongo los pies en los pedales y arranco...
 
 ……と思ったのだが、ふと、オレはあることを思い出した。%K%P
 ... Or so I plan to, but suddenly, I remember something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...O eso iba a hacer, pero de repente me acuerdo de algo.
 
 （そう言えば玉ねぎって、確か昨日の分がロッジに残ってたよなぁ？）%K%P
 (Now that I think about it, don't we have some leftover onions from yesterday at the lodge?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Ahora que lo pienso, ¿no sobraron cebollas ayer en el albergue?)
 
 くるみが『玉ネギ入れないで』って言ったから、夕飯には使わなかったはずだ。%K%P
 Kurumi asked for no onions in the food, so we didn't use them for dinner.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi pidió que no les pusiéramos cebolla, así que no las usamos en la cena.
 
 さてと、どうしよう？%K
 Well then, what should I do?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, ¿qué hago?
 
 ロッジに戻る
 Return to the lodge.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Volver al albergue
 
 商店街へ
 Head for the shopping district.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ir al barrio comercial
 
 （わざわざ買うのももったいないし……）%K%P
 (Buying more would just be a waste...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Sería un desperdicio comprar más...)
 
 （……そうだな、とりあえず、ロッジに戻って取って来よう）%K%P
 (... I guess I'll just go to the lodge to pick them up.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...Mejor paso por el albergue y las recojo.)
 
 オレは自転車の前輪を西に向け、ロッジに向かってこぎ始めた。%K%P
 I turn the bike's front wheel to the west, and start heading towards the lodge.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Giro la bicicleta hacia el oeste y voy hacia el albergue.
 
 長い坂道を、息を切らして登り切る。%K%P
 I breathlessly ascend the long hill road.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Subo la larga cuesta sin aliento.
 
 スタンドを立て、短い階段を駆けのぼると、オレはロッジのドアを開いた。%K%P
 I put the kickstand up, climb the short staircase, and open the lodge's door.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dejo la bicicleta, subo la pequeña escalera y abro la puerta del albergue.
 
 億彦「いっ……石原！」%K%P
 I... Ishihara!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡I... Ishihara!
 
 いきなり、億彦の声が響いた。%K%P
 Okuhiko suddenly shouts this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...grita Okuhiko de repente.
 
 リビングのソファに寝転がっていた億彦は、あわてふためくようにして飛び起きた。%K%P
 Okuhiko, who was lying down on the living room sofa, jumps to his feet like he's panicking.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estaba tumbado en el sofá de la sala, y se levanta de un salto, sobresaltado.
 
 誠「あれ？　億彦……こんなとこで、何やってんだ？」%K%P
 Huh? Okuhiko... what are you doing here?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? Okuhiko... ¿qué haces aquí?
 
 億彦「な、なにって……別に、僕が何しようと%N勝手だろ？」%K%P
 ‘What’? ... I'm allowed to do whatever I want, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿C-Cómo que ‘qué hago’? ...Puedo hacer lo que me dé la gana, ¿no?
 
 億彦はそう言いながら、持っていた何かを背中に隠した。%K%P
 As Okuhiko says this, he hides something he was holding behind his back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mientras lo dice, esconde detrás de la espalda algo que tenía en las manos.
 
 誠「まあ、そりゃそうだな……」%K%P
 Well, that's true...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, eso es verdad...
 
 億彦「それより石原は、何しに来たんだよ？」%K%P
 Anyway, Ishihara, why did you come here?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Más bien, ¿a qué viniste tú, Ishihara?
 
 誠「あっ、そうそう、忘れるとこだった」%K%P
 Oh, right, I almost forgot.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, sí, casi se me olvida.
 
 誠「玉ネギ玉ネギ、と……」%K%P
 I came here for some onions...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vine a buscar unas cebollas...
 
 億彦「え？　……玉ネギ？」%K%P
 Huh? ... Onions?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ...¿Cebollas?
 
 誠「ああ。いづみさんに、バーベキューの準備を頼まれちゃってな」%K%P
 Yeah. Izumi-san wanted them for the barbecue tonight.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Izumi-san las quiere para la barbacoa de esta tarde.
 
 答えながら、キッチンへと入って行くオレ。%K%P
 As I answer, I head into the kitchen.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...contesto, y entro en la cocina.
 
 （おっ、あったあった……）%K%P
 (Oh, here they are...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Ah, aquí están...)
 
 冷蔵庫のわきに置かれたビニール袋の中には、確かに大量の玉ネギが入っていた。%K%P
 There's a plastic bag besides the refrigerator with a large number of onions in it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Junto al refrigerador hay una bolsa de plástico, y dentro hay un montón de cebollas.
 
 オレはそのビニール袋をつかんで、リビングへと戻った。%K%P
 I take the plastic bag and return to the living room.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La agarro y vuelvo a la sala.
 
 誠「じゃあな、億彦。また後で……」%K%P
 See you later, Okuhiko...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hasta luego, Okuhiko...
 
 と、告げたその時！%K%P
 And as I'm talking!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Y justo cuando lo digo...!
 
 ──ブチンッ！%K%P
 —Rip!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Ras!
 
 ──ゴロゴロゴロゴロッ……！%K%P
 —Roll, roll, roll, roll...!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Tum, tum, tum, tum, tum...!
 
 玉ネギの重さに耐えきれず、ビニール袋の柄の部分が千切れてしまった。%K%P
 Unable to bear the weight of the onions any longer, the handle of the plastic bag tears off.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La bolsa no aguanta el peso de las cebollas, y se rompe el asa.
 
 中に詰められていた玉ネギが、床の上をゴロゴロと転がって散乱する。%K%P
 The onions inside scatter and roll over the floor.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las cebollas se desparraman y ruedan por el piso.
 
 億彦「あ〜あ……まったく……」%K%P
 Oh... for God's sake...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay... Por favor...
 
 億彦「こんな大量に持ってったってしょうがないだろ？」%K%P
 Of course that would happen if there were so many in there.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Normal que se rompa, si la llevas tan llena.
 
 ぶつぶつと言いながら、億彦はゆっくりと身をかがめた。%K%P
 While grumbling to himself, Okuhiko slowly bends over to help.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko se agacha despacio para ayudarme, refunfuñando.
 
 すると……%K%P
 Just then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo entonces...
 
 ──ゴトンッ。%K%P
 —Wham.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Paf!
 
 床の上に、何かが落ちた。%K%P
 Something falls to the floor.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Algo cae al piso.
 
 億彦の足元……それは１冊の分厚いファイルだった。%K%P
 At Okuhiko's feet... is a thick file.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Junto a los pies de Okuhiko... hay una carpeta muy gruesa.
 
 どうやら、身をかがめたひょうしに、億彦の背中から落ちたようだ。%K%P
 It seems that when Okuhiko bent over, it fell from his back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que se le cayó de la espalda al agacharse.
 
 億彦「あっ……………………」%K%P
 Ah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah...
 
 億彦は、あわててファイルを拾いあげ、%N背中に隠した。%K%P
 Okuhiko frantically picks up the file and hides it behind his back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko la recoge a toda prisa y vuelve a escondérsela detrás de la espalda.
 
 誠「ん？　なに動揺してんだよ、億彦？」%K%P
 Huh? Why are you panicking, Okuhiko?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Mm? ¿Por qué te pones tan nervioso, Okuhiko?
 
 億彦「別に……動揺してなんか……」%K%P
 I'm not... panicking...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No estoy... nervioso...
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 億彦「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「ははぁ〜ん……なるほどねぇ……」%K%P
 Ah ha... I see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ajá... Ya veo...
 
 誠「オレに見られたくないってことは……いかがわしい写真か何かのスクラップだろ？」%K%P
 It's something you don't want to show me... Is it a scrapbook full of indecent photos?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es algo que no me quieres enseñar... ¿Un álbum de fotos picantes?
 
 億彦「ち、違うよ……そんなんじゃっ」%K%P
 Y-You're wrong... that's not-
 CN PLACEHOLDER
 RU PLACEHOLDER
+T-Te equivocas... No es―
 
 誠「やっぱり、図星ですか？」%K%P
 Bulls-eye, huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Le atinó?
 
 億彦「違うって言ってるだろ！？　しつこいな、お前は！」%K%P
 Didn't I say you were wrong!? Mind your own business!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿No te digo que no?! ¡No te metas donde no te llaman!
 
 誠「じゃあ、見せてみろよ？」%K%P
 If I'm wrong, then when why can't you show me?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si no es eso, ¿por qué no me la enseñas?
 
 言いながら、オレは億彦の背中にひょいと%N手を回した。%K%P
 As I say this, I reach out behind Okuhiko's back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mientras lo digo, le paso la mano por detrás de la espalda.
 
 億彦「バ、バカッ！　何するんだっ！　やめろ石原っ！」%K%P
 I-Idiot! What're you doing!? Stop it, Ishihara!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡I-Idiota! ¡¿Qué haces?! ¡Ya basta, Ishihara!
 
 もつれるように絡み合いながら、１冊のファイルを奪い合う。%K%P
 Our arms become entangled as we struggle for the file.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Forcejeamos por la carpeta con los brazos enredados.
 
 やがて……%K%P
 Before long...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y al cabo de un rato...
 
 ガシッ！%K%P
 Bam!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Zas!
 
 ……格闘の末、オレはようやく、そのファイルを億彦の手から引きはがすことに成功した。%K%P
 ... At the end of the fight, I've successfully taken the file from Okuhiko's hands.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Al final consigo quitársela.
 
 誠「どれどれ……」%K%P
 Let's have a look...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A ver, a ver...
 
 まずは、ファイルの１ページ目に視線を落とした。%K%P
 I glance at the first page of the file.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le echo un vistazo a la primera página.
 
 『キュレイシンドロームの考察』%K%P
 “Curé Syndrome Inquiry”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Curé Syndrome Inquiry”
 
 そこには、黒のゴシック体でそう書かれていた。%K%P
 It's written in a large, black Gothic font.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...dice, en grandes letras negras.
 
 誠「きゅれいしんどろーむ？　なんだ、そりゃ？」%K%P
 Curé Syndrome? What the hell's that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Curé Syndrome? ¿Qué diablos es eso?
 
 今度は、適当なページをパラパラとめくって読んでみる。%K%P
 This time, I flip open to a random page and try reading it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Abro la carpeta por una página cualquiera y me pongo a leer.
 
 『２：記憶錯誤……（１）誤記憶』%K%P
 “2: Paramnesia... (1) False Memory Syndrome.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“2: Paramnesia... (1) Síndrome de la memoria falsa.”
 
 『実際に経験した内容とは違ったものが、空想的・誇張的に脚色されて追想される』%K%P
 “Actual experiences are recalled, but in a fictional, exaggerated, dramatized way.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Se recuerda una experiencia real, pero de forma ficticia, exagerada y dramatizada.”
 
 『特に顕示欲の強いヒステリー性格者や山師的、あるいは虚言者──欺瞞者類型のものにみる場合……』%K%P
 “This is especially the case with those with hysterical personalities who crave attention, impostors, or possibly liars—the pattern is that they all deceive others...”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Es frecuente en personas de carácter histérico que buscan llamar la atención, en estafadores y en mentirosos: todos ellos engañan a los demás...”
 
 『……実際の体験に空想的・誇大的内容の架空の物語を意識的にまじえて話しているうちに……』%K%P
 “While they deliberately mix personal experiences with imaginary, exaggerated stories as they talk...”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Al hablar, mezclan a propósito sus propias experiencias con historias imaginarias y exageradas...”
 
 『……虚言が自分で、嘘か真実かの区別がつかなくなり、その物語の主人公になりきってしまうことがある』%K%P
 “... they become unable to tell if their story was real or fake, and accidentally end up completely turning into the main character of that story.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“...y al final ya no saben si lo que cuentan es verdad o mentira, y acaban por convertirse, sin darse cuenta, en el protagonista de su propia historia.”
 
 『これを空想虚言（ファンタスティック・シュードロジー）という』%K%P
 “This is called Mythomania (Pseudologia Fantastica).”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“A esto se le llama mitomanía (Pseudologia Fantastica).”
 
 誠「……はぁ？？？」%K%P
 ... Huh???
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿¿¿Eh???
 
 誠「何だよ、これ？%N精神医学のレポートじゃないかぁ？」%K%P
 What the hell is this? Isn't this a psychiatry report?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué diablos es esto? ¿Un informe de psiquiatría?
 
 億彦「そうだよ。心理学科の学生が、精神医学のレポートを読んで何が悪い？」%K%P
 That's right. Is there something wrong with a Psychology student reading a psychiatry report?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. ¿Tiene algo de malo que un estudiante de psicología lea un informe de psiquiatría?
 
 誠「いや、悪くなんかないけど……ただちょっと、意外だったって言うか……」%K%P
 No, nothing at all, but... this was just a bit surprising...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, nada, pero... me sorprende un poco...
 
 億彦「意外？　……おいおい、君と一緒にされちゃ%N困るなぁ」%K%P
 Surprising? ... Hey, hey, don't put me in the same category as you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Te sorprende? ...Oye, oye, no me compares contigo.
 
 億彦「僕はこう見えても努力家なんだよ？」%K%P
 I'm a hard worker, despite my looks.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque no lo parezca, yo estudio mucho.
 
 億彦「ただ、そうやって努力してる姿を、みんなには見られたくないだけでね」%K%P
 I just don't want everyone to see me working so hard.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo que pasa es que no quiero que nadie me vea estudiando.
 
 億彦はそう言って、素早くオレの手元からファイルを奪い返した。%K%P
 Okuhiko says that as he quickly snatches the file from my hands.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...dice Okuhiko, y me arrebata la carpeta de las manos.
 
 誠「ふ〜ん……努力家、ねぇ……」%K%P
 Hmm... a hard worker, huh...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Así que estudias mucho...
 
 つぶやきながら、柄の切れたビニール袋を手に取り、散乱した玉ネギを拾い集めていく。%K%P
 As I mutter this, I pick up the plastic bag with the torn handle, and start to gather all of the onions.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...murmuro, y recojo la bolsa rota y me pongo a juntar las cebollas.
 
 やがて、すべての玉ネギを袋に詰め終えたオレは、それを懐に抱えながら……%K%P
 Before long, I clean all the onions, stuff them in the bag, and while holding it against my chest...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al poco rato ya están todas otra vez en la bolsa, y la cargo entre los brazos...
 
 誠「じゃあ、また後でな。集合時間、遅れんなよ？」%K%P
 Well then, I'll see you later. Don't miss the meeting time.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, hasta luego. No llegues tarde a la reunión.
 
 ……億彦にそう告げて、ロッジを後にした……。%K%P
 ... With that, I leave the lodge...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Y salgo del albergue.
 
 ひとまず、持って来た玉ネギをルナビーチに置き、今度は商店街へと向かう。%K%P
 For now, I'll drop off the onions at Lunabeach, and head for the shopping district.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Voy a dejar las cebollas en Lunabeach, y luego al barrio comercial.
 
 ハンドルにヒジをつき、のんびりと自転車をこぎながら、オレはさっきの事を考えていた。%K%P
 I turn my elbows while steering the handles as I blithely ride the bike while thinking about what happened earlier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pedaleo sin prisa, con los codos apoyados en el manubrio, pensando en lo que acaba de pasar.
 
 （それにしても億彦のやつ……）%K%P
 (Even so, Okuhiko, of all people...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Mira que Okuhiko, nada menos...)
 
 （……まさか合宿に来てまで勉強してるとはなぁ）%K%P
 (... To think he'd still be studying even while at the camp.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...esté estudiando incluso en el campamento.)
 
 （…………………………）%K%P
 (...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(........)
 
 （ん？　ちょっと待てよ？）%K%P
 (Huh? Hold on.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...¿Eh? Un momento.)
 
 （そう言えばこれって『ゼミ合宿』だったんだよな？）%K%P
 (Now that I think about it, this is a “Seminar” Camp, isn't it?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Ahora que lo pienso, esto es un Campamento de “Seminario”, ¿no?)
 
 （ってことは、勉強してないオレ達のほうが、ほんとはオカシイのか？）%K%P
 (Then isn't it really strange that we're not doing any kind of studying at all?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Entonces, ¿los raros no seremos nosotros, que no estudiamos nada?)
 
 （う〜ん……）%K%P
 (Hmm...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Mmm...)
 
 （勉強、かぁ……）%K%P
 (Studying, huh...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Estudiar...)
 
 （記憶錯誤だの、空想虚言だの、心理学科のくせに、オレには何のことかさっぱりわからない）%K%P
 (Even though I'm a Psychology student, I didn't understand any of that stuff about False Memory Syndrome or Mythomania.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Estudio psicología, y no tengo ni idea de qué es eso de la memoria falsa y la mitomanía.)
 
 （もちろん『キュレイシンドローム』とかいうヤツも、オレにとっては未知の言葉だった）%K%P
 (Of course, to me, that “Curé Syndrome” stuff may as well have been gibberish.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Y lo del “Curé Syndrome”, claro, tampoco lo había oído en mi vida.)
 
 （キュレイシンドローム……）%K%P
 (Curé Syndrome...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Curé Syndrome...)
 
 （……いったいどういう意味なんだろう？）%K%P
 (Just what is that supposed to mean?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Qué significará?)
 
 （そろそろオレも、真面目に勉強しないとヤバイかもな……）%K%P
 (I guess it's about time I got my shit together and study seriously as well, or I'll be in real trouble...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Ya va siendo hora de que yo también me ponga a estudiar en serio, o voy a tener problemas...)
 
 ………………。%N…………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 
 商店街についたオレは、通りの入り口付近にあった小さなスーパーで、目的の品物を手早く買いそろえた。%K%P
 I arrive at the shopping district, and enter a small supermarket near the start of the road, where I find what I need rather quickly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llego al barrio comercial, entro en un supermercado pequeño que hay al principio de la calle y encuentro enseguida lo que necesito.
 
 誠「牛肉、ピーマン、油、ビール……」%K%P
 Beef, green peppers, oil, and beer...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Carne de res, pimientos, aceite y cerveza...
 
 （わざわざロッジに戻るのも面倒だし……）%K%P
 (It'll just be a pain in the ass to go all the way back to the lodge...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Volver hasta el albergue es un fastidio...)
 
 （……やっぱり、玉ネギは商店街で買うことにしよう）%K%P
 (... I'll guess I'll just try to buy the onions at the shopping district.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...Mejor compro las cebollas en el barrio comercial.)
 
 そう決めたオレは、早速、北に向かって自転車をこぎ始めた。%K%P
 With that decided, I immediately turn north and start pedaling the bike.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Decidido: giro hacia el norte y empiezo a pedalear.
 
 商店街についたオレは、通りの入り口付近にあった小さなスーパーで、目的の品物を手早く買いそろえた。%K%P
 I arrive at the shopping district, and enter a small supermarket near the start of the road, where I find what I need rather quickly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llego al barrio comercial, entro en un supermercado pequeño que hay al principio de la calle y encuentro enseguida lo que necesito.
 
 誠「牛肉、ピーマン、玉ネギ、油、ビール……」%K%P
 Beef, green peppers, onions, oil, and beer...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Carne de res, pimientos, cebollas, aceite y cerveza...
 
 誠「……よしっ、これでＯＫ、と」%K%P
 ... All right, I'm all set.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Muy bien, ya está todo.
 
 つぶやいて、自転車にまたがった。%K%P
 I mutter this, and straddle over to the bike.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...murmuro, y me subo a la bicicleta.
 
 前輪のカゴには食材が、後輪の荷台には缶ビール%N１ケースが積まれている。%K%P
 I put the food in the cage by the front wheel, and load the case of beer cans on the luggage carrier on the back wheel.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La comida va en la canasta de adelante, y la caja de cervezas, en la parrilla de atrás.
 
 ──どうしてこんなに大量のビールを？%K%P
 —Why do I have to buy so much beer?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¿Por qué hay que comprar tanta cerveza?
 
 買い出しに行く前、オレはいづみさんに%Nそうたずねた。%K%P
 Before I went shopping, I asked Izumi-san this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se lo pregunté a Izumi-san antes de salir.
 
 すると返ってきた答は……%K%P
 Her answer was...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y me contestó...
 
 いづみ「だって優夏ちゃんに、頼まれてるんだもの」%K%P
 Because Yuka-chan requested it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que me la pidió Yuka-chan.
 
 （やれやれ、だ……）%K%P
 (Oh brother...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Ay, de verdad...)
 
 （せっかくのバーベキューが、優夏のせいでダイナシにならなければいいが……？）%K%P
 (We're finally having a barbecue, so do we really have to let Yuka spoil it...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Para una vez que hacemos una barbacoa, ojalá que Yuka no la eche a perder...)
 
 そんな不安を振り払うかのように、オレは勢いをつけて自転車のペダルをこぎ始めた。%K%P
 I shake off these uneasy thoughts, and begin to energetically pedal the bike.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como para espantar esa inquietud, me pongo a pedalear con fuerza.
 
 ………………。%N…………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 
 やがて、太陽は傾き、約束の集合時間になった。%K%P
 Before long, the sun is setting, and the promised time arrives.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y se hace tarde, el sol empieza a ponerse, y llega la hora de la reunión.
 
 ルナビーチに集まったオレ達は、みんなで手分けしてバーベキューの道具を姫ヶ浜に運んだ。%K%P
 We meet at Lunabeach, where we all pitch in carrying the tools needed for the barbecue to Princess Beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nos encontramos en Lunabeach, y entre todos llevamos las cosas de la barbacoa a Princess Beach.
 
 そして……%K%P
 And then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces...
 

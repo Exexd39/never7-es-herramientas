@@ -24,6 +24,7 @@ control_sequences = set([
 
 r11_font_table_path: str = os.path.dirname(__file__) + "/../../text/charset-tables" + "/r11-en-font-table.txt"
 r11_cn_font_table_path: str = os.path.dirname(__file__) + "/../../text/charset-tables" + "/r11-cn-font-table.txt"
+r11_es_font_table_path: str = os.path.dirname(__file__) + "/../../text/charset-tables" + "/r11-es-font-table.txt"
 r11_ru_font_table_path: str = os.path.dirname(__file__) + "/../../text/charset-tables" + "/r11-ru-font-table.txt"
 
 en_r11_charset_as_list: Union[List[CharsetElement], None] = None
@@ -152,6 +153,8 @@ def clean_translation_line(line: str, lang="en", game=None) -> str:
     #line = clean_en_translation_line(line)
   elif lang == "cn":
     line = clean_cn_translation_line(line)
+  elif lang == "es":
+    line = line.replace("\u00ab", "\u201c").replace("\u00bb", "\u201d")
   elif lang == "ru":
     if game == "r11":
       line = clean_ru_translation_line_r11(line)
@@ -211,7 +214,7 @@ def r11_bytes_to_str(r11_bytes: bytes, lang = "en") -> str:
   r11_str = []
   r11_bytes_iter = iter(enumerate(r11_bytes)) 
   for i, b in r11_bytes_iter:
-    b = b.to_bytes()
+    b = b.to_bytes(1, "little")
     if b == b' ':
       r11_str.extend(' ')
     elif b == b'\n':
@@ -236,7 +239,7 @@ def r11_bytes_to_str(r11_bytes: bytes, lang = "en") -> str:
       try:
         r11_str.extend(r11_bytes_to_codes[b][2])
       except KeyError:
-        b = b + next(r11_bytes_iter)[1].to_bytes()
+        b = b + next(r11_bytes_iter)[1].to_bytes(1, "little")
         r11_str.extend(r11_bytes_to_codes[b][2])
   return "".join(r11_str)
 
@@ -282,6 +285,13 @@ def _init_r11_charset(lang = "en"):
       return (ru_r11_charset_as_list, ru_r11_utf8_to_codes, ru_r11_bytes_to_codes)
     (ru_r11_charset_as_list, ru_r11_utf8_to_codes, ru_r11_bytes_to_codes) = _load_r11_font_table(r11_ru_font_table_path)
     return (ru_r11_charset_as_list, ru_r11_utf8_to_codes, ru_r11_bytes_to_codes)
+  elif lang == "es":
+    global es_r11_charset
+    try:
+      return es_r11_charset
+    except NameError:
+      es_r11_charset = _load_r11_font_table(r11_es_font_table_path)
+      return es_r11_charset
   else:
     raise Exception("lang parameter not supported: '{}'".format(lang))
 

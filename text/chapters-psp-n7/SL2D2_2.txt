@@ -2,509 +2,611 @@
 We take Saki to the clinic, and the diagnosis is the same as in my memory.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llevamos a Saki a la clínica, y el diagnóstico es el mismo que recuerdo.
 
 念の為１泊の入院というのも同じだった。%K%P
 And just like last time, she'll be staying over one night just to be safe.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Igual que la vez pasada, se va a quedar una noche por si acaso.
 
 優夏「でもよかった。一時はどうなることかと思った」%K%P
 But I'm glad. I didn't know what would happen there for a while.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Menos mal. Por un momento no sabía qué iba a pasar.
 
 沙紀「人間ってなかなか死ねないものね」%K%P
 It seems humans can't die that easily after all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que la gente no se muere tan fácilmente.
 
 誠「何だよ、それ！　死にたかったのかよ！」%K%P
 What's up with that!? Did you want to die!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué quieres decir con eso?! ¡¿Querías morirte?!
 
 沙紀「……ごめんなさい。そういう意味じゃないのよ」%K%P
 ... I'm sorry. That's not what I meant.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Perdón. No quise decir eso.
 
 誠「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 沙紀「素直に喜べばいいのにね……。だから私、可愛くないのかな……」%K%P
 I wish I could honestly be glad... That's why I'm sure I'm not cute...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ojalá pudiera alegrarme sin más... Por eso no soy nada simpática...
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 沙紀「せっかく誠くんに助けてもらった命なのに……」%K%P
 Even though you went to all the trouble of saving my life, Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con todo lo que hiciste por salvarme la vida, Makoto-kun...
 
 誠「……ま、まあ、そうだな」%K%P
 ... W-Well, that's true.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...B-Bueno, sí.
 
 沙紀はオレを命の恩人だと思っているようだ。%K%N
 It seems Saki thinks I'm the one who saved her life.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que Saki cree que fui yo quien la salvó.
 
 まあ、確かにそういうことなのかもしれないが……。%K%P
 Well, that might be true, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, puede que sea verdad, pero...
 
 しかし、こうも突然素直にされると、何だか調子が狂ってしまう。%K%P
 Her sudden honesty is throwing me a bit off balance.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esa sinceridad tan repentina me desconcierta un poco.
 
 誠「……え？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 オレは激しく混乱していた。%K%P
 My mind is thrown into intense disorder.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me quedo hecho un lío.
 
 沙紀はオレを命の恩人だと思ってしまったのだ。%K%P
 Saki thinks I saved her life.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki cree que le salvé la vida.
 
 これでは前回の億彦と一緒じゃないか！%K%P
 This is exactly the same as with what happened with Okuhiko last time, isn't it?!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es exactamente lo mismo que pasó con Okuhiko la vez pasada!
 
 しかし、本当のことを切り出すタイミングがつかめなかった。%K%P
 But I can't find the timing to break the truth to her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero no encuentro el momento de decirle la verdad.
 
 このままじゃ、まずいんだが……。%K%P
 If things stay like this, it'll be bad...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si esto sigue así, va a ser un problema...
 
 いづみ「それよりこれからどうするの？　ずっとみんなで沙紀ちゃんについてることもなさそうだけど……」%K%P
 More importantly, what are we going to do now? It doesn't seem like we can all stay here with Saki-chan the whole time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, ¿y ahora qué hacemos? No podemos quedarnos todos aquí con Saki-chan...
 
 いづみ「とりあえずうちの店で落ち着かない？　沙紀ちゃんの方は……そうだ。くるみ、ついててあげて？」%K%P
 Anyway, why don't we head back to my shop to settle down? As for Saki-chan... I know. Kurumi, stay with her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué no volvemos a mi local a tranquilizarnos? Y con Saki-chan... Ya sé. Kurumi, quédate tú con ella.
 
 くるみ「えっ？　くるみだけ？」%K%P
 Huh? Just Kurumi?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Kurumi sola?
 
 いづみ「たまには人の役に立ちなさい。ほら、沙紀ちゃんにはちゃんとピザを届けられなかったんだから、罪ほろぼし」%K%P
 You need to be helpful to others every once in a while. Think of it as atonement for failing to deliver the pizza to Saki-chan.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De vez en cuando hay que ayudar a los demás. Tómalo como una disculpa por no haberle entregado la pizza a Saki-chan.
 
 くるみ「あーっ、そんなのないよ。あれはくるみのせいじゃないのに……」%K%P
 Ah—, no fair. Even though that wasn't Kurumi's fault...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay, no es justo. Si no fue culpa de Kurumi...
 
 いづみ「お姉ちゃんの言うこときけないの？」%K%P
 You're not going to listen to your sister?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No le vas a hacer caso a tu hermana?
 
 くるみ「……すぅぐそうやって……。わかったよ、もう」%K%P
 ... Why'd you have to put it that way... Kurumi gets it, geez.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Si se lo dices así... Está bien, está bien.
 
 誠「待ってください。オレが残りますよ！」%K%P
 Please wait a minute. I'll stay here!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un momento. ¡Me quedo yo!
 
 オレはそう告げた。%K%P
 I announce this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo digo delante de todos.
 
 沙紀のそばに……いたかったから……。%K%P
 Because I want to be... by Saki's side...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque quiero estar... al lado de Saki...
 
 それに、確かめたいこともあるのだ。%K%P
 And besides, there's also something I want to confirm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Además, hay algo que quiero comprobar.
 
 沙紀「いいわよ、わざわざ私についてなんかなくて」%K%P
 It's fine, you don't have to stay here just for me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No hace falta que te quedes por mí.
 
 誠「沙紀が心配することじゃないんだよ。オレがただここにいたいだけなんだから」%K%P
 I'm not worried about you, Saki. I just want to stay here.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es que me preocupe por ti, Saki. Solo quiero quedarme.
 
 沙紀「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「じゃ、お願いしちゃおっか？　誠くんに」%K%P
 Well then, I guess we'll leave it to you, Makoto-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, entonces te la encargamos, Makoto-kun.
 
 いづみさんの言葉にみんながうなずいた。%K%P
 Everyone nods at Izumi-san's words.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todos asienten.
 
 そうしてみんなが帰った後、オレは沙紀と向き合った。%K%P
 And after everyone leaves, Saki and I face each other.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando se van los demás, Saki y yo nos quedamos frente a frente.
 
 沙紀はどこか恥ずかしげにオレを見上げた。%K%N
 She believes that I saved her life.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ella cree que le salvé la vida.
 
 オレを恩人だと信じている目だ。%K%P
 I can tell by the embarrassed way she's looking at me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se le nota en la manera de mirarme, un poco avergonzada.
 
 人のことなど信じられないと強がってきた沙紀だが、本当は信じたくて仕方がないのだ。%K%P
 Saki says she can't trust people and acts tough, but she really can't help but want to trust them.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki dice que no confía en nadie y se hace la dura, pero en el fondo se muere de ganas de confiar.
 
 自分をまるごと受けとめてくれる愛が欲しいに違いないのだ。%K%P
 It's no different than someone who's pining for love.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es como si pidiera cariño a gritos.
 
 オレは記憶の中の沙紀を思い出しながら、鈴を巡っての遙との関係を明らかにしようとした。%K%P
 As I remember the Saki in my memories, I decide to try to finally have her reveal her connection to Haruka and the bell.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pensando en la Saki de mis recuerdos, decido hacer que me cuente por fin qué relación tiene con Haruka y con la campana.
 
 誠「ところで、沙紀？　あのとき遙と何を話してたんだ？」%K%P
 By the way, what were you talking to Haruka about at that time?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por cierto, ¿de qué hablabas con Haruka en ese momento?
 
 沙紀「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「高波が来る前だよ。遙になんだか話しかけられてただろ？」%K%P
 Just before the monstrous wave hit, you were talking with Haruka, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo antes de que viniera la ola, estabas hablando con Haruka, ¿verdad?
 
 誠「それで、沙紀が逃げるように防波堤を走って行って……」%K%P
 After that, you ran all the way towards the tip of the pier...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y después corriste hasta la punta del muelle...
 
 沙紀「あ、あの……遙ちゃんに何か聞いたの？」%K%P
 U-Um... did you hear something from Haruka-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+E-Eh... ¿Haruka-chan te dijo algo?
 
 誠「そうじゃないけど……心配なんだ」%K%P
 No, but... I'm worried.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, pero... me preocupa.
 
 沙紀「遙ちゃんのこと？」%K%P
 About Haruka-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Haruka-chan?
 
 誠「沙紀のことがだよ！　何言ってるんだ……」%K%P
 About you! What are you saying...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Tú! ¡¿De qué hablas...?!
 
 沙紀「どうして？」%K%P
 Why?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué?
 
 誠「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 沙紀「どうして私のことなんかが？」%K%P
 Why are you worried about me?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué te preocupas por mí?
 
 誠「……どうしてもだ！」%K%P
 ... It doesn't matter!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡Eso qué más da!
 
 沙紀「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 誠「オレに……話してくれないか？」%K%P
 You... won't tell me?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No... me lo vas a contar?
 
 沙紀「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 オレはポケットから鈴を取り出した。%K%P
 I take the bell out of my pocket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saco la campana del bolsillo.
 
 沙紀の顔色が変わるのがわかった。%K%P
 I notice Saki's face turning pale.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Veo que Saki se pone pálida.
 
 誠「この鈴が何か関係があるんだろ？　オレにはわかるんだ……」%K%P
 This bell means something to you, doesn't it? I at least know that much...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esta campana significa algo para ti, ¿verdad? Eso ya lo sé...
 
 リンリンとオレは鈴を鳴らした。%K%P
 I ring the bell.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hago sonar la campana.
 
 沙紀はオレが思った通りの反応を示した。%K%P
 Just as I expected, Saki reacts to it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tal como esperaba, Saki reacciona.
 
 鈴から目をそらし、ブルブルと全身を震わせている。%K%P
 She averts her gaze from the bell, her body visibly trembling.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aparta la mirada de la campana, temblando visiblemente.
 
 沙紀「やめて……やめて……！」%K%P
 Stop... stop...!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para... ¡Para...!
 
 誠「何があったのか、教えてくれ！」%K%P
 Tell me what happened!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Dime qué pasó!
 
 沙紀「イヤッ……イヤッ……！」%K%P
 No... No...!
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... ¡No...!
 
 オレは沙紀を思い切り抱き寄せた。ギュッと腕に力を込める。%K%P
 I embrace Saki as hard as I can.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Abrazo a Saki con todas mis fuerzas.
 
 誠「心配するな……。オレがついてる」%K%P
 Don't worry... I'm here.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No te preocupes... Yo estoy aquí.
 
 沙紀「……誠くん」%K%P
 ... Makoto-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Makoto-kun.
 
 誠「オレが信じてる」%K%P
 I trust you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Confío en ti.
 
 震えながら沙紀は小さくうなずいた。%K%P
 The trembling Saki gives a small nod.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki, temblando, asiente apenas.
 
 沙紀「子供の頃ね？　別荘の裏に炭焼き小屋があって、そこには私と同じ位の女の子がいたの。お父さんと２人だけで暮らしてた」%K%P
 When I was a kid, there was this charcoal burning hut behind my summer house where a girl about my age lived. The only ones that lived there were her and her father.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando era niña, detrás de nuestra casa de veraneo había una choza de carboneros. Vivía ahí una niña más o menos de mi edad, sola con su padre.
 
 沙紀「その子と私は仲良くなって鈴をあげたの。ママからもらった鈴を……」%K%P
 That girl and I became good friends, and I gave her a bell. It was a bell I got from my Mama...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nos hicimos muy amigas, y le regalé una campana. Una campana que me había dado mi mamá...
 
 誠「それが、これか……？」%K%P
 And this is that bell...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y es esta campana...?
 
 沙紀「わからない。だけどそっくりなのよ」%K%P
 I don't know. But it's the spitting image of it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No lo sé. Pero es idéntica.
 
 誠「そっくり？」%K%P
 Spitting image?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Idéntica?
 
 沙紀「そうしたらママがすごく怒って、取り返してきなさいって。１度あげたものだから、そんなのやだって言ったら、今度はパパが……」%K%P
 When I did that, Mama got really angry at me, and told me, ‘Get it back!’. That was the only thing I had given the girl, so I told Mama I wouldn't do it. Then my Papa...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces mi mamá se enojó muchísimo conmigo y me dijo: ‘¡Ve a que te la devuelva!’. Era lo único que le había regalado a esa niña, así que le dije a mi mamá que no. Y entonces mi papá...
 
 誠「何て言ったんだ？」%K%P
 What did he say?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué te dijo?
 
 沙紀「ママの言うこと聞けないなら、うちの子じゃない。炭焼き小屋の子供になればいい」%K%P
 ‘If you don't listen to what your Mama says, then you're not my daughter.’ That I might as well join the girl in the charcoal burning hut.
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Si no le haces caso a tu mamá, no eres hija mía.’ Que me fuera a vivir con la niña de la choza.
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 沙紀「だから私……ママと一緒に取り返しに行った。すごい抵抗するその子から取り上げるように奪い返して、それでも追いかけて来るから私……」%K%P
 That's why I... went to get it back together with Mama. The girl tried to chase after me when we retrieved it, acting like we were thieves...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso... fui con mi mamá a quitársela. Cuando la recuperamos, la niña salió a perseguirnos, como si fuéramos ladronas...
 
 沙紀「ママに言われて……石を投げたの。何度も、何度も……。その子、額の左側から血を流して……。怖かった、怖かったのよ。それなのに！！」%K%P
 Mama told me to throw stones at her... so I did, over and over again. She was bleeding heavily from the left side of her forehead. I was scared. I was really scared. But...!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mi mamá me dijo que le tirara piedras... y se las tiré, una y otra vez. Le salía muchísima sangre del lado izquierdo de la frente. Me dio miedo. Me dio muchísimo miedo. ¡¡Pero...!!
 
 沙紀「ママは言うのよ……『それでいい、それでいい』って……。『クローンなんかと絶対仲良くなっちゃいけません』『情けもかけちゃいけません』って……」%K%P
 Despite that, Mama told me... ‘It's all right, it's all right’... ‘You absolutely mustn't be friendly with clones.’ ‘You mustn't sympathize with her’...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y aun así, mi mamá me dijo... ‘No pasa nada, no pasa nada’... ‘Nunca te hagas amiga de un clon.’ ‘No le tengas lástima’...
 
 誠「クローン……」%K%P
 A clone...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un clon...
 
 沙紀「その子はクローンだったの。まだ法律で認められてない頃だったから、隠れるように住んでたのよ」%K%P
 That girl was a clone. At that time, the Clone Law hadn't been passed yet, so they were living in hiding.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esa niña era un clon. En aquella época todavía no se había aprobado la Ley de Clones, así que vivían escondidos.
 
 沙紀「あの遙って子……額の左側に、傷があった……。そして何よりも、その『鈴』を持ってた！　だから、だから、私！！」%K%P
 That girl, Haruka... she has a scar on the left side of her forehead... And more than anything, she has that bell! That's why, that's why, I-!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka-chan... tiene una cicatriz en el lado izquierdo de la frente... ¡Y además tiene esa campana! ¡¡Por eso, por eso yo―!!
 
 誠「また取り上げたのか？」%K%P
 You took it again?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Se la volviste a quitar?
 
 沙紀「……怖かったの、それだけなのよ」%K%P
 ... I was just scared.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Es que me dio miedo.
 
 誠「だけど、その子は本当に遙なのか？」%K%P
 But was that girl really Haruka?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ¿de verdad esa niña era Haruka?
 
 沙紀「……わからない。もう名前も思い出せなくて……思い出したくないの！」%K%P
 ... I don't know. I can't remember her name anymore... I don't want to remember!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...No lo sé. Ya no me acuerdo de su nombre... ¡Ni quiero acordarme!
 
 誠「沙紀……。確かめよう。遙とちゃんと話して確かめよう」%K%P
 Saki... Try to confirm it. Have a proper chat with Haruka and try to confirm it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki... Intenta averiguarlo. Habla bien con Haruka e intenta averiguarlo.
 
 沙紀「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「沙紀？」%K%P
 Saki?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Saki?
 
 沙紀「イヤッ……遙と会うなんて……。本当は顔を見るのも怖いの……」%K%P
 No... I can't meet with Haruka... The truth is, I get scared whenever I see her face...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... No puedo verla... La verdad es que, cada vez que le veo la cara, me da miedo...
 
 誠「そうか……わかった。だったら、後はオレに任せろ」%K%P
 I see... I understand. Leave the rest to me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya veo... Está bien. Déjame a mí el resto.
 
 沙紀「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 誠「オレが確かめてやるよ」%K%P
 I'll do it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo me encargo.
 
 沙紀は不安げにオレを見つめていた。%K%P
 Saki looks at me with unease.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki me mira, inquieta.
 
 そんな沙紀に向かって、オレは力強くこう言った。%K%P
 I look into Saki's eyes, and speak with a firm voice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La miro a los ojos y le hablo con voz firme.
 
 誠「大丈夫……心配するな。オレを信じてくれ！」%K%P
 It's fine... don't worry. Trust me!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tranquila... No te preocupes. ¡Confía en mí!
 
 誠「オレも沙紀を……沙紀だけを信じ続けるから！」%K%P
 And I'll also continue... to only trust you!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Y yo también voy a seguir... confiando solo en ti!
 
 沙紀は、すがるような目で、大きくゆっくりとうなずいて見せた。%K%P
 Saki stares at me with wide eyes, and nods slowly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki me mira con los ojos muy abiertos y asiente despacio.
 

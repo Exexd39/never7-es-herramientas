@@ -1,0 +1,627 @@
+text area offset and size:
+0x12D0
+0x2771
+0x60
+HarukagMakoto... de verdad no tienes talento para%Nesto.h%K%P
+
+0x6C
+Rayos. Lo dijo otra vez...%K%P
+
+0x78
+Makotog„HYa lo s„A! „HNo tienes que dec„Brmelo para que lo%Nsepa!h%K%P
+
+0x8C
+HarukagNo importa. Por eso estoy sacando tantos:%Npara compensar por ti.h%K%P
+
+0x98
+Haruka me molesta con una sonrisita p„Bcara.%K%N
+
+0xA4
+Pero no me molesta. Ni un poquito...%K%P
+
+0xB0
+No es que me haga el duro ni nada por el estilo, sino%Nque Haruka est„@ feliz...%K Eso es lo „Dnico que me%Nimporta...%K%P
+
+0xBC
+El brillo del atardecer ilumina las mejillas de Haruka.%K%P
+
+0x128
+Haruka y yo volvemos al albergue.%K%P
+
+0x134
+Haruka fue al ba„Eo, diciendo que se iba a duchar.%K%N
+
+0x140
+Ahora estoy acostado en la cama de mi habitaci„Cn.%K%P
+
+0x14C
+Estos cinco d„Bas de campamento hasta hoy... de%Nverdad han pasado muchas cosas.%K%N
+
+0x158
+Cuando cierro los ojos suavemente, los recuerdos%Nhasta hoy reviven como en una linterna giratoria...%K%P
+
+0x1D0
+HarukagPorque yo...h%K%P
+
+0x1DC
+HarukagPorque yo... no soy nada...h%K%P
+
+0x1F0
+HarukagEs porque...h%K%P
+
+0x1FC
+HarukagEs porque... soy diferente.h%K%P
+
+0x238
+HarukagNo entiendo...h%K%P
+
+0x244
+HarukagPorque yo... no soy nada...h%K%P
+
+0x250
+HarukagPorque no tengo coraz„Cn...h%K%P
+
+0x25C
+HarukagPorque no tengo coraz„Cn... no lo entiendo.h%K%P
+
+0x288
+Harukag„GEntonces por qu„A la gente se besa?h%K%P
+
+0x294
+MakotogMmm... Probablemente para dar forma al amor y%Nconfirmar los sentimientos mutuos.h%K%P
+
+0x2A0
+Harukag„GConfirmar...?h%K%P
+
+0x2AC
+HarukagEntonces... b„Asame.h%K%P
+
+0x2C0
+HarukagB„Asame.h%K%P
+
+0x2EC
+SakigNo te acerques.h%K%P
+
+0x300
+Harukag........h%K%P
+
+0x314
+Sakig„GQu„A pasa? „HAl„Ajate! „HNo tengo nada que ver%Ncontigo, maldito clon...!h%K%P
+
+0x328
+Harukag\„H!h%K%P
+
+0x354
+Harukag„GMe vas... me vas a ayudar siempre?h%K%P
+
+0x360
+Harukag„GMe vas a proteger?h%K%P
+
+0x384
+HarukagOlvida lo que dije. „HTengo que parar aqu„B!h%K%P
+
+0x390
+Harukag„GTe sorprend„B? Perd„Cn por decir algo tan%Nraro.h%K%P
+
+0x39C
+HarukagEstar„A bien. Al menos mis propios problemas%Ntengo que resolverlos sola de alguna forma...h%K%P
+
+0x3BC
+HarukagNo es as„B...h%K%P
+
+0x3C8
+HarukagNo es as„B.h%K%P
+
+0x3D4
+HarukagNadie sabe por qu„A se encienden.h%K%P
+
+0x3E0
+HarukagNadie lo sabe.h%K%P
+
+0x3EC
+HarukagSiempre va a ser un misterio...h%K%P
+
+0x3F8
+HarukagS„B... Por eso son shiranui...h%K%P
+
+0x424
+HarukagMakoto... tal como pensaba, de verdad no%Ntienes talento para esto.h%K%P
+
+0x438
+HarukagNo importa. Por eso estoy sacando tantos:%Npara compensar por ti.h%K%P
+
+0x480
+Para m„B, que he sido un flojo desde que entr„A a la%Nuniversidad, todos esos recuerdos son experiencias%Nmuy valiosas.%K%P
+
+0x48C
+Ahora que lo pienso, „Gcu„@l era el objetivo de este%NCampamento...?%K%P
+
+0x498
+gDesde el principio no hubo objetivo. Si de verdad%Nhay uno, es solo estrechar los lazos de amistad%Nentre los miembros del grupo.h%K ... Okuhiko dijo algo as„B,%N„Gcierto?%K%P
+
+0x4A4
+gHasta el „Dltimo d„Ba del Campamento, no puedo decirle%Na nadie cu„@l es su prop„Csito.h ... Yuka tambi„An dijo%Nalgo as„B.%K%P
+
+0x4B0
+Pero nada de eso me importa ya.%K%P
+
+0x4BC
+Aunque el objetivo original me parece trivial, empec„A%Na sentir que este Campamento tiene algo muy%Nimportante para m„B.%K%P
+
+0x4C8
+Haruka.%K Este Campamento es donde Haruka y yo nos%Nconocimos y nos fuimos conociendo. Con eso basta.%K%P
+
+0x4D4
+... Este Campamento termina pasado ma„Eana.%K%N
+
+0x4E0
+La tarde del d„Ba 7 no nos quedar„@ m„@s remedio que%Nirnos de aqu„B.%K%N
+
+0x4EC
+Y entonces volveremos a nuestra vida de siempre.%K%P
+
+0x4F8
+La vida de siempre...%K „GQu„A es eso de gsiempreh?%K%N„GUna vida vac„Ba donde no pasa nada?%K%N
+
+0x504
+Cuando lo pienso, no puedo evitar ponerme%Nmelanc„Clico.%K%P
+
+0x510
+Sin darme cuenta, empec„A a desear poder seguir%Nviviendo as„B para siempre.%K%P
+
+0x51C
+Aqu„B est„@n Yuka, Saki, Kurumi, Izumi-san, Okuhiko%Ntambi„An, supongo, y claro...%K%N
+
+0x528
+... Haruka.%K%P
+
+0x534
+Siento un apego infinito por estos cinco d„Bas, estos%Nd„Bas que pasaron de forma tan intensa.%K%P
+
+0x540
+Quiero que estos d„Bas sigan siempre, las veces que%Nsea...%K%N
+
+0x54C
+Por toda la eternidad...%K%P
+
+0x5EC
+........%K%P
+
+0x614
+........%K%P
+
+0x63C
+(... Mmm... Mmm`...)%K%P
+
+0x650
+De repente abro los ojos.%K%N
+
+0x65C
+Parece que me qued„A dormido sin darme cuenta.%K%P
+
+0x668
+Makotog„GQui„An es?h%K%P
+
+0x690
+Cuando me incorporo a medias y pregunto, la puerta%Nse abre.%K%P
+
+0x6D8
+Haruka est„@ parada ah„B.%K%N
+
+0x6E4
+Me mira fijamente.%K%P
+
+0x700
+Makotog„GQu„A pasa?h%K%P
+
+0x70C
+Harukag........h%K%P
+
+0x718
+Makotog„GNecesitas algo?h%K%P
+
+0x724
+Harukag... Afuera.h%K%P
+
+0x730
+Makotog„GEh?h%K%P
+
+0x73C
+Harukag„GQuieres... salir afuera?h%K%P
+
+0x748
+Makotog„GAfuera...?h%K%P
+
+0x754
+Harukag........h%K%P
+
+0x760
+Makotog„GTe refieres... a dar un paseo?h%K%P
+
+0x76C
+Haruka asiente.%K%P
+
+0x778
+Makotog„GPor qu„A?h%K%P
+
+0x784
+Harukag........h%K%P
+
+0x790
+Makotog... Bueno, no me molesta.h%K%P
+
+0x7A4
+Cuando respondo, la cara de Haruka se ilumina.%K%P
+
+0x7B0
+Si puedo estar con Haruka, no necesito una raz„Cn...%K%P
+
+0x800
+Haruka y yo bajamos despacio por el camino de la%Ncolina.%K%P
+
+0x80C
+El buen clima de los „Dltimos d„Bas ya se fue, al punto%Nde que hace mucho fr„Bo.%K%P
+
+0x818
+Normalmente el suelo se sentir„Ba algo tibio, pero ahora%Nest„@ helado como una noche de invierno.%K%N
+
+0x824
+Si hiciera un poquito m„@s de fr„Bo, ya habr„Ba escarcha%Nen el suelo.%K%P
+
+0x830
+Avanzamos en silencio hacia la costa.%K%P
+
+0x83C
+(Esta noche solo iremos hasta gPrincess Beachh.)%K%P
+
+0x848
+Lo pienso, recordando por un momento algo que%Npas„C hace un rato.%K%N
+
+0x854
+Cuando salimos del albergue, Haruka murmur„C: gQuiero%Nir a alg„Dn lugar cerca donde se vea el marh.%K%P
+
+0x868
+MakotogNo creo que podamos ver las estrellas esta%Nnoche...h%K%P
+
+0x874
+Harukag........h%K%P
+
+0x880
+MakotogY tampoco va a haber shiranui, porque no%Nhay diferencia de temperatura entre la costa y el%Nmar...h%K%P
+
+0x88C
+Harukag........h%K%P
+
+0x898
+MakotogAh, no... Eso no lo s„A... Al final, nadie sabe por%Nqu„A se encienden...h%K%P
+
+0x8A4
+Harukag........h%K%P
+
+0x8B0
+MakotogPero si fuera a la misma hora que anoche, a%Nlo mejor s„B...h%K%P
+
+0x8BC
+Harukag........h%K%P
+
+0x8C8
+Estoy en un aprieto.%K%N
+
+0x8D4
+„H„GQu„A deber„Ba decir?!%K%P
+
+0x8E0
+Hay algo que de verdad quiero decirle, „Gno?%K%N
+
+0x8EC
+Hay algo que quiero preguntarle, „Gno?%K%N
+
+0x8F8
+S„A lo que es...%K%P
+
+0x904
+\Haruka, „Gqu„A piensas de m„B?%K%P
+
+0x920
+Makotog... „HHaruka!h%K%P
+
+0x934
+Harukag„GEh?h%K%P
+
+0x940
+MakotogEh...h%K%P
+
+0x94C
+Cuando miro a Haruka, me quedo con la mente en%Nblanco.%K%P
+
+0x958
+(De verdad me qued„A con la mente en blanco...)%K%P
+
+0x964
+Harukag„GQu„A pasa?h%K%P
+
+0x970
+MakotogA-Ah, no, eh...h%K%P
+
+0x97C
+Harukag........h%K%P
+
+0x988
+MakotogEh...h%K%P
+
+0x994
+Harukag... „GEstar„@ fr„Bo?h%K%P
+
+0x9A0
+Makotog„GEh?h%K%P
+
+0x9AC
+HarukagEl mar esta noche...h%K%P
+
+0x9B8
+Makotog........h%K%P
+
+0x9CC
+HarukagSer„Ba lindo que estuviera fr„Bo.h%K%P
+
+0x9D8
+Makotog........h%K%P
+
+0x9EC
+Harukag... Makoto.h%K%P
+
+0x9F8
+Makotog„GEh?h%K%P
+
+0xA04
+HarukagQuer„Ba estar contigo...h%K%P
+
+0xA10
+Haruka lo dice y me toca la mano.%K%N
+
+0xA1C
+La palma de su mano se siente muy suave.%K%P
+
+0xA28
+HarukagPor eso...h%K%P
+
+0xA34
+Makotog........h%K%P
+
+0xA40
+HarukagQuer„Ba salir contigo.h%K%P
+
+0xA4C
+Makotog........h%K%P
+
+0xA60
+HarukagQuer„Ba... que estuvi„Aramos solo los dos...h%K%P
+
+0xA74
+Haruka mira hacia el suelo.%K%N
+
+0xA80
+Deja de caminar.%K%P
+
+0xAA8
+MakotogHaruka...h%K%P
+
+0xAB4
+Tengo el coraz„Cn desbordado de emociones.%K%N
+
+0xAC0
+Haruka lo acaba de decir.%K%N
+
+0xACC
+gQuer„Ba... que estuvi„Aramos solo los dos...h%K%P
+
+0xAD8
+Haruka me ve como hombre.%K%N
+
+0xAE4
+Nunca me vio como una figura paterna.%K%N
+
+0xAF0
+Siento que el coraz„Cn me va a estallar.%K%P
+
+0xAFC
+Aprieto suavemente la mano de Haruka.%K%N
+
+0xB08
+El calor de su cuerpo pasa de su mano a la m„Ba.%K%P
+
+0xB14
+Y as„B, Haruka y yo volvemos a caminar hacia Princess%NBeach, tomados de la mano todo el rato...%K%P
+
+0xB80
+Incluso despu„As de llegar a Princess Beach, el cielo%Nsigue igual de gris.%K%N
+
+0xB8C
+Las nubes oscuras tapan las estrellas y la luz de la%Nluna.%K%N
+
+0xB98
+Sin luz, cuesta distinguir mucho.%K%P
+
+0xBA4
+Pero no me importa.%K%N
+
+0xBB0
+Porque Haruka est„@ a mi lado...%K%P
+
+0xBC8
+Haruka se sienta en la playa.%K%N
+
+0xBD4
+Se le llena la ropa de arena, pero no parece%Nimportarle en lo m„@s m„Bnimo.%K%N
+
+0xBF8
+Me siento a su lado.%K%P
+
+0xC04
+Harukag........h%K%P
+
+0xC10
+Makotog........h%K%P
+
+0xC38
+Haruka mira fijamente el mar.%K%N
+
+0xC44
+Ninguno de los dos dice nada.%K%N
+
+0xC50
+No hace falta.%K%N
+
+0xC5C
+En la oscuridad, lo „Dnico que se oye es el sonido de%Nlas olas...%K%P
+
+0xC74
+Mientras miro la cara de Haruka, que mira el mar como%Nobsesionada, me dan ganas de preguntarle algo que%Nme ha tenido curioso todo este tiempo.%K%P
+
+0xC80
+MakotogOye, „GHaruka?h%K%P
+
+0xC8C
+Harukag........h%K%P
+
+0xCB0
+Haruka gira la mirada hacia m„B en silencio.%K%P
+
+0xCBC
+Makotog„GPor qu„A te gusta tanto el agua?h%K%P
+
+0xCC8
+S„B... siempre el gaguah.%K%P
+
+0xCD4
+No solo el mar...%K%NNo solo la piscina...%K%NNo solo las gotas del grifo que gotea...%K%P
+
+0xCE0
+Siento que Haruka siempre ha estado apegada al%Ngaguah.%K%P
+
+0xCEC
+Va mucho m„@s all„@ de que algo gle guste o no le%Ngusteh...%K%P
+
+0xCF8
+Harukag........h%K%P
+
+0xD20
+Haruka me sigue mirando, pero no intenta responder.%K%N
+
+0xD2C
+Mientras miro esos ojos cautivadores, veo una%Ninquietud que crece dentro de ellos.%K%P
+
+0xD44
+(„GSer„@ que le pregunt„A algo que no deb„Ba...?)%K%P
+
+0xD50
+Haruka me sigue mirando con unos ojos que parecen%Nbrillar.%K%P
+
+0xD5C
+MakotogAh... no, si no quieres responder... est„@ bien...h%K%P
+
+0xD68
+Sin poder aguantarlo m„@s, se lo digo.%K%P
+
+0xD98
+Haruka vuelve a mirar el mar.%K%P
+
+0xDF0
+...%N...%N...%K%P
+
+0xE38
+„GCu„@nto tiempo habr„@ pasado desde entonces...?%K%N
+
+0xE44
+Seguimos mirando el mar, sentados en la playa todo%Nel rato.%K%P
+
+0xE58
+HarukagHace fr„Bo...h%K%P
+
+0xE64
+Escucho a Haruka murmurarlo.%K%P
+
+0xE70
+Tiene raz„Cn...%K%N
+
+0xE7C
+Hoy fue un d„Ba fr„Bo.%K%N
+
+0xE88
+Adem„@s, es de noche y la brisa del mar sopla directo%Nen la orilla.%K%N
+
+0xE94
+Tendr„Bamos que irnos si queremos escapar de ella.%K%P
+
+0xEA0
+Por otro lado, no parece que Haruka tenga ganas de%Nvolver al albergue.%K%P
+
+0xEAC
+Me quito la chaqueta.%K%N
+
+0xEB8
+Si soy hombre, tengo que hacer esto.%K%N
+
+0xEC4
+Le pongo la chaqueta sobre los hombros a Haruka.%K%P
+
+0xEE4
+HarukagAh...h%K%P
+
+0xEF0
+Un poco sorprendida, se aferra a las puntas de mi%Nchaqueta.%K%P
+
+0xEFC
+HarukagTe vas a resfriar si haces esto...h%K%P
+
+0xF08
+Haruka intenta quitarse la chaqueta.%K%NLe tomo la mano suavemente para detenerla.%K%P
+
+0xF2C
+Harukag„GMakoto...?h%K%P
+
+0xF38
+MakotogEst„@ bien.h%K%P
+
+0xF44
+Niego con la cabeza para tranquilizarla.%K%P
+
+0xF50
+MakotogPorque estoy abrigado...h%K%P
+
+0xF5C
+Harukag........h%K%P
+
+0xF68
+MakotogY adem„@s...h%K%P
+
+0xF74
+Le paso el brazo por los hombros a Haruka y la%Nacerco a m„B.%K%P
+
+0xF88
+MakotogMientras estemos as„B, nunca voy a tener%Nfr„Bo...h%K%P
+
+0xF94
+Harukag........h%K%P
+
+0xFA0
+Makotog„GCierto?h%K%P
+
+0xFAC
+Haruka asiente con un gesto peque„Eo y t„Bmido.%K%P
+
+0xFD4
+El sonido de las olas rompiendo en la orilla...%K%N
+
+0xFE0
+Nos acurrucamos juntos mientras escuchamos ese%Nsonido tan tranquilo.%K%N
+
+0xFEC
+El tiempo empieza a pasar con calma.%K%P
+
+0xFF8
+Al rato...%K%N
+
+0x1004
+... Caemos en un sue„Eo profundo que nos llama%Ndesde muy lejos...%K%P
+

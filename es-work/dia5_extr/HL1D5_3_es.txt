@@ -1,0 +1,564 @@
+text area offset and size:
+0x1278
+0x2752
+0x74
+Y as„B, los dos volvemos una vez m„@s al muelle.%K%P
+
+0x80
+Mientras preparo el equipo de pesca, de repente miro%Nel cielo.%K%N
+
+0x8C
+Est„@ muy nublado.%K%N
+
+0x98
+Definitivamente hoy no vamos a tener buen clima.%K%P
+
+0xA4
+Aun as„B, Haruka lanza su l„Bnea con alegr„Ba.%K%N
+
+0xCC
+La m„Ba tambi„An cuelga en el agua aunque, la verdad...%Nno tengo muchas ganas.%K%P
+
+0xF4
+(Con solo poder estar con Haruka basta, „Gno...?)%K%P
+
+0x100
+Pero, como siempre, no pica ni un pez en mi l„Bnea.%K%N
+
+0x10C
+Claro, el „Dnico con este problema soy yo...%K%P
+
+0x120
+HarukagGuau... Saqu„A otro. Mira. „HEsta vez saqu„A uno%Nbien grande!h%K%P
+
+0x12C
+Como siempre, Haruka no para de sacar peces%Ngrandes.%K%P
+
+0x138
+(„GPor qu„A es tanto mejor que yo?)%K%P
+
+0x144
+Me frustra un poco no sacar nada, pero con solo%Nver a Haruka as„B vale la pena.%K%P
+
+0x150
+Los d„Bas que pas„A conociendo este lado de ella me%Npasan por la mente.%K%P
+
+0x15C
+Un clon... Saki dijo muy segura que Haruka es un clon.%K%P
+
+0x168
+Pero „Gpor qu„A? Aunque sea verdad, „Gc„Cmo sab„Ba%NSaki eso?%K%P
+
+0x174
+La duda que ten„Ba hace dos d„Bas sigue rond„@ndome%Nla cabeza.%K%P
+
+0x180
+Y entonces Haruka dijo que solo era la copia de%Nalguien.%K%NDijo que no ten„Ba coraz„Cn.%K%P
+
+0x18C
+„GDe verdad... de verdad puede una persona no tener%Ncoraz„Cn?%K%P
+
+0x198
+Me es imposible creerlo, vi„Andola divertirse tanto%Nahora mismo.%K%P
+
+0x1A4
+Intento comparar a la Haruka que veo ahora con la%Nque vi cuando nos conocimos. La diferencia es%Nenorme, „Gno?%K%P
+
+0x1B0
+Haruka de verdad cambi„C.%K%P
+
+0x1BC
+La Haruka de ahora pone seguido expresiones muy%Nhumanas.%K%P
+
+0x1C8
+Definitivamente puedo sentir emociones en ellas.%K%P
+
+0x1D4
+Poco a poco, creo que Haruka est„@ encontrando%Neso que se llama su gcoraz„Cnh.%K%P
+
+0x1E8
+Harukag„GMakoto...?h%K%P
+
+0x1F4
+La voz de Haruka me devuelve a la realidad.%K%P
+
+0x200
+Seguro parec„Ba que estaba en las nubes.%K Me estuvo%Nmirando con curiosidad mientras yo pensaba.%K%P
+
+0x20C
+Harukag... „GPasa algo?h%K%P
+
+0x218
+MakotogNo, no es nada...h%K%P
+
+0x22C
+Harukag„G„G„G???h%K%P
+
+0x238
+MakotogEs que, por alguna raz„Cn, me estaba%Nacordando de todo lo que ha pasado entre%Nnosotros desde que nos conocimos.h%K%P
+
+0x244
+Harukag„GEstabas pensando en m„B...?h%K%P
+
+0x250
+MakotogS„B. Han pasado muchas cosas en estos%Ncinco d„Bas, „Gno?h%K%P
+
+0x274
+Harukag........h%K%P
+
+0x280
+Makotog„GHaruka...?h%K%P
+
+0x2A8
+Mientras sujeta con firmeza su ca„Ea de pescar,%NHaruka fija la mirada en el horizonte lejano...%K%P
+
+0x2B4
+(De verdad pasaron muchas cosas...)%K%P
+
+0x2C0
+Vuelvo a perderme en mis pensamientos.%K%P
+
+0x2CC
+Para Haruka, seguramente ha sido una larga serie de%Nsucesos.%K%N
+
+0x2D8
+Que la descubrieran como clon...%K%P
+
+0x2E4
+La repentina gdeclaraci„Cn de amorh de Okuhiko...%K%N
+
+0x2F0
+Sus peleas constantes con Saki, cuyo verdadero%Nmotivo todav„Ba no conozco...%K%P
+
+0x2FC
+Y tambi„An su primer... beso.%K%P
+
+0x318
+(........)%K%P
+
+0x324
+Y entonces me quedo desconcertado al darme%Ncuenta.%K%P
+
+0x330
+(„GDesde... cu„@ndo empec„A a creer que lo hice como%Nun favor para Haruka?)%K%P
+
+0x33C
+No lo hice como un favor ni por ning„Dn sentimiento%Npaternal...%K%P
+
+0x348
+Lo hice por lo que de verdad siento por ella... como...%Nmujer...%K%P
+
+0x370
+(Pero „Gy Haruka...?)%K%P
+
+0x37C
+(„GQu„A piensa Haruka... de m„B?)%K%P
+
+0x388
+MakotogHaruka...h%K%P
+
+0x39C
+Haruka gira despacio la cara hacia m„B.%K%NNo se le encuentra ni una gota de emoci„Cn en la%Nexpresi„Cn.%K%P
+
+0x3A8
+Makotog........h%K%P
+
+0x3B4
+Harukag„GQu„A pasa?h%K%P
+
+0x3C0
+Makotog........h%K%P
+
+0x3CC
+Quiero confirmarlo. „GQu„A piensa Haruka de m„B?%K%P
+
+0x3D8
+Pero si Haruka siente que soy algo as„B como un%Npadre para ella, no lo soportar„Ba.%K%N
+
+0x3E4
+Si no me ve como hombre, entonces...%K%P
+
+0x3F0
+MakotogNo, no es nada...h%K%P
+
+0x404
+Haruka vuelve a mirar el mar.%K%N
+
+0x410
+Su frialdad solo aumenta mi ansiedad.%K%N
+
+0x41C
+Esta inquietud me est„@ empezando a comer vivo.%K%P
+
+0x428
+(„GDeber„Ba preguntarle...? „GO mejor lo dejo as„B...?)%K%P
+
+0x434
+Sujetando mi ca„Ea, sigo preocup„@ndome sin parar...%K%P
+
+0x4B0
+Al mediod„Ba, decidimos almorzar en Lunabeach como%Nsiempre.%K%P
+
+0x4F4
+Miro el men„D del almuerzo mientras Haruka pide un%Ns„@ndwich.%K%P
+
+0x534
+IzumigVaya, parece que ustedes dos se llevan muy%Nbien.h%K%P
+
+0x540
+Izumi-san nos molesta mientras se acerca.%K%P
+
+0x54C
+MakotogNo, no es que...h%K%P
+
+0x558
+Me da un poco de verg„Fenza y aparto la vista sin%Npensarlo.%K%P
+
+0x564
+Le echo una mirada r„@pida a Haruka.%K%N
+
+0x570
+Est„@ mordisqueando su s„@ndwich en silencio.%K%N
+
+0x57C
+Aunque da mordiscos delicados, por c„Cmo come%Nsiento que tiene mucho apetito...%K%P
+
+0x590
+IzumigEn fin, Haruka-chan...h%K%P
+
+0x59C
+IzumigEs el tercer d„Ba seguido que vienes a almorzar,%N„Gno? „GNo te aburres?h%K%P
+
+0x5B8
+Harukag... Es porque me gusta pescar.h%K%P
+
+0x5C4
+Lo dice tan cortante como siempre...%K%P
+
+0x5D0
+(Oye... no tienes que ser tan cortante...)%K%P
+
+0x5DC
+Bueno, a estas alturas ya s„A que para Haruka eso%Nes normal...%K%P
+
+0x5E8
+Pero not„A que cada vez que habla con Izumi-san se%Npone m„@s cortante que de costumbre.%K%P
+
+0x5F4
+Frunzo el ce„Eo aguantando las ganas de retar a%NHaruka por su comportamiento. No es forma de tratar%Na los dem„@s.%K%N
+
+0x600
+„GSer„@... que a Haruka no le cae bien Izumi-san?%K%P
+
+0x61C
+IzumigBueno, si te gusta, est„@ bien.h%K%P
+
+0x628
+Izumi-san se fija en m„B.%K%P
+
+0x63C
+IzumigMakoto-kun, t„D tambi„An vienes todos los d„Bas.%N„GEs solo porque te gusta pescar?h%K
+
+0x1250
+S„B...
+
+0x125C
+No exactamente...
+
+0x67C
+MakotogS„B...h%K%P
+
+0x688
+Le doy un mordisco a mi almuerzo mientras respondo.%K%P
+
+0x69C
+IzumigMm...h%K%P
+
+0x6A8
+Makotog........h%K%P
+
+0x6BC
+Parece que esa no era la respuesta que Izumi-san%Nesperaba de m„B.%K%N
+
+0x6C8
+Izumi-san vuelve al mostrador, como si hubiera%Nperdido el inter„As.%K%P
+
+0x6E4
+MakotogNo exactamente...h%K%P
+
+0x6F0
+MakotogLo de pescar est„@ bien y todo... Pero m„@s%Nbien es que solo quiero estar con Haruka, nada%Nm„@s...h%K%P
+
+0x6FC
+„H„GQ-Qu„A estoy diciendo?!%K%N
+
+0x708
+Mis propias palabras me ponen la cara caliente.%K%P
+
+0x71C
+IzumigAy, qu„A pregunta tan indiscreta te hice... Por%Nfavor, sigan comiendo.h%K%P
+
+0x728
+Las orejas se me calientan tanto que siento que me%Nsale vapor.%K%P
+
+0x734
+(Ugh... no deb„B decir nada.)%K%P
+
+0x748
+Parece que esa era la respuesta que Izumi-san%Nesperaba de m„B.%K%N
+
+0x754
+Asiente satisfecha antes de volver al mostrador.%K%P
+
+0x784
+Haruka sigue comiendo su s„@ndwich en silencio.%K%N
+
+0x790
+Parece completamente concentrada en la comida.%K%N
+
+0x79C
+Es obvio que no escuch„C ni una palabra de la%Nconversaci„Cn de reci„An...%K%P
+
+0x7B0
+Al poco rato... como si notara mi mirada, Haruka mira%Nhacia m„B.%K%N
+
+0x7C4
+Una sonrisa dulce aparece en su cara.%K%P
+
+0x7D0
+(„GEh? „GA qui„An est„@ mirando?)%K%P
+
+0x7DC
+Un momento, aqu„B no hay nadie m„@s que yo, „Gcierto?%K%P
+
+0x7E8
+Haruka me est„@ mostrando solo a m„B esa expresi„Cn%Ntan humana.%K%N
+
+0x7F4
+Solo con eso me pongo feliz.%K%P
+
+0x818
+Kurumig„HOnii-chan!ôh%K%P
+
+0x848
+Kurumi se acerca por fin, despu„As de terminar su%Ntrabajo en el sal„Cn del restaurante.%K%P
+
+0x854
+Trae una bandeja en las manos. Encima est„@ el caf„A%Nque ped„B.%K%N
+
+0x860
+Pero no logro responderle enseguida.%K%P
+
+0x86C
+Toda mi atenci„Cn est„@ puesta en la sonrisa tan%Nc„@lida de Haruka.%K%N
+
+0x878
+Unas emociones fuertes estallan dentro de m„B y me%Ndesbordan todos los sentidos...%K%N
+
+0x884
+Sonr„Bo para mis adentros.%K%P
+
+0x898
+Kurumig„HOye, Onii-chan!h%K%P
+
+0x8A4
+De repente, Kurumi me tira de la oreja.%K%N
+
+0x8B0
+Parece que se enoj„C conmigo por no responderle.%K%P
+
+0x8BC
+Makotog„H„HA-AYYYYY...!!h%K%P
+
+0x8D0
+Kurumig„HOnii-chan! „H„GMe est„@s escuchando?!h%K%P
+
+0x8DC
+Makotog„HTe escucho, te escucho! „HTe escucho, as„B%Nque su„Altame!h%K%P
+
+0x8F0
+Con una expresi„Cn enfurru„Eada y enojada, Kurumi por%Nfin me suelta.%K%P
+
+0x8FC
+Makotog„GQ-Qu„A pasa...?h%K%P
+
+0x910
+KurumigUstedes vuelven pasado ma„Eana, „Gverdad?h%K%P
+
+0x91C
+MakotogS-S„B...h%K%P
+
+0x930
+KurumigAs„B que Kurumi quiere hacer todos los%Nrecuerdos que pueda contigo y los dem„@s en el%Ntiempo que queda.h%K%P
+
+0x93C
+MakotogRecuerdos, „Geh?...h%K%P
+
+0x950
+KurumigY entonces... Kurumi estaba pensando en ir a%Nquedarse a dormir al albergue esta noche`ôh%K%P
+
+0x95C
+MakotogYa veo...h%K%P
+
+0x970
+Kurumig„HMmf! „GQu„A es ese tono?h%K%P
+
+0x97C
+Makotog„GEh? N-No, no quise decir nada en especial%Ncon...h%K%P
+
+0x9A0
+Kurumig„HEres lo peor, Onii-chan! „HHmph!h%K%P
+
+0xBC4
+„HKurumi deja la taza de caf„A en la mesa de un golpe%Ncon todas sus fuerzas!%K%P
+
+0xBF8
+Makotog„H„HQ-QUEMAAA!!h%K%P
+
+0xC04
+„HEl caf„A hirviendo salta por el aire y me cae directo%Nen los pantalones!%K%P
+
+0xC10
+Makotog„HK-Kurumi... t-tr„@eme un pa„Eo...!h%K%P
+
+0xC34
+Kurumig„HHmph!h%K%P
+
+0xC48
+Kurumi me ignora por completo, como si nada hubiera%Npasado...%K%P
+
+0xC5C
+Izumig„HMakoto-kun! „H„GEst„@s bien?! „GNo te quemaste?h%K%P
+
+0xC68
+Izumi-san viene corriendo hacia m„B, desesperada.%K%N
+
+0xC74
+Me pasa un pa„Eo de cocina enseguida.%K%P
+
+0xC80
+... Fric, fric... Fric, fric...%K%P
+
+0xC8C
+(„HMaldita Kurumi...!)%K%P
+
+0xCB0
+Justo entonces, Haruka se pone de pie de repente.%K%N
+
+0xCC4
+Aparta la vista de Kurumi y de Izumi-san, y empieza a%Nsalir r„@pido del local.%K%P
+
+0xCD0
+(„G„G„G???)%K%P
+
+0xCDC
+Le hago una peque„Ea reverencia a Izumi-san y salgo%Ndetr„@s de Haruka.%K%P
+
+0xD54
+HarukagKurumi...h%K%P
+
+0xD60
+Makotog„GEh?h%K%P
+
+0xD6C
+Harukag........h%K%P
+
+0xD78
+Makotog„GQu„A pasa con Kurumi?h%K%P
+
+0xD84
+HarukagKurumi... se ve„Ba feliz.h%K%P
+
+0xD90
+Makotog„GEh? „GQu„A dices? Estaba superenojada%Nconmigo, „Gno...?h%K%P
+
+0xD9C
+HarukagNo... Eso no... Me refiero a antes.h%K%P
+
+0xDA8
+Makotog„GAntes?h%K%P
+
+0xDB4
+HarukagKurumi siempre es tan alegre... es una buena%Nni„Ea.h%K%P
+
+0xDC0
+MakotogBueno, alegre s„B que es... pero no s„A si eso%Nla hace una buena ni„Ea...h%K%P
+
+0xDCC
+Harukag........h%K%P
+
+0xDD8
+Makotog„GPasa algo?h%K%P
+
+0xDE4
+Harukag........h%K%P
+
+0xDF0
+Makotog„GHaruka?h%K%P
+
+0xDFC
+La expresi„Cn de Haruka se endurece.%K%N
+
+0xE08
+En serio, „Gqu„A le pasa...? Me est„@ preocupando...%K%P
+
+0xE1C
+Harukag... No es nada.h%K%P
+
+0xE28
+MakotogDices que no es nada, pero no es cierto, „Go%Ns„B?h%K%P
+
+0xE34
+Harukag........h%K%P
+
+0xE40
+Pero Haruka no responde.%K%P
+
+0xE4C
+No, m„@s bien se niega rotundamente a hablar.%K%N
+
+0xE58
+En todo el camino de vuelta al muelle, Haruka no dice%Nni una palabra...%K%P
+
+0xED4
+Volvemos a tomar nuestras ca„Eas de pescar.%K%P
+
+0xF04
+El cambio en la cara de Haruka gracias a la pesca es%Nmilagroso.%K%P
+
+0xF10
+Aunque hace un rato se ve„Ba tan deca„Bda, ahora%Nvolvi„C a estar totalmente alegre.%K%N
+
+0xF1C
+No queda ni rastro de tristeza en su cara radiante%Nmientras pesca con entusiasmo.%K%P
+
+0xF28
+(Mmm... „Gqu„A es este cambio de actitud tan r„@pido...?)%K%P
+
+0xF34
+(Bueno... da igual.)%K%P
+
+0xF40
+Con solo ver la expresi„Cn alegre de Haruka me lleno%Nde felicidad.%K%P
+
+0xF4C
+MakotogOye, „GHaruka? „GQu„A tal una competencia de%Npesca esta tarde?h%K%P
+
+0xF60
+Harukag„GEh? „GEntre t„D y yo? Mm...h%K%P
+
+0xF74
+HarukagAcepto tu desaf„Bo...h%K%P
+
+0xF80
+Makotog„HMuy bien! „HAs„B se habla!h%K%P
+
+0xF8C
+Y as„B, contra todo sentido com„Dn, lanzo este desaf„Bo%Ntemerario.%K%P
+
+0xF98
+Claro que el resultado se ve venir a kil„Cmetros...%K%P
+
+0xFD0
+...%N...%N...%K%P
+

@@ -1,0 +1,189 @@
+0||When I enter the living room, everybody is already gathered.
+1||I sit down on the sofa as everyone passes the time idly.
+2||There's a melancholic atmosphere as the events from earlier are still lingering in our minds.
+3||Izumi-san, Haruka, Okuhiko... even Kurumi is dead silent.
+4||As for Yuka... Right now, she is standing by the window, fiddling with something. It isn't like her to look so lonely.
+5|誠|Yuka... what's that?
+6||I ask her.
+7|優夏|Hmm? Ah... this?
+8|優夏|Kurumi-chan and I went to the gift shop after our tennis match... I bought this there.
+9||Yuka holds up the trinket with her fingertips to show me.
+10||It's a key chain.
+11||Attached to it is some kind of fat cat mascot character that's about as big as my palm.
+12|誠|Is that a souvenir for someone?
+13|優夏|No, I bought it for myself.
+14|優夏|What do you think of the Nin-Nin Neko Pyon?
+15|誠|... Huh?
+16|優夏|Its name... that's the name I gave it...
+17|誠|...
+18 =dup17|優夏|...
+19 =dup17|誠|...
+20|優夏|... You can't have it.
+21|誠|Why would I want something like that!?
+22|優夏|Hmm... Fine, then... For a moment there, you looked jealous...
+23||Jealous?
+24||Where she got that idea from, I've got no clue.
+25||... We stop talking after that...
+26||Somehow, things seem to be even quieter than they were before.
+27||No one tries to start a conversation...
+28||Just then...
+29|いづみ|Well, I guess it's about time I made dinner.
+30||... As if attempting to break the ice, Izumi-san cheerfully declares this as she heads towards the kitchen.
+31|誠|Izumi-san, I'll help you out.
+32||I think I should follow her example.
+33|いづみ|Huh〜? It's fine. If you want to help, just set the table.
+34|誠|No way... I'll be fine!
+35|誠|At least let me help with peeling the potatoes!
+36 =dup17|優夏|...
+37 =dup17|遙|...
+38 =dup17|くるみ|...
+39 =dup17|億彦|...
+40|いづみ|... Potatoes?
+41||In that instant, everyone looks towards me.
+42||Their glares pierce me like daggers.
+43||The overwhelming, sudden pressure feels like it's suffocating me.
+44||(Not again...)
+45||(Not another... premonition...)
+46||But in contrast to my thoughts, for some reason, these words begin to float in my mind.
+47||(We're having curry, right?)
+48||(We're having cream stew, right?)
+49||(We're having meat-potato stew, right?)
+50|誠|Because we're having curry today, right?
+51||I blurt the words in my head out without thinking.
+52||I have no clue why I just said that.
+53||It felt like I was being manipulated by some unknown force.
+54|いづみ|Yes... It's true that today... we're having curry, but...
+55|優夏|Makoto...
+56|くるみ|Onii-chan, how? How did you know we were having curry?
+57|億彦|Ishihara. It couldn't be another one of... Just what kind of joke is it this time?
+58||Okuhiko narrows his eyes and glares at me.
+59||(This is bad...)
+60||(If this keeps up, the tension in this place is only going to become worse.)
+61||(I've got to trick them somehow...)
+62|誠|No... you see...
+63|誠|I saw them...
+64|誠|Earlier, I saw the ingredients... that Izumi-san had bought.
+65|いづみ|Huh...?
+66|億彦|Ingredients...?
+67|誠|Potatoes, carrots, onions, beef... and then curry powder.
+68|優夏|I see. With that, anyone would realize you're making curry.
+69|億彦|Hmm...
+70||Sheesh... For now, it seems everyone believes me.
+71||I wipe the cold sweat off my forehead.
+72 =dup28||Just then...
+73|遙|We're having... curry for dinner...
+74||... Haruka suddenly mutters this.
+75|いづみ|That's right! Tonight's dinner is curry!
+76|いづみ|After all, curry is a traditional part of camp... right?
+77|優夏|Curry, huh...
+78|億彦|Hmm, curry...
+79|くるみ|Curry...
+80||Everyone unanimously mutters the word “curry”.
+81||Judging by their unenthusiasm, it seems that none of them like curry very much.
+82|誠|Because we're having cream stew today, right?
+83 =dup51||I blurt the words in my head out without thinking.
+84||I have no idea why I just said that.
+85 =dup53||It felt like I was being manipulated by some unknown force.
+86|いづみ|Yes... It's true that today... we're having stew, but...
+87 =dup55|優夏|Makoto...
+88|くるみ|Onii-chan, how? How did you know we were having stew?
+89 =dup57|億彦|Ishihara. It couldn't be another one of... Just what kind of joke is it this time?
+90 =dup58||Okuhiko narrows his eyes and glares at me.
+91 =dup59||(This is bad...)
+92 =dup60||(If this keeps up, the tension in this place is only going to become worse.)
+93 =dup61||(I've got to trick them somehow...)
+94 =dup62|誠|No... you see...
+95 =dup63|誠|I saw them...
+96 =dup64|誠|Earlier, I saw the ingredients... that Izumi-san had bought.
+97 =dup65|いづみ|Huh...?
+98 =dup66|億彦|Ingredients...?
+99|誠|Potatoes, carrots, onions, beef... and then milk, as well as crew stew roux.
+100|優夏|I see. With that, anyone would realize you're making stew.
+101 =dup69|億彦|Hmm...
+102 =dup70||Sheesh... For now, it seems everyone believes me.
+103 =dup71||I wipe the cold sweat off my forehead.
+104 =dup28||Just then...
+105|遙|We're having... stew for dinner...
+106 =dup74||... Haruka suddenly mutters this.
+107|いづみ|That's right! Tonight's dinner is stew!
+108|いづみ|Originally, I'd planned on making curry, but then I thought I'd make something simpler!
+109|優夏|Stew, huh...
+110|億彦|Hmm, stew...
+111|くるみ|Stew...
+112||Everyone unanimously mutters the word “stew”.
+113||Judging by their unenthusiasm, it seems that none of them like stew very much.
+114|誠|Because we're having meat-potato stew today, right?
+115||I blurted the words in my head out without thinking.
+116 =dup84||I have no idea why I just said that.
+117||It felt as if I was being manipulated by some unknown force.
+118|いづみ|Yes... It's true that today... I planned on making meat-potato stew, but...
+119 =dup55|優夏|Makoto...
+120|くるみ|Onii-chan, how? How did you know we were having meat-potato stew?
+121 =dup57|億彦|Ishihara. It couldn't be another one of... Just what kind of joke is it this time?
+122 =dup58||Okuhiko narrows his eyes and glares at me.
+123 =dup59||(This is bad...)
+124 =dup60||(If this keeps up, the tension in this place is only going to become worse.)
+125 =dup61||(I've got to trick them somehow...)
+126 =dup62|誠|No... you see...
+127 =dup63|誠|I saw them...
+128 =dup64|誠|Earlier, I saw the ingredients... that Izumi-san had bought.
+129 =dup65|いづみ|Huh...?
+130 =dup66|億彦|Ingredients...?
+131|誠|Potatoes, carrots, onions, and beef...
+132|誠|Mirin, sugar... and then soy sauce and cooking sake.
+133|優夏|I see. With that, anyone would realize you're making meat-potato stew.
+134 =dup69|億彦|Hmm...
+135 =dup70||Sheesh... For now, it seems everyone believes me.
+136 =dup71||I wipe the cold sweat off my forehead.
+137 =dup28||Just then...
+138|遙|We're having... meat-potato stew for dinner...
+139 =dup74||... Haruka suddenly mutters this.
+140|いづみ|That's right! Tonight's dinner is meat-potato stew!
+141|いづみ|Since I rarely cook any traditional Japanese dishes at the café, I thought it'd be a nice change in pace... right?
+142|優夏|Meat-potato stew, huh...
+143|億彦|Hmm, meat-potato stew...
+144|くるみ|Meat-potato stew...
+145||Everyone unanimously mutters the words “meat potato-stew”.
+146||Judging by their unenthusiasm, it seems that none of them like meat-potato stew very much.
+147|億彦|Ah... Now that I think about it, there's something I need to do.
+148|億彦|Not that it's urgent, but...
+149|億彦|Would you excuse me? I'll be back soon.
+150||With that, Okuhiko leaves the lodge...
+151||(???)
+152||(Well, I don't really care.)
+153||(I don't need to know where he's going or what he's doing...)
+154||... Just then, Kurumi speaks up...
+155|くるみ|Oh, that's right!
+156|くるみ|Onee-chan! Please don't put any onions in!
+157|いづみ|Huh? I can't just do that! I just bought a lot of onions...
+158|くるみ|Whaa〜t!? No way, no way! Kurumi hates onions!
+159|いづみ|Hey! Don't be so selfish!
+160|くるみ|But...
+161|優夏|Ah, I don't really care... if there's no onions...
+162|遙|Me neither...
+163|優夏|Are you fine with it, Makoto?
+164|誠|Yeah, it's no problem at all.
+165||(As long as Yuka's not cooking, it doesn't really matter...)
+166|いづみ|Really? ... Well then, I guess I'll just leave the onions out.
+167|いづみ|Kurumi? Go ahead and thank everyone.
+168|くるみ|Ye〜s.
+169|くるみ|Thank you very much, everyone.
+170||Kurumi comically says this.
+171|いづみ|Haah... Come on, geez...
+172||A grumbling Izumi-san disappears into the kitchen.
+173|誠|Ah, Izumi-san!
+174|誠|Like I was saying earlier, let me help you!
+175||I follow Izumi-san into the kitchen...
+176|いづみ|Makoto-kun? I'm happy you want to help, but really, I'm fine.
+177|いづみ|Boys shouldn't go in the kitchen... understand?
+178||That smile of hers kills me every time; I'm defenseless against it.
+179||So I...
+180|誠|Okay〜♪
+181||... obediently reply like a child, and return to the living room.
+182||It felt like I heard a faint sigh from the kitchen behind me.
+183||Just as instructed, I begin to set the table.
+184||Yuka and Haruka are reclining on a sofa nearby, watching TV.
+185||Kurumi is lying down flat on the floor, fiddling with note paper for some reason.
+186||I think she's trying to use it for origami.
+187||(I could use some help here, you guys...)
+188||I mentally complain as I continue to work...

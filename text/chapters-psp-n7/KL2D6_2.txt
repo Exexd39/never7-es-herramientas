@@ -2,319 +2,383 @@
 Something cold and wet hits me on the forehead over and over again...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Algo frío y mojado me golpea la frente una y otra vez...
 
 （雨、か……？）%K%P
 (Rain, huh...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Lluvia...?)
 
 その感触に、オレはようやく我に返った。%W%W%W%K%P
 The rain helps me come to my senses.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La lluvia me hace volver en mí.
 
 そうだ……。行かなくちゃ……。%K%P
 That's right... I've got to go...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es verdad... Tengo que ir...
 
 早くくるみを……くるみを探しに……。%K
 I have to hurry... and find Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tengo que encontrar... a Kurumi, rápido...
 
 神社へ
 Go to the shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ir al santuario.
 
 他の場所を探してみる
 Try looking somewhere else.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Buscar en otro lugar.
 
 行き先は決まっていた。%K%N
 My destination is obvious.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No hace falta pensar adónde.
 
 もちろん神社だ。%K%P
 Of course, it's the shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al santuario, por supuesto.
 
 くるみは必ずあの神社に行く。%K%P
 Kurumi will definitely go to that shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Seguro que Kurumi va a ir a ese santuario.
 
 仮に行かなかったとしても、それならば歴史が繰り返すことはないのだ。%K%P
 And even if for argument's sake she doesn't go, then history still won't repeat itself.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y si no va, pues la historia no se repetirá.
 
 オレの中には迷いなどなかった。%K%P
 There's no hesitation within me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No tengo ninguna duda.
 
 （とにかく、あの神社へ急がなければ……）%K%P
 (Anyway, if I don't hurry up and get there...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Pero, si no llego rápido...)
 
 オレは痛みをこらえ、足を引きずりながら、神社に向かって歩き始めた……。%K%P
 I endure the pain, and begin to walk towards the shrine, dragging my legs along...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aguanto el dolor y empiezo a caminar hacia el santuario, arrastrando las piernas...
 
 長い階段の前に辿り着いたときには、雨は本降りになっていた。%K%P
 By the time I arrive in front of the long staircase, the drizzle has became a constant rain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando llego al pie de la larga escalinata, la llovizna ya es lluvia de verdad.
 
 額を伝い流れ落ちる無数の雨滴を、手の甲で拭う。%K%P
 I wipe off the raindrops from my soaked forehead with the back of my hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con el dorso de la mano me seco la frente empapada.
 
 足の感覚は、既に麻痺していた。%K%N
 My legs have already fallen numb.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya no siento las piernas.
 
 重い足を持ち上げるようにして、階段の１段目にそれを乗せる。%K%P
 I do my best to raise my heavy legs, and step on the first step of the staircase.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Levanto como puedo esas piernas tan pesadas y piso el primer escalón.
 
 バランスを崩し、倒れそうになりながらも、片手をついて体勢を持ち直した。%K%P
 I lose my balance, but although it seems like I'm going to fall, I manage to regain my posture with one of my hands.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pierdo el equilibrio y casi me caigo, pero me sostengo con una mano.
 
 そのままゆっくりと、慎重に、オレは長い石段を登って行った……。%K%P
 Just like that, I slowly and carefully ascend the long staircase...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y así voy subiendo la larga escalinata, despacio y con cuidado...
 
 神社は深い闇の中にぼうっと白く浮かび上がっていた。%K%P
 In the deep darkness, the shrine stands out like something faintly white against a dark background.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la profunda oscuridad, el santuario se recorta como algo blanquecino.
 
 屋根に当たって砕けたしずくが、細かい霧となって神社を覆っている。%K%P
 The raindrops pelting the roof become a thin mist that envelops the shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las gotas que golpean el techo se convierten en una niebla fina que lo envuelve.
 
 そのぼんやりとかすんだ白い外観は、まるで実体の無い虚像のように見えた。%K%P
 Its faint and grey appearance makes it look like a mirage.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Gris y borroso, parece un espejismo.
 
 それはあの日と、全く同じ光景だった。%K%N
 It's the exact same scene as that day.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es exactamente la misma escena que aquel día.
 
 大地に激しく打ちつける大粒の雨……。%K%N
 The ground is violently pounded by swarms of large rain drops...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Enjambres de gotas enormes golpean con violencia el suelo...
 
 雨音に支配された世界……。%K%P
 The world is dominated by the sound of rainfall...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El ruido de la lluvia llena el mundo...
 
 ずぶ濡れになった体に、もはや温もりはない。%K%P
 My body is soaking wet, chilled to the bone.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estoy empapado y helado hasta los huesos.
 
 凍えきったその体を、うまく動かすことができなかった。%K%P
 I can barely move my cold body.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Apenas puedo mover el cuerpo.
 
 ぎこちない動作で、ふらふらとよろめきながら、深い水たまりの中を進んで行く……。%K%P
 I move stiffly, staggering through the deep water puddle...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Avanzo con torpeza, tambaleándome por los charcos...
 
 寒々しい神社の暗闇の中……くるみはいなかった。%K%P
 In the darkness of the dreary shrine... I don't see Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la oscuridad del sombrío santuario... no veo a Kurumi.
 
 その入り口の段差に腰を下ろし、オレはうずくまった。%K%P
 In pain, I sit down by the entrance.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Adolorido, me siento junto a la entrada.
 
 雨に煙る境内を、じっと見つめる。%K%N
 I firmly stare at the shrine's grounds, hazy from the rain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro fijamente el recinto, borroso por la lluvia.
 
 身を縮め、ブルブルと震えながら、温もりを取り戻そうとした。%K%P
 I draw my body close, and shiver as I try to warm up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me encojo y tiemblo, intentando entrar en calor.
 
 氷のように冷えた指先を、ポケットの中に忍ばせる。%K%P
 I place my cold, icy fingers in my pockets.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me meto las manos heladas en los bolsillos.
 
 ──何かが……触れた。%K%P
 —I feel... something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Toco... algo.
 
 それを静かに抜き出した。%W%W%W%K%P
 I gently start to pull it out.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo saco con cuidado.
 
 『オレ』%K%N
 It's “me”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Soy “yo”.
 
 くるみが折った『オレ』……。%K%P
 The “me” that Kurumi folded...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El “yo” que dobló Kurumi...
 
 くるみ「これは……」%K%P
 This is...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esto es...
 
 くるみ「……お兄ちゃん」%K%P
 ... Onii-chan.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Onii-chan.
 
 くるみ「お兄ちゃんが、笑ったところ！」%K%P
 This is Onii-chan when he's smiling!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es Onii-chan sonriendo!
 
 水にまみれ、ふやけたその折り紙を、指先でそっと撫でた。%K%P
 I take the soaking wet origami and stroke it gently.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tomo el origami empapado y lo acaricio con suavidad.
 
 （くるみ……）%K%P
 (Kurumi...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Kurumi...)
 
 くるみはきっと、ここに来る。%K%P
 Kurumi will definitely come here.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi va a venir, seguro.
 
 ここに来たとき、いったい何をしてやればいいのか……？　オレは考えていた。%K%P
 But when she does, just what should I do...? I think about it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero cuando venga, ¿qué hago...? Lo pienso.
 
 傷を癒すこと……。%K%N
 Healing her scar...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Curarle la cicatriz...
 
 心の傷を埋めること……。%K%P
 Removing her emotional scars...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sanarle la herida del corazón...
 
 （血の繋がり──それを信じさせることができれば……）%K%P
 (If I can make her believe me about her blood relationship with Izumi-san...
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Si logro que me crea que es hermana de sangre de Izumi-san...
 
 かつてくるみは、間違いなくこの神社でタイムスリップしたのだ。%K%P
 Kurumi definitely time traveled here from this shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No hay duda de que Kurumi viajó en el tiempo desde este santuario.
 
 （タイムスリップ──どうすれば、それを証明することができるのだろう？）%K%P
 (Time travel—just how the hell can I prove that?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Pero ¿cómo diablos voy a demostrar un viaje en el tiempo?)
 
 軒先からしたたり落ちる白いしずくを見つめながら、オレはくるみを待ち続けた。%K%P
 I continue to wait for Kurumi while watching the white raindrops flow down from the edge of the eaves.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sigo esperando a Kurumi, mirando cómo las gotas blancas resbalan por el borde del alero.
 
 （くるみの笑顔……）%K%P
 (Kurumi's smile...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(La sonrisa de Kurumi...)
 
 （あの天使のような笑顔を、失いたくない……）%K%P
 (I don't want to lose that angelic smile...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(No quiero perder esa sonrisa de ángel...)
 
 手の平に乗った折り紙だけが、かすかな温もりを放っていた……。%K%P
 Only the origami on my palm is emitting any faint heat...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo único que desprende un poco de calor es el origami que tengo en la mano...
 
 やがて、朝は静かに訪れた。%K%N
 Before long, the morning has quietly arrived.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al rato, llega la mañana sin hacer ruido.
 
 殴りつけるような雨……。勢いはいまだ衰えることはない。%K%P
 The rain is still strong... It hasn't weakened one bit.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La lluvia sigue fuerte... No ha aflojado nada.
 
 境内には、深く濃い霧がたち込めていた。%K%P
 A deep, thick fog rises around the shrine's grounds.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una niebla densa cubre el recinto.
 
 その真っ白い霧の中から、ぼんやりと現れる小さな影……。%K%P
 In that snow white fog, a faint, small figure appears...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y en esa niebla, blanca como la nieve, aparece borrosa una figura pequeña...
 
 細い肩、やわらかな髪に、無数のしずくがはねていた。%K%P
 Countless raindrops crash against the figure's thin arms and soft hair.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Infinidad de gotas chocan contra sus brazos delgados y su pelo suave.
 
 まるで神々しい光の帯を、身にまとっているかのようだった。%K%P
 It seems as if the figure's body is wrapped in a band of holy light.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece envuelta en un halo de luz sagrada.
 
 しとどに濡れ尽くしたその少女は、とぼとぼと、うつむきながら歩いて来る。%K%P
 The completely soaking wet girl totters forward, her head hung downwards.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La chica, completamente empapada, avanza tambaleándose, con la cabeza gacha.
 
 オレのことには、まだ気づいていない。%K%P
 She hasn't noticed me yet.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todavía no me ha visto.
 
 長い石畳の、そのちょうど真ん中あたりにさしかかったとき……%K%N
 And then, when she reaches the dead center of the long stone paving...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y cuando llega justo a la mitad del largo camino de piedra...
 
 ……オレは立ち上がった。%K%P
 ... I stand up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...me levanto.
 

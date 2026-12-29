@@ -2,654 +2,785 @@
 Is this everything?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ya está todo?
 
 いづみ「うん。たぶん間違いない筈よ」%K%P
 Yes. I don't think I've forgotten anything.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Creo que no se me olvidó nada.
 
 オレ達は、ぱんぱんに詰まった買い物袋を両手にぶらさげ、ルナビーチに向かって歩き出した。%K%P
 We take the bulging shopping bags in our hands and start walking back towards Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con las bolsas llenas a reventar, volvemos caminando hacia Lunabeach.
 
 するとその時……。%K%P
 Just then, at that time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y justo en ese momento...
 
 いづみ「あ……」%K%P
 Ah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah...
 
 誠「じ、地震……？」%K%P
 A-An earthquake...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿U-Un terremoto...?
 
 その小さな揺れを感知した瞬間……それはやって来た！%K%P
 As soon as I notice the small tremors... I know what's coming!
 CN PLACEHOLDER
 RU PLACEHOLDER
+En cuanto noto el primer temblor... ¡ya sé lo que viene!
 
 ──ドン！%K%P
 —Rumble!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡BRRRUM!
 
 突き上げるような衝撃波……。%K%P
 The shock waves feel like they're pushing me up...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La sacudida parece empujarme desde abajo...
 
 オレ達は荷物を落とし、抱き合うような形で地面を転がりまわった。%K%P
 We drop our bags and cling to each other as we topple onto the shaking ground.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Soltamos las bolsas y nos abrazamos mientras caemos al suelo, que no deja de temblar.
 
 やがて揺れは引いていき……%K%P
 Before long, the tremors fade...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Poco a poco, el temblor se va calmando...
 
 ……オレといづみさんは抱き合ったまま、地面に寝転がっていた。%K%P
 ... Izumi-san and I are still holding on to each other, laying on the ground.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Izumi-san y yo seguimos abrazados en el suelo.
 
 いづみ「ま、誠くん！」%K%P
 M-Makoto-kun!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡M-Makoto-kun!
 
 いづみさんは取り乱していた。%K%P
 Izumi-san is shaken up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san está muy asustada.
 
 しかし…………。%K%P
 However...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin embargo...
 
 オレは何故か、とても冷静だった。%K%P
 For some reason, I'm very calm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo, no sé por qué, estoy muy tranquilo.
 
 （この機会を逃してたまるかっ！）%K%P
 (There's no way in hell I'll miss this opportunity!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡Esta oportunidad no la voy a dejar pasar por nada del mundo!)
 
 （本当は、場所とか時間とか色んな段取りを考えていたのだが、そんなことはこの際どうでもいい！）%K%P
 (Honestly, I'd thought up a time, place, and other plans to do this, but I don't care anymore!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(La verdad es que había pensado en el momento, en el lugar y en todo lo demás, ¡pero ya me da igual!)
 
 （今が……チャンスだ！）%K%P
 (Now's... my chance!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Es ahora... ¡o nunca!)
 
 オレは遂に『告白』を決意した。%K%P
 I've decided to confess to her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Decido declararme.
 
 誠「い……いづみさん……オレ……」%K%P
 I... Izumi-san... I...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo... Izumi-san... yo...
 
 いづみ「……え？　……え？」%K%P
 ... Huh? ...Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh? ...¿Eh?
 
 誠「オ、オレ……いづみさんのこと……」%K%P
 I-I... Izumi-san, I l...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y-Yo... Izumi-san, yo t...
 
 いづみ「！！！」%K%P
 !!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+!!!
 
 誠「いづみさんのこと……」%K%P
 I lo-
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo te a―
 
 いづみ「ダメ！　誠くん！」%K%P
 Makoto-kun! Don't!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Makoto-kun! ¡No!
 
 誠「えっ？」%K%P
 What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué?
 
 いづみさんは、手を伸ばして商店街の彼方を指差した。%K%P
 Izumi-san is pointing at the edge of the shopping district.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san señala hacia el final del barrio comercial.
 
 その指先を目でたどると……%K%P
 When I look in the direction she's pointing...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro hacia allá...
 
 ……そこには億彦の姿が！%K%P
 ... I see Okuhiko!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡Es Okuhiko!
 
 （くそーっ！　何でこんな時に……！）%K%P
 (Damn it! Why now...!?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡Maldición! ¡¿Por qué ahora...?!)
 
 オレ達は、慌てて体を引きはがすと、落とした荷物を拾い集めながら、何事もなかったかのように立ち上がった。%K%P
 We quickly get off of each other, gather up our fallen bags, and stand up like nothing happened.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nos soltamos a toda prisa, recogemos las bolsas y nos levantamos como si no hubiera pasado nada.
 
 億彦「あれ〜？　石原に、いづみさんじゃないか？　どうしたの？　こんなところで？」%K%P
 Huh? Ishihara and Izumi-san? What's up? What are you doing here?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Ishihara e Izumi-san? ¿Qué pasa? ¿Qué hacen aquí?
 
 誠「お前には関係ないだろっ！」%K%P
 It doesn't concern you!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No es asunto tuyo!
 
 いいところを邪魔されて、オレはかなりムカついていた。%K%P
 Right now, I'm really pissed off at Okuhiko for getting in my way.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora mismo estoy furioso con Okuhiko por interrumpirme.
 
 億彦「なんだと！　石原、お前には聞いてねぇ！」%K%P
 What the hell!? I wasn't asking you, Ishihara!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Y a ti qué te pasa?! ¡No te estaba preguntando a ti, Ishihara!
 
 誠「て、てめぇ……」%K%P
 D-Damn you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+M-Maldito...
 
 いづみ「まあまあ……」%K%P
 There, there...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya, ya...
 
 いづみ「私達は、バーベキューの買い出しに来てたのよ。それで、帰ろうとしてたら……」%K%P
 We were here to shop for the barbecue. We were on our way back when...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vinimos a comprar cosas para la barbacoa. Ya íbamos de vuelta cuando...
 
 億彦「さっきの地震っすね。すごかったっすね〜。%Nあれは何度体験しても……あ、いや、こっちの話……」%K%P
 ... that earthquake hit. That was really powerful. I wonder how many times I've experienced it... Oh, no, I was just talking to myself...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...hubo ese terremoto. Sí que fue fuerte. ¿Cuántas veces me habrá tocado ya...? Ah, no, no, hablaba solo...
 
 億彦「ん？　そう言えばさっき……」%K%P
 Huh? Now that I think about it, earlier...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? Ahora que lo pienso, hace un momento...
 
 ──うぐっ！%K%P
 —Crap!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Ay, no!
 
 こ、こいつ見てたのか！？　%Nオレといづみさんが抱き合ってたところを！？%K%P
 D-Did he see us!? Did he see Izumi-san and I holding each other!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿N-Nos vio?! ¡¿Nos vio a Izumi-san y a mí abrazados?!
 
 億彦「犬のウンチを踏んづけちゃってさぁ〜。ほら見てくれよぉ〜、これ」%K%P
 I stepped in some dog crap. Here, take a look.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pisé una caca de perro. Mira, mira esto.
 
 誠「見せんでいいっ！！」%K%P
 I don't need to see it!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡No hace falta que me lo enseñes!!
 
 億彦「ん？　石原……それ」%K%P
 Huh? Ishihara... that's...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? Ishihara... eso es...
 
 ──ぬはっ！！%K%P
 —Shit!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¡Maldita sea!!
 
 も、もしかして、転げまわったときにキスマークでもついたのか！？%K%P
 C-Could I have accidentally gotten a kiss mark on my face from Izumi-san when we were rolling earlier!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿S-Se me habrá quedado en la cara una marca de beso de Izumi-san, cuando rodamos por el suelo?!
 
 億彦「靴が入っているぞ、買い物袋に。%Nお前のだろ？　それ」%K%P
 There's shoes in your shopping bag. Aren't they yours?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hay unos zapatos en tu bolsa. ¿No son los tuyos?
 
 慌てて靴を取り出し履きなおすオレ。%K%P
 I quickly take out the shoes and put them back on.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saco los zapatos a toda prisa y me los vuelvo a poner.
 
 倒れた拍子に脱げたのを、間違って拾い集めてしまったらしい……。%K%P
 They fell off during the quake, and I was so frantic in gathering the bags afterwards that I must have put them in by mistake...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se me salieron con el terremoto, y luego, recogiendo todo como loco, los debí de meter en la bolsa por error...
 
 億彦「あれ？　そう言えば……」%K%P
 Huh? Now that I think about it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? Ahora que lo pienso...
 
 ま、まだ何かあるのか！？%K%P
 Wh-What now!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Y-Y ahora qué?!
 
 億彦「前回は、こんな場面なかったような……って、アレ？」%K%P
 This event never happened last time... Wait, huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+La vez pasada esto no pasó... Un momento, ¿eh?
 
 億彦が変なことに気づく前に、オレ達は速攻でその場を退散していた。%K%P
 Before Okuhiko can notice anything strange, we quickly get out of the shopping district and leave him behind.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Antes de que Okuhiko note algo raro, salimos a toda prisa del barrio comercial y lo dejamos atrás.
 
 ようやくルナビーチに着いて、荷物を置いたオレ達。%K%P
 We finally arrive at Lunabeach, and place the bags down.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por fin llegamos a Lunabeach y soltamos las bolsas.
 
 『もう少し時間があるから』と、あたりを散歩することにした。%K%P
 When I was walking, I decided to wait a little bit before trying to say what I wanted to say to Izumi-san again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Durante el camino decidí esperar un poco antes de volver a intentar decírselo.
 
 誠「いづみさん……聞いて欲しいことがあるんだ」%K%P
 Izumi-san... I want to tell you something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san... quiero decirte algo.
 
 いづみ「え？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 今度こそ言ってやる！%K%P
 I'll say it this time!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Esta vez sí se lo digo!
 
 絶対に、何がなんでも言ってやる！%K%P
 No matter what, I will definitely say it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pase lo que pase, se lo digo!
 
 誠「さっきは邪魔が入っちゃったけど……」%K%P
 I was interrupted earlier, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hace un rato nos interrumpieron, pero...
 
 いづみ「……う、うん」%K%P
 ... Y-Yes?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿S-Sí?
 
 誠「オレ……いづみさんのこと……」%K%P
 Izumi-san... I lo-
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san... yo te a―
 
 いづみ「あっ！」%K%P
 Ah!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah!
 
 誠「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 いづみ「ダメ！　隠れて！」%K%P
 Don't! Hide!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No! ¡Escóndete!
 
 いづみさんの視線の先……%K%P
 I look towards where Izumi-san is glancing...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro hacia donde mira Izumi-san...
 
 ……そこにはまたしても億彦の姿が！！%K%P
 ... and I see Okuhiko!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡¡Y veo a Okuhiko!!
 
 お腹を押さえながら、フラフラとした足取りで、こちらに向かってゆっくりと歩いて来る。%K%P
 He slowly staggers this way while holding his stomach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Viene hacia aquí, tambaleándose despacio y agarrándose la barriga.
 
 （ったく、なんでだよ！？　%Nまだ昼食には早過ぎる時間だろ！？）%K%P
 (Oh for God's sake, why now!? It's still too early for lunch, isn't it!?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡¿Por el amor de Dios, por qué ahora?! ¡¿No es muy temprano para comer?!)
 
 苛立ちを抑えながら、店の脇に隠れた。%K%N
 We quickly hide behind the side of the shop as I conceal my irritation.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nos escondemos a toda prisa a un lado del local. Me aguanto la rabia.
 
 億彦は、店の入り口に立ってドアを引いた。%K%N
 Okuhiko pulls on the shop's doorknob.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko jala la puerta.
 
 しかし、カギがかかっているので開くわけがない。%K%P
 But it's locked, so it won't open.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero está cerrada con llave y no se abre.
 
 億彦「あれ？　出かけてるのかなぁ？」%K%P
 Huh? Are they still out?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Todavía no volvieron?
 
 億彦「お〜い……開けてくれよぉ〜！　%Nいないのかぁ〜？」%K%P
 Hee〜y... open up! Anyone here?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oigan〜... abran! ¿Hay alguien?
 
 オレ達は、隙を見計らって、その場を抜け出した。%K%P
 We wait for an opening, then sneak away.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esperamos el momento oportuno y nos escapamos.
 
 月屋ホテルの前……。%K%P
 In front of Tsukiya Hotel...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Delante del Hotel Tsukiya...
 
 オレは再び口を開いた。%K%P
 I open my mouth again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo vuelvo a intentar.
 
 誠「いづみさん！　聞いて欲しいんだ！」%K%P
 Izumi-san! I want you to listen to me!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Izumi-san! ¡Quiero que me escuches!
 
 いづみ「え？　……はい」%K%P
 Huh? ... Sure.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ...Claro.
 
 誠「オレは……オレは……いづみさんのこと……」%K%P
 I... I... Izumi-san, I lo-
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo... yo... Izumi-san, yo te a―
 
 いづみ「あっ！！」%K%P
 Ah!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Ah!!
 
 誠「ぬぁっ！　ま、またかよっ！？」%K%P
 A-Again!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿O-Otra vez?!
 
 遠くの方からフラフラと、やはりお腹を押さえてやって来る億彦の姿……。%K%P
 I see Okuhiko staggering towards the hotel from far away, still holding his stomach...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A lo lejos veo a Okuhiko, que viene tambaleándose hacia el hotel, todavía agarrándose la barriga...
 
 オレといづみさんはロビーの中へと入って行った。%K%N
 Izumi-san and I head into the lobby.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san y yo entramos en el vestíbulo.
 
 待ち合い用のソファに身を沈め、体を隠す。%K%N
 There, we hide behind one of the sofas.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nos escondemos detrás de un sofá.
 
 しばらくすると、億彦もホテルに入って来た。%K%P
 Shortly afterwards, Okuhiko enters the hotel.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Poco después, Okuhiko entra en el hotel.
 
 億彦「す、すいませ〜ん……。ちょっとお願いしたいことが……」%K%P
 E-Excuse me... I'd like to ask you for a little favor...
 CN PLACEHOLDER
 RU PLACEHOLDER
+D-Disculpe... Quería pedirle un pequeño favor...
 
 今にも死にそうな声で、フロントの係員と話しこんでいる億彦。%K%P
 Okuhiko talks to the front desk clerk with a voice that sounds like he's about to die.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko le habla al recepcionista con voz de moribundo.
 
 数分のやり取りの後……%K%N
 After talking for several minutes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Después de hablar varios minutos...
 
 ……屈強な男２人につまみ出されてしまった。%K%P
 ... Two muscular men drag him outside.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...dos hombres musculosos lo sacan a rastras.
 
 それでも億彦は、なかなかホテルの前から立ち去ろうとしない。%K%P
 Even so, Okuhiko shows no signs of leaving the front of the hotel.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y aun así, Okuhiko no se va de la entrada del hotel.
 
 オレ達はこっそりと、裏口から抜け出すことにした。%K%P
 We decide to secretly escape through the back exit.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Decidimos escaparnos en secreto por la puerta de atrás.
 
 展望公園……。%K%P
 At Viewpoint Park...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En el Parque Mirador...
 
 ここまで来れば、さすがに億彦が現れることもないだろう。%K%P
 If we've come this far, then I don't think Okuhiko will come here.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hemos venido tan lejos que no creo que Okuhiko aparezca por aquí.
 
 （今度こそ、必ずや、是が非でも告白してみせる！）%K%P
 (This time, I will definitely confess to her by all means possible!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡Esta vez me declaro, cueste lo que cueste!)
 
 誠「いづみさんっ！　聞いてくれっっ！！」%K%P
 Izumi-san! Listen to me!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Izumi-san! ¡¡Escúchame!!
 
 半ばヤケクソになっているオレ。%K%P
 I shout, half in desperation.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Grito, medio desesperado.
 
 その迫力にウンウンとうなずくだけのいづみさん。%K%P
 Izumi-san just gives me a powerful nod in response.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san me responde asintiendo con decisión.
 
 誠「オレはぁ〜、いづみさんのことぉぉぉ……！！」%K%P
 IZUMI-SAN, I LO-
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡IZUMI-SAN, YO TE A―!
 
 いづみ「ああっ！！！」%K%P
 AH!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡AH!!!
 
 いづみさんの視線の先……%K%P
 Izumi-san is looking at...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san está mirando a...
 
 ……もはや確かめるまでもなかった。%K%P
 ... I don't even need to check who it is by now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...A estas alturas ya no necesito ni mirar quién es.
 
 誠「もう……%W%Wもう……%W%Wもう……」%K%P
 No... No... No...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... No... No...
 
 誠「もう、いやだぁぁぁっ！！！」%K%P
 NO MOREEEEEE!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡YA BASTAAAAA!!!
 
 よろめきながら歩いて来る億彦に向かって、オレは駆け出そうとした。%K%P
 I look at the staggering Okuhiko, and try to break out into a run.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro a Okuhiko, que viene tambaleándose, y me dispongo a echar a correr hacia él.
 
 （いづみさんに告白するには、ヤツを消さなくてはならないっっ！！）%K%P
 (I need this bastard to disappear so that I can confess to Izumi-san!!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡¡Si no hago desaparecer a este desgraciado, nunca me voy a poder declarar!!)
 
 極限状態に追い込まれたオレの思考は、既にとんでもないところへとイッてしまっていた。%K%P
 Unable to take much more of this, I clench my hands into fists.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya no aguanto más. Aprieto los puños.
 
 いづみ「ダメよ！　誠くん！　隠れるのよっ！」%K%P
 Makoto-kun, no! Hide!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No, Makoto-kun! ¡Escóndete!
 
 いづみさんにえり首をつかまれたオレ。近くの木陰へと引きずられていく……。%K%P
 Izumi-san shakes her head and grabs me. She starts to drag me behind a nearby tree...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san niega con la cabeza y me agarra. Me lleva a rastras detrás de un árbol...
 
 億彦の姿は見えなかったが、その声はすぐ近くに聞こえていた。%K%P
 I can't see Okuhiko, but I can hear his voice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No veo a Okuhiko, pero sí lo oigo.
 
 億彦「くそ〜っ、あいつらぁ〜。%W%W僕を誰だと思っているんだ〜？」%K%P
 Damn them. Who the hell do they think I am?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Malditos... ¿Quién se creen que soy?
 
 億彦「僕は、飯田財閥の御曹司なんだぞぉ〜」%K%P
 I'm the son of the Iida Financial Group!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Soy el hijo del dueño del Grupo Financiero Iida!
 
 億彦「それを……それを……塩なんてまきやがって……%W%W%Wグスン」%K%P
 Even so... Even so... they treated me like crap... *sob*
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y aun así... Y aun así... me trataron como a una porquería... *sniff*
 
 億彦「あいつら、パパに頼んで、業界から消しさってやる〜%W%W……ゼッタイだぞ〜！」%K%P
 I'll have Papa make sure they get eliminated from business world... Absolutely!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le voy a decir a papá que los elimine del mundo de los negocios... ¡A todos!
 
 億彦「ああ……それにしても、%W%W%Wトイレ……%W%Wトイレはどこだぁ〜……？」%K%P
 Ah... but anyway, where... where's the bathroom...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... Pero antes, ¿dónde... dónde hay un baño...?
 
 億彦「こんなことなら……%W%Wあのオニギリ食べなきゃよかった……」%K%P
 If this was how it was going to be... then I should have never eaten those damn rice balls...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si llego a saber que iba a acabar así... no me habría comido esos malditos onigiri...
 
 億彦「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 ん？%K%N
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 億彦の声が、聞こえなくなった。%K%N
 I can't hear Okuhiko's voice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya no se oye a Okuhiko.
 
 もう行ったんだろうか？%K%P
 Is he gone?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Se habrá ido?
 
 そう思って、木の陰から顔を出そうとしたその時……。%K%P
 When I try to peek my face out from behind the tree...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me asomo por detrás del árbol...
 
 億彦「……%W%W%Wなんで……%W%W%Wなんで……こんな時間に清掃中なんだよ……」%K%P
 ... Why... Why... are they in the middle of cleaning it now...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Por qué...? ¿Por qué lo están limpiando... justo ahora...?
 
 億彦「こうなったら……%W%Wいっそ木陰で……」%K%P
 At this rate... I'll just go behind that tree...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así no voy a aguantar... Mejor voy detrás de ese árbol...
 
 （バ、%W%Wバカやろう！%W%W%W%W　大財閥の御曹司が外で用を足すなぁっ！！）%K%P
 (D-Dumbass! You're the son of a financial group, so don't take care of your business outside!!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡I-Idiota! ¡¡Eres el hijo de un gran grupo financiero, no hagas tus necesidades al aire libre!!)
 
 億彦が、こっちに向かって歩いて来る。%K%P
 Okuhiko walks this way.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko viene hacia aquí.
 
 必死で逃げるオレ達……。%K%P
 We desperately run away...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Salimos corriendo, desesperados...
 
 （何でだ！？　何で億彦のヤツ！？）%K%P
 (Why!? Why the hell does Okuhiko have to keep getting in my way!?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡¿Por qué?! ¡¿Por qué diablos tiene que estorbarme siempre Okuhiko?!)
 
 ……………………。%N……………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 
 結局、オレといづみさんは、バーベキューの直前まで逃げ回るハメになった……。%K%P
 In the end, Izumi-san and I just keep running from place to place until just before the barbecue...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al final, Izumi-san y yo nos pasamos el día huyendo de un lado a otro, hasta justo antes de la barbacoa...
 

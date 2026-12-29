@@ -2,114 +2,137 @@
 I return to the lodge with Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vuelvo al albergue con Haruka.
 
 オレは、自分の部屋のベッドに座って待っていた。%K%P
 I sit on my bed, waiting.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me siento en la cama a esperar.
 
 待っていた？%K%N
 Waiting?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Esperando?
 
 何を？%K%P
 For what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿A qué?
 
 億彦「どうして石原なんかと釣りに行ったんだよ？」%K%P
 Why did you go fishing with Ishihara?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué fuiste a pescar con Ishihara?
 
 ──そう！　この瞬間を！%K%P
 —Right! That's why!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Eso! ¡A eso!
 
 オレは矢のような素早さで、テラスに飛び出した。%K%P
 I rush out to the terrace as fast as an arrow.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Salgo a la terraza como una flecha.
 
 億彦「な、なんだよ、石はっ……」%K%P
 Wh-What is it, Ishiha...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Q-Qué pasa, Ishiha...?
 
 言い終わる前に、億彦の顔面めがけて思い切り拳を%N叩きつけてやった。%K%P
 Before he can finish speaking, I punch Okuhiko in the face with all of my strength.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Antes de que termine de hablar, le doy un puñetazo en la cara con todas mis fuerzas.
 
 ヒザから崩れ落ちる億彦……。%K%P
 Okuhiko tumbles down from his knees...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A Okuhiko se le doblan las rodillas y se desploma...
 
 完全に、気を失っている。%K%P
 He's completely unconscious.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Quedó completamente inconsciente.
 
 誠「復讐するは我にあり、ってね」%K%P
 ‘Vengeance is mine’, as they say.
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Mía es la venganza’, como dicen.
 
 誠「この前殴られたお返しだ！」%K%P
 This is payback for that last punch!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Esto es por el puñetazo de la otra vez!
 
 遙「殴られた、の？」%K%P
 ‘Punch’?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿‘Puñetazo’?
 
 誠「……あ、いや……こっちの話、こっちの話……%Nはははっ」%K%P
 ... Ah, no... just talking to myself... hahaha.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ah, no... Hablaba solo... ja ja ja.
 
 ひとまず笑って誤魔化しとこう。%K%P
 I try giving a fake laugh.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me río para disimular.
 
 遙「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 遙は首を傾げていた。%K%P
 Haruka tilts her head in confusion.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka ladea la cabeza, extrañada.
 
 するとそこに……%K%P
 Just then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo entonces...
 
 沙紀「あれぇ〜？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 ……沙紀がやって来た。%K%P
 ... Saki appears.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Saki aparece.
 
 沙紀「何でこんなところで寝てるの？　億彦くん……」%K%P
 Why is Okuhiko-kun sleeping in a place like this...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué hace Okuhiko-kun durmiendo ahí...?
 
 ヒジにぶら提げたバスケットは、どうやら壊されずに済みそうだ……。%K%P
 It seems the basket won't be broken apart this time..
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que esta vez la cesta se salvó...
 

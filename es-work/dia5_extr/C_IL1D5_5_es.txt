@@ -1,0 +1,198 @@
+text area offset and size:
+0x738
+0xC89
+0x40
+Y entonces, cuando Izumi-san por fin termin„C de llorar%Ny se le quit„C lo rojo de los ojos...%K%P
+
+0x54
+Kurumig„HBuenos d„Baaas!ôh%K%P
+
+0x7C
+... La tensi„Cn se rompe cuando Kurumi baja del%Nsegundo piso.%K%P
+
+0x98
+IzumigNada de gbuenos d„Bash. „GQu„A hora crees que%Nes?h%K%P
+
+0xAC
+KurumigEh... „Gun poco m„@s de las once?h%K%P
+
+0xC0
+Izumig„GTe das cuenta de cu„@nto tiempo llevas%Ndurmiendo?h%K%P
+
+0xD4
+KurumigPero es importante para el cremiento de%NKurumiôh%K%P
+
+0xE8
+Izumig„HDespierta! „HSe dice gcrecimientoh, no gcremientoh!h%K%P
+
+0xFC
+KurumigCrecimiento, cremiento, da igualôh%K%P
+
+0x110
+IzumigHaah... ay, por favor...h%K%P
+
+0x11C
+Mientras lo dice, Izumi-san sonr„Be resignada.%K%P
+
+0x128
+Sin darme cuenta, su sonrisa volvi„C a ser la amable%Nde siempre.%K%P
+
+0x134
+Ver esa expresi„Cn en su cara me hace sonre„Br a m„B%Ntambi„An, sin pensarlo.%K%P
+
+0x140
+Kurumig„GY qu„A haces en un lugar como este,%NOnii-chan?h%K%P
+
+0x154
+Izumig„GC„Cmo que gun lugar como esteh?h%K%P
+
+0x160
+KurumigOye, „Gqu„A haces, Onii-chan?h%K%P
+
+0x174
+IzumigOye... „Hescucha a la gente cuando te habla!h%K%P
+
+0x180
+Mientras lo dice, Izumi-san refunfu„Ea y le tira%Nsuavemente el pelo a Kurumi.%K%P
+
+0x1A4
+Kurumig„HUwa! „HAyayayayayayayayay!h%K%P
+
+0x1B8
+Izumig„G„G„GQu„A???h%K%P
+
+0x1E8
+Kurumig„HDuele`, duele`! „HKurumi se va a morir del%Ndolor`!h%K%P
+
+0x1FC
+IzumigAy, no te tir„A tan fuerte, „Go s„B?h%K%P
+
+0x208
+Kurumig„HS„B, s„B`!h%K%P
+
+0x214
+Kurumig„HLe agarraste el punto d„Abil a Kurumi!h%K%P
+
+0x228
+IzumigY ah„B vas otra vez, haci„Andote la adolorida%Ncomo siempre.h%K%P
+
+0x23C
+Kurumig„HTe equivocas! „HKurumi no est„@ fingiendo!h%K%P
+
+0x250
+Kurumig„HBuaa! „HOnii-chan, salva a Kurumi!h%K%P
+
+0x25C
+Kurumig„HLa hermana mayor est„@ molestando a la%Nhermana menor`!h%K%P
+
+0x268
+Kurumig„HEs como si molestaran a tu cu„Eada`!h%K%P
+
+0x274
+Izumig........h%K%P
+
+0x298
+KurumigOye, „GOnii-chan? „GPuedes... decir eso de%NgSana, sana, colita de ranah? ... „HPorfa!ôh%K
+
+0x710
+Hacerlo.
+
+0x71C
+No hacerlo.
+
+0x2D8
+MakotogMm, bueno, supongo que no queda otra`h%K%P
+
+0x2F4
+MakotogA ver, Kurumi... Ya no eres una ni„Ea...h%K%P
+
+0x308
+Kurumig„H„GQu„A?! „H„GNo lo vas a hacer?!h%K%P
+
+0x314
+Asiento con firmeza.%K%P
+
+0x328
+Kurumig„H„GPor qu„A?!h%K%P
+
+0x334
+Makotog„HTe acabo de decir por qu„A!h%K%P
+
+0x348
+KurumigNo...h%K%P
+
+0x35C
+Kurumig„HNo, no, no, no!h%K%P
+
+0x368
+Kurumig„H„HHazlo, hazlo, hazlo, hazlo!!h%K%P
+
+0x374
+Kurumig„H„H„HDuele, as„B que hazlooo!!!h%K%P
+
+0x380
+Makotog........h%K%P
+
+0x39C
+Izumig„GMakoto-kun? „GNo lo vas a hacer?h%K%P
+
+0x3A8
+\„H„GQu„A?! „H„GLo dice en serio?!%K%P
+
+0x3B4
+Izumi-san me mira, anim„@ndome.%K%P
+
+0x3C0
+(Haah... Qu„A se le va a hacer.)%K%P
+
+0x3CC
+(No hay forma de negarme cuando se ponen as„B.)%K%P
+
+0x3F8
+MakotogA ver... Abracadabra, sana, sana, colita de%Nrana, „Hque el dolor se vaya hasta Andr„Cmeda`!h%K%P
+
+0x404
+Le doy unas palmaditas en la cabeza a Kurumi.%K%P
+
+0x418
+Kurumig........h%K%P
+
+0x424
+Izumig........h%K%P
+
+0x430
+Makotog........h%K%P
+
+0x444
+Kurumig... Ji, jiôh%K%P
+
+0x458
+Izumig... Eji, ji, jiôh%K%P
+
+0x464
+KurumiggAbracadabrah...h%K%P
+
+0x470
+IzumiggQue el dolor se vaya hasta Andr„Cmedah...h%K%P
+
+0x47C
+Las dos se miran mientras intentan aguantar la risa...%K%P
+
+0x4AC
+Morino sistersg„HKyajajajajajajaja!ôh%K%P
+
+0x4B8
+... Pero terminan agarr„@ndose la barriga de la risa.%K%P
+
+0x4C4
+Golpean la mesa y me apuntan mientras siguen%Nri„Andose.%K%P
+
+0x4D8
+MakotogJa, ja... ja, ja... ja, ja, ja, ja...h%K%P
+
+0x4E4
+No s„A por qu„A, pero me da much„Bsima verg„Fenza.%K%P
+
+0x4F0
+Siento las orejas calientes.%K%P
+

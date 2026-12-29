@@ -1,0 +1,311 @@
+[1]
+EN: —And so, we didn't stop fishing until the late afternoon.
+JP: ──と、いうことで熱中しているうちに、辺りを夕闇が包み始めていた。%K%P
+
+[2]
+EN: We only took a break to head back to Lunabeach for lunch. We caught nothing, since Haruka released every single fish she caught.
+JP: 熱中とは言っても、一度『ルナビーチ』にランチを食べには行ったのだが。魚のほうは無収穫だ。遙が釣った魚を全部逃がしてしまうからだ。%K%P
+
+[3]
+EN: Nevertheless, it was surprisingly fun. Afterwards, we returned to fishing and remained that way up until now.
+JP: それでも釣り自体の面白さに目覚めてしまったらしく、昼からずっと釣り糸をたらしていた。%K%N
+
+[4]
+EN: I decide to try ask her about Saki.
+JP: オレは、ふっと沙紀とのことを訊いてみようと思った。%K%P
+
+[5]
+EN: About what happened between you and Saki...
+JP: 誠「沙紀とのことだけどな……」%K%P
+
+[6]
+EN: ...
+JP: 遙「……」%K%P
+
+[7]
+EN: When you told me you two were talking about fishing, um... That was a lie, wasn't it?
+JP: 誠「釣りの話ってのは、その……嘘だろ？」%K%P
+
+[8]
+EN: ... Yes.
+JP: 遙「……うん」%K%P
+
+[9]
+EN: Then what was it? What did you say to Saki?
+JP: 誠「一体何だったんだ？　何を沙紀に？」%K%P
+
+[10]
+EN: ... If I tell you that, will you answer me honestly?
+JP: 遙「……それ言ったら、誠はきちんと答えてくれる？」%K%P
+
+[11]
+EN: O-Of course...
+JP: 誠「そ、そりゃあ……」%K%P
+
+[12]
+EN: Really?
+JP: 遙「本当に？」%K%P
+
+[13]
+EN: ... Yeah, I promise you.
+JP: 誠「……ああ、約束、するよ」%K%P
+
+[14]
+EN: Haruka puts away the fishing rods, then looks at me.
+JP: 遙は釣り糸を戻し、オレを見つめた。%K%P
+
+[15]
+EN: Have you ever kissed someone?
+JP: 遙「キス、したことある？」%K%P
+
+[16]
+EN: Huh?
+JP: 誠「ハア？」%K%P
+
+[17]
+EN: What is a ‘kiss’?
+JP: 遙「キスって何？」%K%P
+
+[18]
+EN: Hold on. This is what you were asking Saki?
+JP: 誠「ちょっと待て。そんなこと沙紀に訊いたのか？」%K%P
+
+[19]
+EN: Yes... I wanted to ask her if she'd kissed someone before.
+JP: 遙「うん……キスしたことありますかって」%K%P
+
+[20]
+EN: She's lying again. Judging by how those two were acting at that time, there was no way they were talking about that.
+JP: これも嘘だろう！　あの時の２人の様子からして、こんな話題だったはずがない。%K%N
+
+[21]
+EN: Even so, I say...
+JP: それなのにオレの口から出た言葉は……%K
+
+[22]
+EN: I have.
+JP: ある
+
+[23]
+EN: I haven't.
+JP: ない
+
+[24]
+EN: Umm...
+JP: え〜っと……
+
+[25]
+EN: I... I have.
+JP: 誠「あ……あるよ」%K%P
+
+[26]
+EN: What am I saying?
+JP: 何を言っているんだ、オレは？%K%N
+
+[27]
+EN: The conversation is getting more and more sidetracked.
+JP: これでは話がどんどんズレるじゃないか。%K%P
+
+[28]
+EN: What does it feel like to kiss someone?
+JP: 遙「キスって、どんな感じがするものなの？」%K%P
+
+[29]
+EN: Haruka asks me this with the innocent expression of a curious young girl.
+JP: 遙はまるで、まだ恋を知らない少女のように、好奇心いっぱいの表情でオレに訊ねてくる。%K%P
+
+[30]
+EN: T... This is bad. Everything's going at Haruka's pace.
+JP: い……いかん。これでは遙のペースだ。%K%N
+
+[31]
+EN: If I don't change the subject soon, then...
+JP: 適当に話をそらさなければ……。%K%P
+
+[32]
+EN: I... I haven't.
+JP: 誠「な……ないよ」%K%P
+
+[33]
+EN: What the hell am I saying? What kind of a response was that!?
+JP: 何を言っているんだオレは？　ちゃんと答えてどうするんだ！？%K%P
+
+[34]
+EN: I see...
+JP: 遙「そう……」%K%P
+
+[35]
+EN: Haruka drops her head in disappointment. Just what did Haruka want to hear?
+JP: 残念そうに遙はうつむく。一体、遙は何が聞きたいんだろう？%K%P
+
+[36]
+EN: Makoto... have you ever wanted to kiss someone?
+JP: 遙「誠は……キスしたいって思う？」%K%P
+
+[37]
+EN: W-What? I don't know how to respond to that...
+JP: は、遙？　オレには遙が何を聞きたいのか分からないよ……。%K%P
+
+[38]
+EN: Well, um, you see, I'm a guy... so...
+JP: 誠「まー、そのー、一応、オレも男なわけで……そのう……」%K%P
+
+[39]
+EN: Since I'm with Haruka, I try to be blunt.
+JP: どうも遙相手だと、やっぱりこうなってしまう。%K%P
+
+[40]
+EN: Have you ever?
+JP: 遙「したことある？」%K%P
+
+[41]
+EN: You shouldn't ask something like that.
+JP: 誠「そういうことは、あんまり訊いちゃいけないんだ」%K%P
+
+[42]
+EN: Is... that right?
+JP: 遙「そう……なの？」%K%P
+
+[43]
+EN: Yeah...
+JP: 誠「うん……」%K%P
+
+[44]
+EN: Then why do people kiss?
+JP: 遙「じゃあ、どうして人は、キスするの？」%K%P
+
+[45]
+EN: Hmm... It's probably to demonstrate their love and confirm their feelings for each other.
+JP: 誠「う〜ん……きっと、愛情を形にするためだよ。お互いの気持ちを確かめ合うんだ」%K%P
+
+[46]
+EN: Confirm...?
+JP: 遙「確かめ合う……？」%K%P
+
+[47]
+EN: It's difficult to explain with words...
+JP: 誠「ちょっと、言葉では説明し難いよ……」%K%P
+
+[48]
+EN: Then... let's kiss.
+JP: 遙「じゃあ……キスして」%K%P
+
+[49]
+EN: Wh-What!?
+JP: 誠「は、はい！？」%K%P
+
+[50]
+EN: Let's kiss.
+JP: 遙「キス」%K%P
+
+[51]
+EN: Haruka draws her face close to mine. Her expression begins to overwhelm my senses.
+JP: ぼぉっとした感じの遙の顔が迫ってきた。何かに取り憑かれたようなその表情。%K%P
+
+[52]
+EN: My heart feels like it's bursting out of my chest. I steal a glance at Haruka's face.
+JP: オレの胸が高鳴った。チラリと遙の顔を盗み見る。%K%P
+
+[53]
+EN: N-No... I can't kiss you for a reason like that...
+JP: 誠「い、いや……そういう不純な動機でするもんじゃないんだよ、キスっていうのは」%K%P
+
+[54]
+EN: Then does that mean you don't feel any affection for me, Makoto...?
+JP: 遙「じゃあ誠には、私に対する愛情がない、%Nってこと……？」%K
+
+[55]
+EN: No, it's not like that...
+JP: いや、そういうわけじゃないんだが……
+
+[56]
+EN: H... How should I answer that?
+JP: ど……どう答えればいいんだ？
+
+[57]
+EN: No, it's not like that...
+JP: 誠「いや、そういうわけじゃないんだが……」%K%P
+
+[58]
+EN: ...
+JP: 遙「……」%K%P
+
+[59]
+EN: All right, I understand. Well then, close your eyes.
+JP: 誠「よしっ、わかった。それじゃあ目を閉じろ」%K%P
+
+[60]
+EN: No... u-um...
+JP: 誠「いや……、そ、その……」%K%P
+
+[61]
+EN: ...
+JP: 遙「……」%K%P
+
+[62]
+EN: Haruka's face gets gloomy as I struggle over my reply.
+JP: オレが返事に困っていると、遙は表情を曇らせる。%K%P
+
+[63]
+EN: P-Please don't look at me with that sad face...
+JP: そ、そんなに悲しそうな顔をしないでくれ……。%K%P
+
+[64]
+EN: I decide to not run away and grant Haruka's wish.
+JP: いたたまれなくなったオレは、遙の望みをかなえてあげることにした。%K%P
+
+[65]
+EN: All right, I understand. Well then, close your eyes.
+JP: 誠「よしっ、わかった。それじゃあ目を閉じろ」%K%P
+
+[66]
+EN: As I speak, Haruka closes her eyes, and I stare at her face.
+JP: オレに言われるまま、遙は瞼を下ろした。オレは遙の顔をじっと見つめた。%K%P
+
+[67]
+EN: Haruka's cheeks quiver like jelly from nervousness. Her beckoning small lips glisten.
+JP: 緊張に遙の頬がぷるっと震えた。小さな唇が艶っぽくきらめく。%K%P
+
+[68]
+EN: I gently kiss Haruka on the forehead.
+JP: オレは、遙の額にやさしく唇をあてた。%K%P
+
+[69]
+EN: It was just a peck and lasted for only a moment.
+JP: 一瞬だった。そんなに長い時間じゃなかった。%K%P
+
+[70]
+EN: For some reason, I feel embarrassed, and quickly draw back.
+JP: オレのほうが何故か照れてしまって、すぐ唇を離してしまった。%K%P
+
+[71]
+EN: Haruka's eyes suddenly open, and she stares at me.
+JP: 遙は、ふっと目を開けて、オレを見た。そのままじっとオレを見る。%K%P
+
+[72]
+EN: This is...?
+JP: 遙「これが……？」%K%P
+
+[73]
+EN: When I return Haruka's gaze, a faint blush appears on her cheeks. She quickly averts her gaze towards the ground.
+JP: オレが見つめ返すと、遙はほんのりと頬を赤らめた。そして、目を逸らしてうつむいた。%K%P
+
+[74]
+EN: I can't comprehend how I feel. It's like happiness... but I can't quite explain it...
+JP: なんだかオレは複雑だった。嬉しいような……なんと言うか……。%K%P
+
+[75]
+EN: —The sun is setting. We decide to finish putting away the fishing gear.
+JP: ──日が暮れかかってきた。オレ達は、釣りはそこまでにして引き上げることにした。%K%P
+
+[76]
+EN: Our heightened awareness of each other made the trip back to the lodge a quiet one.
+JP: お互い、変に意識しあっているようで、帰り道は一言も口をきけなかった。%K%P
+
+[77]
+EN: Once we return to the lodge, it still feels kinda awkward, so we retreat into our respective rooms.
+JP: ロッジに戻ってもなんだか気まずくて、オレ達はそれぞれの部屋に引っ込んでしまった。%K%P
+
+[78]
+EN: Thank god Yuka and the others aren't back yet.
+JP: 優夏達がまだ帰っていなくてオレは助かった、という感じだった。%K%P

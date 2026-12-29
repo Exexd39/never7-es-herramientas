@@ -1,0 +1,147 @@
+text area offset and size:
+0x618
+0xB44
+0x134
+El silencio se rompe con el sonido repentino de la%Nalarma de mi reloj.%K%P
+
+0x140
+MakotogM... Mmm...h%K%P
+
+0x158
+Saco la mano de entre las frazadas y apago la%Nalarma.%K%P
+
+0x164
+Como no dorm„B lo suficiente, todav„Ba tengo la cabeza%Nnublada.%K%P
+
+0x180
+(Rayos, pedirme que vaya a esta hora de la noche...)%K%P
+
+0x18C
+(Izumi-san... „GQu„A querr„@ de m„B?)%K%P
+
+0x198
+No tengo la menor idea de cu„@les son sus%Nverdaderas intenciones, pero, en todo caso, no%Npuedo romper mi promesa.%K%P
+
+0x1A4
+Me obligo a saltar de la cama y estiro los brazos y%Nlas piernas entumecidos.%K%P
+
+0x1B0
+MakotogBueno... a ponerse en marcha...h%K%P
+
+0x1BC
+Lo murmuro para m„B mientras cruzo la sala vac„Ba y%Nvoy hacia la puerta principal.%K%P
+
+0x1F4
+Obviamente, no hay nadie en la sala de estar.%K%P
+
+0x200
+Suelto un suspiro en la sala vac„Ba y silenciosa.%K%P
+
+0x20C
+Desde el altillo se escuchan los ronquidos de%NOkuhiko.%K%P
+
+0x218
+Okuhikog„HOye! „HEspera!h%K%P
+
+0x224
+... De repente, Okuhiko grita con una voz atronadora.%K%N
+
+0x230
+Cuando levanto la vista, sorprendido...%K%P
+
+0x2AC
+OkuhikogEsto est„@ mal... No... tengo... suficiente...%Nenerg„Ba... ... Zzz...h%K%P
+
+0x2C0
+Okuhikog„HEnerg„Ba Neutrino, encendido! ...%N„HTrans`formaci„Cn! ... „HListo! ... Zzz...h%K%P
+
+0x2D4
+OkuhikogPor fin apareciste, Misterioso Hombre%NAspiradora de Alta Tecnolog„Ba... Ugh... Me est„@...%Naspirando... ... Zzz...h%K%P
+
+0x2E8
+OkuhikogBuen trabajo... Zzz...h%K%P
+
+0x2FC
+Okuhikog„HOye! ... „HNi„Eo! ... „HB„@jate del escenario! ... „HOye,%Nbasta! ... „HNo... me bajes... el cierre! ... Zzz...h%K%P
+
+0x310
+... Parece que solo est„@ hablando dormido.%K%P
+
+0x31C
+(Uf... „GQu„A clase de sue„Eo estar„@ teniendo...?)%K%P
+
+0x328
+Ignoro a Okuhiko y voy hacia Lunabeach, donde me%Nespera Izumi-san.%K%P
+
+0x394
+Cuando llego a Lunabeach, Izumi-san ya me est„@%Nesperando afuera.%K%P
+
+0x3A0
+MakotogBuenas noches, Izumi-san.h%K%P
+
+0x3B4
+IzumigBuenas noches, Makoto-kun.h%K%P
+
+0x3C0
+MakotogSaliste temprano. „GEstuviste esperando todo%Neste rato?h%K%P
+
+0x3D4
+IzumigS„B... Te estaba esperando algo impaciente.h%K%P
+
+0x3E0
+Izumi-san baja un poco la mirada mientras lo dice.%K%P
+
+0x3EC
+IzumigHace un poco de fr„Bo, „Gno...?h%K%P
+
+0x3F8
+Izumi-san suspira mientras lo dice.%K%P
+
+0x404
+La verdad es que esta noche hace fr„Bo.%K%P
+
+0x410
+gYo tambi„An tengo fr„Bo, as„B que entremos r„@pido.h%K%P
+
+0x41C
+Intento decir eso, pero Izumi-san se me adelanta.%K%P
+
+0x430
+IzumigOye... „Gqu„A tal si vamos al Parque Mirador, en el%Ncabo?h%K%P
+
+0x43C
+Makotog„GEh?h%K%P
+
+0x448
+MakotogPero reci„An... dijiste que hac„Ba fr„Bo...h%K%P
+
+0x454
+IzumigS„B. As„B que corramos un poco.h%K%P
+
+0x460
+MakotogEh... bueno...h%K%P
+
+0x474
+Izumig„HVamos! „HEn marcha!h%K%P
+
+0x488
+No entiendo muy bien qu„A se trae, pero por ahora%Nsalgo corriendo detr„@s de Izumi-san.%K%P
+
+0x4C0
+Mientras corro por el camino bordeado de cerezos,%Nempiezo a preguntarme algo.%K%P
+
+0x4CC
+(Izumi-san, „Gqu„A est„@s pensando...?)%K%P
+
+0x4D8
+(Ir al Parque Mirador en plena noche... „GQu„A planeas?)%K%P
+
+0x4E4
+De vez en cuando, Izumi-san mira por encima del%Nhombro para ver si sigo ah„B.%K%P
+
+0x4F0
+Pero su expresi„Cn es imposible de leer.%K%P
+
+0x534
+...%N...%N...%K%P
+

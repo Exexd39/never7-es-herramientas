@@ -2,15 +2,16 @@
 
 from collections import defaultdict
 
-lang_tags = ("jp", "en", "cn", "ru")
+lang_tags = ("jp", "en", "cn", "ru", "es")
 special_tags = ("tip",)
 
 class TlMap:
-    def __init__(self, jp=None, en=None, cn=None, ru=None):
+    def __init__(self, jp=None, en=None, cn=None, ru=None, es=None):
         self.jp = jp
         self.en = en
         self.cn = cn
         self.ru = ru
+        self.es = es
 
 class Tip:
     def __init__(self, id=None, title=None, pages=None):
@@ -44,7 +45,7 @@ def parse_tip_file(tip_file_path, encoding="utf-8-sig"):
         nonlocal temp_tip, temp_pages
         lang_amount = len(lang_tags)
         temp_tip = Tip(title=TlMap(*["" for i in range(lang_amount)]), pages=TlMap(*[[] for i in range(lang_amount)]))
-        temp_pages = TlMap(jp=defaultdict(str), en=defaultdict(str), cn=defaultdict(str), ru=defaultdict(str))
+        temp_pages = TlMap(jp=defaultdict(str), en=defaultdict(str), cn=defaultdict(str), ru=defaultdict(str), es=defaultdict(str))
     def prepare_tip():
         for l in lang_tags:
             pages_list = getattr(temp_tip.pages, l)

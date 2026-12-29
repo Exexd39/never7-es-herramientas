@@ -1,0 +1,407 @@
+﻿;10;24;１日⑳１ｓｔ（初めから）
+1 de abril, vuelta 1 (inicio)
+
+;44;22;１日⑳１ｓｔ（昼から）
+1 de abril, vuelta 1 (tarde)
+
+;78;24;１日⑳１ｓｔ（夕方から）
+1 de abril, vuelta 1 (atardecer)
+
+;AC;22;１日⑳１ｓｔ（夜から）
+1 de abril, vuelta 1 (noche)
+
+;E0;28;４月２日⑳１ｓｔ（初めから）
+2 de abril, vuelta 1 (inicio)
+
+;114;26;４月２日⑳１ｓｔ（夜から）
+2 de abril, vuelta 1 (noche)
+
+;148;28;４月３日⑳１ｓｔ（初めから）
+3 de abril, vuelta 1 (inicio)
+
+;17C;28;４月３日⑳１ｓｔ（夕方から）
+3 de abril, vuelta 1 (atardecer)
+
+;1B0;26;４月３日⑳１ｓｔ（夜から）
+3 de abril, vuelta 1 (noche)
+
+;1E4;28;４月４日⑳１ｓｔ（初めから）
+4 de abril, vuelta 1 (inicio)
+
+;218;28;４月４日⑳１ｓｔ（夕方から）
+4 de abril, vuelta 1 (atardecer)
+
+;24C;26;４月４日⑳１ｓｔ（夜から）
+4 de abril, vuelta 1 (noche)
+
+;280;22;４月５日⑳優夏／１ｓｔ
+5 de abril, vuelta 1
+
+;2B4;22;４月６日⑳優夏／１ｓｔ
+6 de abril, vuelta 1
+
+;2E8;30;４月１日⑳優夏／２ｎｄ（前編）
+Yuka - 1 de abril, vuelta 2 (1)
+
+;31C;30;４月１日⑳優夏／２ｎｄ（後編）
+Yuka - 1 de abril, vuelta 2 (2)
+
+;350;22;４月２日⑳優夏／２ｎｄ
+Yuka - 2 de abril, vuelta 2
+
+;384;22;４月３日⑳優夏／２ｎｄ
+Yuka - 3 de abril, vuelta 2
+
+;3B8;22;４月４日⑳優夏／２ｎｄ
+Yuka - 4 de abril, vuelta 2
+
+;3EC;22;４月５日⑳優夏／２ｎｄ
+Yuka - 5 de abril, vuelta 2
+
+;420;22;４月６日⑳優夏／２ｎｄ
+Yuka - 6 de abril, vuelta 2
+
+;454;18;エンディング⑳優夏
+Final de Yuka
+
+;488;20;４月５日⑳遙／１ｓｔ
+Haruka - 5 de abril, vuelta 1
+
+;4BC;20;４月６日⑳遙／１ｓｔ
+Haruka - 6 de abril, vuelta 1
+
+;4F0;20;４月１日⑳遙／２ｎｄ
+Haruka - 1 de abril, vuelta 2
+
+;524;20;４月２日⑳遙／２ｎｄ
+Haruka - 2 de abril, vuelta 2
+
+;558;20;４月３日⑳遙／２ｎｄ
+Haruka - 3 de abril, vuelta 2
+
+;58C;20;４月４日⑳遙／２ｎｄ
+Haruka - 4 de abril, vuelta 2
+
+;5C0;20;４月５日⑳遙／２ｎｄ
+Haruka - 5 de abril, vuelta 2
+
+;5F4;20;４月６日⑳遙／２ｎｄ
+Haruka - 6 de abril, vuelta 2
+
+;628;16;エンディング⑳遙
+Final de Haruka
+
+;65C;30;４月５日⑳沙紀／１ｓｔ（前編）
+Saki - 5 de abril, vuelta 1 (1)
+
+;690;30;４月５日⑳沙紀／１ｓｔ（後編）
+Saki - 5 de abril, vuelta 1 (2)
+
+;6C4;22;４月６日⑳沙紀／１ｓｔ
+Saki - 6 de abril, vuelta 1
+
+;6F8;22;４月１日⑳沙紀／２ｎｄ
+Saki - 1 de abril, vuelta 2
+
+;72C;22;４月２日⑳沙紀／２ｎｄ
+Saki - 2 de abril, vuelta 2
+
+;760;22;４月３日⑳沙紀／２ｎｄ
+Saki - 3 de abril, vuelta 2
+
+;794;22;４月４日⑳沙紀／２ｎｄ
+Saki - 4 de abril, vuelta 2
+
+;7C8;22;４月５日⑳沙紀／２ｎｄ
+Saki - 5 de abril, vuelta 2
+
+;7FC;22;４月６日⑳沙紀／２ｎｄ
+Saki - 6 de abril, vuelta 2
+
+;830;18;エンディング⑳沙紀
+Final de Saki
+
+;864;24;４月５日⑳くるみ／１ｓｔ
+Kurumi - 5 de abril, vuelta 1
+
+;898;24;４月６日⑳くるみ／１ｓｔ
+Kurumi - 6 de abril, vuelta 1
+
+;8CC;24;４月１日⑳くるみ／２ｎｄ
+Kurumi - 1 de abril, vuelta 2
+
+;900;24;４月２日⑳くるみ／２ｎｄ
+Kurumi - 2 de abril, vuelta 2
+
+;934;24;４月３日⑳くるみ／２ｎｄ
+Kurumi - 3 de abril, vuelta 2
+
+;968;24;４月４日⑳くるみ／２ｎｄ
+Kurumi - 4 de abril, vuelta 2
+
+;99C;24;４月５日⑳くるみ／２ｎｄ
+Kurumi - 5 de abril, vuelta 2
+
+;9D0;24;４月６日⑳くるみ／２ｎｄ
+Kurumi - 6 de abril, vuelta 2
+
+;A04;20;エンディング⑳くるみ
+Final de Kurumi
+
+;A38;24;４月５日⑳いづみ／１ｓｔ
+Izumi - 5 de abril, vuelta 1
+
+;A6C;24;４月６日⑳いづみ／１ｓｔ
+Izumi - 6 de abril, vuelta 1
+
+;AA0;34;４月１日⑳いづみ／２ｎｄ？（前編）
+Izumi - 1 de abril, vuelta 2(?) (1)
+
+;AD4;34;４月１日⑳いづみ／２ｎｄ？（後編）
+Izumi - 1 de abril, vuelta 2(?) (2)
+
+;B08;26;４月３日⑳いづみ／２ｎｄ？
+Izumi - 3 de abril, vuelta 2(?)
+
+;B3C;26;４月４日⑳いづみ／２ｎｄ？
+Izumi - 4 de abril, vuelta 2(?)
+
+;B70;20;エンディング⑳いづみ
+Final de Izumi
+
+;BA4;30;４月５日⑳いづみキュア／１ｓｔ
+Izumi Cure - 5 de abril, vuelta 1
+
+;BD8;30;４月６日⑳いづみキュア／１ｓｔ
+Izumi Cure - 6 de abril, vuelta 1
+
+;C0C;38;４月１日⑳いづみキュア／２ｎｄ（前編）
+Izumi Cure - 1 de abril, vuelta 2 (1)
+
+;C40;38;４月１日⑳いづみキュア／２ｎｄ（後編）
+Izumi Cure - 1 de abril, vuelta 2 (2)
+
+;C74;30;４月２日⑳いづみキュア／２ｎｄ
+Izumi Cure - 2 de abril, vuelta 2
+
+;CA8;30;４月３日⑳いづみキュア／２ｎｄ
+Izumi Cure - 3 de abril, vuelta 2
+
+;CDC;30;４月４日⑳いづみキュア／２ｎｄ
+Izumi Cure - 4 de abril, vuelta 2
+
+;D10;30;４月５日⑳いづみキュア／２ｎｄ
+Izumi Cure - 5 de abril, vuelta 2
+
+;D44;30;４月６日⑳いづみキュア／２ｎｄ
+Izumi Cure - 6 de abril, vuelta 2
+
+;D78;28;エンディング⑳いづみキュアＡ
+Final A de Izumi Cure
+
+;DAC;28;エンディング⑳いづみキュアＢ
+Final B de Izumi Cure
+
+;14;78;４月６日土曜日──%n絶望に満ちた世界……。%nそして……%n誠は目を覚ました……。
+Una chica muere con una%ncampana en la mano.%nUn mundo sin esperanza...%nY Makoto despierta...
+
+;48;82;リビングに揃った皆の前に、%n優夏が作った朝食が出される。%nその料理の出来栄えは？？
+Todos se reúnen en la sala.%nYuka prepara el desayuno.%nMakoto, Haruka y Okuhiko%nesperan a que esté listo...
+
+;7C;80;テニス組と海組に分かれた%n誠達２組は、夕方合流し、%n商店街に繰り出すことに……。
+Se dividen en grupo de tenis%ny grupo de playa. Se juntan%ncuando el cielo del oeste se%ntiñe de rojo y van al barrio%ncomercial.
+
+;B0;84;買い出しから帰ってきた誠達。%nあとはいづみさんの料理を%n待つばかり。⑳さて、お味は？
+Makoto va de compras con%nalguien.%nIzumi-san solo tiene que%ncocinar.%nY bien, ¿a qué sabrá?
+
+;E4;102;悪夢で見たあの『鈴』%nそれと同じものを拾った誠は%n不安で長い夜を過ごす。%n翌朝、約束のプールに向かう。
+De regreso, Makoto ve la%nmisma “campana” de su%npesadilla. Tras una noche%ninquieta, el grupo se prepara%npara ir a la piscina.
+
+;118;84;プールからルナビーチに戻り、%n皆は会話に華を咲かせる。%n夕食後、みんなで月浜へ……。
+De vuelta en Lunabeach, la%ncharla sigue en la terraza.%nDespués de cenar, todos%nvan a Moon Beach...
+
+;14C;84;『無いから……心が……』%nそんな遙に、釣りを教えると%n約束する誠。そして、翌朝……。
+“Porque yo... no tengo%ncorazón.”%nMakoto promete ir a pescar%ncon Haruka.%nY a la mañana siguiente...
+
+;180;96;釣った魚をすぐに逃がす遙。%nそんな遙を、%n守ってあげたいと感じる誠。%nそして、辺りは夕闇に……。
+Haruka suelta los peces que%natrapa. Makoto siente ganas%nde protegerla.%nY entonces, al caer la tarde...
+
+;1B4;106;沙紀の口から発せられた、%n遙がクローンだという事実。%nそんな中、いづみさんは%nクローン法改正の経緯を話す。
+Saki revela que Haruka es un%nclon. Izumi-san cuenta la%nhistoria de la Ley de Clones.%nY entonces...
+
+;1E8;104;気まずい夕食のなか、%nくるみが肝試しを提案する。%nそれは、くるみなりの気配り%nだったのかもしれない……。
+En la incómoda cena, Kurumi%npropone una Prueba de%nValor. Quizás ese era su plan%ndesde el principio.%nY a la mañana siguiente...
+
+;21C;114;自由な時間を過ごした各人。%nその後、ルナビーチに集合した%n一同は、姫ヶ浜へ集合する。%nバーベキュー大会の始まりだ。
+Tras pasar el rato libre,%ntodos se juntan en%nLunabeach y van a Princess%nBeach para la barbacoa.
+
+;250;86;些細なことから、%n再び遙と沙紀は衝突。%nバーベキューは重苦しい%n空気のまま終わり……。
+Haruka y Saki discuten.%nLa barbacoa termina con un%nánimo sombrío...
+
+;284;102;夜、行方不明になったくるみを%n神社で見つけた優夏と誠。%nその後、疲労困ぱいのまま%n眠りについたが……。
+En plena noche, Makoto y%nYuka encuentran en el%nsantuario a Kurumi, que%nhabía desaparecido.%nLuego se van a dormir...
+
+;2B8;110;優夏と誠は今後一切、神社には%n近寄らないと誓い合った。%Nやがて……日付は６日──%n運命の日が、やってきた──。
+Yuka y Makoto juran no%nvolver a acercarse al%nsantuario.%nEmpieza el día 6: el día%nfatídico ha llegado.
+
+;2EC;90;神社と共に優夏は失われた。%nそして、ふたりの手から%nこぼれ落ちた鈴…………。%nそして──。
+Yuka y Makoto se pierden en%nla destrucción del santuario,%ny las campanas caen de sus%nmanos.%nY entonces...
+
+;320;102;目覚めると、そこは、%n２度目の４月１日……。%n誠と優夏は混乱しながらも、%nテニスコートへと足を向ける。
+Al despertar, es día 1 otra%nvez...%nPara averiguar los detalles,%nMakoto y Yuka van a la%ncancha de tenis...
+
+;354;80;『良い歴史はそのままに』。%nそう優夏と画策した誠は、%n前回と同様プールへ向かう。
+“Podemos crear una buena%nhistoria.”%nCon el plan de Yuka en%nmente, Makoto va hacia la%npiscina...
+
+;388;94;釣りを教えて欲しいと言う遙。%n前回と同じように、誠は%n威勢良く承諾するのだった。%nそして……。
+Como en la vuelta anterior,%nHaruka quiere aprender a%npescar y Makoto decide%nayudarla.%nY entonces...
+
+;3BC;98;３日に沙紀は溺れず、%n平穏な１日が生まれた。%n計画どおりで安堵する誠。%nそして、４日を迎えた……。
+Como Saki no se enojó, nace%nun día tranquilo. Todo sale%nsegún el plan.%nY llega el día 4...
+
+;3F0;94;バーベキューでも、%n悪い歴史は良く変わった。%n良い流れを感じながら、%n２人は５日を迎える……。
+La barbacoa, que iba mal,%ntermina bien.%nCon la suerte de su lado,%nMakoto y Yuka esperan el%ndía 5...
+
+;424;94;沙紀から優夏の過去を聞き、%n誠は自分の発言を悔いる。%n部屋で胸を痛ませる誠……%nそのとき……！
+Al oír de Saki el pasado de%nYuka, Makoto se arrepiente%nde lo que le dijo.%nSe acuesta con un dolor en%nel pecho...
+
+;458;100;倒壊する神社……。%n誠と優夏は抱き合ったまま、%n漆黒の海原に落ちて行く。%n鈴の音を聞きながら……。%n
+El santuario se destruye.%nMakoto abraza a Yuka y%nambos caen al mar negro.%nOyen el leve sonido de una%ncampana...
+
+;48C;110;遙と沙紀──ふたりの過去に、%nいったい何があったのか？%nそんなことを考えながら、%n誠は眠りに落ちていった……。
+Haruka y Saki... ¿qué pasó en%nel pasado de las dos?%nPensando en eso, Makoto se%nqueda dormido...
+
+;4C0;92;夜の姫ヶ浜で、寄りそいながら%n海を見る誠と遙。%nそのまま、まどろみの%n彼方へいざなわれて……
+En Princess Beach, Makoto%nabraza a Haruka mirando el%nmar.%nLuego los dos se quedan%ndormidos...
+
+;4F4;102;病室で息をひきとった遙。%nその手からこぼれる鈴……。%n失意の中、誠の意識は%n遠のいていき、そして──。
+Haruka muere en la clínica.%nUna campana cae de su%nmano...%nMakoto se desmaya de la%ndesesperación.
+
+;528;108;２度目の４月１日に目覚めた誠。%n２度と遙を失わないよう、%n歴史を変える決意をする。%n頼れるのは、前回の記憶！
+Makoto despierta otra vez%nen el día 1...%n“Salvaré a Haruka”, jura.%nSolo tiene sus recuerdos...
+
+;55C;100;沙紀が高波にさらわれる事は%n変えることができなかった。%n誠は本当に歴史を%n変えることができるのか！？
+Makoto intenta cambiar la%nhistoria cuando Saki casi se%nahoga, pero fracasa.%n¡¿De verdad podrá%ncambiarla?!
+
+;590;108;遙に、自分という存在の%n尊さに気づいてもらうため、%n誠は、遙とくるみの決定的な%n差異を見つけようと決意する。
+Para que Haruka entienda%ncuánto vale, Makoto decide%nbuscar en qué se diferencia%nde Kurumi...
+
+;5C4;106;遙と共に釣りをした誠は、%n彼女の決定的な存在理由を%n見つけられなかった。%nタイムリミットは、２４時間……。
+Makoto pasa el día%npescando con Haruka.%nBusca diferencias, pero no%nencuentra ninguna.%nSolo le queda un día más...
+
+;5F8;68;ロッジの外に飛び出した遙を、%n必死に探す誠。%nそして、遂に…………。
+Haruka sale corriendo del%nalbergue y Makoto la busca%ndesesperado.%nY entonces...
+
+;62C;80;くるみの輸血で命を留めた遙。%n──眠り姫は、ついに、%n眠りから目覚めたのだ……。
+La sangre de Kurumi le salva%nla vida a Haruka.%nLa Bella Durmiente por fin%ndespierta de su sueño de mil%naños...
+
+;660;108;沙紀と遙、ふたりの過去に、%nいったい何があったのか？%nそんなことを考えながら、%n誠は眠りに落ちていった……。
+Haruka y Saki... ¿qué pasó en%nel pasado de las dos?%nPensando en eso, Makoto se%nqueda dormido...
+
+;694;80;優夏は沙紀を誤解している。%nふたりの誤解を解くため、%n再び沙紀の別荘へ向かった。
+Yuka malinterpreta a Saki.%nPara aclarar el malentendido,%nMakoto vuelve a la casa de%nveraneo de Saki.
+
+;6C8;102;遙か沙紀……そのどちらかが%n『鈴は持っていない』と%n嘘をついている……。%n誠は強い葛藤に身悶える……。
+Saki y Haruka... ¿cuál miente%nal decir que “no tiene la%ncampana”?%nMakoto se debate en una%nangustia intensa...
+
+;6FC;70;漆黒の闇へ落ちていった沙紀。%n彼女を失った誠は闇に叫ぶ。%nそして──。
+Saki cae en la oscuridad%nmás profunda.%nMakoto grita su nombre...%nY entonces...
+
+;730;116;目覚めると２度目の１日だった。%n２度と沙紀を失わないよう、%n歴史を変える決意をした誠。%n前回の記憶だけを頼りに……。
+Makoto despierta otra vez%nen el día 1...%n“Salvaré a Saki”, jura.%nSolo tiene sus recuerdos...
+
+;764;102;沙紀と遙、お互いの真実を%nはっきりさせる必要があると%n思った誠は、ふたりを%n会わせようと思案する……。
+Saki y Haruka deben aclarar%nla verdad, así que Makoto%ndecide juntarlas y hacer de%nmediador...
+
+;798;104;歴史は繰り返し、再び沙紀が%nバスケットを壊してしまった。%n夜中にそれを直した誠は、%n沙紀の別荘へ向かう。
+La historia se repite: Saki%nvuelve a destruir la cesta.%nMakoto la arregla de noche y%nva a la casa de veraneo de%nSaki.
+
+;7CC;100;バーベキュー後、沙紀は%nバスケットの件を感謝する。%n歴史は変わりつつある……%nそう確信した誠だった。
+Tras la barbacoa, Saki le da%nlas gracias a Makoto por la%ncesta.%nLa historia cambia...%nMakoto se siente confiado.
+
+;800;80;沙紀の潔白を証明するため、%n売上金窃盗犯を探す誠。%nいったい犯人は誰なのか……？
+Para probar que Saki es%ninocente, Makoto espera al%nladrón que robó las%nganancias de Lunabeach.%n¿Quién será el culpable?
+
+;834;86;ついに信じあえた誠と沙紀。%nお互いの気持ちを確かめ合い、%nふたりはついに７日を迎えた。
+Bajo la lluvia, Saki por fin%nconfía en Makoto.%nConfirman lo que sienten y%nvan a recibir el día 7...
+
+;868;92;行方不明になったくるみは%n神社で見つかった。%nその後、疲労困ぱいのまま%n眠りについたが……。
+Makoto encuentra a Kurumi%nen el santuario.%nDespués se acuesta,%ntotalmente agotado.%nPero entonces...
+
+;89C;108;癒えない身体と心の傷を、%nくるみは誠に告白した。%nそれでも明るく振舞うくるみを%n誠はずっと見守りたいと誓う。
+Kurumi le habla a Makoto de%nsus heridas, las del cuerpo%ny las del corazón.%nElla finge alegría y él quiere%ncuidarla.
+
+;8D0;100;非業の死を遂げたくるみ。%n彼女の手に握られた鈴が%n虚しい音色を奏でた。%n意識を失う誠……そして──。
+Kurumi muere antes de%ntiempo, con una campana en%nla mano.%nMakoto se desmaya...%nY entonces...
+
+;904;118;目覚めると２度目の１日だった。%n２度とくるみを失わないよう、%n歴史を変える決意をした誠。%n誠の孤独な戦いが始まる……。
+Makoto despierta otra vez%nen el día 1.%n“Cambiaré la historia y%nsalvaré a Kurumi.”%nEmpieza su lucha solitaria...
+
+;938;112;誠の健闘空しく、くるみは%n再び神社の話を知ってしまう。%nだが、悲劇は防せごうと誓う。%nやがて、日付は３日に……。
+Pese a los esfuerzos de%nMakoto, Kurumi vuelve a%nsaber del santuario. Hay que%nevitar la tragedia.%nY llega el día 3...
+
+;96C;100;３日は平穏に過ぎて行った。%nそして、４日……。%nついに、くるみの秘密が%n明かされようとしている……。
+El día 3 pasa sin incidentes.%nY llega el 4... Es hora de%nconocer los secretos del%npasado de Kurumi...
+
+;9A0;116;今回、くるみは失踪しなかった。%nすやすやと眠るくるみを見て、%n穏やかな気持ちになる誠。%nこうして夜はふけていく……。
+Kurumi no desaparece.%nVerla dormir tranquiliza a%nMakoto.%nY la noche sigue su curso...
+
+;9D4;106;再び背中の傷を見せたくるみ。%n誠はその悲しみを受け止める。%nそして、ふたたび遊園地に%n行く約束をする……。
+Kurumi muestra otra vez su%ncicatriz.%nMakoto acoge su tristeza, la%nabraza y le promete ir al%nparque de diversiones...
+
+;A08;100;タイムスリップ、自分の気持ち、%nその全てを話す誠に、%nくるみは応えた。%nそして運命の日を迎える……。
+Makoto le cuenta a Kurumi del%nviaje en el tiempo y de lo que%nsiente. Ella lo acepta.%nY reciben el día 7...
+
+;A3C;94;行方不明になったくるみを%n神社で見つけた誠。%nその後、いづみさんに%n夜中に会いたいと誘われる。
+Makoto encuentra a Kurumi%nen el santuario.%nDespués, Izumi-san le pide%nque se vean más tarde esa%nnoche.
+
+;A70;98;ロッジに泊まることになった%nくるみといづみさん。%nそして、皆でカードゲームを%nすることになり……。
+Kurumi e Izumi-san se quedan%na dormir en el albergue.%nKurumi lo propone y todos%njuegan a las cartas...
+
+;AA4;98;どしゃ降りの雨の中、%n崖から落ちたいづみさん。%n冷たくなった手のひらから、%n鈴がこぼれ落ちた……。
+Izumi-san cae del acantilado%nbajo la lluvia.%nUna campana cae de su%nmano fría...
+
+;AD8;108;億彦を騙すことになり、%n４月１日を演じ続ける班員達。%nやがてテニスの時間になり、%n一行はコートへと足を運ぶ。
+Todos deciden hacerle%ncreer a Okuhiko que es 1 de%nabril.%nAl poco rato llega la hora del%ntenis.
+
+;B0C;104;順調に億彦を騙してはいたが、%n誠は告白できないでいた。%nあせる誠をよそに、%n次は３日を演じることに……。
+El engaño a Okuhiko sigue.%nMakoto decide declararse a%nIzumi-san.%nTodos fingen que mañana es%ndía 3...
+
+;B40;104;どうしてもいづみさんと%nふたりきりになれない誠。%nタイムリミットが迫る中、%n誠は気持ちを伝えられるか！？
+Makoto no logra estar a%nsolas con Izumi-san.%nQuedan dos días. ¡¿Podrá%ndecirle lo que siente?!
+
+;B74;96;億彦に真相を話し、%n楽しかった『合宿』は終わった。%nだが、誠にはまだ%nやり残していることがある。
+El “Campamento de%nSeminario” termina con%nOkuhiko engañado.%nPero a Makoto le queda algo%npor hacer. Va a Lunabeach...
+
+;BA8;94;行方不明になったくるみを%n神社で見つけた誠。%nその後、いづみさんに%n夜中に会いたいと誘われる。
+Makoto encuentra a Kurumi%nen el santuario.%nDespués, Izumi-san le pide%nque se vean más tarde esa%nnoche.
+
+;BDC;110;予知を気に病むいづみさんの%n微笑みを取り戻すため、%n星の話をしようと提案する。%nこうして、夜はふけていく……。
+Para devolverle la sonrisa a%nIzumi, preocupada por los%npresagios, Makoto propone%nhablar de estrellas.%nLa noche avanza...
+
+;C10;98;どしゃ降りの雨の中、%n崖から落ちたいづみさん。%n冷たくなった手のひらから、%n鈴がこぼれ落ちた……。
+Izumi-san cae del acantilado%nbajo la lluvia.%nUna campana cae de su%nmano fría...
+
+;C44;98;誠が絶望の中で目覚めると、%n世界は４月１日だった──。%n誠はその事実に%nただ混乱するばかりで……。
+Makoto despierta y es 1 de%nabril.%nSolo puede dudar de este%nmundo...%nNo logra aceptar la verdad...
+
+;C78;94;あの『鈴』を壊そうとする誠。%nだが潰したはずの鈴は、%n跡形も無く消えてしまう……。%nなぜ……？
+Makoto decide destruir la%ncampana.%nPero al golpearla con%nconcreto, desaparece sin%ndejar rastro...
+
+;CAC;94;キュレイシンドロ−ムの%n『第３の特徴』。%nその内容を聞けなかった誠は、%n眠れぬ夜を過ごす……。
+“El Tercer Rasgo” del Curé%nSyndrome.%nLos demás interrumpen y%nMakoto no alcanza a oír los%ndetalles...
+
+;CE0;96;この現実は、誠の妄想に%n過ぎないかもしれない。%n──そう告げるいづみさんを%n誠は抱きしめる……。
+Quizás esta realidad es solo%nun delirio de Makoto.%nAun así, Izumi-san le dice%nque crea en su calor...
+
+;D14;76;遙がビールをかけられ、%nくるみも失踪しなかった。%n穏やかな雰囲気が続く……。
+Saki derrama cerveza sobre%nHaruka, y Kurumi no%ndesaparece.%nEn un ambiente tranquilo,%nllega el día 5...
+
+;D48;94;消えた鈴……消えた神社……%n消えたトランプ……。%n妄想か？⑳真実か？%n混乱したまま夜を迎える。
+Desaparecen la campana, el%nsantuario y las cartas...%n¿Delirio o realidad?%nMakoto pasa la noche en%nLunabeach.
+
+;D7C;98;いづみさんをかばって、%n車に弾き飛ばされた誠。%n皆の無事を確認すると、%n誠は意識を……失った……。
+Makoto protege a Izumi-san%ny lo atropella un auto. Haruka%ne Izumi-san están a salvo.%nY él... pierde el conocimiento.
+
+;DB0;102;いづみさんをかばって、%n車に弾き飛ばされた誠。%n彼女の悲痛な声を聞きながら、%n意識は途切れる…………。
+Makoto protege a Izumi-san%ny lo atropella un auto. Haruka%ne Izumi-san están a salvo.%nOyéndolas llorar, él se%ndesmaya.

@@ -2,449 +2,539 @@
 The moment we arrive at the top of the bank, we are rewarded with a grand scenery that stretches out as far as the eye can see.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al subir a lo alto del terraplén, nos espera un paisaje grandioso, que se extiende hasta donde alcanza la vista.
 
 あかね色の空が、今にもしたたり落ちそうな程に深く濃くうるおって見える。%K%P
 The crimson colored sky starts fading into even darker colors.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El cielo carmesí se va tiñendo de colores cada vez más oscuros.
 
 弓なりに長く伸びた砂浜は、ビロードのごとき光沢を帯びてなめらかだ。%K%P
 We're walking by a long, crescent-shaped beach, its sands as smooth as velvet.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Abajo hay una playa larga, en forma de luna creciente, de arena suave como el terciopelo.
 
 海岸に、人の姿は無い。打ち寄せる細波の音だけが、やさしい旋律を奏でていた。%K%P
 There's nobody here except for us. The only sound is the soothing noise of waves crashing against the shore.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No hay nadie más que nosotros. Solo se oye el murmullo de las olas al llegar a la orilla.
 
 鼻先に届いた磯の風は、何か心を惑わすような、甘く官能的な匂いだった。%K%P
 The sea breeze gently brushes past my nose. It carries a sweet smell that is rather captivating.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La brisa del mar trae un aroma dulce, casi hechizante.
 
 誠「ここが、月浜かぁ……」%K%P
 So this is Moon Beach...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Conque esta es Moon Beach...
 
 思わず声をもらすオレ。%K%P
 I can't quite hide the awe in my words.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...se me escapa, admirado.
 
 優夏「ね？　のぼって正解だったでしょ？」%K%P
 Well? Didn't I tell you that this was a good idea?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ven? ¿No les dije que era buena idea?
 
 優夏は得意気に言った。%K%P
 Yuka says this with pride.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...dice Yuka, orgullosa.
 
 そう……。%W商店街へと至る途中、道の東側にあったこの堤防に、最初にのぼろうと言い出したのは優夏だった。%K%P
 That's right... On our way to the shopping district, Yuka suggested that we climb the bank on the east side of the road to see this sight.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... Íbamos camino del barrio comercial, y fue Yuka quien propuso subir a este terraplén, al este del camino.
 
 誠「ああ、確かにな」%K%P
 Yeah, you were right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, tenías razón.
 
 そう……。%W商店街へと至る途中、道の東側にあったこの堤防に、最初にのぼろうと言い出したのは優夏だった。%K
 That's right... On our way to the shopping district, Yuka suggested that we climb the bank on the east side of the road to see this sight.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... Íbamos camino del barrio comercial, y fue Yuka quien propuso subir a este terraplén, al este del camino.
 
 『ああ、確かにな』
 “Yeah, you were right.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Sí, tenías razón.”
 
 『そうかな〜』
 “You really think so?”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“¿Tú crees?”
 
 誠「ああ、確かにな」%K%P
 Yeah, you were right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, tenías razón.
 
 オレは素直にそう答える。%K%P
 I say this sincerely.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...le digo con sinceridad.
 
 確かに都会では、こんな美しい夕焼けを見ることはできないだろう。%K%P
 You're unlikely to see such a beautiful sunset in the city.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la ciudad no se ven atardeceres tan hermosos.
 
 久し振りに、胸に沁みる景色というものをオレは目にした。%K%P
 I haven't felt this moved by such a breathtaking scenery in a long time.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hacía mucho tiempo que no me conmovía tanto un paisaje.
 
 誠「そうかな〜」%K%P
 You really think so?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Tú crees?
 
 オレはアマノジャクにそう答える。%K%P
 I know she doesn't expect me to say that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...contesto, solo por llevarle la contraria.
 
 本当のところ、そこから望める景色はすばらしかった。都会では、こんな美しい夕焼けを見ることはできないだろう。%K%P
 Though to be honest, I'm utterly amazed. You're unlikely to see such a beautiful sunset in the city.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La verdad es que estoy maravillado. En la ciudad no se ven atardeceres tan hermosos.
 
 久し振りに、胸に沁みる景色というものをオレは目にした。%K%P
 I haven't felt this moved by such a breathtaking scenery in a long time.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hacía mucho tiempo que no me conmovía tanto un paisaje.
 
 誠「わざわざ、登るまでも無かったんじゃない？」%K%P
 We didn't have to go all the way here to see it, did we?
 CN PLACEHOLDER
 RU PLACEHOLDER
+No hacía falta subir hasta aquí para verlo, ¿no?
 
 ただ、……%Wその……%Wなんていうか、素直に『綺麗だ』と認めるのがシャクだったのだ。%K%P
 It's just... Um... I'd feel defeated if I were to admit that this is “pretty.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que... no sé... reconocer que es “hermoso” sería como admitir una derrota.
 
 もしかしたら、あのテニスの賭けに負けた悔しさを引きずっているのかもしれない。%K%P
 I guess it's because I'm still sore over losing that bet in tennis.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Supongo que todavía me duele haber perdido la apuesta del tenis.
 
 優夏「も〜、素直じゃないな〜……。%W%Wあ、ひょっとして勝負のこと、まだ根に持ってる？」%K%P
 Geez, you're not very honest... Ah, don't tell me you're still bummed out about the match?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay, qué poco sincero eres... Ah, ¿no me digas que todavía estás dolido por el partido?
 
 億彦「え？　何それ？　優夏ちゃん、勝負って何？」%K%P
 Huh? What's that? Yuka-chan, what match?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Cómo? ¿Qué partido, Yuka-chan?
 
 億彦が話に加わってくる。%K%N
 Okuhiko butts into our conversation.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...se mete Okuhiko.
 
 まずい……！　%W優夏にコテンパンに負かされたことなど、男として億彦には知られたくない。%K%P
 This is bad...! I don't want a guy like him to know that Yuka completely thrashed me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ay, no...! No quiero que un tipo como él sepa que Yuka me dio una paliza.
 
 優夏「それがねぇ〜……」%K%P
 Well, you see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que, verás...
 
 誠「なあ、優夏！　%W砂浜に降りよう！%Nずっとここで眺めているのもなんだしな！」%K%P
 Hey, Yuka! Let's go down to the beach! It'll be better than just watching from here the whole time!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, Yuka! ¡Vamos a bajar a la playa! ¡Es mucho mejor que quedarse mirando desde aquí!
 
 オレは２人の間に無理やり割って入る。%K%P
 I quickly interrupt her story.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...la interrumpo enseguida.
 
 優夏「え！？　%Wちょっと誠！%W　さっきまでは、どうでもいいような事言っていたくせに〜……」%K%P
 Huh!? Hold on, Makoto! You didn't care about it earlier...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Eh?! ¡Espera, Makoto! ¡Si hace un momento te daba igual...!
 
 誠「いやあ！　改めて見ると綺麗な夕焼けだよな！%Nさっきは勢いであんな事言っちゃったけど、こんな光景、都会じゃ拝めないよ。うん」%K%P
 I was wrong! Looking at it again, it's such a lovely sunset, isn't it? Those were just lies. Honestly, you can't find this sort of thing everywhere. Nope, not at all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Estaba equivocado! ¡Mirándolo bien, es un atardecer precioso! Lo de antes lo dije por decir. Algo así no se ve en cualquier parte. No, señor.
 
 優夏「だからってねぇ……」%K%P
 But...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero...
 
 優夏に反論する隙を与えないために、オレは一気にまくしたてることにした。%K%P
 In order to make sure Yuka doesn't object, I have to resort to flattery.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para que Yuka no me pueda contestar, tengo que recurrir a los halagos.
 
 誠「優夏が登ろうって言い出さなかったら、危うく見逃すところだったかもしれない。優夏のおかげだよ」%K%P
 Yuka, thank you. If you hadn't suggested we climb up here, then we might have overlooked this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Gracias, Yuka. Si no hubieras propuesto subir, nos lo habríamos perdido.
 
 優夏「そ、そうかな……」%K%P
 R-really...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿D-De verdad...?
 
 誠「そうだよ！　%Wせっかく、こんないい天気の日に海沿いまで来たんだから、これは見ておかないと……。きっとみんな感謝してるよ。%W%W%Nな、億彦？」%K%P
 Really! It's also finally gorgeous outside, and since we're right by the coast, we needed to see this... We're all grateful to you. Right, Okuhiko?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡De verdad! Hace un tiempo precioso, y estamos al lado de la costa, así que esto había que verlo... Todos te lo agradecemos. ¿Verdad, Okuhiko?
 
 億彦「え……%W%Wあ、ああ……」%K%P
 Huh... Y-Yeah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eh... S-Sí...
 
 優夏「そ、そこまで、大それた事やったわけじゃないんだけど……」%K%P
 I-It's not like I did anything special...
 CN PLACEHOLDER
 RU PLACEHOLDER
+T-Tampoco es que haya hecho nada especial...
 
 そうは言っているが、優夏はまんざらでもなさそうだ。%K%P
 She says that, but it's clear she's just being modest.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso dice, pero no parece nada molesta.
 
 誠「さっ、ここで立ち尽くしているのもなんだし、降りようか？」%K%P
 Well, let's not just stand here all day. Shall we go down?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, no nos vamos a quedar aquí todo el día. ¿Bajamos?
 
 優夏「……そうね」%K%P
 ... Good thinking.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Buena idea.
 
 優夏は機嫌を直したようだ。%K%P
 Yuka regains her cheerful spirits.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka recupera el buen humor.
 
 億彦は何か言いたげな様子だったが、この場の流れ上、さっきの話題をぶり返す気はないようだ。%K%P
 Okuhiko seems like he wants to say something, but as we've already switched topics, it seems he doesn't feel like going back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko parece querer decir algo, pero ya cambiamos de tema, y no se anima a volver al de antes.
 
 ……堤防の上から下の砂地までは、オレの身の丈の３分の２程度の高さがあった。%K%P
 ... The distance from the top of the embankment to the sandy bottom is about 2/3rds of my height.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...De lo alto del terraplén a la arena habrá unos dos tercios de mi estatura.
 
 その高低差などものともせず、優夏は軽々と砂浜に降り立った。%K%P
 Despite the height, Yuka easily gets down onto the beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero Yuka baja a la playa sin ninguna dificultad.
 
 オレと億彦も、その後に続く。%K%P
 Okuhiko and I go after her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko y yo vamos detrás de ella.
 
 ──が、その時！%K%P
 —Then, at that moment!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Y en ese momento...!
 
 背後に鈍い音を聞いて、オレはとっさに振り向いた。%K%P
 I hear a loud thud from behind me, causing me to turn around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oigo un golpe sordo a mis espaldas y me doy la vuelta.
 
 見ると、オレのすぐ後ろの砂地に、遙が尻もちをついている。%K%N
 On the sandy beach is Haruka, who has hit the ground.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es Haruka, que se cayó en la arena.
 
 どうやら着地に失敗して転んでしまったようだ。%K%P
 It seems that she messed up her landing and fell.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que cayó mal al saltar.
 
 きょとんとした遙の顔……何が起こったのかわかっていないのかもしれない。%K%P
 She looks confused... she might not understand what just happened.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está desconcertada... Creo que no entiende lo que acaba de pasar.
 
 オレは、そんな遙の脇に手を添え、慌てて彼女を抱き起こした。%K%P
 I walk over to Haruka's side, grab her hand, and then help her up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me acerco a ella, le tomo la mano y la ayudo a levantarse.
 
 誠「大丈夫か？」%K%P
 Are you all right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Estás bien?
 
 オレの問いかけに対し、遙は何事もなかったかのように素っ気無く『うん』とうなずいて見せた。%K%P
 As if nothing had happened, she gives me a curt nod in reply.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ella asiente, cortante, como si no hubiera pasado nada.
 
 けれど、そんなとぼけた表情を作りながらも、遙の瞳には確かな恥じらいの色が浮かんでいる。%K%N
 However, it's clear that Haruka is definitely embarrassed.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero se le nota que le da vergüenza.
 
 遙の頬がほのかに色づいて見えた。%K%P
 She's blushing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está toda roja.
 
 ……。%N…………。%N………………。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...%N...%N...
 
 いつの間にか、振り向いていたオレ。%K%P
 Before I know it, I've turned around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y sin darme cuenta, ya me di la vuelta.
 
 見ると、１人取り残された遙が、堤防の上にぽつんとたたずんでいる。%K%P
 I notice that Haruka is the only person still loitering around at the top of the bank.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La única que queda en lo alto del terraplén es Haruka.
 
 （……えっ？？？）%K%P
 (... Huh???)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...¿¿¿Eh???)
 
 今、オレは確かに遙を抱き起こした筈だ。%K%N
 Wait, didn't I just help her up?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un momento, ¿no la acabo de ayudar a levantarse?
 
 なのにどうしてまた、遙は堤防の上に立ってるんだ？%K%P
 So then why is she still there?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, ¿por qué sigue ahí arriba?
 
 コメカミがチリチリと熱くうずいた。%K%N
 I break into a sweat.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me entra un sudor frío.
 
 頭が混乱して、状況をうまく把握することが%Nできない。%K%P
 My head is racked with confusion from my inability to comprehend the situation.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me quedo confundido, sin entender nada.
 
 そうこうしている内に、遙はゆっくりとその体を折り曲げた。%K%P
 While this is happening, Haruka slowly doubles over.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mientras tanto, Haruka se inclina despacio.
 
 ヒザを丸め、両手を堤防の縁に添えたその姿勢から、次の彼女の行動を予想するのはたやすいことだった。%K%P
 She bends her knees and grips the edge of the embankment. Judging from her stance, I already know what's going to happen next.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dobla las rodillas y se agarra al borde del terraplén. Por la postura, ya sé lo que va a pasar.
 
 『遙！』%W%W……とオレが言う前に、既に彼女は宙を舞っていた。%K%N
 “Wait!”... Before I can warn her, she's already in midair.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“¡Espera!”... Pero, antes de que la pueda avisar, ya está en el aire.
 
 そして次の瞬間……%K%P
 And then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces...
 
 ……遙はバランスを崩し、砂地の上に尻もちをついた。舞い上がった砂埃が、音もなく虚空をさまよう。%K%P
 ... Haruka loses her balance and falls flat onto the beach. A cloud of dust soundlessly stirs up into the empty sky.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Haruka pierde el equilibrio y cae de lleno en la arena. Una nube de polvo se levanta sin ruido y se pierde en el aire.
 
 （この光景……）%K%P
 (This scene...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Esta escena...)
 
 （この光景は……%W%Wついさっき……%W%W確かに……）%K%P
 (This scene... definitely... happened a few seconds ago...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Esta escena... pasó... hace unos segundos... estoy seguro...)
 
 きょとんとした遙の顔。%K%N
 Haruka looks confused.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka está desconcertada.
 
 オレは反射的に、遙の脇に手を添え、彼女を抱き起こしていた。%K%P
 I walk over to her side, grab her hand, and help her up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me acerco a ella, le tomo la mano y la ayudo a levantarse.
 
 誠「大丈夫か？」%K%P
 Are you all right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Estás bien?
 
 と言った自分の言葉に、はっと息を呑む。%K%P
 I can't hide my shock.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No puedo disimular mi sorpresa.
 
 遙は素っ気無く『うん』とうなずきながらも、瞳には恥じらいの色を浮かべていた。%K%N
 Although Haruka gives a short nod, it's clear she's just trying to cover up her own embarrassment.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka asiente, cortante, pero está claro que solo quiere disimular la vergüenza.
 
 遙の頬がほのかに色づいて見える。%K%P
 I notice that she's blushing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me doy cuenta de que se puso roja.
 
 遙はその動揺を押し隠すかのように、足早にオレの脇をすり抜けて行った。%K%P
 As if trying to cover up her trembling, she quickly gets to her feet and moves past me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como para ocultar que está nerviosa, se levanta rápido y pasa de largo.
 
 ……オレはしばらくボウ然とその場に立ち尽くしていた。%K%P
 ... For a little while, I stand frozen in place, dumbfounded.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Yo me quedo un momento ahí petrificado, atónito.
 
 ──デジャヴ（既視感）？　%W%W違う……。%K%P
 —Was that déjà-vu? No...
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¿Fue un déjà vu? No...
 
 ある現象が起こった後に、それをあたかも以前経験したことがあるかのごとく錯覚してしまうのがデジャヴだ。%K%P
 That's the phenomenon where after an event occurs, you're under the delusion you've experienced that event before.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un déjà vu es cuando pasa algo, y luego tienes la ilusión de que ya lo habías vivido antes.
 
 これはそういった類のものでは決してない。%K%P
 But it definitely wasn't like that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero esto no fue eso.
 
 オレは確かに、遙が転ぶ前に遙が転ぶ姿を%N見たんだ。%K%P
 I saw Haruka fall before she actually did.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vi caerse a Haruka antes de que se cayera de verdad.
 
 遙を抱き起こす前に遙を抱き起こす光景を見たんだ。%K%P
 I saw myself helping her up before it really happened too.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y también me vi ayudándola a levantarse, antes de que pasara de verdad.
 
 （じゃあ、これは一体……？）%K%P
 (Then just what the hell was that...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Entonces, ¿qué diablos fue eso...?)
 
 ふと見上げれば、西の天空が赤黒く燃えていた。%K%N
 I quickly look up to see the red western skies are burning dark red.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Levanto la vista, y el cielo del oeste arde de rojo oscuro.
 
 渚に寄せる細波の音さえも、砕け散る怒涛の響きのように感じられた。%K%P
 The waves crash against the shore, bringing with them the echoes of the roaring ocean.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las olas que rompen en la orilla suenan como el rugido del mar.
 

@@ -2,1749 +2,2099 @@
 After getting that over with, I leave the harbor.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Resuelto eso, salgo del puerto.
 
 商店街の通りを足早に歩き、ルナビーチへと向かう。%K%P
 I quickly walk through the shopping district as I head towards Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cruzo a paso rápido el barrio comercial, camino de Lunabeach.
 
 と、その途中……。%K%P
 And, on the way...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y por el camino...
 
 電柱に貼られた１枚のチラシに、ふと目がとまった。%K%P
 A leaflet attached to a telephone pole catches my eye.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...me llama la atención un cartel pegado en un poste.
 
 上半分が破れていて、内容はよくわからない。%K%P
 The top half's been torn off, so I don't really know the details.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le arrancaron la mitad de arriba, así que no se entiende bien de qué es.
 
 ただ、下の方には……%K%P
 But on the bottom half is...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero en la mitad de abajo dice...
 
 『７月７日（日）──杜紀司祭』%K%P
 “July 7th (Sunday)—Mori-Ki-Shi Festival”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“7 de julio (domingo)―Festival Mori-Ki-Shi”.
 
 『ご家族お誘い合わせの上、ぜひ御参加ください』%K%P
 “Invite all of your family members, and please participate.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Los esperamos con toda la familia.”
 
 ……そう書かれていた。%K%P
 ... That's what's written.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Eso es lo que pone.
 
 （杜紀司祭%T030──ときつかさまつり、%T015か？）%K%P
 (“Mori-Ki-Shi Festival”—I think it should be pronounced “Tokitsukasa Festival”?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿“Festival Mori-Ki-Shi”...? ¿No se leerá “Festival Tokitsukasa”?)
 
 （……………………………………………）%K%P
 (...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...)
 
 （──えっ！？　──杜・紀・司？？？）%K%P
 (—What!? “Mori”, “Ki”, “Shi”???)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(―¡¿Eh?! ¿¿¿“Mori”, “Ki”, “Shi”???)
 
 すると突然！%K%P
 All of a sudden!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Y de repente...!
 
 優夏「とりゃぁ〜〜〜！」%K%P
 Toryaaa!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Toryaaa!
 
 ケタタマシイ叫び声を聞いて、オレは振り向いた。%K%P
 I hear a shrill shout, and turn around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oigo un grito agudo y me doy vuelta.
 
 優夏だった……。%K%P
 It's Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es Yuka...
 
 その辺の土産物屋で借りて来たのだろうか？　手にはオモチャの刀を握りしめていた。%K%P
 Was she at the nearby gift shop? In her hands, she clutches a toy sword.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Estaría en la tienda de recuerdos de al lado? Lleva en las manos una espada de juguete.
 
 優夏「父のカタキじゃ！　覚悟しろ！　バサァーーーッ！」%K%P
 This is revenge for my father! Prepare yourself! Yaaaaaah!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Por la venganza de mi padre! ¡Prepárate! ¡Yaaaaaah!
 
 誠「………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「ちょっとちょっとぉ？　『殺られたぁ〜』とか言ってよぉ」%K%P
 Hey, hey? This is the part where you say ‘I've been killed!’
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, oye, ahora es cuando tienes que decir ‘¡Me han matado!’.
 
 誠「………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「バサァーーーッ！」%K%P
 Yaaaaaaaaah!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Yaaaaaaaaah!
 
 誠「………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「ブワサァーーーッ！！」%K%P
 Hyaaaaaaaa!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Hyaaaaaaaa!!
 
 誠「………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「ぐさっ、ぐさっ、ぐさっ、ぐさっ……」%K%P
 Stab, stab, stab, stab...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pincha, pincha, pincha, pincha...!
 
 誠「ごめん、オレ急いでるからさ」%K%P
 Sorry, but I'm in a rush.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo siento, pero tengo prisa.
 
 優夏「待てぇ〜いっ！　この不死身のもののけめ！」%K%P
 Wait! I shall take away your immortality!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Espera! ¡Voy a quitarte la inmortalidad!
 
 誠「誰が不死身のっ…………」%K%P
 Who's immortal...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué inmortalidad...?
 
 誠「……不死身……%T015の……？」%K%P
 ... Immor... tal...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Inmor... talidad...?
 
 『ボクのなかに『死』は無い』%K%P
 “I have no ‘death’ in me.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“En mí no existe la ‘muerte’.”
 
 『だからボクは『死』なない』%K%P
 “That's why I won't ‘die’.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Por eso no ‘muero’.”
 
 『ボクは死なないし死ねない』%K%P
 “I won't die because I can't die.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“No voy a morir, porque no puedo morir.”
 
 『…………永遠に……………』%K%P
 “... I'll live forever...”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“...Voy a vivir para siempre...”
 
 優夏「キエ〜〜〜〜〜〜〜〜〜ッ！」%K%P
 KEEEEEEEEEEEH!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡KIAAAAAAAAAAAH!
 
 優夏「ぐさぐさっ、ぐさぐさっ……」%K%P
 Stab, stab, stab, stab...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pincha, pincha, pincha, pincha...!
 
 優夏「ぶすぶすっ、ぶすぶすっ……」%K%P
 Bleed, bleed, bleed, bleed...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sangra, sangra, sangra, sangra...!
 
 優夏「オリャァァァァァァァァッ！」%K%P
 ORYAAAAAAAAAAAAAA!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡ORYAAAAAAAAAAAAAA!
 
 ──ピタッ。%K%P
 —Thump.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Pum.
 
 優夏が振り上げた刀を、オレは右手でつかんだ。%K%P
 Yuka raises the sword overhead, but I grab it with my right hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka levanta la espada por encima de la cabeza, pero yo la detengo con la mano derecha.
 
 誠「わるい……ほんとに今、急いでるんだよ」%K%P
 Sorry... I really am in a rush right now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdona... Ahora de verdad tengo prisa.
 
 誠「だからまた今度……な？」%K%P
 I'll play along next time... okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Otro día juego contigo... ¿sí?
 
 優夏「もう、なによぉ……そんな怖い顔しちゃってさ」%K%P
 Geez, what is it with that scary face?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay, ¿a qué viene esa cara de miedo?
 
 優夏「ちょっとは乗ってくれたっていいのに……」%K%P
 You're a real killjoy, you know...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eres un aguafiestas, ¿sabes...?
 
 言いながら、すとんと刀を下ろす優夏。%K%P
 As she says this, she lowers the sword.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo dice y baja la espada.
 
 優夏「で、どこ行くつもりなの？　誠……」%K%P
 So, where do you plan on going?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y adónde vas?
 
 誠「いや、ちょっとな」%K%P
 Well, umm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pues, eh...
 
 優夏「あっ、ひょっとして、いづみさんのとこ？」%K%P
 Ah, are you going to see Izumi-san?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, ¿vas a ver a Izumi-san?
 
 誠「な、なんでだよ！　そんなわけないだろ！？」%K%P
 W-What!? There's no way that'd be it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Q-Qué?! ¡Claro que no!
 
 ──ぴとっ。%K%P
 —*Stab*!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡*Pic*!
 
 優夏「顔に、書いてあるよ？」%K%P
 It's written all over your face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se te nota en la cara.
 
 優夏が刀の先端を、オレのほほにつけた。%K%P
 Yuka lightly stabs my cheek with the tip of her sword.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka me pincha suavemente la mejilla con la punta de la espada.
 
 誠「おいっ、危ないだろ？」%K%P
 Hey, that's dangerous, you know!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, que eso es peligroso!
 
 誠「『人に刃物を向けるな』って、先生にそう習わなかったか？」%K%P
 Didn't your teacher ever tell you not to point sharp objects at people?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No te enseñó tu profesora que no hay que apuntar a la gente con cosas puntiagudas?
 
 軽く、刀を払いのけるオレ。%K%P
 I lightly brush the sword aside.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aparto la espada con la mano.
 
 優夏「『先生』って、いづみさんのこと？」%K%P
 When you say ‘teacher’, are you thinking of Izumi-san?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Con ‘profesora’ te refieres a Izumi-san?
 
 誠「違うよ！」%K%P
 No!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No!
 
 誠「なんでみんなして、そうやって……」%K%P
 Why is everyone saying things like that...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué todo el mundo me dice lo mismo...?
 
 優夏「だって、アヤシイもん……いづみさんと誠」%K%P
 Because, the two of you... are suspicious.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque ustedes dos... son sospechosos.
 
 優夏「なんだか２人して、みんなに隠し事してるみたいだし……」%K%P
 It's like you two are keeping a secret from the rest of us...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que nos ocultan algo a los demás...
 
 誠「そ、そんなことっ」%K%P
 Th-That's not-
 CN PLACEHOLDER
 RU PLACEHOLDER
+E-Eso no es―
 
 優夏「図星、でしょ？」%K%P
 Hit the nail right on the head, didn't I?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Di en el clavo, ¿verdad?
 
 （ったく、厄介なやつに捕まっちまったなぁ）%K%P
 (Damn, to think we'd be suspected by her of all people...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Diablos, y que justo ella sospeche de nosotros...)
 
 誠「ん？　あれ？」%K%P
 Huh? Wait a minute...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? Un momento...
 
 誠「そういや優夏、なんでこんなとこにいるんだ？」%K%P
 Yuka, what are you doing here in the first place?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka, para empezar, ¿qué haces tú aquí?
 
 誠「みんなとテニスに行ったんじゃ？」%K%P
 Weren't you playing tennis with the others?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No estabas jugando al tenis con los demás?
 
 優夏「ま〜たそうやって、すぐごまかそうとするんだからぁ」%K%P
 See, you're dodging the question yet again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ves? Ya estás cambiando de tema.
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「まっ、別にいいけどね」%K%P
 Well, I don't really care.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, la verdad es que me da igual.
 
 優夏「私はね？　くるみちゃんと一緒に買い物に来たの」%K%P
 I went shopping here with Kurumi-chan.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vine de compras con Kurumi-chan.
 
 優夏「朝からずっとテニスやってたから、なんだか疲れちゃって……」%K%P
 We've been playing tennis all morning, so we're a bit tired...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llevábamos toda la mañana jugando al tenis y estábamos un poco cansadas...
 
 誠「くるみと、一緒に？」%K%P
 You're with Kurumi?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Estás con Kurumi?
 
 そう言って、キョロキョロとあたりを見回した。%K%P
 My eyes scan the area.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro a mi alrededor.
 
 優夏「たぶん、その辺のお店にいるんじゃないかな？」%K%P
 She's probably in one of the shops around here.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estará en alguna de las tiendas de por aquí.
 
 優夏「さっきまで２人で、チャンバラごっこして遊んでたから」%K%P
 Up until just now, we were having a make-believe sword fight.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hasta hace un momento estábamos jugando a los espadachines.
 
 誠「ふーん」%K%P
 Hmm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vaya...
 
 マズイなぁ……マズイぞ？%K%P
 This... this is bad, isn't it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esto... es un problema, ¿no?
 
 これじゃルナビーチに行っても、すぐにくるみが帰って来てしまうかもしれない。%K%P
 Even if I get to Lunabeach now, Kurumi might come back soon.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque vaya ahora a Lunabeach, Kurumi podría volver en cualquier momento.
 
 計画は、断念せざるを得ないか……。%K%P
 Should I just give up on the plan for now...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Será mejor dejarlo por ahora...?
 
 優夏「あっ、そうだ！」%K%P
 Oh, that's right!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah, es verdad!
 
 優夏「誠に、いいもの見せてあげよっか？」%K%P
 Makoto, wanna see something good?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto, ¿quieres ver una cosa?
 
 誠「……えっ？　……いいもの？」%K%P
 ... Huh? ... Something good?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh? ...¿Qué cosa?
 
 優夏「さっきね？　そこのオミヤゲ屋さんで見つけたの♪」%K%P
 Earlier, I found this in that gift shop over there♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo encontré hace un rato en esa tienda de recuerdos♪
 
 優夏「ジャ〜ン♪」%K%P
 Ta-da♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Tarán!♪
 
 優夏がポケットの中から取り出したもの……%K%N
 Yuka takes something out of her pocket...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka se saca algo del bolsillo...
 
 ……それは太った猫のキーホルダーだった。%K%P
 ... It's the fat cat key chain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Es el llavero del gato gordo.
 
 優夏「かわいいでしょ？」%K%P
 Isn't it cute?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿A que es lindo?
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「あげないよ？」%K%P
 I'm not giving it to you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No te lo voy a dar.
 
 誠「だから『要らない』って言っただろうが！　前にも……」%K%P
 I'm telling you, I don't need it! Last time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Que no lo quiero! La vez pasada...
 
 優夏「……前にも？」%K%P
 ... Last time?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿La vez pasada?
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「………？」%K%P
 ...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...?
 
 誠「えっ？　なになに？　何かオレ、変なこと言った？」%K%P
 Huh? What is it? Did I say something weird?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Qué pasa? ¿Dije algo raro?
 
 優夏「『前にも』って言った」%K%P
 You said ‘last time’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dijiste ‘la vez pasada’.
 
 誠「前にも？　前にも？　そんなことオレ、ひとことも言ってないぞ？」%K%P
 Last time? Last time? You must have misheard me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿La vez pasada? ¿Qué vez pasada? Habrás oído mal.
 
 誠「オレはただ『まゆ毛ボーン』って言っただけだ」%K%P
 What I said was ‘Lash Lines’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo que dije fue ‘la res pesada’.
 
 優夏「……は、はい？」%K%P
 ... H-Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿...E-Eh?
 
 誠「ほらっ、この猫……心なしかまゆ毛がボーンと伸びてるだろ？」%K%P
 You see, it's this cat... It has these huge eyelashes and other lines like it, doesn't it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que mira este gato... Está tan gordo que parece una res, ¿no?
 
 優夏「そ、そうかなぁ？」%K%P
 Y-You think so?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿T-Tú crees?
 
 誠「そうだよ。少なくともオレにはそう見えた」%K%P
 That's right. At the very least, that's what it seems like to me. That's why I nicknamed it ‘Lash Lines’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro. Al menos, a mí me lo parece. Por eso le puse de apodo ‘Res Pesada’.
 
 優夏「うーん……まゆ毛ねぇ……」%K%P
 Hmm... eyelashes, huh...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Una res...
 
 つぶやきながら、優夏は手の平のキーホルダーをまじまじと見つめていた。%K%P
 As she mutters this, Yuka stares at the key chain in her palm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka se queda mirando el llavero en la palma de su mano.
 
 誠「だから、今日からこの猫の名前は『ボンちゃん』だ」%K%P
 Therefore, from today onwards, this cat's name shall be ‘Lashy’!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que, de hoy en adelante, ¡este gato se llamará ‘Resi’!
 
 優夏「ボンちゃん！？　ダメだよ、そんなの！」%K%P
 Lashy!? That's a stupid name!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Resi?! ¡Qué nombre más tonto!
 
 優夏「もうちゃ〜んとかわいい名前、つけてあるんだから！」%K%P
 It needs a cuter name than that!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Necesita un nombre más lindo!
 
 誠「かわいい名前、ってもしかして……」%K%P
 A cute name. Then how about...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un nombre lindo... ¿Y qué tal...?
 
 誠「『ニンニンなんとか』っていう、あれのことか？」%K%P
 ‘Nin Nin Whatever’, or something like that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿‘Nin Nin No-sé-qué’, o algo así?
 
 優夏「は？　なにそれ？」%K%P
 Huh? What's that supposed to be?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Y eso qué es?
 
 誠「えっ？　違うの？」%K%P
 Huh? Was it weird?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Es raro?
 
 優夏「全然違うよぉ〜」%K%P
 It's completely weird!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es rarísimo!
 
 優夏「だいいち、かわいくないし……そんな名前……」%K%P
 In the first place, that name... isn't cute...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y además, ese nombre... no es nada lindo...
 
 『って、お前が付けたんだろが！』%K%P
 “Hey, you're the one who came up with it, aren't you!?”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“¡Oye, si se lo pusiste tú!”
 
 と言いたい気持ちを、ぐっとこらえつつ……%K%P
 I wish I could say that out loud, but I resist the urge...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ojalá pudiera decírselo, pero me aguanto...
 
 誠「じゃあ、なんて名前なんだよ？」%K%P
 Then what name do you have in mind?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, ¿tú qué nombre le pondrías?
 
 優夏「ふふ〜ん♪　この猫の名前はぁ……」%K%P
 Heh heh♪ This cat's name is...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Je, je!♪ Este gato se llama...
 
 優夏「『シュレッド』くん♪」%K%P
 ‘Schrödy’♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡‘Schrödy’!♪
 
 誠「しゅれっどぉ〜？」%K%P
 Schrödy?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Schrödy?
 
 優夏「そう。くるみちゃんが、付けてくれたんだよ？」%K%P
 Yeah. Kurumi-chan picked that out.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Se lo puso Kurumi-chan.
 
 優夏「『カンタンアイランド』っていうマンガに、そういう名前の猫が出て来るんだって」%K%P
 It's the name of the cat in the manga ‘Vain Island’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es el nombre del gato que sale en el manga ‘Isla Vana’.
 
 誠「カンタン……アイランド……」%K%P
 Vain... Island...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Isla... Vana...
 
 優夏「誠、読んだことあるの？」%K%P
 Makoto, have you ever read it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto, ¿lo has leído?
 
 誠「いや……聞いたことなら……」%K%P
 No... but I've heard of it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... pero me suena...
 
 優夏「私も、読んだことないからよくわからないんだけど、どうやらその猫と、このキーホルダーが、すごく似てるらしくって」%K%P
 I've not read it either, so I don't know that much, but apparently, that cat and this key chain look very similar.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo tampoco lo he leído, así que no sé mucho, pero parece que ese gato y este llavero son igualitos.
 
 誠「まさか……シュレディンガーの、猫？」%K%P
 It couldn't be... Schrödinger's cat?
 CN PLACEHOLDER
 RU PLACEHOLDER
+No será... ¿el gato de Schrödinger?
 
 優夏「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 誠「そのマンガに『シュレディンガーの猫』って話が、出て来るんじゃないのか？」%K%P
 Does that manga feature ‘Schrödinger's cat’?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿En ese manga sale el ‘gato de Schrödinger’?
 
 誠「それで、登場する猫の名前がシュレッド……」%K%P
 After all, it has a cat in it named ‘Schrödy’...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque, si el gato se llama ‘Schrödy’...
 
 優夏「あれっ？　なんで知ってるの？　今『読んだことない』って言ってたくせに……」%K%P
 Huh? How did you know that? I thought you just said you haven't read it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Y tú cómo lo sabes? ¿No decías que no lo habías leído...?
 
 誠「やっぱり……」%K%P
 As I thought...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me lo imaginaba...
 
 優夏「くるみちゃんの話によると、そのマンガのテーマが『シュレディンガーの猫』なんだって」%K%P
 According to Kurumi-chan, the theme of that manga is ‘Schrödinger's cat’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Según Kurumi-chan, ese manga trata del ‘gato de Schrödinger’.
 
 優夏「面白そうだから、今度読んでみようかなぁ〜とか思ってるんだけど」%K%P
 It sounds interesting, so I'm thinking of giving it a read the next chance I get.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Suena interesante, así que lo voy a leer en cuanto pueda.
 
 誠「面白そう、って……じゃあ優夏、知ってるのか！？　『シュレディンガーの猫』が、どんな話なのか！？」%K%P
 ‘Interesting’... Then you know what it is!? What's ‘Schrödinger's cat’!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Interesante’... ¡¿Entonces tú sabes qué es?! ¡¿Qué es el ‘gato de Schrödinger’?!
 
 優夏「えっ？　知らないの？　誠……」%K%P
 Huh? Makoto, you don't know what it is...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? Makoto, ¿no sabes qué es...?
 
 誠「あ、ああ……」%K%P
 N-No, I don't...
 CN PLACEHOLDER
 RU PLACEHOLDER
+N-No, no lo sé...
 
 優夏「なんかよくわかんないなぁ〜」%K%P
 I don't get you〜
 CN PLACEHOLDER
 RU PLACEHOLDER
+No te entiendo〜
 
 優夏「『カンタンアイランド』は知ってるのに『シュレディンガーの猫』は知らないんだ？」%K%P
 Even though you know what ‘Vain Island’ is, you don't know what ‘Schrödinger's cat’ is?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Conoces ‘Isla Vana’ y no sabes qué es el ‘gato de Schrödinger’?
 
 誠「もうそんなことはどうでもいいから、早く教えてくれよ！」%K%P
 That doesn't matter, just hurry up and tell me!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Eso no importa, dímelo de una vez!
 
 優夏「ほへ？　なにを？」%K%P
 Huh? Tell you what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Que te diga qué?
 
 誠「だからぁ！　『シュレディンガーの猫』の話だよ！！」%K%P
 About ‘Schrödinger's cat’, of course!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Lo del ‘gato de Schrödinger’, qué va a ser!!
 
 優夏「っ！　もうっ！　怒鳴らなくてもいいでしょ！？」%K%P
 Geez! There's no need to shout, is there!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ay! ¡No hace falta que grites!
 
 誠「お前がすっとぼけてるから怒鳴ったんだろうが！」%K%P
 I'm shouting because you're being so thickheaded!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Grito porque no me entiendes!
 
 優夏「あっ……ああっ……よくないなぁ〜、その態度」%K%P
 Ah... Aah... I don't like that attitude of yours.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... Aah... No me gusta ese tonito.
 
 優夏「それが人にモノを頼むときの態度かしらぁ〜？」%K%P
 Is that the attitude you take when you ask someone a favor?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Así es como le pides un favor a alguien?
 
 誠「………………………………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「なんなら帰っちゃってもいいんですけどねぇ〜」%K%P
 In that case, you should just go back to where you came from!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Si vas a ponerte así, ya puedes irte por donde viniste!
 
 誠「わかったよ、悪かった、申し訳ありませんでした」%K%P
 All right, I'm sorry. Forgive me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está bien, lo siento. Perdóname.
 
 誠「謝るから教えて下さい、川島さん」%K%P
 I apologized, so please tell me, Kawashima-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya me disculpé, así que explíquemelo, por favor, Kawashima-san.
 
 優夏「トリャァァァァァァァァッ！」%K%P
 TORYAAAAAAAAA!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡TORYAAAAAAAAA!
 
 優夏「ぐさぐさっ、ぐさぐさっ……」%K%P
 Stab, stab, stab, stab...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pincha, pincha, pincha, pincha...!
 
 優夏「バサーーーーーーーーーッ！」%K%P
 YAAAAAAAAAAAAAAAH!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡YAAAAAAAAAAAAAAAH!
 
 何だか知らんが突然、優夏はオレの体を斬りつけてきた。%K%P
 For some reason, Yuka suddenly stabs me with the toy sword.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin venir a cuento, Yuka me ataca de repente con la espada de juguete.
 
 誠「わあ、痛いいい」%K%P
 Owwwwwww!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Aaaaaaaay!
 
 誠「殺られたあああ」%K%P
 I've been killed!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Me han matado!
 
 誠「助けてええええ」%K%P
 Save meeeeeeee!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Socorroooooooo!
 
 迫真の演技で、もだえ苦しむオレ。%K%P
 I play around, groaning in fake agony.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le sigo el juego y finjo agonizar.
 
 誠「な？　これでいいだろ？」%K%P
 Well? Was that satisfactory?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y? ¿Satisfecha?
 
 優夏「う〜ん……まあ、よしとしよう」%K%P
 Hmm... well, it's good enough.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Bueno, te lo paso.
 
 そう言って、優夏は刀をひと振りし、腰に当てたサヤにしまった。%K%P
 Yuka says this, swings the sword once, and sheathes it in a scabbard on her back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka da un tajo al aire y guarda la espada en la funda que lleva a la espalda.
 
 誠「で？　『シュレディンガーの猫』って、なんなんだ？」%K%P
 So? What's ‘Schrödinger's cat’?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y bien? ¿Qué es el ‘gato de Schrödinger’?
 
 優夏「それはズバリ！」%K%P
 That's obvious!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pues está claro!
 
 優夏「──シュレディンガー地方特産の猫のこと！」%K%P
 —They're a species of cats that come from the Schrödinger providence!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Es una raza de gatos de la provincia de Schrödinger!
 
 優夏「イリオモテ山猫の遠い親戚、という噂もあったりなかったり……」%K%P
 It's rumored that they're distant relatives of the Iriomote wildcat...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se rumorea que son parientes lejanos del gato montés de Iriomote...
 
 誠「マ、マジで？」%K%P
 A-Are you serious?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿E-En serio?
 
 優夏「と言うのは冗談でぇ〜」%K%P
 Nope! Just kidding!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No! ¡Es broma!
 
 （こ、こいつぅ……）%K%P
 (D-Damn you...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(M-Maldita...)
 
 優夏「いい？　１度しか説明しないから、ちゃ〜んと聞いててね♪」%K%P
 Okay? I'm only going to explain this once, so listen carefully♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Listo? Lo voy a explicar una sola vez, así que escucha bien♪
 
 優夏「あれぇ〜？　誠くん、肩が微妙ぉ〜に震えてるけど、大丈夫かなぁ〜？」%K%P
 Huh〜? Makoto-kun, your shoulders are trembling ever so slightly. You okay〜?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh〜? Makoto-kun, te tiemblan un poquito los hombros. ¿Estás bien〜?
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「うん♪　大丈夫みたいね♪」%K%P
 Yep♪ You seem okay♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí♪ Parece que estás bien♪
 
 優夏「それじゃあ、えーっと、どこから説明しようかなぁ」%K%P
 Well then, umm, where do I begin?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, a ver, ¿por dónde empiezo?
 
 優夏「まずぅ……」%K%P
 First...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Primero...
 
 優夏「シュレディンガーっていうのは、波動力学を生み出したオーストリアの理論物理学者のこと」%K%P
 Schrödinger was an Austrian theoretical physicist who created wave mechanics.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Schrödinger era un físico teórico austriaco que creó la mecánica ondulatoria.
 
 優夏「原子内の電子運動を表わす波動方程式を導いてっ」%K%P
 He developed a wave equation to describe the movement of electrons within atoms-
 CN PLACEHOLDER
 RU PLACEHOLDER
+Formuló una ecuación de onda que describe el movimiento de los electrones dentro del átomo―
 
 誠「ちょっと待った！」%K%P
 Hold on!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Espera!
 
 優夏「ん？」%K%P
 Hmm?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Hmm?
 
 誠「今んとこ理解できてないと……この先ヤバイ？」%K%P
 I can't understand any of that stuff... Is it going to get more complicated from here on out?
 CN PLACEHOLDER
 RU PLACEHOLDER
+No entiendo nada... ¿Se va a complicar todavía más?
 
 優夏「う〜ん……平気かな？」%K%P
 Hmm... are you going to be okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... ¿Vas a poder?
 
 優夏「まあ要するに、シュレディンガーって人は、結構有名な物理学者だってこと」%K%P
 Well, in short, Schrödinger was a very famous physicist.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, en pocas palabras, Schrödinger era un físico muy famoso.
 
 優夏「それだけ頭に入れとけば、たぶん問題無いでしょう」%K%P
 If you keep that much in mind, you'll probably be okay.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con que te acuerdes de eso, basta.
 
 誠「おしっ、わかった。……じゃあ、続けてくれ」%K%P
 Okay, got it... Then please continue.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está bien, entendido... Sigue, por favor.
 
 優夏「でぇ、この物理学者の作った話が『シュレディンガーの猫』ってわけ」%K%P
 And so, it was he who came up with the story of ‘Schrödinger's cat’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pues él fue quien ideó la historia del ‘gato de Schrödinger’.
 
 優夏「最初に注意しとくけど、これはあくまで架空の話だからね？」%K%P
 I'll have you know that the following story is completely fictional.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te aviso que lo que voy a contarte es completamente ficticio.
 
 優夏「『もしこうだったら？』って疑問を示すことが、この話の目的だから」%K%P
 Its purpose is to propose a ‘what if?’ problem.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es solo un problema del tipo ‘¿y si...?’.
 
 誠「うん、それで？」%K%P
 All right, so what is it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+De acuerdo, ¿y cómo es?
 
 優夏「話の内容を簡単に説明すると……」%K%P
 The details of the story are simple to explain...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La historia, en sí, es muy sencilla...
 
 優夏「まず、用意するものはぁ〜」%K%P
 First are the provisions.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Primero, hay que preparar unas cosas.
 
 優夏「猫１匹」%K%P
 You need one cat.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un gato.
 
 優夏「毒ガスの入ったビンを１本」%K%P
 One bottle filled with poison gas.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una botella llena de gas venenoso.
 
 優夏「防音処置をほどこした、完全に密封できる箱が%N１つ」%K%P
 A soundproof, completely hermetically sealed box.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una caja insonorizada y totalmente hermética.
 
 優夏「それから、放射性物質を少々」%K%P
 After that, a little bit of radioactive material.
 CN PLACEHOLDER
 RU PLACEHOLDER
+También, un poquito de material radiactivo.
 
 優夏「最後に、α粒子を検出することができる『ロボットくん』１台」%K%P
 Lastly, you need a robot that can detect α particles.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y, por último, un robot capaz de detectar partículas α.
 
 誠「あるふぁあ粒子、って？」%K%P
 Alpha particles?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Partículas alfa?
 
 優夏「う〜ん……ヘリウムの原子核のことなんだけどぉ……」%K%P
 Hmm... they're particles identical to a helium nucleus...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Son partículas idénticas al núcleo del helio...
 
 優夏「まっ、難しい話は抜きにして、ただのちっちゃいちっちゃい粒のことだって、思っといて？」%K%P
 Well, let's leave out the complicated stuff. Just think of them as these itty bitty particles.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, dejemos lo complicado. Imagínate unas partículas muy, muy chiquititas.
 
 優夏「放射性物質からびよよよよぉ〜んと飛び出して来るのが、このちっちゃい粒……α粒子なの」%K%P
 These itty bitty particles come flying out from the radioactive material... Those are α particles.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esas partículas tan chiquititas salen volando del material radiactivo... Y esas son las partículas α.
 
 誠「ふ〜ん……」%K%P
 Hmm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vaya...
 
 誠「猫、毒ガス、箱、放射性物質と検出ロボット、かぁ……」%K%P
 So you need a cat, poison gas, a box, radioactive material, and a robot that can detect radioactive material...
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea, un gato, gas venenoso, una caja, material radiactivo y un robot que detecta la radiación...
 
 優夏「うん。……そしたら次にぃ〜」%K%P
 Right... Then it's time for the next step.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... Y ahora, el siguiente paso.
 
 優夏「用意したものを全部、箱の中に入れてフタをします」%K%P
 Put all of the provisions in the box, and close the lid.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Metes todo eso en la caja y cierras la tapa.
 
 優夏「はいっ……これで準備完了！」%K%P
 All right... With this, the preparations are complete!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Listo... ¡Con esto ya está todo preparado!
 
 優夏「と、言いたい所だけど、これだけじゃあ何にも起こるわけがないよね？」%K%P
 Or so I'd like to say, but there's no way anything will happen if this is all you do.
 CN PLACEHOLDER
 RU PLACEHOLDER
+O eso me gustaría decir, pero así como está no va a pasar nada.
 
 誠「まあ、そうだろうなぁ……」%K%P
 Well, that's true...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, eso es verdad...
 
 優夏「そこでこれから、この材料を使って、ある実験装置を作ることにします」%K%P
 And so, from now on, you decide to use these materials to create a certain experimental device.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que con todo eso hay que construir un dispositivo experimental.
 
 優夏「装置の仕組みは、いたってシンプル」%K%P
 The structure of the device is simple.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La estructura es muy simple.
 
 優夏「箱の中にある放射性物質から、α粒子がびよよよよぉ〜んと飛び出たら……」%K%P
 If α particles come flying out from the radioactive material in the box...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si dentro de la caja el material radiactivo suelta partículas α...
 
 優夏「検出ロボット『信くん１号』が、それを感知して……」%K%P
 The detection robot—let's call him ‘Beli-kun Unit 1’—perceives the particles...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...el robot detector, vamos a llamarlo ‘Beli-kun 1’, las percibe...
 
 優夏「毒ガスの入ったビンをパリィ〜〜〜ンッ！と割っちゃう仕組みです」%K%P
 And then releases a mechanism that makes the glass bottle with the poison gas go *craaaaaaaack* by breaking it apart.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...y activa un mecanismo que rompe la botella de vidrio con el gas venenoso: ¡*craaaaaaaaac*!
 
 誠「でもそんなことしたら、箱の中に毒ガスが充満して……」%K%P
 But if that happens, then the box would be filled with poison gas...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero entonces la caja se llenaría de gas venenoso...
 
 優夏「そう！　そのとおり！」%K%P
 Yes! That's right!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sí! ¡Eso es!
 
 優夏「箱はピッチリと密封されてるから、猫は逃げることもできずに……」%K%P
 But because the box is tightly and hermetically sealed, the cat can't escape...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y como la caja está cerrada herméticamente, el gato no puede escapar...
 
 優夏そう言って、お手手のシワとシワを合わせた。%K%P
 As Yuka says this, she brings her hands together.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka junta las manos.
 
 なぁ〜むぅ〜。%K%P
 It's like she's praying for the soul of the cat.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como si rezara por el alma del gato.
 
 誠「う〜ん……でもそれって結局は『α粒子が出ると猫が死ぬ』って、ただそれだけのことなんじゃないのか？」%K%P
 Hmm... but in the end, isn't all that this shows is ‘When the α particles are released, the cat dies’?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Pero, al final, ¿todo eso no es más que ‘si salen partículas α, el gato se muere’?
 
 優夏「まあ、簡単に言っちゃうとね？」%K%P
 Well, that may be putting it simply.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, en pocas palabras, sí.
 
 優夏「だけどぉ、ここで一番大事なのは、猫も信くん１号も、密封された箱の中に入ってるってことなの」%K%P
 However, the most important thing is that the cat and Beli-kun Unit 1 are put inside the hermetically sealed box.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero lo más importante es que el gato y Beli-kun 1 están dentro de una caja hermética.
 
 優夏「ってことはぁ、外側から見てるだけの観察者には……」%K%P
 Which means that the observers can only see the box's exterior...
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea que quien observa solo puede ver la caja por fuera...
 
 優夏「いつα粒子が出たのかもわからないし……」%K%P
 So they also don't know when the α particles were released...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sabe cuándo salieron las partículas α...
 
 優夏「いつビンが割れたのかもわからないし……」%K%P
 They also don't know when the glass bottle broke...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...ni tampoco cuándo se rompió la botella...
 
 優夏「いつ猫が死んでしまったのかもわからない、ってことになるでしょ？」%K%P
 Which means they also don't know when the cat died, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es decir, tampoco sabe cuándo murió el gato, ¿no?
 
 誠「……うん」%K%P
 ... Right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí.
 
 優夏「ではここで、誠くんに問題です」%K%P
 Well then, let me ask you a question, Makoto-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pues ahora le hago una pregunta, Makoto-kun.
 
 優夏「もしも今、目の前にそういう実験装置があったとしたら、箱の中の猫は、生きてるでしょうか？　死んでるでしょうか？」%K%P
 If such an experimental device was before your eyes right now, would the cat in the box be alive? Or would it be dead?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si tuvieras ese dispositivo delante ahora mismo, el gato de la caja, ¿estaría vivo? ¿O estaría muerto?
 
 優夏「もちろん、箱に触れてはいけないものとします」%K%P
 Of course, you can't touch the cat.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por supuesto, al gato no se le puede tocar.
 
 誠「そんなの、わかるわけないだろ？」%K%P
 There's no way I could know it then, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces es imposible saberlo, ¿no?
 
 誠「箱には防音処置がほどこされてるし、触ってもいけないんだったら、猫の生死なんかわかるわけがない！」%K%P
 The box is soundproof, so if I can't touch the cat, there's no way I can know whether it's dead or alive!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡La caja está insonorizada, así que, si no puedo tocarlo, no hay forma de saber si está vivo o muerto!
 
 優夏「……………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「あっ……でも、待てよ……」%K%P
 Ah... but wait...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... pero espera...
 
 誠「結局、猫の生死はα粒子が出たかどうかにかかってるんだから、少なくともそれがわかれば、推測することはできるかもしれない」%K%P
 In the end, the cat's life or death status is affected by whether or not the α particles are emitted, so if I knew that at the very least, then I might be able to make a guess.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al final, que el gato viva o muera depende de si salen o no las partículas α. Si supiera eso, a lo mejor podría deducirlo.
 
 誠「つまり、放射性物質から『いつα粒子が出るのか？』……それを予測することができれば、猫の生死もわかるんじゃないかな？」%K%P
 In other words ‘When did the radioactive material emit α particles?’... If I can predict that, then I could also tell the cat's life or death status, couldn't I?
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea, ‘¿cuándo suelta partículas α el material radiactivo?’... Si puedo predecir eso, también sabré si el gato está vivo o muerto, ¿no?
 
 優夏「いやぁ〜ん♪　すっごぉ〜い♪　あったまいい〜♪」%K%P
 Wow〜♪ Amazing〜♪ You're a smart boy〜♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Guau〜!♪ ¡Muy bien〜!♪ ¡Qué listo〜!♪
 
 言いながら、優夏はサヤから刀を抜いて、オレの頭をペシペシとたたいた。%K%P
 As she says this, Yuka draws the sword out of her sheath and whacks me on the head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka saca la espada de la funda y me da un golpe en la cabeza.
 
 優夏「そうなのっ！」%K%P
 That's right!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Exacto!
 
 優夏「いつα粒子が出るのかがわかれば、猫が死んでるかどうかも必然的にわかるのっ！」%K%P
 If you know when the α particles were emitted, then you'll also inevitably know whether or not the cat is dead!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Si sabes cuándo salieron las partículas α, sabes también, sin falta, si el gato está muerto o no!
 
 優夏「──ところがぁぁぁっ！！」%K%P
 —HOWEVERRRRRRRR!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¡PEROOOOOOOOOO!!
 
 優夏「このα粒子っていうのはものすごぉ〜〜〜くちっちゃい粒だから……」%K%P
 These α particles are increeeeeeeedibly tiny particles...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las partículas α son unas partículas chiquitiiiiiiiísimas...
 
 優夏「私達が日常的に経験するような物理法則では、その運動を理解することはできないのよぉ！」%K%P
 So based on the laws of physics we experience in our daily lives, it's impossible to understand their movements!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Y con las leyes de la física de la vida diaria es imposible entender cómo se mueven!
 
 誠「？？？？？？？」%K%P
 ???????
 CN PLACEHOLDER
 RU PLACEHOLDER
+???????
 
 優夏「う〜ん、なんて説明すればいいのかなぁ〜……」%K%P
 Hmm, how do I explain this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm, ¿cómo te lo explico...?
 
 優夏「要するにね？　α粒子がいつ出るのかは、確率的にしかわからないってことなんだけどぉ」%K%P
 In short, the time when the α particles will be released is probabilistic, and can't be known.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En pocas palabras, el momento en que salen las partículas α es cuestión de probabilidad. No se puede saber.
 
 誠「……………………だから？」%K%P
 ... So?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Y?
 
 優夏「だからぁ、結局、猫の生死も確率的にしか判断できない……それがさっきの問題の、答なの」%K%P
 So in the end, the cat's life and death status also can only be judged probabilistically... That's the answer to the earlier question.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pues que, al final, si el gato está vivo o muerto también es cuestión de probabilidad... Esa es la respuesta a la pregunta de antes.
 
 誠「……？」%K%P
 ...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...?
 
 優夏「例えば、もしも仮に、α粒子が放出される可能性が５０％だったとしたら……」%K%P
 For example, let's say, for argument's sake, if the probability of the α particles being released is 50％...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por ejemplo, supongamos que la probabilidad de que salgan partículas α es del 50％...
 
 優夏「箱の中の猫は、半分は死んでるっぽい猫で、半分は生きてるっぽい猫、ってことになるでしょ？」%K%P
 That means that the cat in the box is half dead-ish and half alive-ish, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso quiere decir que el gato de la caja está medio muerto y medio vivo, ¿no?
 
 誠「そうかぁ？」%K%P
 You think so?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eso crees?
 
 誠「現実的に考えれば、猫の生死は０％か１００％……絶対に、生きてるか死んでるか、そのどっちかなわけだし」%K%P
 If you hink about it realistically, the cat's life or death status is either 0％ or 100％... It's either dead or alive.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si lo piensas de forma realista, o es 0％ o es 100％... O está muerto, o está vivo.
 
 優夏「それが、そうじゃないんだなぁ〜」%K%P
 That's not what I mean.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es eso lo que quiero decir.
 
 優夏「そこがこの話のオモシロイところなのよぉ」%K%P
 This is the interesting part of this story.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aquí viene lo interesante.
 
 誠「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 優夏「さっきも言ったけど、α粒子がいつ出るのかは、確率的にしかわからないの」%K%P
 I said this earlier, but the time when the α particles will be emitted is probabilistic, and therefore unknown.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como te dije, el momento en que salen las partículas α es cuestión de probabilidad, y no se puede saber.
 
 優夏「最終的に、放出されたのかどうかは、観測してみるまでわからない」%K%P
 In the end, whether they were emitted or not is something that is unknown until it's observed.
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea que no se sabe si salieron o no hasta que alguien lo observa.
 
 優夏「観測する前のα粒子は、放出された状態と放出されてない状態が、その瞬間、ともに『共存』してるってわけ」%K%P
 In conclusion, in that instant before they are observed, the state where the α particles were emitted and the state where they weren't emitted are ‘coexisting’ together.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En conclusión, justo antes de observarlo, el estado en que las partículas α salieron y el estado en que no salieron ‘coexisten’.
 
 誠「……共……存……」%K%P
 ... Co... existing...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Co... existen...
 
 優夏「ということは、箱の中の猫も、フタを開けて見るまでは……」%K%P
 Likewise, the same applies to the cat in the box up until the lid on the box is opened and you look inside...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y lo mismo pasa con el gato de la caja, hasta que abres la tapa y miras adentro...
 
 優夏「生きてる状態と死んでる状態が、その瞬間、ともに『共存』してるってことになるのよぉ」%K%P
 In that instant, it's been decided that the state where the cat is alive and the state where the cat is dead are ‘coexisting’ together.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En ese instante, el estado en que el gato está vivo y el estado en que está muerto ‘coexisten’.
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「当然フタを開けて見たら、生きてるか死んでるか……必ずそのどっちかの状態に決まるんだけどね？」%K%P
 Obviously, once you open the lid to see if it's dead or alive... one of those two states will definitely be decided.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y claro, en cuanto abres la tapa para ver si está vivo o muerto... se decide uno de los dos.
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「これが『シュレディンガーの猫』っていうお話」%K%P
 This is the story of ‘Schrödinger's cat’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esta es la historia del ‘gato de Schrödinger’.
 
 優夏「まあ、いまだに物理学者の間では、この話をどう解釈するのか、色々と意見が分かれてるみたいだけど」%K%P
 Well, it seems that even today, physicists are divided between various opinions on how to interpret this story.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, dicen que todavía hoy los físicos no se ponen de acuerdo en cómo interpretarla.
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「ってことなんだけどぉ……わかったかな？」%K%P
 Anyway... did you understand that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+En fin... ¿lo entendiste?
 
 誠「………………………………………全然……」%K%P
 ... Not at all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Para nada...
 
 優夏「っ……もう、なんでよぉ〜」%K%P
 ... Hey, what the hell?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Oye, ¿cómo que no?
 
 優夏「これでも、相当わかりやすく説明したつもりなんだけどなぁ〜」%K%P
 I tried giving a considerably simple explanation too...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y eso que intenté explicarlo muy fácil...
 
 誠「だけど、どう考えてもオカシイだろ！？」%K%P
 But it's strange no matter how you think of it, right?!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es que, lo mires como lo mires, es muy raro!
 
 誠「フタを開けて見るまでは、生きてる状態と死んでる状態が半分半分で、フタを開けて見たら、その生死が確定する、なんてさ……」%K%P
 Until the lid is opened and you look inside, there's a 50-50 chance of the cat being either dead or alive.%K You can only be 100％ certain when you open the lid and determine it for yourself... What the hell's that all about?!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hasta que abres la tapa y miras, hay un 50％ de que el gato esté vivo y un 50％ de que esté muerto.%K Y solo cuando la abres y lo compruebas pasa a ser el 100％... ¡¿Qué diablos es eso?!
 
 優夏「そんなこと言ったって、しょうがないじゃない」%K%P
 If that's what you're saying, then it can't be helped.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si te pones así, no hay nada que hacer.
 
 優夏「そういうもんだと思って、わり切んなくちゃ……」%K%P
 You've just got to take it as it is and accept it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tienes que aceptarlo tal como es...
 
 誠「お前、変だと思わないのか？」%K%P
 You don't think there's something strange with that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿A ti no te parece raro?
 
 優夏「う〜ん……あんまり……」%K%P
 Hmm... not really...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... La verdad, no...
 
 誠「おいおいおいおい、ちょっと待ってくれよ！」%K%P
 Hey hey hey hey, hold on a minute!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, oye, oye, oye, un momento!
 
 誠「いいか？　優夏？　お前が言ってるのは、こういうことなんだぞ？」%K%P
 All right, Yuka, is this what you're talking about?
 CN PLACEHOLDER
 RU PLACEHOLDER
+A ver, Yuka, ¿es esto lo que quieres decir?
 
 誠「今、時刻は……えーっと……３時５０分ちょうどだ」%K%P
 Right now, the time is... ummm... exactly 3:50 P.M.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora mismo son las... eeeh... 3:50 P.M. en punto.
 
 誠「午後３時５０分……目の前には、四角い箱が置いてある、とする」%K%P
 At 3:50 P.M. ... there's a square box placed right in front of me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A las 3:50 P.M. ...hay una caja cuadrada justo delante de mí.
 
 誠「箱の中には『生きてるか死んでるかわからない猫』が入ってる……いいな？」%K%P
 In the box is ‘A cat that I don't know if it's alive or dead’... Got it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y dentro de la caja hay ‘un gato que no sé si está vivo o muerto’... ¿De acuerdo?
 
 優夏「うん」%K%P
 Yes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí.
 
 誠「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「で、今５１分になったところだ」%K%P
 Now it's just turned to 3:51 P.M.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Acaban de dar las 3:51 P.M.
 
 誠「フタを開けてみる……」%K%P
 I'm opening the lid and looking...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Abro la tapa, miro...
 
 誠「かわいそうに……猫はだいぶ前に、死んでしまっていたようだ」%K%P
 How sad... It seems the cat's been dead for quite some time.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pobrecito... Parece que el gato lleva muerto un buen rato.
 
 優夏「うん」%K%P
 Right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí.
 
 誠「ってことは、３時５０分の時点でも、猫は死んでたことになる」%K%P
 Which means that it's been decided that at 3:50 P.M., the cat was dead.
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea, queda decidido que a las 3:50 P.M. el gato estaba muerto.
 
 優夏「うん」%K%P
 Right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí.
 
 誠「半分は生きてた、なんてことはあり得ない。%N%W『%W完%W全%Wに%W』%W死んでたんだ」%K%P
 There was no 50％ chance that it was alive. It was ‘completely’ dead.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No había un 50％ de que estuviera vivo. Estaba ‘completamente’ muerto.
 
 優夏「うん……すでに観測した後だからね？　そう言ってもいいと思うよ？」%K%P
 Right... This is already after you've observed it? I see no problems with saying that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro... Pero eso ya es después de observarlo, ¿no? Entonces no hay ningún problema en decirlo.
 
 誠「あああああああっ！　わかんねぇぇぇぇぇぇぇっ！」%K%P
 ARRRRRGH! I DON'T GET ITTTTTT!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡AAAAAAARGH! ¡NO ENTIENDOOOOOOOO!
 
 誠「なあ、優夏？　もっと簡単に説明できないのか！？」%K%P
 Hey, Yuka? Can't you explain this any simpler!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, Yuka! ¡¿No puedes explicármelo más fácil?!
 
 優夏「だからぁ！」%K%P
 It's like I said!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es lo que te digo!
 
 優夏「３時５０分のときの誠にとっては、猫は半分生きてて半分死んでたのっ！」%K%P
 To the you at 3:50 P.M., the cat was half alive and half dead!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Para el Makoto de las 3:50 P.M., el gato estaba medio vivo y medio muerto!
 
 優夏「でも５１分以降の誠にとっては、５０分のときの猫も、死んでたことになるのっ！」%K%P
 But to the you from 3:51 P.M. and afterwards, it's been decided that the cat at 3:50 P.M. was also dead!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pero para el Makoto de las 3:51 P.M. en adelante, quedó decidido que el gato de las 3:50 P.M. también estaba muerto!
 
 誠「それじゃあ、なんだ！？」%K%P
 But what does that mean!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Y eso qué quiere decir?!
 
 誠「オレがフタを開いたことによって、過去が変わったとでも言うのか、お前は！？」%K%P
 Are you saying that by opening the lid, I changed the past!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Me estás diciendo que, al abrir la tapa, cambié el pasado?!
 
 優夏「『変わった』って言うよりも『決まった』って言った方が、正しいかな？」%K%P
 Rather than ‘changed’, it would be more accurate to say ‘decided’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Más que ‘cambiarlo’, sería mejor decir que lo ‘decidiste’.
 
 優夏「３時５１分──誠は『過去を決めた』のよ」%K%P
 At 3:51 P.M.—you ‘decided the past’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A las 3:51 P.M.... ‘decidiste el pasado’.
 
 誠「そんなバカなことっ」%K%P
 Such a ridiculous thing-
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué cosa más absur―
 
 優夏「あり得ないかどうかは、私達には判断できないと思うよ？」%K%P
 I don't think we can judge whether it's impossible or not.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo no creo que podamos juzgar si es imposible o no.
 
 優夏「だってそうでしょ？」%K%P
 After all, isn't that right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque, a ver, ¿no es así?
 
 優夏「５０分のときの猫の状態なんて、誰にも確かめようがないんだから……」%K%P
 No one could have confirmed the cat's state at 3:50 P.M...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nadie pudo comprobar cómo estaba el gato a las 3:50 P.M. ...
 
 優夏「過去に戻ることなんて……できないんだから……」%K%P
 It's impossible... to go back to the past...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es imposible... volver al pasado...
 
 誠「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「あっ、お兄ちゃんが危なぁ〜いっ！」%K%P
 Ah, Onii-chan's in danger!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah, Onii-chan está en peligro!
 
 くるみ「とぉっ！　拙者が助太刀いたす」%K%P
 Haah! This maiden shall humbly offer thou her assistance!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Haa! ¡Permitid que esta humilde doncella os preste su ayuda!
 
 くるみ「ささっ、誠どのは下がって……」%K%P
 Now then, step back, Lord Makoto...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y ahora, atrás, mi señor Makoto...
 
 優夏「はっ！　出たな妖怪猫娘！」%K%P
 Aha! The demon cat-girl hath made her appearance!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ajá! ¡Ha hecho su aparición la niña gata demonio!
 
 くるみ「もうっ、妖怪じゃないよぉ〜」%K%P
 Hey, Kurumi's not a demon!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, Kurumi no es ningún demonio!
 
 くるみ「いちおう伊賀のクノイチって設定なんだからぁ」%K%P
 For now, she's a female ninja from the Iga clan!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Por ahora es una ninja del clan Iga!
 
 優夏「ええ〜いっ、何でもよいわぁ〜。この伝家の宝刀正宗で成敗してくれよぉ」%K%P
 Well, either way, it does not matter. With my family's treasured sword, the Masamune, I shall punish you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En fin, poco importa. Con la espada Masamune, tesoro de mi familia, os castigaré.
 
 優夏「覚悟はよいな？」%K%P
 Art thou prepared?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Estáis preparada?
 
 くるみ「おぬしこそ……」%K%P
 As much as thou art...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tanto como vos...
 
 優夏「では、いざっ！」%K%P
 Then have at you!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pues en guardia!
 
 ポコポコッ……%T015ポコポコッ……%T015ポコッ……。%K%P
 *Wham, wham*... *wham, wham*... *wham*...
 CN PLACEHOLDER
 RU PLACEHOLDER
+*Pam, pam*... *pam, pam*... *pam*...
 
 プラスチックの刀を使って、優夏とくるみがチャンバラを始めた。%K%P
 Yuka and Kurumi begin a make-believe sword fight using plastic swords.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka y Kurumi se ponen a jugar a los espadachines con sus espadas de plástico.
 
 オレは正直……それどころではなかった。%K%P
 Honestly... I'm lost now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La verdad... ya no entiendo nada.
 
 『──誠は『過去を決めた』のよ』%K%P
 “—You ‘decided the past’.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“―‘Decidiste el pasado’.”
 
 『過去に戻ることなんて……できないんだから……』%K%P
 “It's impossible... to go back to the past...”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Es imposible... volver al pasado...”
 
 優夏の言葉が、頭の中を駆けめぐる。%K%P
 Yuka's words run through my head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las palabras de Yuka me dan vueltas en la cabeza.
 
 『シュレディンガーの猫』%K%P
 “Schrödinger's cat.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“El gato de Schrödinger.”
 
 それとキュレイシンドロームの『第３の特徴』には、どうやら関係があるらしい。%K%P
 Apparently, it's somehow related to “The Third Trait” of Curé Syndrome.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al parecer, eso tiene algo que ver con “el Tercer Rasgo” del Curé Syndrome.
 
 いづみさんは昨日の夜、確かにそう言っていたのだ。%K%P
 Izumi-san definitely said that last night.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san lo dijo anoche, estoy seguro.
 
 だけど……%K%P
 But...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero...
 
 ……いったいこの２つにどんな関係があると言うのか？%K%P
 ... Just how are they related?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Qué relación tendrán?
 
 さらに『第３の特徴』は、無限ループの原因とも関っているのだと言う。%K%P
 She also said that ‘The Third Trait’ was related to the cause of the infinite loop.
 CN PLACEHOLDER
 RU PLACEHOLDER
+También dijo que “el Tercer Rasgo” tenía que ver con la causa del bucle infinito.
 
 あまりにも複雑すぎる……。%K%P
 This is all way too complex...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todo esto es demasiado complicado...
 
 複雑すぎて、頭が今にも破裂しそうだった。%K%P
 I'm developing a headache from attempting to understand it all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De tanto intentar entenderlo, me empieza a doler la cabeza.
 
 優夏「このぉ〜、ちょこざいなぁ〜！」%K%P
 Why you, take some of this!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ahora verás, toma!
 
 くるみ「へへぇ〜ん、まだまだぁ〜！」%K%P
 Heh heh, you've got a long way to go!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Je, je, todavía te falta mucho!
 
 優夏「あっ、イカ男が飛んでる……」%K%P
 Oh, a flying squid man...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oh, un hombre calamar volando...
 
 くるみ「ほへっ？？？　イカオトコ？？？」%K%P
 Huh??? A squid man?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿¿¿Eh??? ¿Un hombre calamar?
 
 優夏「スキありっ！」%K%P
 Gotcha!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Te tengo!
 
 ──ポコッ！%K%P
 —*Wham*!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡*Pam*!
 
 くるみ「ああっ！　ずる〜い！　優夏さん！」%K%P
 Ah! Yuka-san, that was unfair!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah! ¡Yuka-san, eso es trampa!
 
 優夏「ふふ〜んだ、ずるくないもぉ〜ん」%K%P
 Heh heh, that's not unfair at all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Je, je, de trampa nada.
 
 優夏「イカ男なんて、飛んでるわけないじゃない」%K%P
 There's no such thing as a flying squid man.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los hombres calamar voladores no existen.
 
 くるみ「ち、ち、ち、ちくしょぉぉぉぉぉぉぉっ！」%K%P
 D-D-D-Damn youuuuuuuuuuuuuuuuu!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡M-M-M-Malditaaaaaaaaaaaaa!
 
 ポコポコッ……%T015ポコポコッ……%T015ポコッ……。%K%P
 *Wham, wham*... *wham, wham*... *wham...
 CN PLACEHOLDER
 RU PLACEHOLDER
+*Pam, pam*... *pam, pam*... *pam*...
 
 ポコポコッ……%T015ポコポコッ……%T015ポコッ……。%K%P
 *Wham, wham*... *wham, wham*... *wham*...
 CN PLACEHOLDER
 RU PLACEHOLDER
+*Pam, pam*... *pam, pam*... *pam*...
 
 じゃれあう２人の声を背中に聞きながら……%K%N
 As I hear their playful voices from behind...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con sus voces alegres a mis espaldas...
 
 オレはとぼとぼと、港に向かって歩いて行った……。%K%P
 I trudge along towards the harbor...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...vuelvo hacia el puerto arrastrando los pies...
 

@@ -1,0 +1,1619 @@
+[1]
+EN: Everyone quietly cleaned up, and carried the tools back to Lunabeach.
+JP: みんなは黙々と後片付けをし、道具をルナビーチに運んだ。%K%P
+
+[2]
+EN: The four of us split up with Izumi-san and Kurumi at Lunabeach, and decided to return to the lodge.
+JP: いづみさんとくるみとは、そのまま%Nルナビーチで別れ、オレ達４人はロッジに戻った。%K%P
+
+[3]
+EN: Everyone was still very silent and gloomy, as if we were at a funeral...
+JP: しかし、ロッジに帰って来てもまだ、お通夜のような空気は残ったまま……。%K%P
+
+[4]
+EN: Somehow or other, we all wandered off into our respective bedrooms.
+JP: 何となく自然に、みんなはそれぞれの部屋に戻ってしまった。%K%P
+
+[5]
+EN: Right now, I'm lying on my bed while blankly staring at the wall.
+JP: 今、オレはベッドに寝転がりながら、部屋の壁をぼーっと眺めている。%K%P
+
+[6]
+EN: I'm completely exhausted, both physically and mentally.
+JP: 肉体的にも精神的にも疲労困ぱいだった。%K%P
+
+[7]
+EN: Against my will, I'm suddenly dragged into an intense drowsiness that's wrapping me up.
+JP: 無理矢理引きずり込むような強烈な眠気が、たちまちオレを包み込んだ。%K%P
+
+[8]
+EN: (That's right... I've got to ask her...)
+JP: （そうだ……。%T015聞かなくちゃ……）%K%P
+
+[9]
+EN: (I've got to ask Yuka... about... the... bell...)
+JP: （優夏に鈴のこと……%T015聞かな……%T015く……%T015ちゃ……）%K%P
+
+[10]
+EN: Despite my efforts, I lose consciousness in the blink of an eye...
+JP: 理性とは裏腹に、それはあっという間にオレの意識を奪い去ってしまった……。%K%P
+
+[11]
+EN: (Haruka and Saki—What exactly is their history?)
+JP: （遙と沙紀──あの２人の過去に、いったい何があったと言うのだ？）%K%P
+
+[12]
+EN: (“Bell”... So was the “bell” Haruka mentioned the same as that one?)
+JP: （『鈴』……。やはり遙が言っていた『鈴』とは、あの『鈴』のことなのだろうか？）%K%P
+
+[13]
+EN: I'm completely exhausted, both physically and mentally.
+JP: 肉体的にも精神的にも疲労困ぱいだった。%K%P
+
+[14]
+EN: Despite my efforts, I lose consciousness in the blink of an eye...
+JP: 無理矢理引きずり込むような強烈な眠気が、たちまちオレを包み込んだ。%K%P
+
+[15]
+EN: Will you... will you always help me?
+JP: 遙「私を……私をずっと助けてくれる？」%K%P
+
+[16]
+EN: Will you protect me?
+JP: 遙「守ってくれる？」%K%P
+
+[17]
+EN: Just before I fall asleep... I feel like I can hear Haruka's whispering voice in my head...
+JP: 眠りに落ちるその間際……遙のかすかなささやき声が、耳元に聞こえたような気がした……。%K%P
+
+[18]
+EN: (Saki and Haruka—What exactly is their history?)
+JP: （沙紀と遙──あの２人の過去に、いったい何があったと言うのだ？）%K%P
+
+[19]
+EN: You're lying! You're lying! Give it back! Give me back that ‘bell’!
+JP: 遙「嘘！　嘘！　返して！　あの『鈴』返して！」%K%P
+
+[20]
+EN: (“Bell”... So was that “bell” Haruka mentioned the same as that one?)
+JP: （『鈴』……。やはり遙が言っていた『鈴』とは、あの『鈴』のことなのだろうか？）%K%P
+
+[21]
+EN: I'm completely exhausted, both physically and mentally.
+JP: 肉体的にも精神的にも疲労困ぱいだった。%K%P
+
+[22]
+EN: Though I don't want to, I find myself drifting off to sleep.
+JP: 無理矢理引きずり込むような強烈な眠気が、たちまちオレを包み込んだ。%K%P
+
+[23]
+EN: (I've got to... ask Saki...)
+JP: （沙紀に……聞かなくちゃ……）%K%P
+
+[24]
+EN: (About the bell... about Haruka... I've got to... ask her... all of... it...)
+JP: （鈴のこと……遙のこと……全部……聞かな……く……ちゃ……）%K%P
+
+[25]
+EN: Despite my efforts, I lose consciousness in the blink of an eye...
+JP: 理性とは裏腹に、それはあっという間にオレの意識を奪い去ってしまった……。%K%P
+
+[26]
+EN: I'm completely exhausted, both physically and mentally.
+JP: 肉体的にも精神的にも疲労困ぱいだった。%K%P
+
+[27]
+EN: Though I don't want to, I find myself drifting off to sleep.
+JP: 無理矢理引きずり込むような強烈な眠気が、たちまちオレを包み込んだ。%K%P
+
+[28]
+EN: Despite my efforts, I lose consciousness in the blink of an eye...
+JP: オレの意識は、あっという間に奪い去られてしまった……。%K%P
+
+[29]
+EN: —Suddenly, I hear the sound of something bursting open.
+JP: ──突然、張り裂けるような音が響いた。%K%P
+
+[30]
+EN: Surprised by the sound, I frantically jump off the bed to my feet.
+JP: その音に驚き、慌ててベッドから飛び起きる。%K%P
+
+[31]
+EN: When I look towards the door, I see...
+JP: 扉の方を見ると…………%K%P
+
+[32]
+EN: ... Izumi-san!?
+JP: ……いづみさん！？%K%P
+
+[33]
+EN: Kurumi's...
+JP: いづみ「くるみが……」%K%P
+
+[34]
+EN: Kurumi's gone!
+JP: いづみ「くるみがいないの！」%K%P
+
+[35]
+EN: Izumi-san gathers the four of us in the living room, and tells us what had happened.
+JP: いづみさんは、リビングに集まったオレ達４人に向かって、これまでの簡単な経緯を話し始めた。%K%P
+
+[36]
+EN: After you all left, I put all the barbecue tools in the storehouse, and took a shower.
+JP: いづみ「あの後、みんなが帰ってから、私はバーベキューの道具を倉庫にしまって、シャワーを浴びたの」%K%P
+
+[37]
+EN: I got out of the shower at about 9:30... and then, when I went up to the second floor...
+JP: いづみ「シャワーから出たのが９時半ぐらいで……%Nそれで、２階に上がってみたら……」%K%P
+
+[38]
+EN: Kurumi-chan was gone...
+JP: 優夏「くるみちゃんがいなかった……」%K%P
+
+[39]
+EN: Yes...
+JP: いづみ「うん……」%K%P
+
+[40]
+EN: I tried searching by myself, trying all the places that came to mind...
+JP: いづみ「思いつく所は、ひととおり%N探してみたんだけど……」%K%P
+
+[41]
+EN: Inside the shop, the area around Moon Beach, all of it...
+JP: いづみ「お店の中も、月浜の周辺も、全部……」%K%P
+
+[42]
+EN: Do you know of any other places Kurumi-chan would go?
+JP: 優夏「他に、くるみちゃんが行きそうな所って、わからないですか？」%K%P
+
+[43]
+EN: Or do you have any clues...?
+JP: 優夏「なにか、心当たりは……？」%K%P
+
+[44]
+EN: Izumi-san softly closes her eyes, and gently shakes her head.
+JP: いづみさんはそっと目を閉じ、静かに首を振った。%K%P
+
+[45]
+EN: Any clues, huh...
+JP: 心当たり、か……。%K%P
+
+[46]
+EN: I remember the sight of Kurumi crying in the shade of the rocks at Princess Beach.
+JP: オレは、姫ヶ浜の岩陰で、しくしくと泣いていたくるみの姿を思い出していた。%K%P
+
+[47]
+EN: Something bad must have happened to her...
+JP: 何か悪いことが起きなければいいが……。%K%P
+
+[48]
+EN: Anyway, sitting still here won't get anything solved...
+JP: 優夏「とにかく、こんな所でじっとしてても始まらないから……」%K%P
+
+[49]
+EN: As she says this, Yuka stands upright.
+JP: 言いながら、すっくと立ち上がる優夏。%K%P
+
+[50]
+EN: ... Why don't we all quickly split up and look for Kurumi?
+JP: 優夏「……早く手分けして、みんなでくるみちゃんを探しましょ？」%K%P
+
+[51]
+EN: All right? Makoto, why don't you try searching Princess Beach, Viewpoint Park, and the south side of the island?
+JP: 優夏「いい？　まず誠は、姫ヶ浜とか展望公園とか、島の南側をあたってみて？」%K%P
+
+[52]
+EN: All right.
+JP: 誠「ああ」%K%P
+
+[53]
+EN: Haruka, check the harbor and the shopping district... then do a complete search of the east side!
+JP: 優夏「遙は、港と商店街……東の方を徹底的に！」%K%P
+
+[54]
+EN: Yes.
+JP: 遙「うん」%K%P
+
+[55]
+EN: I'll try searching the area around Moon Beach one more time...
+JP: 優夏「私は月浜の周辺をもう１度探してみるから……」%K%P
+
+[56]
+EN: And Izumi-san, please return to Lunabeach.
+JP: 優夏「で、いづみさんは、ルナビーチに戻ってて下さい」%K%P
+
+[57]
+EN: What?
+JP: いづみ「えっ？」%K%P
+
+[58]
+EN: If Kurumi-chan returns and you're not there, then she'll probably become the hunter instead of the other way around, so to speak.
+JP: 優夏「くるみちゃんが帰って来た時に%Nいづみさんがいなかったら、ミイラ取りがミイラに、%Nってことにもなりかねないから」%K%P
+
+[59]
+EN: I see.
+JP: 誠「なるほどな」%K%P
+
+[60]
+EN: But...
+JP: いづみ「でも……」%K%P
+
+[61]
+EN: It's all right! Leave it to us; we'll find her for sure!
+JP: 誠「大丈夫！　オレ達が責任を持って、必ず見つけるから！」%K%P
+
+[62]
+EN: ...
+JP: いづみ「……………………」%K%P
+
+[63]
+EN: And it's possible she might have already returned...
+JP: 誠「ひょっとしたら、もう戻ってるかもしれないし……」%K%P
+
+[64]
+EN: She might be there, cheerful and oblivious to what has happened.
+JP: 誠「『ん？　なんかあったの？』なんて、ケロッとした顔してね？」%K%P
+
+[65]
+EN: Please don't worry, Izumi-san!
+JP: 優夏「安心して下さい、いづみさん！」%K%P
+
+[66]
+EN: ... I understand.
+JP: いづみ「…………わかった」%K%P
+
+[67]
+EN: Nevertheless, the uneasiness doesn't fade from her expression.
+JP: とは言え、いづみさんの表情から%N不安の色は消えない。%K%P
+
+[68]
+EN: Her gaze nervously shifts from left to right, looking all over her surroundings. It's clear she hasn't calmed down.
+JP: 落ち着きをなくした視線は、右へ左へと、あてもなくさまよっていた。%K%P
+
+[69]
+EN: Y-Yuka-chan... What about me...?
+JP: 億彦「ゆ、優夏ちゃん……僕は……？」%K%P
+
+[70]
+EN: Check the hot springs... the tennis court... and the graveyard.
+JP: 優夏「温泉…テニスコート…それから墓地ね？」%K%P
+
+[71]
+EN: ... Th-The graveyard!?
+JP: 億彦「……ぼ、墓地！？」%K%P
+
+[72]
+EN: Well then, let's begin the search right away!
+JP: 優夏「さっ、それじゃあ早速、捜索開始！」%K%P
+
+[73]
+EN: If you find her, return to Lunabeach immediately! Got it!?
+JP: 優夏「見つかったら、すぐルナビーチに戻ること！%Nいい！？」%K%P
+
+[74]
+EN: Yuka, Haruka, and Izumi-san split up at the T-junction at the foot of the hill.
+JP: 優夏、遙、いづみさんとは、坂のふもとのＴ字路で別れた。%K%P
+
+[75]
+EN: In the corner of my mind, thoughts of Yuka and the bell still lurk.
+JP: 頭の片隅には、いまだ優夏と鈴のことがわだかまっている。%K%P
+
+[76]
+EN: But now isn't the time to be worrying about something like that.
+JP: だが、今はそんなことを気にしている場合ではない。%K%P
+
+[77]
+EN: Finding Kurumi comes first.
+JP: くるみを見つけ出すことの方が先決だ。%K%P
+
+[78]
+EN: I stand in the center of Princess Beach, and call Kurumi's name.
+JP: オレは姫ヶ浜の中央に立ち、くるみの名を呼んだ。%K%P
+
+[79]
+EN: I decide to try getting Princess Beach out of the way first.
+JP: オレはまず、こうして姫ヶ浜をあたってみることにしたのだった。%K%P
+
+[80]
+EN: Hey! Kurumi!
+JP: 誠「おーい！　くるみぃー！」%K%P
+
+[81]
+EN: I shout out towards the darkness.
+JP: 闇に向かって叫んでみる。%K%P
+
+[82]
+EN: However, I get no response.
+JP: しかし、返事はなかった。%K%P
+
+[83]
+EN: Only the sound of the waves breaking up on the shore breaks up the silence.
+JP: ただ、砕け散る波しぶきの音だけが、ひっそりとあたりに満ちている。%K%P
+
+[84]
+EN: When I suddenly look down, I see the scattered remains of the barbecue.
+JP: ふと視線を落とすと、砂の上にはバーベキューの残骸が散らばっていた。%K%P
+
+[85]
+EN: It looks so lonely that it's hard to believe that we were making a huge ruckus here just hours ago.
+JP: ついさっきまでの喧騒が嘘のように、それはとても物寂しく見えた。%K%P
+
+[86]
+EN: Kurumi...
+JP: 誠「くるみ……」%K%P
+
+[87]
+EN: I let out a sigh.
+JP: 思わず、ぽつりとこぼした。%K%P
+
+[88]
+EN: I lightly kick away the fragments of charcoal lying at my feet... and leave Princess Beach.
+JP: 足元に転がった炭のかけらを、つま先で軽く蹴飛ばして……オレは姫ヶ浜を後にした。%K%P
+
+[89]
+EN: (Just where... is Kurumi...?)
+JP: （いったいくるみのやつ……どこに……？）%K%P
+
+[90]
+EN: I look left and right as I run down the shoreline...
+JP: 右に左に視線を流しながら、オレは小走りに海岸線を駆け抜けて行った……。%K%P
+
+[91]
+EN: The row of cherry blossom trees, shrouded in the darkness... I'd bet they'd look a lot better if it were daytime...
+JP: 桜並木……ここが、今朝優夏の話してた桜並木か……。%K%P
+
+[92]
+EN: I go through the cherry blossom trees.
+JP: 桜並木に入った。%K%P
+
+[93]
+EN: The cherry blossom petals illuminated by the moonlight appear vaguely white as they float in the darkness.
+JP: 月明かりに照らされた桜の花びらが、闇の中にぼんやりと白く浮かんでいる。%K%P
+
+[94]
+EN: Kurumi!
+JP: 誠「くるみーっ！」%K%P
+
+[95]
+EN: I shout as I walk through the row of trees.
+JP: 大声を張り上げながら、並木道を歩く。%K%P
+
+[96]
+EN: But there's no signs that anyone's here either...
+JP: けれど、ここにも人の気配はなかった……。%K%P
+
+[97]
+EN: The jet-black sea blurs the moonlight shining on it.
+JP: 漆黒の海原に、月光がにじんでいた。%K%P
+
+[98]
+EN: The lighthouse's light makes a dull metallic sound as it spins around.
+JP: 灯台の光線が、キリキリと硬い金属音を響かせながら回っている。%K%P
+
+[99]
+EN: In the end, I couldn't find Kurumi...
+JP: 結局、くるみを見つけることはできなかった……。%K%P
+
+[100]
+EN: I casually lean my elbows against the fence, and look to the north from the south.
+JP: 何気なくフェンスに肘をつき、南から北へ視線を流した。%K%P
+
+[101]
+EN: At the edge of the north, I can see Moon Beach. There is a small light lit in Lunabeach's open terrace.
+JP: 北の端に、月浜が見える。ルナビーチのオープンテラスには小さな明かりが灯っている。%K%P
+
+[102]
+EN: Now that I think about it, I've seen this lighthouse from Moon Beach before...
+JP: そう言えば、あの月浜からこの灯台を見たことがあったな……。%K%P
+
+[103]
+EN: I'm sure it was two nights ago.
+JP: 確か、おとといの夜だった。%K%P
+
+[104]
+EN: At that time, Izumi-san told us that if two people confessed under this lighthouse, their love would bear fruit.
+JP: その時いづみさんは、この灯台の下で恋を告げると、意中の相手と結ばれるのだと言った。%K%P
+
+[105]
+EN: And then she told us the story about the shrine afterwards...
+JP: そしてその後、神社の話になって……。%K%P
+
+[106]
+EN: ...???
+JP: …………………………？？？%K%P
+
+[107]
+EN: —The shrine!?
+JP: ──神社！？%K%P
+
+[108]
+EN: That's right, she could be at the shrine!
+JP: そうだ、神社があったじゃないか！%K%P
+
+[109]
+EN: Last night, Kurumi recklessly took me to the shrine...
+JP: 昨日の晩だって、くるみはやたらとあの神社に行きたがってたし……。%K%P
+
+[110]
+EN: Two nights ago, Kurumi invited everyone to go on a “Mystery Tour”.
+JP: おとといの晩、くるみはみんなに『ミステリーツアーに行こう』と誘った。%K%P
+
+[111]
+EN: Even though Izumi-san then got angry, Kurumi still had a kind of unsatisfied expression on her face...
+JP: いづみさんに怒られても、何だか納得いかないような顔をして……。%K%P
+
+[112]
+EN: I immediately start running towards the Shiki no Mori Shrine...
+JP: オレはすぐに駆け出した……。司紀の杜神社に向かって……。%K%P
+
+[113]
+EN: I leave the row of trees, and exit out onto the paved road.
+JP: 桜並木を抜け、舗装道路に出る。%K%P
+
+[114]
+EN: To my surprise, I see Yuka right there.
+JP: 出た所でバッタリと優夏に出くわした。%K%P
+
+[115]
+EN: Yuka! ... How's it going? Did you find her?
+JP: 誠「優夏！　……どうだ、見つかったか？」%K%P
+
+[116]
+EN: No... it was no good.
+JP: 優夏「ううん……ダメ」%K%P
+
+[117]
+EN: I also tried asking the people at Tsukiya Hotel, but they said they hadn't see a girl like that...
+JP: 優夏「月屋ホテルの人にも聞いてみたんだけど、そんな子は見かけてないって……」%K%P
+
+[118]
+EN: I see. Got it.
+JP: 誠「そっか。わかった」%K%P
+
+[119]
+EN: With that, I pick up my pace.
+JP: そう答えると、オレは再び駆け出した。%K%P
+
+[120]
+EN: H-Hold on, where are you going, Makoto!?
+JP: 優夏「ちょ、ちょっとどこ行くのよ、誠！？」%K%P
+
+[121]
+EN: I hear Yuka's voice from behind.
+JP: 背中に優夏の声を聞く。%K%P
+
+[122]
+EN: I have a hunch as to where she is!
+JP: 誠「心当たりがあるんだ！」%K%P
+
+[123]
+EN: I turn my head and shout this while running.
+JP: 走りながら、振り向いて叫んだ。%K%P
+
+[124]
+EN: You have a hunch... So where is it!?
+JP: 優夏「心当たり、って……だからどこなのよぉ！？」%K%P
+
+[125]
+EN: Here...
+JP: 誠「ここだ……」%K%P
+
+[126]
+EN: With my fingertip, I point it out to Yuka, who followed me the whole way.
+JP: 後を追って来た優夏に、オレは指先で示した。%K%P
+
+[127]
+EN: By ‘here’, you can't mean... that shrine?
+JP: 優夏「ここって、まさかあの……神社？」%K%P
+
+[128]
+EN: Right. It's the ‘Shiki no Mori Shrine’ Izumi-san told us about.
+JP: 誠「そう。いづみさんが教えてくれた、例の『司紀の杜神社』だ」%K%P
+
+[129]
+EN: Kurumi-chan's... in a place like this?
+JP: 優夏「こんなところに……くるみちゃんが？」%K%P
+
+[130]
+EN: Yeah, probably.
+JP: 誠「ああ、たぶんな」%K%P
+
+[131]
+EN: I say this, and place my foot on the staircase's first step.
+JP: そう言って、階段の１段目に足を乗せる。%K%P
+
+[132]
+EN: But then...!
+JP: が……！%K%P
+
+[133]
+EN: Wait!
+JP: 優夏「待って！」%K%P
+
+[134]
+EN: Yuka jerks my arm back.
+JP: 優夏がぐいっとオレの腕を引いた。%K%P
+
+[135]
+EN: Don't go!
+JP: 優夏「行かないで！」%K%P
+
+[136]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[137]
+EN: I'm begging you, don't go!
+JP: 優夏「お願いだから、行かないで！」%K%P
+
+[138]
+EN: Yuka, could it be... you're worried about the rumors Izumi-san told us about?
+JP: 誠「ひょっとして優夏……いづみさんの言ったあの噂話のこと、気にしてるのか？」%K%P
+
+[139]
+EN: You're wrong... that's not it.
+JP: 優夏「違うの……そういうんじゃなくて……」%K%P
+
+[140]
+EN: Then why!?
+JP: 誠「じゃあどうして！？」%K%P
+
+[141]
+EN: I have... a bad feeling about this.
+JP: 優夏「嫌な予感が……するのよ」%K%P
+
+[142]
+EN: A very... bad feeling...
+JP: 優夏「とても……嫌な予感が……」%K%P
+
+[143]
+EN: I know I've heard those words before...
+JP: どこかで聞いたことのある言葉……。%K%P
+
+[144]
+EN: That's right... Two days ago, just before Saki was swallowed by the wave, Yuka said these exact same words.
+JP: そうだ……。おととい、沙紀が波に呑まれる前にも、優夏は同じことを言っていたんだ。%K%P
+
+[145]
+EN: At that time, I turned a deaf ear to them...
+JP: あのとき、オレはその言葉に聞く耳を持たず……。%K%P
+
+[146]
+EN: If you go there, you'll never be able to come back...
+JP: 優夏「あそこに行ったら、きっと取り返しのつかないことに……」%K%P
+
+[147]
+EN: So... So no matter what, you mustn't go!
+JP: 優夏「だから……だから絶対に、行かないで！」%K%P
+
+[148]
+EN: I-I get it...
+JP: 誠「わ、わかったよ……」%K%P
+
+[149]
+EN: Before I know it, I'm answering her with this.
+JP: いつの間にか、そう答えていた。%K%P
+
+[150]
+EN: I might have been overwhelmed by the loneliness in her voice.
+JP: そのあまりにも切々とした言い方に圧倒されたのかもしれない。%K%P
+
+[151]
+EN: But what do we do? What if, by chance, Kurumi is in there...?
+JP: 誠「だけど、どうすんだよ？　もしここにくるみがいるとしたら……」%K%P
+
+[152]
+EN: It's all right.
+JP: 優夏「大丈夫」%K%P
+
+[153]
+EN: I'll be the one to go look for Kurumi-chan!
+JP: 優夏「くるみちゃんなら、私が探して来るから！」%K%P
+
+[154]
+EN: Huh!?
+JP: 誠「えっ！？」%K%P
+
+[155]
+EN: Makoto, wait here!
+JP: 優夏「誠は、ここで待ってて！」%K%P
+
+[156]
+EN: ...
+JP: 誠「……………………」%K%P
+
+[157]
+EN: Her unexpected reply has left me dumbfounded.
+JP: 予想外の答に唖然とした。%K%P
+
+[158]
+EN: While I'm at a loss for words, Yuka starts ascending the staircase herself as if she's trying to brush me aside...
+JP: 優夏は、言葉を探していたオレを押し退けるようにして、ひとり階段を登って行ってしまった……。%K%P
+
+[159]
+EN: ...%N...%N...
+JP: ……………………。%N……………。%N……。%K%P
+
+[160]
+EN: Dumbstruck, I watch Yuka ascend the staircase for a short while.
+JP: 不意を突かれたオレは、しばらくの間、優夏が登って行った階段の上を茫然と眺めていた。%K%P
+
+[161]
+EN: But before long...
+JP: しかしやがて……%K%P
+
+[162]
+EN: (What the hell am I doing?)
+JP: （何やってんだ？　オレは？）%K%P
+
+[163]
+EN: ... I return to my senses.
+JP: ……ふと、我に返った。%K%P
+
+[164]
+EN: (I must be out of my mind to let a girl go alone in the dead of night!)
+JP: （こんな真夜中に、女の子１人で行かせるなんて、どうかしてた！）%K%P
+
+[165]
+EN: Furthermore, according to the rumors, this shrine might be a dangerous place.
+JP: しかもこの神社は、噂によれば危険な場所かもしれないと言う。%K%P
+
+[166]
+EN: (Despite that, I just stood here spacing out like an idiot! I'm a pathetic excuse for a man!)
+JP: （なのに男のオレが、こんな所でボケーッと突っ立ってるなんて……！！）%K%P
+
+[167]
+EN: I frantically start chasing after Yuka.
+JP: オレは慌てて、優夏の後を追いかけた。%K%P
+
+[168]
+EN: When I run up the long staircase, I see a shrine lying there, just as the rumors said.
+JP: 長い階段を駆け上がると、そこには噂通りのさびれた神社があった。%K%P
+
+[169]
+EN: Every part of the shrine, from the outer walls, pillars, and even the large roof, has rotted away extensively, probably due to many years of being subjected to the sea breeze.
+JP: 永年潮風にさらされたせいだろうか、外壁から柱からその大きな屋根まで、ありとあらゆる部分が激しく劣化し朽ち果てていた。%K%P
+
+[170]
+EN: It wouldn't be strange for it to collapse this very second...
+JP: 今この瞬間に倒壊しても不思議ではない。%K%P
+
+[171]
+EN: Nevertheless, despite its decrepit appearance, the building being bathed with moonlight still gives off the impression of being surrounded by an imposing air.
+JP: とは言え、その年老いた風貌にもかかわらず、月明かりに照らされた建物は威風堂々とした印象を与える。%K%P
+
+[172]
+EN: It's an intimidating atmosphere that feels like it could scare off anyone who tried to trespass on this ground.
+JP: まるで何人をも立ち入らせまいとするような拒絶的な威圧感さえ、そこにはあった。%K%P
+
+[173]
+EN: Yuka... is standing firmly still in front of the shrine.
+JP: 優夏は……神社の前でじっとたたずんでいる。%K%P
+
+[174]
+EN: Yuka...
+JP: 誠「優夏……」%K%P
+
+[175]
+EN: When I call out to her, Yuka quickly turns around.
+JP: オレが声をかけると、優夏はくるっと振り向いた。%K%P
+
+[176]
+EN: I rush over to her.
+JP: 優夏のもとへと駆け寄るオレ。%K%P
+
+[177]
+EN: Why...
+JP: 優夏「なんで……」%K%P
+
+[178]
+EN: Even though I kept telling you... not to come here...
+JP: 優夏「あんなに来ちゃダメって……言ったのに……」%K%P
+
+[179]
+EN: I don't answer her.
+JP: オレは答えなかった。%K%P
+
+[180]
+EN: Unable to bear the look in her eyes, I instead focus on the shrine.
+JP: 優夏の顔さえ見ずに、神社の正面を見上げる。%K%P
+
+[181]
+EN: For some reason, the door has been completely left open.
+JP: その扉は、何故か完全に開け放たれていた。%K%P
+
+[182]
+EN: Despite the fact the door is open, Yuka rigidly stands still.
+JP: 開け放たれていたにもかかわらず、優夏はここに、立ち尽くしている。%K%P
+
+[183]
+EN: She's probably gotten cold feet and is hesitant to go inside.
+JP: たぶん怖じ気づいて、中へと入るのにちゅうちょしていたのだろう。%K%P
+
+[184]
+EN: Kurumi!
+JP: 誠「くるみ！」%K%P
+
+[185]
+EN: I try shouting, but there's no response.
+JP: 呼んでみるが、返事はない。%K%P
+
+[186]
+EN: I hear the lonely hooting of an owl.
+JP: ホーホーとどこかでフクロウが鳴いている。%K%P
+
+[187]
+EN: I finally resolve myself, and step inside...
+JP: オレは遂に意を決し、中へと踏み込んだ……。%K%P
+
+[188]
+EN: I quietly sneak a single step inside, and firmly stare in the darkness.
+JP: １歩、そうっと中へと足を忍び入れ、暗がりの中にじっと目を凝らしてみる。%K%P
+
+[189]
+EN: Yuka follows, trying to hide behind my back.
+JP: 優夏もオレの背中に隠れるようにして%Nくっついて来た。%K%P
+
+[190]
+EN: In the next instant...
+JP: そして次の瞬間……%K%P
+
+[191]
+EN: Kurumi-chan...!
+JP: 優夏「くるみちゃん……！」%K%P
+
+[192]
+EN: ... Kurumi is over there.
+JP: ……そこにくるみはいた。%K%P
+
+[193]
+EN: It's almost anticlimactic to find her so easily.
+JP: 拍子抜けするぐらいにあっさりと見つけることができた。%K%P
+
+[194]
+EN: Right now, Kurumi is kneeling flat on the center of the floor.
+JP: くるみは今、床の中央にぺたんとへたり込んでいる。%K%P
+
+[195]
+EN: Her gaze blankly drifts in space, so blankly that it looks like she's dreaming...
+JP: ぼんやりと宙を漂う視線は、夢でも見ているかのようにうつろだった……。%K%P
+
+[196]
+EN: Yuka runs to Kurumi's side, and uneasily checks how she's doing.
+JP: そばに駆け寄った優夏は、くるみの様子を心配そうに窺っていた。%K%P
+
+[197]
+EN: I sigh in relief.
+JP: ほっと胸を撫で下ろす。%K%P
+
+[198]
+EN: Haah... Anyway, what's most important is that she's all right...
+JP: まあとにかく、無事でなによりだ……。%K%P
+
+[199]
+EN: Since I'm relieved for the time being, I decide to take the time to survey my surroundings.
+JP: ひとまず安心したせいか、まわりを見回す余裕も生まれた。%K%P
+
+[200]
+EN: It's an almost perfectly square room... The walls and the ceiling are plastered with red varnish, which has almost completely weathered and peeled off.
+JP: ほぼ正方形の空間……壁と天井には紅い漆（うるし）が塗られていたが、そのほとんどは風化し剥げ落ちている。%K%P
+
+[201]
+EN: A small staircase leads to a floor slightly higher than the one I'm standing on, and on top of it is an altar modeled after a small Shinto shrine.
+JP: 入り口の正面の一段高くなった床の上には小さな社をかたどった祭壇があった。%K%P
+
+[202]
+EN: It's so incredibly deteriorated that it feels like just one small, light tap is all that's needed to send this whole place collapsing.
+JP: ちょんと軽く突ついただけで%N崩れてしまいそうな程に、激しく劣化している。%K%P
+
+[203]
+EN: It's probably due to the many years of enduring the ocean breeze...
+JP: 恐らく、永年の潮風にさらされたせいだろう……。%K%P
+
+[204]
+EN: (Well, none of this really matters...)
+JP: （まあ、そんなことはどうでもいい……）%K%P
+
+[205]
+EN: (For now, I've got to get out of this gloomy place as soon as possible!)
+JP: （取りあえず、この陰気な場所から一刻も早く脱け出そう！）%K%P
+
+[206]
+EN: Kurumi! What are you doing? Let's hurry back!
+JP: 誠「くるみ！　何やってんだ、早く帰るぞ！」%K%P
+
+[207]
+EN: I walk over towards Kurumi's side.
+JP: 言いながら、オレはくるみのそばへと歩み寄る。%K%P
+
+[208]
+EN: The rotten floor creaks, sounding like it could break any second now.
+JP: 朽ち果てた床がミシッミシッと軋んで今にも抜けそうだ。%K%P
+
+[209]
+EN: Just then...
+JP: すると……%K%P
+
+[210]
+EN: Kurumi... remembers this place.
+JP: くるみ「くるみ……ここ覚えてる」%K%P
+
+[211]
+EN: ... Kurumi suddenly mutters this in a very small voice.
+JP: ……ふいに、とても小さな声でくるみは呟いた。%K%P
+
+[212]
+EN: Kurumi's... been here before...
+JP: くるみ「ここ……来たことあるんだ……」%K%P
+
+[213]
+EN: Huh? But didn't you say earlier that you'd never heard of this shrine before?
+JP: 優夏「え？　でもくるみちゃん、この神社のことは知らなかったって、前にそう言ってたじゃない？」%K%P
+
+[214]
+EN: Yuka asks this.
+JP: 優夏が聞く。%K%P
+
+[215]
+EN: Y-Yeah. But...
+JP: くるみ「う、うん。だけど……」%K%P
+
+[216]
+EN: Kurumi hesitates a little.
+JP: やや口ごもるくるみ。%K%P
+
+[217]
+EN: Well, anyway, let's get out of here. We can talk about it later.
+JP: 誠「まあ、とにかくここから出よう。話はその後だ」%K%P
+
+[218]
+EN: Still on the floor, Kurumi looks up, shifting her attention to me... and gives me a small nod.
+JP: くるみは横に立つオレにチラっと目を向け、小さくコクリと肯いた。%K%P
+
+[219]
+EN: Kurumi grabs onto Yuka, and gently stands up.
+JP: 優夏に抱きかかえられるようにして、静かに立ち上がるくるみ。%K%P
+
+[220]
+EN: We then begin walking towards the exit, but at that moment...
+JP: そうして出口へと向かって歩き出した、その時だった……。%K%P
+
+[221]
+EN: Like hell I can just leave it like this!
+JP: 誠「そんなわけいくかよ！」%K%P
+
+[222]
+EN: I firmly declare this.
+JP: オレは強く言い放った。%K%P
+
+[223]
+EN: Kurumi might be here!
+JP: 誠「ここにくるみがいるかもしれないんだぞ？」%K%P
+
+[224]
+EN: We need to confirm it... There's no way in hell we can just go back and pretend we didn't notice this, right?
+JP: 誠「確認しなきゃ……。このまま気づかなかったフリして帰るわけにはいかないだろ？」%K%P
+
+[225]
+EN: Don't go...
+JP: 優夏「やだよぉ……」%K%P
+
+[226]
+EN: “Don't go”? Why's she so against this...?
+JP: いやだ？　何がそんなに……？%K%P
+
+[227]
+EN: Makoto... Please...
+JP: 優夏「誠ぉ……。お願い……」%K%P
+
+[228]
+EN: This is hopeless. You're telling me not to go without a solid reason.
+JP: 誠「ダメだ。ちゃんとした理由もないのに、そんなことはできない」%K%P
+
+[229]
+EN: I'm... going to go look.
+JP: 誠「探して来るよ……オレ」%K%P
+
+[230]
+EN: ...
+JP: 優夏「…………」%K%P
+
+[231]
+EN: So you wait here, Yuka!
+JP: 誠「だから優夏は、ここで待ってろ！」%K%P
+
+[232]
+EN: I shake off Yuka's arm, and begin running up the shrine's staircase.
+JP: 優夏の腕を振りほどき、神社の階段を駆け上がって行く。%K%P
+
+[233]
+EN: Makoto...
+JP: 優夏「誠ぉ……」%K%P
+
+[234]
+EN: I hear Yuka's voice from behind me.
+JP: 背中に優夏の声を聞く。%K%P
+
+[235]
+EN: She sounds so troubled that it makes my heart ache.
+JP: それは心にじかに触れてくるような、切ない言い方だった。%K%P
+
+[236]
+EN: However, I don't stop running.
+JP: しかしオレは足を止めない。%K%P
+
+[237]
+EN: Kurumi is definitely here!
+JP: くるみはきっとここにいる！%K%P
+
+[238]
+EN: ... Convicted, I press forward.
+JP: ……確信に近い感覚をオレは抱いていた。%K%P
+
+[239]
+EN: I finish ascending the stairs, and run through the grounds.
+JP: 階段を登り切り、境内を駆け抜ける。%K%P
+
+[240]
+EN: I reach the front of the shrine, and shout loudly.
+JP: 神社の正面に着いたオレは、大声で呼びかけてみた。%K%P
+
+[241]
+EN: Kurumi!
+JP: 誠「くるみ！」%K%P
+
+[242]
+EN: ...
+JP: …………………………。%K%P
+
+[243]
+EN: No response.
+JP: 返事はない。%K%P
+
+[244]
+EN: I hear the lonely hooting of an owl.
+JP: ホーホーと、寂しげなフクロウの鳴き声が聞こえる。%K%P
+
+[245]
+EN: I resolve myself, and step inside.
+JP: オレは意を決し、中へと踏み込んだ。%K%P
+
+[246]
+EN: I quietly sneak a single step inside, and firmly stare in the darkness.
+JP: １歩、そうっと中へと足を忍び入れ、暗がりの中にじっと目を凝らしてみる。%K%P
+
+[247]
+EN: Kurumi...!
+JP: 誠「くるみ……！」%K%P
+
+[248]
+EN: Kurumi is over there.
+JP: そこにくるみはいた。%K%P
+
+[249]
+EN: It's almost anticlimactic to find her so easily.
+JP: 拍子抜けするぐらいにあっさりと見つけることができた。%K%P
+
+[250]
+EN: Right now, Kurumi is kneeling flat on the center of the floor.
+JP: くるみは今、床の中央にぺたんとへたり込んでいる。%K%P
+
+[251]
+EN: Her gaze blankly drifts in space, so blankly that it looks like she's dreaming...
+JP: ぼんやりと宙を漂う視線は、夢でも見ているかのようにうつろだった……。%K%P
+
+[252]
+EN: I sigh in relief.
+JP: ホッと、オレは胸を撫で下ろした。%K%P
+
+[253]
+EN: Haah... Anyway, what's most important is that she's all right...
+JP: はぁ……とにかく無事でなによりだ……。%K%P
+
+[254]
+EN: Since I'm relieved for the time being, I decide to take the time to survey my surroundings.
+JP: ひとまず安心したせいか、まわりを見回す余裕も生まれた。%K%P
+
+[255]
+EN: It's an almost perfectly square room... The walls and the ceiling are plastered with red varnish, which has almost completely weathered and peeled off.
+JP: ほぼ正方形の空間……壁と天井には紅い漆（うるし）が塗られていたが、そのほとんどは風化し剥げ落ちている。%K%P
+
+[256]
+EN: A small staircase leads to a floor slightly higher than the one I'm standing on, and on top of it is an altar modeled after a small Shinto shrine.
+JP: 入り口の正面の一段高くなった床の上には小さな社をかたどった祭壇があった。%K%P
+
+[257]
+EN: It's so incredibly deteriorated that it feels like just one small, light tap is all that's needed to send this whole place collapsing.
+JP: ちょんと軽く突ついただけで崩れてしまいそうな程に、激しく劣化している。%K%P
+
+[258]
+EN: It's probably due to the many years of enduring the ocean breeze...
+JP: 恐らく、永年の潮風にさらされたせいだろう……。%K%P
+
+[259]
+EN: (Well, none of this really matters...)
+JP: （まあ、そんなことはどうでもいい……）%K%P
+
+[260]
+EN: (For now, I've got to get out of this gloomy place as soon as possible!)
+JP: （取りあえず、この陰気な場所から一刻も早く脱け出そう！）%K%P
+
+[261]
+EN: Kurumi! What are you doing? Let's hurry back!
+JP: 誠「くるみ！　何やってんだ、早く帰るぞ！」%K%P
+
+[262]
+EN: As I urge Kurumi to move, I walk over towards her side.
+JP: 言いながら、オレはくるみのそばへと歩み寄る。%K%P
+
+[263]
+EN: The rotten floor creaks, sounding like it could break any second now.
+JP: 朽ち果てた床がミシッミシッと軋んで今にも抜けそうだ。%K%P
+
+[264]
+EN: Just then...
+JP: すると……%K%P
+
+[265]
+EN: Kurumi... remembers this place.
+JP: くるみ「くるみ……ここ覚えてる」%K%P
+
+[266]
+EN: ... Kurumi suddenly mutters this in a very small voice.
+JP: ……ふいに、とても小さな声でくるみは呟いた。%K%P
+
+[267]
+EN: Kurumi's... been here before...
+JP: くるみ「ここ……来たことあるんだ……」%K%P
+
+[268]
+EN: Huh? But a few days ago, you said you'd never heard about this shrine before, right?
+JP: 誠「え？　だけどくるみ、この神社の話は聞いたことないって、前にそう言ってたじゃないか？」%K%P
+
+[269]
+EN: Y-Yeah. But...
+JP: くるみ「う、うん。だけど……」%K%P
+
+[270]
+EN: Well, anyway, let's get out of here. We can talk about it later.
+JP: 誠「まあ、とにかくここから出よう。話はその後だ」%K%P
+
+[271]
+EN: Still on the floor, Kurumi looks up at me... and slightly nods.
+JP: くるみは横に立つオレにチラっと目を向け……小さくコクリと肯いた。%K%P
+
+[272]
+EN: I help Kurumi get up.
+JP: オレはくるみを抱きかかえ、そして静かに立ち上がらせた。%K%P
+
+[273]
+EN: When I start walking towards the exit, I see Yuka standing there.
+JP: 出口へと向かって歩き出すと、そこには優夏が立っていた。%K%P
+
+[274]
+EN: Yuka...
+JP: 誠「優夏……」%K%P
+
+[275]
+EN: Kurumi-chan... are you all right?
+JP: 優夏「くるみちゃん……大丈夫？」%K%P
+
+[276]
+EN: Y-Yeah...
+JP: くるみ「う、うん……」%K%P
+
+[277]
+EN: Yuka probably got very worried and followed after me.
+JP: 優夏も、さすがに心配になって追いかけて来たのだろう。%K%P
+
+[278]
+EN: She's starting to break into a sweat.
+JP: 優夏の額には、薄っすらと汗が浮かんでいた。%K%P
+
+[279]
+EN: All right... why don't we hurry back?
+JP: 優夏「さっ……早く帰ろ？」%K%P
+
+[280]
+EN: Everyone's worried about you, Kurumi-chan...
+JP: 優夏「みんなくるみちゃんのこと、心配してるんだから……」%K%P
+
+[281]
+EN: When Kurumi silently nods, we begin to walk towards the exit.
+JP: くるみは黙ってうなずくと、出口に向かって歩き始めた。%K%P
+
+[282]
+EN: I walk in an absentminded manner, as if my soul was somehow drained from my body.
+JP: なんだか魂が抜けたような、ぼんやりとした歩き方だった。%K%P
+
+[283]
+EN: But Kurumi-chan... why were you in a place like this?
+JP: 優夏「だけどくるみちゃん……どうしてこんなところに？」%K%P
+
+[284]
+EN: —Yuka asks this.
+JP: ──優夏が言ったその時だった。%K%P
+
+[285]
+EN: —The sound of a bell!?
+JP: ──鈴の音！？%K%P
+
+[286]
+EN: I heard it from behind me.
+JP: それは背後から聞こえた。%K%P
+
+[287]
+EN: I walk towards the direction the ringing came from, as if it's drawing me in.
+JP: オレは吸い寄せられるようにして、その音の鳴った方向へと歩み寄った。%K%P
+
+[288]
+EN: When I turn my head, I see Yuka is right behind me, following me.
+JP: 振り向くと、優夏もオレのすぐ真後ろについて来ていた。%K%P
+
+[289]
+EN: Kurumi is leaning on the exit, standing stock still.
+JP: くるみは出口の所にもたれかかったまま、立ち尽くしている。%K%P
+
+[290]
+EN: I hear the sound of a bell again.
+JP: 再び鈴の音。%K%P
+
+[291]
+EN: The moonlight shines in from the exit, illuminating the object... but it's not that bell.
+JP: 出口から射し込む月明かりに照らされたそれは……あの鈴ではなかった。%K%P
+
+[292]
+EN: It's a different bell hanging from the eaves of the building modeled after a small Shinto shrine.
+JP: 小さな社をかたどった建物の、軒からぶら下がった鈴。%K%P
+
+[293]
+EN: It's a copy of the kind of bell with a rope attached to it that is rung at times of worship.
+JP: 参拝するときにジャラジャラと鳴らす、あの縄のついた鈴を模したものだ。%K%P
+
+[294]
+EN: It's a little larger than the bell in my dream.
+JP: 夢で見た例の鈴よりはひとまわり大きい。%K%P
+
+[295]
+EN: But why did the bell ring?
+JP: しかし、どうして鈴が鳴ったのだろう？%K%P
+
+[296]
+EN: I try gently holding my hands out to the bell.
+JP: そっと鈴に手をかざしてみる。%K%P
+
+[297]
+EN: I realize there's a faint wind blowing from somewhere.
+JP: どこからか、かすかな風が吹いているのがわかった。%K%P
+
+[298]
+EN: —Is there a draft?
+JP: ──隙間風か？%K%P
+
+[299]
+EN: I try looking around and investigating my surroundings.
+JP: あたりを見回して調べてみる。%K%P
+
+[300]
+EN: There's nothing particularly strange that I see.
+JP: 特に異常はない。%K%P
+
+[301]
+EN: I look at the bell one more time.
+JP: もう１度、鈴を見る。%K%P
+
+[302]
+EN: When I look closely, I notice a tattered piece of Japanese paper attached to its back...
+JP: よく見ると、鈴の後ろにボロボロになった和紙が貼られているのに気づく。%K%P
+
+[303]
+EN: It's a talisman...
+JP: 護符（ごふ）だ。%K%P
+
+[304]
+EN: There's something written on it in old-fashioned cursive script.
+JP: 古めかしい草書体で、こう書かれていた。%K%P
+
+[305]
+EN: (The spring rain/ At the end of the cape/ Together with/ the echoing bell/ Will free you from time/)
+JP: 『%Wは%Wる%Wさ%Wめ%Wや　%W%Wみ%Wさ%Wき%Wの%Wは%Wて%Wに　%W%Wな%Wり%Wひ%Wび%Wく%N%W%Wす%Wず%Wと%Wと%Wも%Wに%Wや　%W%Wと%Wき%Wは%Wと%Wか%Wれ%Wん%W』%K%P
+
+[306]
+EN: It's like a waka... But just what does it mean?
+JP: 和歌のようだが……一体どういう意味なのだろう？%K%P
+
+[307]
+EN: Will free you from... time...
+JP: 優夏「ときは……とかれん……」%K%P
+
+[308]
+EN: Suddenly, Yuka mutters this.
+JP: ふと、優夏がつぶやいた。%K%P
+
+[309]
+EN: Yuka... do you understand what it means?
+JP: 誠「優夏……どういう意味か、わかるのか？」%K%P
+
+[310]
+EN: Huh...? N-No...
+JP: 優夏「えっ？　……う、ううん……」%K%P
+
+[311]
+EN: All right... why don't we hurry back?
+JP: 優夏「さっ……早く帰ろ？」%K%P
+
+[312]
+EN: Everyone's worried about Kurumi-chan.
+JP: 優夏「みんなくるみちゃんのこと、心配してるんだから……」%K%P
+
+[313]
+EN: Yuka then turns around and begins to walk towards the exit.
+JP: 優夏は振り向いて、出口に向かって歩いて行く。%K%P
+
+[314]
+EN: Although I'm harboring this feeling like something's bothering me, I follow after her.
+JP: オレも何となく引っかかるような思いを%N抱きながらも、その後に続いた。%K%P
+
+[315]
+EN: Kurumi, Yuka and I leave the shrine and walk towards the staircase.
+JP: オレとくるみと優夏……神社を後にし、階段に向かって歩いて行く。%K%P
+
+[316]
+EN: Before we step on the first stair, Yuka quickly looks around.
+JP: 階段の１歩手前で、優夏はすっと振り向いた。%K%P
+
+[317]
+EN: I also follow her gaze, finding the point she's looking at.
+JP: オレもつられて、その視線の先をたどる。%K%P
+
+[318]
+EN: It's the shrine, its image vaguely materializing in the darkness...
+JP: 闇の中にぼうっと浮かんだ神社……。%K%P
+
+[319]
+EN: A wooden, rectangular sign is hanging under the eaves.
+JP: その軒の下には、木で出来た横長の札がかかっていた。%K%P
+
+[320]
+EN: Characters for “Shi-Ki-Mori”... That's what's written on it.
+JP: 『司紀杜』%K──札にはそう書かれていた。%K%P
+
+[321]
+EN: Being under the streetlights has made Kurumi and Yuka a lot calmer than they were earlier.
+JP: 街灯の下に出たせいか、くるみも優夏も、さっきよりは表情に落ち着きを取り戻していた。%K%P
+
+[322]
+EN: However, those two aren't exactly their usual cheery selves either.
+JP: ただ、さすがにいつもの陽気な２人、というわけにはいかない。%K%P
+
+[323]
+EN: Many different types of fatigue are clearly visible on their expressions...
+JP: いろいろな意味での疲労が、顔にありありと浮かんでいた……。%K%P
+
+[324]
+EN: But what were you doing in a place like that, Kurumi-chan...?
+JP: 優夏「だけど、くるみちゃん？　どうしてあんなところに……？」%K%P
+
+[325]
+EN: Yuka gently asks her.
+JP: 優夏は優しく尋ねた。%K%P
+
+[326]
+EN: Right... for some reason, even when Kurumi returned to Lunabeach, she just couldn't sit still...
+JP: くるみ「うん……なんか、ルナビーチに帰っても、じっとしてられなくって……」%K%P
+
+[327]
+EN: At first, Kurumi was just thinking she'd go to the cherry blossom road and watch the petals fall at night and head back, but...
+JP: くるみ「最初はあの桜並木で、夜桜でも見ようかな、なんて思っただけだったんだけど……」%K%P
+
+[328]
+EN: On Kurumi's way there, she suddenly... remembered that shrine...
+JP: くるみ「行く途中で、あの神社のこと……急に思い出して……」%K%P
+
+[329]
+EN: I see...
+JP: 優夏「そっかぁ……」%K%P
+
+[330]
+EN: Listen! You've got to keep this a secret, okay!?
+JP: くるみ「ねえ！？　だけど、このことは、絶対ナイショにしといてね！？」%K%P
+
+[331]
+EN: A secret?
+JP: 誠「ナイショに？」%K%P
+
+[332]
+EN: Yep. If there's one person Kurumi doesn't want you telling, it's Onee-chan!
+JP: くるみ「うん。お姉ちゃんにだけは、絶対に言わないで欲しいの！」%K%P
+
+[333]
+EN: Yuka and I glance at each other.
+JP: オレと優夏は顔を見合わせた。%K%P
+
+[334]
+EN: We seem to reach an agreement...
+JP: そしてどちらからともなく……%K%P
+
+[335]
+EN: Got it.
+JP: 優夏「わかった」%K%P
+
+[336]
+EN: Got it.
+JP: 誠「わかったよ」%K%P
+
+[337]
+EN: ... as we answer the same way.
+JP: ……そう答えた。%K%P
+
+[338]
+EN: Kurumi goes in between Yuka and I, and grabs our hands.
+JP: くるみはオレと優夏の間に挟まって、それぞれの手の平を握って歩いた。%K%P
+
+[339]
+EN: That shrine... had a very nostalgic scent to it...
+JP: くるみ「あの神社……すごく懐かしい匂いがしたの」%K%P
+
+[340]
+EN: ?
+JP: 誠「？」%K%P
+
+[341]
+EN: It was the smell of the traditional clothes... that Kurumi got as hand-me-downs from Onee-chan when she was younger...
+JP: くるみ「ちっちゃい頃、お姉ちゃんにもらったお下がりの……洋服の匂い……」%K%P
+
+[342]
+EN: That might be why Kurumi was thinking like that.
+JP: くるみ「だから、あんなふうに思っちゃったのかもね？」%K%P
+
+[343]
+EN: That is to say, why Kurumi thought she'd been there before...
+JP: くるみ「前にも来たことがある、なんて……」%K%P
+
+[344]
+EN: Hmm...
+JP: 誠「ふーん……」%K%P
+
+[345]
+EN: Although I sound like I'm brushing it off, I'm seized by a strange sense of discomfort.
+JP: そう言いながらも、オレは不思議な違和感にとらわれていた。%K%P
+
+[346]
+EN: The dusty scent of the shrine and the scent of Izumi-san's traditional clothes...
+JP: あの神社の埃っぽい匂いと、いづみさんの洋服の匂い……。%K%P
+
+[347]
+EN: No matter how you think about it, they don't sound like they go together.
+JP: それらは、どう考えても、似つかわしくないように思う。%K%P
+
+[348]
+EN: However, I don't think Kurumi's lying.
+JP: けれど、くるみがそう言うのだから、それは確かなのだろう。%K%P
+
+[349]
+EN: It's likely that there could have been a subtle fragrance in that shrine that only she recognized.
+JP: くるみにしかわからない微妙な香りが、あそこにはあったのかもしれない。%K%P
+
+[350]
+EN: Kurumi tries to keep close to Yuka and I, and before I know it, she's smiling.
+JP: くるみは、オレと優夏にぴったりとくっつくようにして、いつの間にか笑みを浮かべていた。%K%P
+
+[351]
+EN: Kurumi's home〜♪
+JP: くるみ「ただいまぁ〜♪」%K%P
+
+[352]
+EN: When she hears that voice, Izumi-san quickly stands up.
+JP: その声を聞いて、いづみさんが慌ただしく立ち上がった。%K%P
+
+[353]
+EN: Kurumi!
+JP: いづみ「くるみ！」%K%P
+
+[354]
+EN: Geez, just where did you go?
+JP: いづみ「もうっ、一体どこ行ってたのよ！」%K%P
+
+[355]
+EN: Eheh♪
+JP: くるみ「えへっ♪」%K%P
+
+[356]
+EN: She sticks out her tongue playfully.
+JP: 舌を出しておどけてみせる。%K%P
+
+[357]
+EN: Don't just go ‘eheh♪’! I was really worried about you!
+JP: いづみ「えへっ♪じゃないでしょ！？%Nさんざん心配かけてぇ！」%K%P
+
+[358]
+EN: She scolds Kurumi.
+JP: しゅんとするくるみ。%K%P
+
+[359]
+EN: Go ahead and apologize to everyone!
+JP: いづみ「ほらっ、みんなに謝んなさい！」%K%P
+
+[360]
+EN: Sorry...
+JP: くるみ「ごめんなさ〜い……」%K%P
+
+[361]
+EN: Oh geez...
+JP: いづみ「まったく、もう……」%K%P
+
+[362]
+EN: With the huge wave of relief washing over her, Izumi-san loses her strength and sits down.
+JP: あきれ果て、へなへなとイスにくずおれる%Nいづみさん。%K%P
+
+[363]
+EN: When I look around the shop, I see the others.
+JP: 店内を見渡すと、そこにはみんなの姿があった。%K%P
+
+[364]
+EN: Anyway, I'm glad we found her!
+JP: 優夏「とにかく、見つかってよかったわね！」%K%P
+
+[365]
+EN: Well then, shall we go back?
+JP: 優夏「じゃあ、帰りますか？」%K%P
+
+[366]
+EN: Since you went to the trouble of gathering here, would you at least like some coffee?
+JP: いづみ「せっかく集まったんだから、コーヒーぐらい飲んでく？」%K%P
+
+[367]
+EN: No, it's really late, so we need to head back.
+JP: 誠「いや、もう遅いので帰ります！」%K%P
+
+[368]
+EN: Izumi-san nods in disappointment, as if to say, “I understand.”
+JP: いづみさんは『わかったわ』といった感じで、残念そうにうなずいていた。%K%P
+
+[369]
+EN: However...
+JP: しかし……%K%P
+
+[370]
+EN: Hey, Makoto-kun, wait a second.
+JP: いづみ「ねぇ、誠くん、ちょっと待って」%K%P
+
+[371]
+EN: ... Just before I try to leave the shop, Izumi-san suddenly calls out to me, so I stop.
+JP: ……店を出ようとしたところで、急にいづみさんに呼び止められた。%K%P
+
+[372]
+EN: Huh? What is it?
+JP: 誠「え？　何ですか？」%K%P
+
+[373]
+EN: Right... Could you come over here?
+JP: いづみ「うん……。ちょっと、こっち来てくれる？」%K%P
+
+[374]
+EN: ???
+JP: 誠「？？？」%K%P
+
+[375]
+EN: I head towards Izumi-san's beckoning form in the corner of the shop.
+JP: オレは、いづみさんに手招きされる形で、店の隅へと向かう。%K%P
+
+[376]
+EN: Do you want to say something that you didn't want the others to hear?
+JP: 誠「何か、みんなに聞かせたくないような話でも？」%K%P
+
+[377]
+EN: Well... It's not like that, but...
+JP: いづみ「うん……。そういうわけではないんだけど……」%K%P
+
+[378]
+EN: Izumi-san lowers her head slightly.
+JP: ややうつむき加減になるいづみさん。%K%P
+
+[379]
+EN: ???
+JP: 誠「？？？」%K%P
+
+[380]
+EN: U... Umm...
+JP: いづみ「あ……あのね……」%K%P
+
+[381]
+EN: Yes...?
+JP: 誠「はい……」%K%P
+
+[382]
+EN: ...
+JP: いづみ「…………」%K%P
+
+[383]
+EN: Izumi-san seems to be at a loss of words for some reason.
+JP: いづみさんは、何故か言葉に詰まっている。%K%P
+
+[384]
+EN: Is it really that hard for her to say it?
+JP: そんなに言い出しにくいことなのだろうか？%K%P
+
+[385]
+EN: ... Umm... Er... Are you free tonight?
+JP: いづみ「……えっと……その……今夜、空いてる？」%K%P
+
+[386]
+EN: ... Huh?
+JP: 誠「……………………え？」%K%P
+
+[387]
+EN: Tonight... that's right... Around 3:00, I'll be waiting in front of Lunabeach...
+JP: いづみ「今夜……そうね、３時ぐらいに、私、ルナビーチの前で待ってるから……」%K%P
+
+[388]
+EN: Umm... Makoto-kun, I want you to come here at that time.
+JP: いづみ「その……誠くんに、来てほしいの。その時間に」%K%P
+
+[389]
+EN: ... Huh?
+JP: ……は？%K%P
+
+[390]
+EN: “Tonight at 3:00...” She means 3:00 in the middle of the night?
+JP: 『今夜３時』……ってことは、真夜中の３時ってことだよな？%K%P
+
+[391]
+EN: Why... at that time?
+JP: そんな時間に……いったいどうして？%K%P
+
+[392]
+EN: Mmm...
+JP: う〜ん……。%K%N
+
+[393]
+EN: Well, whatever.
+JP: まっ、いっかぁ。%K%N
+
+[394]
+EN: I don't really have a reason to refuse.
+JP: 別に断る理由も無いしな。%K%P
+
+[395]
+EN: Yeah, okay. 3:00, right?
+JP: 誠「うん、わかったよ。３時だね？」%K%P
+
+[396]
+EN: Y... Yes.
+JP: いづみ「う……うん」%K%P
+
+[397]
+EN: Izumi-san nods, seeming a bit flustered.
+JP: うなずいたいづみさんは、何だかドギマギしているように見えた。%K%P
+
+[398]
+EN: Although I'm curious about the way she's acting, I decide to not to leave the others waiting and go back with them to the lodge...
+JP: そんな様子を不思議に思いながらも、オレは待たせていたみんなと一緒にロッジへと帰ることにした……。%K%P
+
+[399]
+EN: When I get back, I once again throw myself onto the bed in my room.
+JP: ロッジに戻り、部屋のベッドに再び身を投げた。%K%P
+
+[400]
+EN: I'm beyond exhausted, having already surpassed my body's upmost limits.
+JP: 当たり前の話だが、体はもう限界を超えて極度に疲れ果てていた。%K%P
+
+[401]
+EN: To ensure I keep my promise with Izumi-san, I set my watch alarm to 2:20 A.M. ...
+JP: オレはいづみさんとの約束を守る為、腕時計のアラームを２時２０分にセットし……%K%N
+
+[402]
+EN: ... I slowly shut my eyes...
+JP: ……ゆっくりとまぶたを下ろした……。%K%P
+
+[403]
+EN: When I return to the lodge, I once again throw myself onto the bed in my room.
+JP: ロッジに戻り、部屋のベッドに再び身を投げた。%K%P
+
+[404]
+EN: I'm beyond exhausted, having already surpassed my body's upmost limits.
+JP: 当たり前の話だが、体はもう限界を超えて極度に疲れ果てていた。%K%P
+
+[405]
+EN: I fall asleep the moment I close my eyes...
+JP: 目を閉じると同時に、オレはまどろみの世界へといざなわれて行った……。%K%P

@@ -1,0 +1,600 @@
+text area offset and size:
+0xF10
+0x2FA6
+0x134
+De repente... me despierto.%K%P
+
+0x140
+No es que haya tenido una pesadilla ni que haya%Nescuchado un ruido fuerte.%K%P
+
+0x14C
+Simplemente me despert„A sin ninguna raz„Cn...%K%P
+
+0x158
+Miro el reloj que dej„A junto a la cama.%K%P
+
+0x164
+g2:20 A.M.h%K%P
+
+0x170
+No ha pasado ni una hora desde que me dorm„B.%K%P
+
+0x17C
+Pero no tengo nada de sue„Eo.%K%P
+
+0x188
+Tengo la mente sorprendentemente despejada, as„B%Nque repaso las tablas de multiplicar para ver si me%Nvuelve el sue„Eo.%K%P
+
+0x194
+Lo intento un mont„Cn de veces...%K%P
+
+0x1A0
+No sirve de nada: estoy demasiado despierto.%K%P
+
+0x1AC
+Me rindo y me levanto de la cama.%K%P
+
+0x1B8
+Seguro que en el refrigerador quedaron varias latas%Nde cerveza de hoy.%K%P
+
+0x1C4
+Con una lata, de seguro me vuelve el sue„Eo.%K%P
+
+0x1D0
+Pensando en eso, abro despacio la puerta de mi%Nhabitaci„Cn...%K%P
+
+0x24C
+Obviamente, no hay nadie en la sala de estar.%K%P
+
+0x258
+Suelto un suspiro en la sala vac„Ba y silenciosa.%K%P
+
+0x264
+Desde el altillo se escuchan los ronquidos de%NOkuhiko.%K%P
+
+0x270
+Entonces, de repente...%K%P
+
+0x27C
+Okuhikog„HOye! „HEspera!h%K%P
+
+0x288
+... De repente, Okuhiko grita con una voz atronadora.%K%N
+
+0x294
+Cuando levanto la vista, sorprendido...%K%P
+
+0x310
+OkuhikogEsto est„@ mal... No... tengo... suficiente...%Nenerg„Ba... ... Zzz...h%K%P
+
+0x324
+Okuhikog„HEnerg„Ba Neutrino, encendido! ...%N„HTrans`formaci„Cn! ... „HListo! ... Zzz...h%K%P
+
+0x338
+OkuhikogPor fin apareciste, Misterioso Hombre%NAspiradora de Alta Tecnolog„Ba... Ugh... Me est„@...%Naspirando... ... Zzz...h%K%P
+
+0x34C
+OkuhikogBuen trabajo... Zzz...h%K%P
+
+0x360
+Okuhikog„HOye! ... „HNi„Eo! ... „HB„@jate del escenario! ... „HOye,%Nbasta! ... „HNo... me bajes... el cierre! ... Zzz...h%K%P
+
+0x374
+... Parece que solo est„@ hablando dormido.%K%P
+
+0x380
+(Uf... „GQu„A clase de sue„Eo estar„@ teniendo...?)%K%P
+
+0x38C
+Suspiro mientras abro el refrigerador.%K%P
+
+0x3B4
+... Glu... Glu... Glu... Glu...%K%P
+
+0x3C0
+MakotogAhh... qu„A rico...h%K%P
+
+0x3CC
+„GEh? Esa frase de viejo suena a algo que dir„Ba Yuka,%Nno yo...%K%P
+
+0x3D8
+Mejor me cuido...%K%P
+
+0x3E4
+... Glu... Glu... Glu... Glu... Glu... Glu... Glu... Glu.%K%P
+
+0x3F0
+MakotogUf... qu„A rico estuvo...h%K%P
+
+0x3FC
+Me tomo la cerveza de un trago.%K%P
+
+0x408
+Dejo la lata vac„Ba sobre la mesa redonda con un%Ngolpe seco.%K%P
+
+0x414
+De repente, me siento algo mareado.%K%P
+
+0x420
+Es una sensaci„Cn muy agradable.%K%P
+
+0x42C
+Aunque no es que tenga algo que hacer, decido salir%Ndel albergue sin pensarlo mucho.%K%P
+
+0x4B4
+De repente, miro el cielo.%K%P
+
+0x4C0
+Haah... Respiro hondo.%K%P
+
+0x4CC
+Nunca hab„Ba visto un cielo estrellado tan maravilloso%Ncomo este.%K%P
+
+0x4E0
+Estoy ba„Eado en un mar de serena luz de estrellas.%K%P
+
+0x4EC
+Las estrellas titilan con fuerza, como si bailaran.%K%P
+
+0x4F8
+En el cielo azul oscuro y hechizante, hasta puedo%Nver el parpadeo de las nebulosas.%K%P
+
+0x504
+MakotogAhh...h%K%P
+
+0x510
+Suelto un suspiro de asombro.%K%P
+
+0x51C
+El espacio infinito... ah„B es donde est„@ el flujo eterno%Ndel tiempo.%K%P
+
+0x528
+Me doy cuenta de lo peque„E„Bsima que es mi%Nexistencia.%K%P
+
+0x534
+Me da un poco de verg„Fenza.%K%P
+
+0x540
+Pero a la vez no puedo evitar sentir un „Axtasis que%Nme hace temblar.%K%P
+
+0x54C
+La galaxia... la luz del r„Bo de la V„Ba L„@ctea es m„@s%Nhermosa que cualquier cosa de este mundo.%K%P
+
+0x558
+Sin darme cuenta, empiezo a caminar tambale„@ndome%Nhacia la luz, como si me llamara.%K%P
+
+0x598
+Apuesto a que si sigo bajando la colina y voy%Ndirecto al mar, podr„Ba tocarla.%K%P
+
+0x5A4
+Pero, por m„@s que avance, la luz siempre queda fuera%Nde mi alcance.%K%P
+
+0x5B0
+Me molesto y apuro el paso.%K%P
+
+0x5BC
+A veces intento estirar la mano hacia las estrellas.%K%P
+
+0x5C8
+No responden.%K%P
+
+0x5D4
+Al contrario, parecen correr por el cielo, alej„@ndose%Nde m„B.%K%P
+
+0x62C
+Cuando vuelvo en m„B, estoy caminando por Moon%NBeach.%K%P
+
+0x638
+Todav„Ba no alcanzo la luz.%K%P
+
+0x644
+Parado sobre la arena, salto con todas mis fuerzas,%Nestir„@ndome lo m„@s que puedo.%K%P
+
+0x650
+Solo un poco m„@s...%K%P
+
+0x65C
+Voy a intentar saltar una vez m„@s.%K%P
+
+0x668
+Salto otra vez... y otra... y otra...%K%P
+
+0x674
+Hasta yo s„A que estoy borracho.%K%P
+
+0x680
+Es porque estoy medio entonado que hago tantas%Ntonter„Bas.%K%P
+
+0x68C
+Voy a intentar saltar una vez m„@s... y otra... y otra.%K%N
+
+0x6A8
+... „G„G„G???%K%P
+
+0x6B4
+Mientras intento atrapar las estrellas, veo a alguien%Npor el rabillo del ojo.%K%P
+
+0x6C0
+En el techo de Lunabeach... hay alguien sentado,%Nabraz„@ndose las rodillas...%K%P
+
+0x6CC
+Es Kurumi...%K%P
+
+0x6D8
+Makotog„HOyeee, Kurumiii! „GQu„A haces afuera en plena%Nnoche?h%K%P
+
+0x700
+Kurumig... el mar...h%K%P
+
+0x70C
+Makotog„H„GEh?! „HNo te escucho!h%K%P
+
+0x718
+KurumigKurumi est„@ mirando el mar...h%K%P
+
+0x724
+MakotogYa veo, ya veo...h%K%P
+
+0x730
+Makotog„GPuedo subir yo tambi„An?h%K%P
+
+0x73C
+Kurumi asiente desde el techo.%K%P
+
+0x748
+Makotog„HEntonces espera! „HYa voy!h%K%P
+
+0x780
+Por suerte, la puerta de Lunabeach no tiene llave.%K%P
+
+0x78C
+... No, gpor descuidoh parece una palabra m„@s%Nadecuada.%K%P
+
+0x798
+Pienso en eso mientras subo la escalera al segundo%Npiso.%K%P
+
+0x7A4
+En esa peque„Ea habitaci„Cn, se escucha la%Nrespiraci„Cn de Izumi-san, que duerme.%K%P
+
+0x7B0
+Abro con sigilo la ventana del techo y trepo para no%Ndespertarla.%K%P
+
+0x7BC
+........%K%P
+
+0x7C8
+El techo se siente mucho m„@s alto de lo que me%Npareci„C al verlo desde abajo.%K%P
+
+0x7D4
+Agarr„@ndome del techo con las dos manos, me%Nacerco a Kurumi, que est„@ encogida, y me siento a su%Nlado.%K%P
+
+0x7E8
+Aunque las estrellas est„@n tan bonitas, Kurumi no las%Nmira, sino que mira el inmenso mar.%K%P
+
+0x7F4
+Hay un rastro de soledad en su mirada...%K%P
+
+0x800
+S„B... sus ojos se ven igual que aquella vez que la vi%Nen el Parque Mirador...%K%P
+
+0x80C
+MakotogKurumi... dijiste que estabas mirando el mar,%N„Gno?h%K%P
+
+0x818
+Kurumig... S„B.h%K%P
+
+0x824
+MakotogPero el mar est„@ totalmente oscuro, as„B que%Nno se ve nada, „Gno?h%K%P
+
+0x830
+Kurumig... S„B se ve.h%K%P
+
+0x83C
+Makotog„GEntonces qu„A ves?h%K%P
+
+0x848
+Kurumig........h%K%P
+
+0x854
+Makotog........h%K%P
+
+0x870
+Justo entonces, de repente...%K%P
+
+0x8A8
+Kurumig„GSabes por qu„A el agua del mar es tan%Nsalada?h%K%P
+
+0x8B4
+... Kurumi me hace esa pregunta.%K
+
+0xEE8
+S„B.
+
+0xEF4
+No.
+
+0x8F4
+MakotogS„B, lo s„A.h%K%P
+
+0x900
+MakotogLa lluvia disolvi„C la sal de las rocas de las%Nmonta„Eas, y los r„Bos la llevaron hasta el mar. Despu„As%Nse fue acumulando por miles de millones de a„Eos, as„B%Nque...h%K%P
+
+0x914
+MakotogNo... no lo s„A.h%K%P
+
+0x920
+KurumigEl agua del mar...h%K%P
+
+0x92C
+KurumigEl agua del mar son las l„@grimas de la luna. Por%Neso es tan salada...h%K%P
+
+0x938
+KurumigComo la luna estaba solita, se sent„Ba triste y%Nlloraba por las noches. gSnif, snif... snif, snifh...h%K%P
+
+0x944
+Makotog........h%K%P
+
+0x950
+KurumigAun as„B, la luna segu„Ba sinti„Andose sola, y%Nentonces sus l„@grimas dieron a luz a unos hijos.%NMuchos hijos...h%K%P
+
+0x95C
+KurumigLos hijos de la luna y el mar: las medusas...h%K%P
+
+0x968
+Makotog........h%K%P
+
+0x974
+KurumigKurumi estaba mirando a las medusas.h%K%P
+
+0x980
+Makotog„GMedusas...?h%K%P
+
+0x98C
+Intento mirar el mar inmenso y oscuro, pero no veo%Nnada.%K%P
+
+0x998
+KurumigKurumi quiere ser como una medusa...h%K%P
+
+0x9A4
+KurumigFlotar tranquila en el mar de d„Ba y de noche... si%Nviviera as„B, ser„Ba feliz...h%K%P
+
+0x9B0
+Parece muy pensativa mientras le da vueltas a eso...%K%P
+
+0x9BC
+„GSer„@ que Kurumi tiene alguna preocupaci„Cn?%K%P
+
+0x9C8
+Secretos que no le puede contar a nadie...%K%P
+
+0x9D4
+„GSecretos...?%K%P
+
+0x9E0
+En ese instante, se me cruza un destello por la mente.%K%P
+
+0x9EC
+Seguro porque estaba borracho... me hab„Ba olvidado%Npor completo del secreto de Kurumi...%K%P
+
+0x9F8
+Izumig... Kurumi... puede que no sea mi verdadera%Nhermana...h%K%P
+
+0xA04
+Por c„Cmo lo dijo Izumi-san... y por lo nerviosa que se%Npuso cuando apareci„C Kurumi, no creo que Kurumi lo%Nsepa.%K%P
+
+0xA10
+„GEntonces en qu„A estar„@ pensando Kurumi ahora...?%K%P
+
+0xA1C
+Kurumig„GSab„Bas? A Kurumi le encanta flotar en el%Nagua... Como una medusa...h%K%P
+
+0xA28
+KurumigCuando lo hace, siente algo as„B como%Nnostalgia...h%K%P
+
+0xA34
+Makotog........h%K%P
+
+0xA40
+KurumigLa verdad... Kurumi... ten„Ba muchas ganas de ir%Ncon todos...h%K%P
+
+0xA4C
+KurumigA la piscina... y a las termas...h%K%P
+
+0xA58
+MakotogBueno, si quer„Bas, „Gpor qu„A no fuiste? No%Npasaba nada, „Gno...?h%K%P
+
+0xA64
+Kurumig........h%K%P
+
+0xA70
+Kurumi baja la mirada.%K%P
+
+0xA7C
+Acaricia suavemente con la palma el techo azul, liso y%Npulido...%K%P
+
+0xA88
+KurumigTen„Ba miedo...h%K%P
+
+0xA94
+Lo murmura con una voz solitaria.%K%P
+
+0xAA0
+KurumigTen„Ba miedo de que todos la odiaran...h%K%P
+
+0xAAC
+„G„G„GOdiarla???%K%P
+
+0xAB8
+KurumigKurumi tiene una cicatriz... en la espalda.h%K%P
+
+0xAC4
+KurumigEs una cicatriz profunda... como si la hubieran%Ncortado y arrancado con una sierra...h%K%P
+
+0xAD0
+KurumigLos doctores dijeron que se la hizo cuando%Nera beb„A... y que adem„@s seguramente pas„C poco%Ndespu„As de nacer.h%K%P
+
+0xADC
+KurumigPero „Gsabes qu„A? Pap„@, mam„@ y Onee-chan le%Nmienten a Kurumi.h%K%P
+
+0xAE8
+KurumigLe dijeron a Kurumi que se hizo esa cicatriz%Ncuando se cay„C por la escalera a los tres a„Eos.h%K%P
+
+0xAF4
+KurumigAunque, se mire por donde se mire, es%Nimposible que Kurumi se haya hecho esa cicatriz...%Ncay„Andose por la escalera...h%K%P
+
+0xB00
+No digo nada. No s„A qu„A deber„Ba decir.%K%P
+
+0xB0C
+Despu„As de escuchar la confesi„Cn inesperada de%NKurumi, lo „Dnico que puedo hacer es escuchar su%Nhistoria en silencio.%K%P
+
+0xB18
+Kurumig„GY sabes qu„A m„@s? Esta cicatriz... le ha%Ndejado a Kurumi bastantes recuerdos dolorosos...h%K%P
+
+0xB24
+KurumigEn la secundaria... hab„Ba un chico que le%Ngustaba a Kurumi...h%K%P
+
+0xB30
+KurumigEra un senpai mayor que Kurumi, pero... ya fuera%Npara estudiar o para jugar, le ense„E„C un mont„Cn de%Ncosas...h%K%P
+
+0xB3C
+KurumigTodos los d„Bas, al salir de clases, pas„@bamos%Npor un parque cerca y convers„@bamos de cosas%Nsin importancia...h%K%P
+
+0xB48
+KurumigAunque fueran solo conversaciones sin%Nimportancia, para Kurumi eran momentos valiosos. Muy...%Nvaliosos...h%K%P
+
+0xB54
+KurumigKurumi... quer„Ba mucho... a ese senpai...h%K%P
+
+0xB60
+KurumigPero „Gsabes qu„A? Un d„Ba, ese senpai... dej„C%Nde hablarle a Kurumi... No le dec„Ba ni una palabra...h%K%P
+
+0xB6C
+KurumigNi siquiera la miraba cuando se cruzaban en%Nlos pasillos...h%K%P
+
+0xB78
+KurumigDespu„As de clases... Kurumi se quedaba sola%Nen el parque, meci„Andose en el columpio...h%K%P
+
+0xB84
+KurumigSe quedaba ah„B hasta la noche... sola todo%Nese tiempo... meci„Andose... meci„Andose...h%K%P
+
+0xB90
+KurumigDespu„As, Kurumi supo por sus amigas por qu„A%Nese senpai dej„C de hablarle...h%K%P
+
+0xB9C
+...%N...%K%P
+
+0xBA8
+Senpaig„HEsa ni„Ea tiene una cicatriz gigante en la%Nespalda!h%K%P
+
+0xBB4
+SenpaigNo s„A c„Cmo se la hizo, pero... En fin, termin„A%Ncon ella.h%K%P
+
+0xBC0
+Senpaig„HNi loco voy con ella a la playa con esa%Ncicatriz asquerosa! Ser„Ba demasiado vergonzoso...h%K%P
+
+0xBCC
+SenpaigS„B, as„B es. „HPor eso la estoy ignorando!h%K%P
+
+0xBD8
+Senpaig„HA estas alturas no es m„@s que una molestia%Npara m„B!h%K%P
+
+0xBE4
+...%N...%K%P
+
+0xBF0
+KurumigLa verdad... fue un golpe muy fuerte...h%K%P
+
+0xBFC
+KurumigLe dej„C a Kurumi una cicatriz mucho m„@s%Nprofunda que la de la espalda...h%K%P
+
+0xC08
+KurumigDesde entonces, a Kurumi le da miedo mostrar%Nla espalda frente a otras personas...h%K%P
+
+0xC14
+KurumigS„B... Por eso... Kurumi no fue a la piscina ni a las%Ntermas con los dem„@s...h%K%P
+
+0xC20
+Estoy furioso. Tanto que me tiembla el cuerpo.%K%P
+
+0xC2C
+Quiero traer aqu„B a ese senpai a la rastra y darle la%Npaliza de su vida.%K%P
+
+0xC38
+Quiero patearlo hasta romperle los huesos y tirarlo al%Nfondo del mar...%K%P
+
+0xC44
+Sin darme cuenta, aprieto los pu„Eos con fuerza.%K%P
+
+0xC58
+KurumigHasta ahora... Kurumi nunca le hab„Ba contado%Nesto a nadie...h%K%P
+
+0xC64
+KurumigY Kurumi cree que seguramente no se lo va a%Ncontar a nadie m„@s despu„As de esto...h%K%P
+
+0xC70
+KurumigEres el „Dnico que lo sabe, Onii-chan...h%K%P
+
+0xC7C
+KurumigKurumi solo te lo cont„C porque eres Onii-chan.h%K%P
+
+0xC88
+Kurumig... As„B que no... se lo cuentes a nadie m„@s...h%K%P
+
+0xCF0
+... Despu„As de eso, casi no logro decirle nada a%NKurumi.%K%P
+
+0xCFC
+Siento que, aunque intente consolarla por la cicatriz,%Ncualquier cosa que diga le va a sonar poco sincera.%K%P
+
+0xD08
+Al final, solo Kurumi conoce su propio dolor...%K%P
+
+0xD14
+........%K%P
+
+0xD20
+Est„@ claro que las heridas del coraz„Cn de Kurumi%Ntodav„Ba no sanan.%K%P
+
+0xD2C
+Pero „Gqu„A puedo hacer al respecto?%K%P
+
+0xD38
+Decirle palabras amables... eso lo puede hacer%Ncualquiera.%K%P
+
+0xD44
+Seguro que si mucha gente escuchara esta historia,%Nmuchos intentar„Ban consolar a Kurumi con cari„Eo.%K%P
+
+0xD50
+Aun as„B, eso no borrar„Ba la cicatriz de Kurumi.%K%P
+
+0xD5C
+No es algo que se cure tan f„@cil...%K%P
+
+0xD68
+„GEntonces qu„A deber„Ba hacer?%K%P
+
+0xD74
+Tengo la mente en un caos total.%K%P
+
+0xD80
+Estoy pensando en demasiadas cosas ahora...%K%P
+
+0xD8C
+La historia de Izumi-san tambi„An sigue rond„@ndome el%Ncoraz„Cn.%K%P
+
+0xD98
+\El santuario. \El secuestro. \La posibilidad de%Nque no sean hermanas de verdad.%K%P
+
+0xDA4
+\Y la cicatriz de su espalda...%K%P
+
+0xDB0
+Ma„Eana le voy a pedir a Izumi-san que siga con su%Nhistoria.%K%P
+
+0xDBC
+Esa historia podr„Ba tener alguna relaci„Cn con la%Ncicatriz de su espalda.%K%P
+
+0xDC8
+La noche, insoportablemente larga, sigue avanzando...%K%P
+

@@ -1,0 +1,156 @@
+0||Even though she shouldn't be far ahead, I still lose sight of Haruka at the forest path.
+1||When I come out of the forest road and into the coastline, I arrive at a crossroads.%K There's this small cove called Princess Beach, to the west, and it seems like the east leads to a long beach called Moon Beach.
+2||Where should I go? —It's at that moment that I see Haruka heading towards “Princess Beach”. But... she vanishes shortly afterwards, as if she were a mirage...
+3||I start running towards “Princess Beach”.
+4||As I walk on Princess Beach, I get the feeling that this place surrounded by rock is a private beach.
+5||Haruka is nowhere to be found. I'm starting to think that it really was a mirage...
+6||No, I see her. I start running again. Standing in the corner of the rock wall is a small, deserted barracks hut.
+7||It must have belonged to a fisherman in the past. In front of the hut is a beached, rotten ship. Said fisherman probably used it to go fishing.
+8||Haruka is sitting on the bow of the ship, firmly staring at the ocean. Her soft hair sways in the sea breeze.
+9||I'm unable to move, as if my soul had been drained from my body. It feels like someone's telling me that I mustn't get any closer.
+10||Haruka suddenly looks this way. Our eyes meet. I try to say something.
+11||—I can't. My throat has become parched.
+12|遙|... Why?
+13|誠|...
+14|遙|Why are you here?
+15|誠|I don't really know...
+16|遙|Why?
+17||As I gaze into Haruka's large eyes, I can neither answer her nor move.
+18||Attempt to put my feelings into words.
+19||Lie with: “I also wanted to see the ocean.”
+20|誠|That's... that is, you, um...
+21|遙|You?
+22|誠|Well, by ‘you’... I meant-
+23|遙|Meant what?
+24|誠|No, it's just, I came chasing after you, didn't I? That's what I meant by ‘you’.
+25|遙|I don't understand.
+26|誠|I don't get it myself either.
+27||I honestly don't. As if trying to dodge her question, I laugh, but Haruka doesn't even try to smile.
+28|遙|It doesn't matter...
+29|誠|Huh?
+30|遙|You didn't need to look for me... Because I'm different...
+31|誠|‘Different’...
+32|遙|Because I'm different, it's fine...
+33|誠|What do you mean, ‘fine’...?
+34|誠|Because I also wanted to see the ocean.
+35||I instantly say the first words that come to mind.
+36||I wanted to see the ocean? Me? ... That's complete bullshit.
+37||Then what was the real reason?
+38||I don't understand that either.
+39 =dup13|遙|...
+40||Haruka says nothing.
+41||She suddenly turns away from me, and looks out towards the ocean.
+42||Did she figure out that it was a lie...?
+43||As she begins to walk out towards the ocean, I call out to her.
+44|誠|Ah... W-Wait...
+45||Just as I'm about to continue speaking, I hear Yuka and Okuhiko's voices in the distance.
+46|優夏|Makoto! Haruka! Where are you...!?
+47|億彦|Haruka-chan...!
+48||I turn around to find small human figures walking down the coastline road.
+49|誠|Hey! Over here! O...!
+50||Just as I raise my hand to wave, my mouth is covered from behind.%K%NI cock my head in puzzlement.
+51||It's Haruka. Before I knew it, Haruka had come up behind me!
+52|誠|Mmgh... umph...!
+53|遙|Don't move.
+54||She's covering my mouth with incredible strength. Her glare is piercing me.
+55|遙|Can you be quiet?
+56||All I can do is nod. I clumsily nod countless times.
+57||Satisfied, Haruka lets go. Phew! As I take a deep breath, she quickly grabs my hand and jerks me along.
+58|誠|—!
+59|遙|Come on.
+60||Yuka and Okuhiko's voices are getting closer. Haruka swiftly climbs up the wrecked ship.
+61||She drags me towards the deck. I exclaim in surprise as I board the ship.
+62||The cabin in the center of the deck looks like a mess, worn down by years of decay and neglect.
+63||Despite the danger, Haruka enters the cabin. I frantically chase after her.
+64||It's pleasantly cool inside the cabin. On the tattered walls, I see several bugs here and there crawling through gaping holes that allow me to see outside. A sea roach enters the room.
+65||Haruka is staring at it. For some reason, her face brightens up. Does she like those things?
+66||Nah, that can't be...
+67||Bluntly ask her, “Do you like them?”
+68 =dup66||Nah, that can't be...
+69||I don't understand what she finds so fascinating about them.
+70||Maybe she doesn't actually like sea roaches,
+71||but is perhaps studying them for scientific purposes.
+72||Maybe she intends to write a thesis about the ecology of sea roaches in the future...
+73||Yeah, that's right. It must be that.
+74||That's why she's observing it so intently.
+75|誠|... Hey, how's your research going?
+76||I try casually asking her about it.
+77|遙|... Research?
+78||She looks at me with a bewildered expression.
+79||Huh? I-I was wrong!?
+80|誠|Do you like them?
+81||I try asking her.
+82||Haruka nods.
+83||Huh? Why sea roaches, of all things...?
+84||I can't understand Haruka's tastes.
+85|誠|Well, what part about them do you like?
+86 =dup13|遙|...
+87|遙|Because it's the first time I've seen one.
+88||... That just confuses me even more.
+89||It's not what she said, but rather her logic,%K
+90|| which is like that of a kindergartener.
+91||They're always excited over things they have never seen before, particularly extraordinary things.
+92||That's probably why she doesn't find them revolting.
+93|誠|Just like earthworms, or atractylodes...
+94|遙|...?
+95|誠|They're all living... aren't they...?
+96||I have no clue why I just said that.
+97||However, Haruka quietly nods, as if she understands me.
+98||Soon, we hear Yuka and Okuhiko's voices and footsteps approach us.
+99|億彦|I don't think they went to a dreary place like this.
+100|優夏|Geez, I wonder if Makoto's found Haruka yet?
+101|億彦|It was a mistake to leave it to Ishihara.
+102|優夏|Makoto's just spacing out.
+103||Damn you, Yuka... Don't talk about people behind their backs! Don't just agree with whatever Okuhiko says either! And why the hell are you saying my name without any honorifics...
+104||—Huh?? Yuka??
+105||(Come to think of it, I've just been calling her “Yuka” without any honorifics either!)
+106||Thinking about it carefully, I realize that it hasn't just been Yuka. I've been addressing Haruka and Okuhiko without any honorifics either, haven't I?
+107||(Why's that...? And in the first place, isn't it weird that I didn't notice this straight from the get-go?)
+108||Haruka places her hand on my shoulder, jolting me away from my thoughts.
+109|遙|It seems they've gone.
+110||I can no longer hear Yuka or Okuhiko's voices anymore. I can't feel their presences either.
+111||When I nod, Haruka gets out of the cabin.%K Taking a deep breath, I follow after her.
+112||As I exit outside, I see Haruka jumping off the ship. Sand flies around her clothes.
+113||Just like that, Haruka walks towards the ocean.
+114||She doesn't even brush the sand off. She kicks off her shoes as if she intends to completely strip to go swimming.
+115||I dumbfoundedly watch her. She does it so naturally, as if it required no second thought...
+116|誠|Haruka!
+117||Taken aback as I notice this, I shout. Haruka quickly turns around.
+118||I jump off the wrecked ship and run over to her.%K Even though I've caught her attention, I realize that I have nothing to say.
+119|遙|What?
+120|誠|N-No, it's just, you...
+121||“Were you planning to strip?” There's no way I can say something like that.
+122|遙|Did you think I was going to strip naked?
+123|誠|... N-No way.
+124||Having been seen right through, I try to fake another clumsy laugh. As expected, Haruka doesn't react.
+125||Instead, her eyes are fixed on the faraway horizon as she dips her feet in the water.
+126|誠|Anyway, I wanted to ask... why you ran away from Yuka and Okuhiko.
+127|遙|I prefer being alone...
+128|誠|Huh? Even though you say that, we're at this camp... There's no point in isolating yourself. Besides, aren't you lonely?
+129|遙|Lonely? Why?
+130|誠|Even if you say ‘why’, being alone is just...
+131|遙|I don't understand...
+132 =dup29|誠|Huh?
+133|遙|Because I... am nothing.
+134 =dup119|誠|What?
+135|遙|Because I have no heart...
+136|誠|Come again?
+137|遙|Because I have no heart... I don't understand.
+138|誠|??
+139||Haruka walks away without even looking at me...
+140||What was that? I don't get it at all.%K%N“I have no heart”?%K%NWhat is she saying?
+141||Though I want to ask her more about it, I swallow my words.
+142||My eyes are completely captivated by the sight of Haruka walking down the beach.%K The atmosphere is unworldly...
+143||The waves go in and out, striking Haruka's nearly transparent bare feet rhythmically.%K Haruka's legs shine as they are bathed by the sunlight.
+144||The wind plays with her hair and gently caresses my face.
+145||A wild fancy strikes me.%K ...Is she not human? Did she come from the bottom of the ocean?%K
+146|| Or is she someone from a different planet or another dimension? Nah, no way...
+147||—I wonder how long I've been watching Haruka?
+148||Until Haruka leaves Princess Beach, it's as if my soul was drained from my body.
+149||As I notice Haruka going far off into the distance, I panic and chase after her.
+150||At the same time I catch up to Haruka, I see Yuka and Okuhiko heading towards us from the other side.
+151|優夏|Ah, found you. Just where did you go? Geez...
+152||She tells us that they went looking for us, but came back after searching Moon Beach.
+153||Because they didn't find us, she said they'd decided to wait back at the lodge.
+154||I quickly come up with a quick excuse and then I say... “We've finally met up here, so we don't need to go back to the lodge”... so the four of us decide to leave for the shopping district.
+155||Well, considering how deserted that district is, ‘leave for’ might not be the best way to put it...

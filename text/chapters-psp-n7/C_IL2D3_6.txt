@@ -2,874 +2,1049 @@
 ... That's... ridiculous...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Qué... estupidez...
 
 いづみ「バカなこと……うん、私もそう思うわ」%K%P
 Ridiculous... yes, I think so as well.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una estupidez... Sí, yo también lo creo.
 
 いづみ「けれどそうじゃなければ、すべてを説明することができないの」%K%P
 But if that's not it, then you can't explain everything.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, si no es eso, no se puede explicar todo.
 
 いづみ「例えば、トランプのこと……」%K%P
 For example, the card incident...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por ejemplo, lo de las cartas...
 
 いづみ「誠くんは、４６枚のカードの位置を、全部暗記するなんてことが可能だと思う？」%K%P
 Makoto-kun, do you actually think it's possible for you to have memorized the position of all 46 cards?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun, ¿de verdad crees que es posible memorizar la posición de las 46 cartas?
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「絶対に無理なのよ。そんなこと、できるはずがないの」%K%P
 That's definitely impossible. There's no way that could happen.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es totalmente imposible. Eso no puede pasar.
 
 いづみ「誠くんは、そこにあるカードの数字を『覚』えてたんじゃない」%K%P
 Makoto-kun, you weren't ‘remembering’ the numbers of the cards there.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun, tú no ‘recordabas’ los números de las cartas.
 
 いづみ「ただ………そこにあるカードの数字を『創』っていただけなのよ」%K%P
 Instead... you were just ‘creating’ the numbers on those cards.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo que hacías... era ‘crearlos’.
 
 いづみ「１枚のカードをめくった瞬間、それが同じ数字になるように、誠くんは現実を決めていたの」%K%P
 The instant you flipped a card, you decided reality so that it became the same numbers.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En el instante en que volteabas una carta, decidías la realidad para que saliera el mismo número.
 
 いづみ「まるで、フタを開けた瞬間、猫の生死が決まるように……『共存』した可能性の中から、誠くんは自らの意思で、そのうちの１つを選び出していたの」%K%P
 It's just like the instant you open the lid to decide the cat's life or death status... From within the ‘coexisting’ possibilities, you picked that one with your own intention.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Igual que cuando abres la tapa y se decide si el gato está vivo o muerto... De entre las posibilidades que ‘coexistían’, tú elegiste esa con tu voluntad.
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「そして恐らく、他の予知も……これと同じ現象だったんだと思う」%K%P
 And I think that it's likely that your other premonitions... were the result of the same phenomenon.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y creo que es muy probable que tus demás premoniciones... fueran resultado de lo mismo.
 
 いづみ「誠くんが『お米が無い』と言ったから、お米はなくなった」%K%P
 Because you said ‘there's no rice’, there was no more rice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como dijiste ‘no hay arroz’, dejó de haber arroz.
 
 いづみ「『地震が来る』と言ったから、地震が来た」%K%P
 Because you said ‘an earthquake's coming’, the earthquake came.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como dijiste ‘viene un terremoto’, vino un terremoto.
 
 いづみ「『夕飯はカレーだ』と言ったから、夕飯はカレーになった」%K%P
 Because you said ‘Dinner will be curry’, dinner became curry...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como dijiste ‘la cena va a ser curry’, la cena fue curry...
 
 いづみ「逆に言えば……もしもあのとき誠くんが『夕飯はシチューだ』と言ってたら……」%K%P
 But on the other hand... if you had said ‘Dinner will be stew’ at that time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En cambio... si aquella vez hubieras dicho ‘la cena va a ser estofado’...
 
 いづみ「『夕飯のメニューはシチュー』というのが現実になっていたのかもしれないの」%K%P
 Then it might have become a reality where ‘Dinner was stew’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...quizás la realidad habría sido que ‘la cena fue estofado’.
 
 いづみ「『夕飯はシチューだ』と言ったから、夕飯はシチューになった」%K%P
 Because you said ‘Dinner will be stew’, dinner became stew...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como dijiste ‘la cena va a ser estofado’, la cena fue estofado...
 
 いづみ「逆に言えば……もしもあのとき誠くんが『夕飯は肉ジャガだ』と言ってたら……」%K%P
 But on the other hand... if you had said ‘Dinner will be meat potatoes’ at that time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En cambio... si aquella vez hubieras dicho ‘la cena va a ser carne con papas’...
 
 いづみ「『夕飯のメニューは肉ジャガ』というのが現実になっていたのかもしれないの」%K%P
 Then it might have become a reality where ‘Dinner was meat potatoes’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...quizás la realidad habría sido que ‘la cena fue carne con papas’.
 
 いづみ「『夕飯は肉ジャガだ』と言ったから、夕飯は肉ジャガになった」%K%P
 Because you said ‘Dinner will be meat potatoes’, dinner became meat potatoes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como dijiste ‘la cena va a ser carne con papas’, la cena fue carne con papas...
 
 いづみ「逆に言えば……もしもあのとき誠くんが『夕飯はカレーだ』と言ってたら……」%K%P
 But on the other hand... if you had said ‘Dinner will be curry’ at that time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En cambio... si aquella vez hubieras dicho ‘la cena va a ser curry’...
 
 いづみ「『夕飯のメニューはカレー』というのが現実になっていたのかもしれないの」%K%P
 Then it might have become a reality where ‘Dinner was curry’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...quizás la realidad habría sido que ‘la cena fue curry’.
 
 いづみ「そうやって今、この瞬間にも、誠くんは新しい現実を創り続けているのよ」%K%P
 Even now, in this very instant, you are continuing to create a new reality.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y ahora mismo, en este instante, sigues creando una nueva realidad.
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「４月６日土曜日、あの最悪の出来事が起こって……でも誠くんは、死という事実をどうしても受け入れることができなかった」%K%P
 On Saturday, April 6th, that worst possible incident occurred... But Makoto-kun, no matter what, you were unable to accept that fact known as death.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El sábado 6 de abril ocurrió lo peor... Pero tú, Makoto-kun, no pudiste aceptar de ninguna manera esa muerte.
 
 いづみ「それで『私が死なない過去、歴史』を、新たに創造することにしたんだと思う」%K%P
 And so, I think you decided to freshly create a ‘history with a past where I didn't die’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces, creo que decidiste crear una nueva ‘historia, con un pasado en el que yo no moría’.
 
 いづみ「最初は、この６日間に経験した一切の記憶を、頭の中から完全に抹消して、別の歴史を創ろうとした」%K%P
 At first, you completely erased all the memories from within your head about experiencing those six days to attempt to create a different history.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al principio borraste de tu mente todos los recuerdos de esos seis días, para tratar de crear una historia distinta.
 
 いづみ「けれどそれは、上手くはいかなかった」%K%P
 But that didn't go well.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero no salió bien.
 
 いづみ「なぜなら、あらゆる記憶が存在しないから、妄想の中の現実においても、誠くんは同じ行動を繰り返すだけだったの」%K%P
 The reason why is because all your memories didn't exist, so in the reality within your delusion, you just repeated the same actions.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque, como no tenías ningún recuerdo, en la realidad de tu delirio volviste a hacer exactamente lo mismo.
 
 いづみ「そこで誠くんは、次にこう考えた」%K%P
 And so, you thought like this next.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que después pensaste esto:
 
 『この６日間の出来事を少しだけ覚えていることにしよう』%K%P
 “I'll decide to try remembering just a little about the events of these six days.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Voy a probar a recordar un poquito lo que pasó en esos seis días.”
 
 いづみ「『少しだけ……』」%K%P
 ‘Just a little...’
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Un poquito...’
 
 いづみ「だから『死という記憶』に関しても、その具体的な内容は消去することにして、ただボンヤリと『誰かが亡くなる』という抽象的な形でだけ、覚えてることにしたのよ」%K%P
 That's why you decided to erase the specific details in relation to the ‘memories called death’, and decided to only remember a vague, abstract figure of ‘someone dead’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso borraste los detalles concretos de los ‘recuerdos de la muerte’, y te quedaste solo con una idea vaga y abstracta: ‘alguien muere’.
 
 いづみ「だけど、それでも妄想の中の歴史を変えることはできなかった」%K%P
 But even so, you were unable to change the history within your delusion.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ni así pudiste cambiar la historia dentro de tu delirio.
 
 いづみ「やむを得ず……誠くんは遂に、最後の手段を使うことにしたの」%K%P
 Reluctantly... you finally decided to use your last resort.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y al final... no te quedó más remedio que recurrir a tu última carta.
 
 『全ての記憶を引き受けよう』%K%P
 “I'll try undertaking all my memories.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Voy a quedarme con todos mis recuerdos.”
 
 いづみ「ただし、これが『捻じ曲げられた過去である』という事実だけは隠蔽することにした」%K%P
 However, you decided to hide one thing: The fact that this ‘is a distorted past’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero decidiste esconderte una cosa: que ‘este pasado está deformado’.
 
 いづみ「妄想って、それを抱いてる人の中では、しっかりとした整合性を持って存在するものなの」%K%P
 A delusion is something that exists with a perfectly sound rationality in the mind of the person who has it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para quien lo tiene, un delirio es algo perfectamente lógico.
 
 いづみ「同じように誠くんも、この空想上の過去に整合性を与える為、説得力を与える為に……『自分が妄想している』という事実だけは、絶対に覚えているわけにはいかなかった」%K%P
 Likewise, you also absolutely couldn't have remembered the fact that ‘You yourself were having a delusion’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso tampoco podías recordar, de ninguna manera, que ‘tú mismo estabas delirando’.
 
 いづみ「そこで『無限ループ』という架空の物語を創作することにしたのよ」%K%P
 That's because you had to give rationale and persuasiveness to this imaginary past. And then, you decided to produce the fictional story of an ‘infinite loop’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tenías que darle lógica y credibilidad a ese pasado imaginario. Y entonces inventaste la historia ficticia del ‘bucle infinito’.
 
 『何度も何度も繰り返して来たこの６日間の一切は、全て現実の出来事だった』%K%P
 “Everything in these endlessly repeating six days were real events.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Todo lo que pasa en estos seis días que se repiten sin fin es real.”
 
 いづみ「『妄想などでは決してなかった』と、自分自身に信じ込ませる為にね」%K%P
 It was in order to make yourself firmly believe that ‘this was definitely not a delusion or something’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo hiciste para convencerte a ti mismo de que ‘esto no es ningún delirio’.
 
 誠「……それじゃあ……」%K%P
 ... Then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Entonces...
 
 誠「……それじゃあ、今……」%K%P
 ... then, right now...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...entonces, ahora mismo...
 
 誠「……オレの目の前にいるいづみさんも……」%K%P
 ... the Izumi-san before my eyes is also...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...la Izumi-san que tengo delante también es...
 
 誠「……オレの空想上の人物に……過ぎないってこと……？」%K%P
 ... nothing more than a... character from my fantasy...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿solo un... personaje de mi fantasía...?
 
 誠「……今……いづみさんが話してる内容も……」%K%P
 ... Right now... the details you're telling me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Lo que me estás contando... ahora...
 
 誠「……実際に……いづみさんがしゃべってるわけじゃなく……」%K%P
 ... Aren't actually... being spoken by Izumi-san...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿no lo está diciendo... Izumi-san de verdad...
 
 誠「……オレが勝手に……頭の中で……想像してるだけってこと……？」%K%P
 ... But just something... I'm willfully imagining in my head...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...sino que es algo... que me imagino yo en mi cabeza...?
 
 いづみ「誠くんの、中ではね？」%K%P
 In your mind, huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+En tu cabeza...
 
 いづみ「誠くんの中では、たぶんそうだと思う」%K%P
 Yes, I think that it's probably in your mind.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Creo que seguramente es en tu cabeza.
 
 いづみ「誠くんは『私が死なない』という歴史を創り上げた瞬間に、本当の現実世界に戻るのよ」%K%P
 The moment you create a history in which I don't die, you go back to the true, real world.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En el momento en que crees una historia en la que yo no muera, volverás al mundo real de verdad.
 
 いづみ「それが出来た瞬間に、無限ループは、現実の出来事として成立するの」%K%P
 In the instant that's done, the infinite loop will come into existence as an real event.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y en ese instante, el bucle infinito habrá existido como un hecho real.
 
 いづみ「誠くんのいる世界の中で、本当の、真実の歴史として存在するようになるってこと」%K%P
 This means the world you exist in will reach the point where it becomes reality and exists as the true, real history.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es decir, el mundo en el que estás se volverá realidad, y existirá como la verdadera historia.
 
 誠「……オレの中とか……オレのいる世界とか……」%K%P
 ... Within me... in the world I exist in...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...En el mundo... que hay dentro de mí...
 
 誠「いづみさんの言ってること、よくわからないよ！」%K%P
 I don't understand what you're saying, Izumi-san!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No entiendo lo que dices, Izumi-san!
 
 誠「だいたい、オレのことばっか説明してるけど、いづみさんのことはどうなるんだよ！」%K%P
 In the first place, you've just explained me, but what about you!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Además, todo eso me explica a mí, pero ¿y tú qué?!
 
 誠「いづみさんがタイムスリップした原因……まさかそれさえも、妄想だと！？」%K%P
 The reason you time traveled... you're not saying that even that's a delusion, are you!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tú también viajaste en el tiempo... ¡¿No me dirás que eso también es un delirio?!
 
 誠「だとしたら、オレの存在はどうなる！？」%K%P
 If that's the case, then what about my existence!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Y entonces qué pasa conmigo?!
 
 誠「オレという人間は、いづみさんの妄想の中の存在に過ぎないとでも言うのか！？」%K%P
 Are you saying the person known as me is nothing but an existence in your delusion!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Me estás diciendo que yo solo existo en tu delirio?!
 
 いづみ「……うん……」%K%P
 ... Yes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí...
 
 誠「──『うん』%T030じゃないだろ！？」%K%P
 —It's not ‘yes’, is it!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¿Cómo que ‘sí’?!
 
 誠「オレはちゃんとした、ひとつの人格を持った人間だ！」%K%P
 I'm a human who has his own personality!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Yo soy un ser humano, con mi propia personalidad!
 
 誠「いづみさんの意識が創り出した架空の人物なんかじゃない！」%K%P
 I'm not a fictional character created by your consciousness!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No soy un personaje inventado por tu mente!
 
 いづみ「……誠くん？」%K%P
 ... Makoto-kun?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Makoto-kun...
 
 いづみ「現実というのは、そもそも主観的にしか判断できないものでしょ？」%K%P
 In the first place, reality is something that can only be judged subjectively, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+La realidad, en el fondo, es algo que solo se puede juzgar de forma subjetiva, ¿no?
 
 いづみ「誠くんの中の現実は、誠くんだけにしか見ることはできないし……私の中の現実は、私だけにしか見ることはできないの」%K%P
 The reality within you is can only be seen by you... and the reality within me can only be seen by me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La realidad que hay dentro de ti solo la puedes ver tú... y la que hay dentro de mí solo la puedo ver yo.
 
 いづみ「誠くんのまわりにある世界は、誠くんだけの世界……私のまわりにある世界は、私だけの世界」%K%P
 The world around you is your own world... and the world around me is my own world.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El mundo que te rodea es tu mundo... y el mundo que me rodea es el mío.
 
 いづみ「誠くんの意識が消滅すれば、誠くんの世界も終わりを告げるし……私の意識が滅びれば、私の世界も消えてなくなってしまうの」%K%P
 If your consciousness was annihilated, that would also mark the end of your world... If my consciousness was destroyed, then my world would also disappear.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si tu conciencia se apagara, sería también el fin de tu mundo... Y si se apagara la mía, mi mundo también desaparecería.
 
 いづみ「だからこの現実も……」%K%P
 It's the same with this reality...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con esta realidad pasa lo mismo...
 
 いづみ「誠くんにとっては、誠くんの中に芽生えた妄想で……私にとっては、私の中に芽生えた妄想なのよ」%K%P
 To you, it's the delusion that sprouted within you... and to me, it's the delusion that sprouted within me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para ti, es un delirio que nació dentro de ti... y para mí, es un delirio que nació dentro de mí.
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「私は『誠くんが死ぬ光景』を目の当たりにして、今、別の歴史を創ろうとしてる……」%K%P
 Although I witnessed ‘the scene of Makoto-kun dead’, right now, I'm trying to create another history...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo vi ‘la escena de la muerte de Makoto-kun’, y ahora estoy intentando crear otra historia...
 
 いづみ「『誠くんが死なない』という歴史を創り上げた瞬間に、本当の現実世界に戻るの……」%K%P
 The moment I create a history in which you, Makoto-kun, don't die, I'll go back to the true, real world...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En el momento en que cree una historia en la que tú no mueras, Makoto-kun, volveré al mundo real de verdad...
 
 いづみ「私の世界の中では、キュレイシンドロームに冒されていたのは、誠くんではなく……」%K%P
 In my world, the one afflicted with Curé Syndrome wasn't you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En mi mundo, quien cayó en el Curé Syndrome no fuiste tú...
 
 いづみ「──私だった、ということ」%K%P
 —It was me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Fui yo.
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「誠くんはまだ、私が何もしていないのに、次から次へと未来の出来事を言い当てていった」%K%P
 Even though I hadn't done anything to you yet, Makoto-kun, you correctly guessed future events one after another.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun, yo todavía no te había hecho nada, y tú ibas acertando el futuro, una cosa tras otra.
 
 いづみ「私にしてみれば、それは『奇跡』としか言いようがない現象だったの」%K%P
 When I saw that, I realized it was a phenomenon that could only be described as a ‘miracle’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando lo vi, me di cuenta de que aquello solo se podía llamar ‘milagro’.
 
 いづみ「……そう。……私は実際に『奇跡』を目撃したのよ」%K%P
 ... That's right... I actually witnessed a ‘miracle’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí... Yo vi un ‘milagro’ con mis propios ojos.
 
 いづみ「当然のこととして、キュレイシンドロームの第３の特徴……それ自体を、私は信じ込むようになってしまった」%K%P
 As a matter of course, I reached the point where I firmly believed in The Third Trait of Curé Syndrome.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y, claro, acabé convencida de que el Tercer Rasgo del Curé Syndrome era verdad.
 
 いづみ「つまり『妄想が真実になる』という妄想を、抱くようになってしまったの」%K%P
 In other words, I reached the point where I embraced the delusion that ‘delusions become reality’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es decir, caí en el delirio de que ‘los delirios se vuelven realidad’.
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「やがて訪れた『最悪の事態』……」%K%P
 Before long, the ‘worst situation’ arrived...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y al poco tiempo ocurrió ‘lo peor’...
 
 いづみ「……誠くんの………………………」%K%P
 ... your...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...tu...
 
 いづみ「………………………………死……」%K%P
 ... death...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...muerte...
 
 いづみ「その光景を見た私は、強くこう願ったの」%K%P
 The me who saw that scene strongly wished this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al ver esa escena, deseé con todas mis fuerzas:
 
 『過去に戻りたい。過去に戻って歴史を変えてしまいたい』%K%P
 “I want to go back to the past. I want to go back to the past and completely change history.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Quiero volver al pasado. Quiero volver al pasado y cambiar por completo la historia.”
 
 『そして今、それが可能であるということを、私は知っている』%K%P
 “And now, I know that this is possible.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Y ahora sé que es posible.”
 
 『妄想は、真実になり得る』%K%P
 “I know delusions can become reality.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Sé que los delirios se vuelven realidad.”
 
 『強固な思念は、新たな現実を生み出すことができる』%K%P
 “A strong thought can produce a new reality.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Un pensamiento muy fuerte crea una nueva realidad.”
 
 いづみ「次の瞬間、私は別の可能性を求めて妄想を始めることになった」%K%P
 The next instant, it was arranged so that my delusion to seek another possibility began.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En ese instante empezó mi delirio, en busca de otra posibilidad.
 
 いづみ「すでにキュレイシンドロームに陥っていた私の中には、疑念などなかったの」%K%P
 I had no doubts that Curé Syndrome had already settled within me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El Curé Syndrome ya estaba dentro de mí, sin ninguna duda.
 
 いづみ「ただひたすらに……心の底から信じ込んでいたのよ……」%K%P
 I just firmly believed... from the bottom of my heart...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo creía, de todo corazón...
 
 いづみ「私の意思は、歴史を変えることができるんだ、って……」%K%P
 That my intention could change history...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...que mi voluntad podía cambiar la historia...
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 重苦しい沈黙だった。%K%P
 A heavy silence reigns between us.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entre los dos reina un silencio pesado.
 
 風はパタリとやんでいた。%K%P
 The wind suddenly stops blowing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De pronto, el viento deja de soplar.
 
 葉ずれの音さえ聞こえない、完全な静寂があたりを包み込んでいた。%K%P
 Our surroundings are wrapped up in a complete silence, where not even the leaves make noise.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nos envuelve un silencio absoluto. Ni siquiera se oyen las hojas.
 
 ゆっくりと流れる雲……月の光が失せていく……。%K%P
 The clouds slowly stream by... The moonlight begins to disappear...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las nubes pasan despacio... La luz de la luna empieza a desaparecer...
 
 墓石の隙間をぬうようにして、闇がそうっと忍び寄る。%K%P
 Darkness slowly creeps through the cracks on the tombstones.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La oscuridad se va colando entre las lápidas.
 
 深い闇の向こうに、いづみさんの姿……。%K%N
 Izumi-san is across the deep darkness...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san está al otro lado de esa oscuridad profunda...
 
 その輪郭が、徐々に暗闇の中へと溶けていく……。%K%P
 Her features slowly dissolve into it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sus facciones se van borrando poco a poco...
 
 ──妄想。%K%N
 —Like she's a delusion.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Como un delirio.
 
 ──空想。%K%N
 —A fantasy.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Una fantasía.
 
 ──幻想。%K%P
 —An illusion.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Una ilusión.
 
 誠「バカな！」%K%P
 Bullshit!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Tonterías!
 
 思わず、立ち上がっていた。%K%P
 I instinctively stand up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me levanto de golpe.
 
 誠「そんなバカなこと、あるわけがない！」%K%P
 There's no way some bullshit like that is true!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Semejante estupidez no puede ser verdad!
 
 誠「キュレイシンドロームもシュレディンガーも関係ねぇよ！」%K%P
 It has nothing to do with Curé Syndrome or Schrödinger!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡El Curé Syndrome y Schrödinger no tienen nada que ver!
 
 誠「実際にオレは、ここに存在してるし、いづみさんは、そこにしっかりと座ってるんだ！」%K%P
 I'm currently existing here right now, and Izumi-san is really here, in the flesh, sitting down before me!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Yo existo, estoy aquí, ahora mismo, e Izumi-san está de verdad aquí, en carne y hueso, sentada delante de mí!
 
 誠「それが、真実だろ！」%K%P
 That's the truth!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Esa es la verdad!
 
 誠「それだけが、現実だろ！」%K%P
 That's the only reality!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Esa es la única realidad!
 
 ぐっと手を伸ばし、いづみさんの肩をつかんだ。%K%P
 I reach out my hands, and firmly grab Izumi-san's shoulders.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Alargo los brazos y agarro con fuerza a Izumi-san por los hombros.
 
 細い肩……。%K%N
 Her thin shoulders...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sus hombros delgados...
 
 今にも壊れてしまいそうなほど……。%K%P
 They almost feel like they could break right now...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que se fueran a romper en cualquier momento...
 
 誠「ほら……」%K%P
 See...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mira...
 
 つぶやいて、いづみさんの体を抱きしめた。%K%P
 I mutter this, and embrace Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo murmuro y abrazo a Izumi-san.
 
 強く……強く……。%K%N
 I hug her... tightly...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La abrazo... muy fuerte...
 
 どこにも行かないように……。%K%N
 So that she doesn't go anywhere...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para que no se vaya a ninguna parte...
 
 このまま、消えてしまわないように……。%K%P
 Like this, she can't disappear...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así no puede desaparecer...
 
 誠「ここに、いるじゃないか……」%K%P
 You're here, aren't you...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estás aquí, ¿verdad...?
 
 誠「ここに、いるだろ……？」%K%P
 You're here, right...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estás aquí, ¿no...?
 
 誠「ちゃんといづみさんのそばに、いるだろ……？」%K%P
 You're actually by my side right now, right...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora mismo, de verdad estás a mi lado, ¿no...?
 
 腕の中に、ぬくもりがあふれていた。%K%N
 Warmth is overflowing into my arms.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Su calor me llena los brazos.
 
 温かな吐息が、胸にしみた。%K%P
 Her warm breaths permeated through my chest.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento su aliento cálido en el pecho.
 
 いづみ「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 いづみ「ありがとう……」%K%P
 Thank you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Gracias...
 
 いづみ「大丈夫……」%K%P
 It's all right...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tranquilo...
 
 いづみ「私……わかってるから……」%K%P
 Because... I understand...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque... lo entiendo...
 
 いづみ「ずっと……信じてるから……」%K%P
 Because... I'll always believe...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque... siempre voy a creer...
 
 いづみ「だから最初に、言ったのよ……」%K%P
 That's why I said it at the beginning...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso te lo dije al principio...
 
 いづみ「話を始める前に、どうしても言っておきたかったの……」%K%P
 That's why I wanted to say it in advance no matter what before we began talking...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso quería decírtelo antes de empezar a hablar, pasara lo que pasara...
 
 いづみ「『真実かどうかよりも、信じられるかどうかのほうが大切』って……」%K%P
 ‘What's more important than whether it's true or not is whether you can believe it or not’...
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Más que si es verdad o no, lo importante es si puedes creerlo’...
 
 誠「レグルス、%T015か……」%K%P
 Regulus, huh...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Régulo...
 
 いづみさんを抱いたまま、オレは頭上を見上げた。%K%P
 While embracing Izumi-san, I raise my head and look up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin dejar de abrazarla, levanto la cabeza y miro el cielo.
 
 月明かりが雲にさえぎられ、星々は一段と輝きを増していた。%K%P
 Even though the moonlight is blocked by the clouds, the stars are still shining brightly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque las nubes tapan la luna, las estrellas siguen brillando con fuerza.
 
 濃紺の深い闇の中に、るいるいと光の群が広がっている。%K%P
 The many radiant lights are spread out in the deep, dark blue darkness.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un sinfín de luces se extiende por la profunda oscuridad azul.
 
 果てしなく遠い星空を、限りなく近くに感じるのはなぜだろう？%K%P
 Why does the distant, endless starry sky feel so extremely close right now?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué ahora siento tan cerca este cielo lejano, sin fin, lleno de estrellas?
 
 手を伸ばせば、その光に触れることさえできるような気がした。%K%P
 It feels like if I reached out my hand, I could touch those lights.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que, si alargara la mano, podría tocar esas luces.
 
 確かに、星は輝いていた。%K%P
 The stars are definitely shining.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las estrellas brillan, no hay duda.
 
 この瞬間、そこに星は輝いていたのだ。%K%P
 At this very instant, those stars are shining.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En este mismo instante, esas estrellas están brillando.
 
 いづみ「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 いづみ「今まで言ってきたことは、心理学者としての私の言葉なの」%K%P
 Everything I've said up until now have been the words of the me as a psychologist.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todo lo que dije hasta ahora fueron palabras de la psicóloga.
 
 いづみ「本当の私は、目の前にあるこの現実だけを、ずっと信じてるのよ」%K%P
 The real me will always only believe in this reality before me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La verdadera yo solo va a creer, siempre, en la realidad que tiene delante.
 
 いづみ「誠くんを、失いたくないから……」%K%P
 Because I don't want to lose you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque no quiero perderte...
 
 いづみ「このぬくもりを、信じていたいから……」%K%P
 Because I want to believe in this warmth...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque quiero creer en este calor...
 
 いづみさんはその額を、オレの胸に押し当てた。%K%P
 Izumi-san presses her forehead against my chest.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san apoya la frente en mi pecho.
 
 甘えてくる子猫のように、何度も何度もすりつけた。%K%P
 She rubs it against me countless times, like a spoiled kitten.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La restriega contra mí una y otra vez, como un gatito mimoso.
 
 鼻先が、オレの胸をくすぐっていた。%K%P
 The tip of her nose tickles my chest.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La punta de su nariz me hace cosquillas.
 
 『このぬくもりを、忘れないでね？』%K%P
 “Don't forget this warmth, all right?”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“No olvides este calor, ¿sí?”
 
 『私の存在を……忘れないで？』%K%P
 “Don't forget... my existence, all right?”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“No olvides... que existo, ¿sí?”
 
 ついさっき聞いたばかりのいづみさんの言葉。%K%P
 Those are the words Izumi-san said to me just a little while ago.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso me dijo Izumi-san hace un rato.
 
 ようやく、その真意を悟ることができた。%K%P
 I finally understand the true meaning behind those words.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por fin entiendo lo que quería decir de verdad.
 
 誠「いづみさん……」%K%P
 Izumi-san...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san...
 
 誠「オレも、信じてるよ……」%K%P
 I believe it too...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo también creo...
 
 誠「いづみさんのぬくもりを、信じてる……」%K%P
 I believe in your warmth...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Creo en tu calor...
 
 誠「オレはずっと、そばにいるから……」%K%P
 Because I'll always be there...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque yo voy a estar siempre...
 
 誠「いづみさんのそばに、いつまでも……」%K%P
 I'll always be there by your side...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Voy a estar siempre a tu lado...
 
 誠「だからもう、バカみたいなことは言わないで欲しいんだ」%K%P
 That's why I don't want to talk about any more foolish things...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso no quiero hablar más de tonterías...
 
 誠「オレにとっていづみさんは、心理学者でも先生でも何でもない……」%K%P
 To me, you're neither a psychologist or a professor...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para mí no eres ni psicóloga ni profesora...
 
 誠「ただの……」%K%P
 Just a...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eres solo una...
 
 誠「女神だから……」%K%P
 ... goddess...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...diosa...
 
 いづみ「……………………えっ？」%K%P
 ... What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Qué?
 
 問い返すいづみさんに、あえて答えはしなかった。%K%P
 Izumi-san asks me to repeat myself, but I don't answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san me pide que lo repita, pero no contesto.
 
 答える必要などないと思っていた。%K%P
 I don't think I need to answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No creo que haga falta.
 
 こうしてぎゅっと抱きしめてやるだけで……それだけで、すべては伝わるような気がした。%K%P
 I just embrace her harder... I feel that's all the answer I need.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La abrazo todavía más fuerte... Creo que con eso basta como respuesta.
 
 気がつくと、さらさらと風が戻っていた。%K%P
 When I come to my senses, the wind has returned.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando vuelvo en mí, el viento sopla otra vez.
 
 夜風に運ばれた髪の香りは、とろけるように甘かった。%K%P
 The night wind carries the scent of her hair, a sweet smell that I could melt into.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La brisa de la noche trae el aroma de su pelo, un aroma dulce en el que podría derretirme.
 
 静かに抱き合う２人の姿を、獅子座の星が見守っていた……。%K%P
 We continue to silently embrace each other as Leo watches over us...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Seguimos abrazados en silencio, mientras Leo vela por nosotros...
 

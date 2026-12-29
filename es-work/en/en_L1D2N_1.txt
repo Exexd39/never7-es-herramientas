@@ -1,0 +1,535 @@
+[1]
+EN: After dinner... we all go down to Moon Beach, and sit down in a circle.
+JP: 食後……オレ達は月浜に下りて、車座になっていた。%K%P
+
+[2]
+EN: We don't really have a reason for doing so.
+JP: 特にこれと言った理由など無い。%K%P
+
+[3]
+EN: It's just that the moon is so blue tonight...
+JP: ただ、あまりにも月が青かったから……。%K%P
+
+[4]
+EN: Hey, Izumi-san? What's on the tip of that cape?
+JP: 優夏「ねえ、いづみさん？　あの岬の先端って、何かあるんですか？」%K%P
+
+[5]
+EN: Yuka points towards the southeast to illustrate her question.
+JP: 優夏が南東の方角を指差しながら、そう尋ねた。%K%P
+
+[6]
+EN: Following her finger, I see a cliff protruding out into the ocean, where a white light is revolving above the tip.
+JP: 指の先を目で追うと、そこには海にせり出した断崖があり、そのちょうど鼻先の部分で、まぶしいぐらいの白い光の束が回転していた。%K%P
+
+[7]
+EN: Oh, that? That's...
+JP: いづみ「ああ、あれ？　あれは……」%K%P
+
+[8]
+EN: Hahaha! Anyone can tell that it's obviously a lighthouse. Right, Izumi-san?
+JP: 億彦「はははっ、あんなの、誰がどう見たって灯台に%N決まってるじゃないか？　ねえ、いづみさん？」%K%P
+
+[9]
+EN: I wouldn't say whether it's obvious or not... but you're right. That's a lighthouse.
+JP: いづみ「決まってるかどうかは分からないけど……うん、そう。確かにあれは、灯台よ？」%K%P
+
+[10]
+EN: Under the lighthouse is Viewpoint Park. It's said that the scenery from there is the greatest!
+JP: いづみ「灯台の下には展望公園があって、あそこから見える景色と言ったら、そりゃあもう最高なの！」%K%P
+
+[11]
+EN: Oh, I see... So that's Viewpoint Park...
+JP: あっ、そっか……。あれが展望公園だったんだ……。%K%P
+
+[12]
+EN: If you look from Moon Beach, you can see the park.
+JP: 月浜から見える位置に、あの公園はあったのかぁ。%K%P
+
+[13]
+EN: Suddenly, the image of Kurumi from this morning, staring at the sea from the tip of the cape with a lonely expression, vaguely floats into my mind.
+JP: 今日の昼間、あの岬の突端で、淋しげに海の彼方を見つめていたくるみの横顔が、いつの間にかぼんやりとオレの脳裏に浮かんでいた。%K%P
+
+[14]
+EN: Hmm...
+JP: 誠「ふーん……」%K%P
+
+[15]
+EN: ‘Express your feelings on the Cape of Affection, and carry out those feelings at the Cove of Love.’
+JP: いづみ「『恋の岬で想いを告げて、愛の入り江で想いを遂げる』」%K%P
+
+[16]
+EN: Huh...? What's that?
+JP: 優夏「え？　……何ですか、それ？」%K%P
+
+[17]
+EN: It's an old tradition on this island.
+JP: いづみ「この辺の、古い言い伝えみたいなものよ」%K%P
+
+[18]
+EN: If a man and woman confess their feelings for each other under that lighthouse, it's said that their affection will bear fruit.
+JP: いづみ「あの灯台の下で、好きな異性に告白すると、恋が実るって言われてるの」%K%P
+
+[19]
+EN: Oh〜
+JP: 優夏「へぇ〜」%K%P
+
+[20]
+EN: And then, in order to complete their love, they go to the nearby cove... In other words, it's at Princess Beach where their love will bear fruit.
+JP: いづみ「で、そこで恋を成就させた２人は、近くの入り江……つまり姫ヶ浜に行って、今度は愛を実らせるってわけ」%K%P
+
+[21]
+EN: Their love... will bear fruit?
+JP: 遙「愛を……実らせる？」%K%P
+
+[22]
+EN: Right. Originally, Princess Beach—‘Himegahama’, got its name from ‘Himegoto wo suru hama—The Beach of Secrets’...
+JP: いづみ「そう。もともと『姫ヶ浜』の名前の由来は『秘め事をする浜』っていうところにあるみたいで……」%K%P
+
+[23]
+EN: Secrets?
+JP: 遙「秘め事？」%K%P
+
+[24]
+EN: R-Right... secrets.
+JP: いづみ「う、うん……秘め事」%K%P
+
+[25]
+EN: As she says this, Izumi-san furiously blushes.
+JP: そう言ったいづみさんの頬は、鮮やかに%N色づいていた。%K%P
+
+[26]
+EN: ... Geez, Haruka-chan, I can't go that far in-depth!
+JP: いづみ「……もう、遙ちゃん、そういうことは深くつっこまないのっ！」%K%P
+
+[27]
+EN: ...?
+JP: 遙「……？」%K%P
+
+[28]
+EN: Haruka tilts her head questioningly.
+JP: 遙は不思議そうに、ちょこんと小首をかしげていた。%K%P
+
+[29]
+EN: But Izumi-san? From what I've seen of the map, I thought I saw another cape that's near here.
+JP: 億彦「だけど、いづみさん？　僕が地図を見た限りでは、確かこの近くにもうひとつ岬があったと%N思うんだけど？」%K%P
+
+[30]
+EN: Huh...? Y-Yes... Are you talking about that cape that's a bit to the west from Viewpoint Park?
+JP: いづみ「えっ？　……あ、ああ……あの展望公園より、もっと西にある、岬のこと、かな？」%K%P
+
+[31]
+EN: Right, that's it!
+JP: 億彦「そうそう、その岬のこと！」%K%P
+
+[32]
+EN: And you know what? I was thinking that if there's a ‘Cape of Affection’, then perhaps there's something special about that one as well.
+JP: 億彦「でね？　僕は何とな〜く思ったんだけれど、『恋の岬で……』っていうのは、あるいはもしかすると、そっちの岬のことを指してるんじゃないのかなぁ？」%K%P
+
+[33]
+EN: Huh? Why do you think that?
+JP: 誠「ん？　なんでそんなことを？」%K%P
+
+[34]
+EN: You don't know? On the map is a marker of a shrine's archway on the tip of that cove.
+JP: 億彦「いやね？　地図にはさ、その岬の先端に鳥居のマークが書かれているんだよ」%K%P
+
+[35]
+EN: In other words, there's a shrine there! Isn't that right, Izumi-san?
+JP: 億彦「つまりさ、そこには神社があるってこと！%Nそうでしょ、いづみさん？」%K%P
+
+[36]
+EN: Y-Yes...
+JP: いづみ「う、うん……」%K%P
+
+[37]
+EN: Is it just me, or does Izumi-san sound very uneasy...?
+JP: 何故かいづみさんの言い方が、さっきからとてもぎこちなく聞こえるが……？%K%P
+
+[38]
+EN: I was thinking that if you confessed in front of the shrine instead of under the lighthouse, it'd be as though you were receiving great, divine blessings.
+JP: 億彦「僕はむしろ、灯台の下よりも、神社の前で告白したほうが、よっぽど御利益があるように%N思えるけどなぁ」%K%P
+
+[39]
+EN: Ah, I see...
+JP: 誠「う〜ん、なるほどねぇ……」%K%P
+
+[40]
+EN: Everyone's eyes all turn towards Izumi-san.
+JP: みんなの視線が、一気にいづみさんの方へと注がれる。%K%P
+
+[41]
+EN: —Is that true?
+JP: ──真相はどうなのか？%K%P
+
+[42]
+EN: We all wait for that answer.
+JP: オレ達はその答を待っていた。%K%P
+
+[43]
+EN: Soon enough...
+JP: やがて……%K%P
+
+[44]
+EN: No.
+JP: いづみ「ううん」%K%P
+
+[45]
+EN: ... Izumi-san shakes her head, and continues.
+JP: ……いづみさんは軽く首を振りながら、こう続けた。%K%P
+
+[46]
+EN: Something like that is absolutely impossible.
+JP: いづみ「そんなことは絶対にあり得ないのよ」%K%P
+
+[47]
+EN: Because, you see...
+JP: いづみ「だってあの神社は……」%K%P
+
+[48]
+EN: The truth is, it's a place with a dark history that not even the locals will approach...
+JP: いづみ「あの神社はね？　地元の人でも決して寄り付くことのない、イワク付きの場所なんだから……」%K%P
+
+[49]
+EN: And then, Izumi-san, lit by the pale moonlight, begins telling a story in a slow, quiet voice...
+JP: そうしていづみさんは、蒼白く輝く月あかりの%Nように、ゆっくりと静かに語り始めたのだった……。%K%P
+
+[50]
+EN: That shrine... its proper name is the ‘Shiki no Mori Shrine’, written as ‘Shi-Ki-Mori’, but they say long ago, the characters used for ‘Shi’ and ‘Ki’ were different.
+JP: いづみ「あそこ……正式な名前を『司紀の杜神社』って言うんだけど、一説によると、昔は『死ぬ鬼の杜』と書いて『死鬼の杜』と呼んでいたっていう噂もあるの」%K%P
+
+[51]
+EN: According to this old spelling, the shrine would have been built to worship the ‘Demon of Death’... or so it seems.
+JP: いづみ「つまりあの神社は、その『死鬼の神』を崇め奉る為に建てられたのだ、と……そういうことみたい」%K%P
+
+[52]
+EN: As Izumi-san continues her explanations, she uses her finger to write “Shi-Ki-Mori” in the sand in the two different ways (司紀杜 / 死鬼杜).
+JP: いづみさんが砂浜に『司紀杜』『死鬼杜』と、指先で書きながら説明を続ける。%K%P
+
+[53]
+EN: ‘Death’ (死) for ‘Shi’, and ‘demon’ (鬼) for ‘Ki’, meaning ‘a demon who rules over death’. A violent, evil god that would curse and kill people.
+JP: いづみ「『死鬼の神』というのは、文字どおり『死をつかさどる鬼神』の意味で、人々を呪い殺したり祟ったりする凶暴な邪神のこと」%K%P
+
+[54]
+EN: According to this story...
+JP: いづみ「彼らの話によると……」%K%P
+
+[55]
+EN: Back then, people thought that epidemics and disasters were caused by the anger of the demon god, so they would offer living sacrifices in order to appease him...
+JP: いづみ「昔の人達は、奇病が流行ったり天災に見舞われるのは『死鬼の神の怒りに触れたからだ』と固く信じていたようで、その怒りを鎮める為に生けにえまで捧げた……」%K%P
+
+[56]
+EN: ... Or so the legend says.
+JP: いづみ「……という昔話も残されているんだって」%K%P
+
+[57]
+EN: Hmm...
+JP: 誠「ふーん……」%K%P
+
+[58]
+EN: But you know, a legend is a legend, after all... just like The Headless Horseman is The Headless Horseman... right?
+JP: いづみ「でもまあ、所詮昔話は昔話……桃太郎は桃太郎……でしょ？」%K%P
+
+[59]
+EN: Of course, I also dismissed it as just a myth or folklore... Used to, anyway...
+JP: いづみ「だから私も、そんなものはただの作り話だろう、伝説の類だろう、なんて……最初はそう思ってた……」%K%P
+
+[60]
+EN: But then...
+JP: いづみ「だけど、ね……？」%K%P
+
+[61]
+EN: What〜, so you this is where you all were〜
+JP: くるみ「なんだぁ〜、みんなこんなとこにいたのかぁ〜」%K%P
+
+[62]
+EN: We all turn to find a girl running towards us, kicking up white clouds of sand as she moves across the beach.
+JP: 突然の声に振り向くと、そこには白煙を巻き上げながら砂浜を駆けて来るひとりの少女の姿があった。%K%P
+
+[63]
+EN: Kurumi...
+JP: いづみ「くるみ……」%K%P
+
+[64]
+EN: Haah, haah... Saki-san said ‘I'll be fine, so go home already’, so Kurumi came back ... Whew.
+JP: くるみ「はぁはぁ……沙紀さんがね？『もう帰っても大丈夫だから』って、そう言うから……ふぅーっ」%K%P
+
+[65]
+EN: She lets out a giant sigh and catches her breath.
+JP: 言い終えたくるみは『ふぅーっ』と大きく息を吐いて呼吸を整える。%K%P
+
+[66]
+EN: Hey, what were you talking about just now? Why are you all sitting in a circle down here...?
+JP: くるみ「ねぇ？　それより何の話してたの？　こんなとこで、みんなで円くなっちゃったりしてぇ……」%K%P
+
+[67]
+EN: Could it be that you're performing a UFO summoning ritual?
+JP: くるみ「もしかしてぇ、ＵＦＯを呼ぶ儀式かなんか、かな？」%K%P
+
+[68]
+EN: Mmm, not quite!! It's not UFOs, but it's a ghost story!
+JP: 優夏「う〜ん、惜しいっ！　ＵＦＯじゃなくて、幽霊の話！」%K%P
+
+[69]
+EN: It's not a ghost story, it's a demon story! Weren't you listening at all?
+JP: 誠「幽霊じゃなくて、鬼の話だ！　ちゃんと話聞いてんのか、優夏？」%K%P
+
+[70]
+EN: I was listening... Ghosts, demons, what's the difference anyway?
+JP: 優夏「聞いてるよぉ……。幽霊も鬼も、そう大して変わりないじゃない」%K%P
+
+[71]
+EN: They're completely different in my opinion...
+JP: 全然別物だとオレは思うが……。%K%P
+
+[72]
+EN: And? What about those demons?
+JP: くるみ「で？　その鬼が、どうしたの？」%K%P
+
+[73]
+EN: Those demons live in a nearby temple!
+JP: 優夏「この近くにね？　その鬼の棲んでるお寺があるんだって！」%K%P
+
+[74]
+EN: It's not a temple, it's a shrine! And who ever said they lived here, anyway?
+JP: 誠「寺じゃなくて、神社だろ！？%Nそれに棲んでるなんて、誰も言ってない」%K%P
+
+[75]
+EN: Wow... A shrine, huh...?
+JP: くるみ「へぇー……神社かぁ……」%K%P
+
+[76]
+EN: Izumi-san was telling us a rumor about that shrine just now.
+JP: 優夏「それでぇ、今いづみさんから、その神社にまつわる噂話を聞いてたところなの」%K%P
+
+[77]
+EN: Hmm...
+JP: くるみ「ふーん……」%K%P
+
+[78]
+EN: Kurumi, you've never heard of that shrine before?
+JP: 誠「くるみは、その神社の話、聞いたことないのか？」%K%P
+
+[79]
+EN: Nope. First time Kurumi's ever heard of it!
+JP: くるみ「うんっ。今初めて聞いたっ！」%K%P
+
+[80]
+EN: Well then, isn't that exciting?
+JP: 優夏「じゃあ、ちょうど良かったね？」%K%P
+
+[81]
+EN: It seems Kurumi loves these kinds of stories, as her eyes light up as she sits down on the sandy beach.
+JP: くるみは、どうやらこの手の話が大好きなようで、瞳をらんらんと輝かせながら砂浜に腰を下ろした。%K%P
+
+[82]
+EN: Well then, Izumi-san, will you continue?
+JP: 優夏「さっ、いづみさん、続きをどうぞ？」%K%P
+
+[83]
+EN: Y-Yes...
+JP: いづみ「う、うん……」%K%P
+
+[84]
+EN: ...
+JP: いづみ「……………………」%K%P
+
+[85]
+EN: However, for some reason, Izumi-san's doesn't speak.
+JP: しかしいづみさんは、何故か口を開こうとはしなかった。%K%P
+
+[86]
+EN: She hangs her head down quietly, just staring firmly at some spot on the beach.
+JP: 静かにうつむいたまま、砂浜の一点だけをじっと見つめている。%K%P
+
+[87]
+EN: Izumi... san?
+JP: 優夏「いづみ…さん？」%K%P
+
+[88]
+EN: Upon hearing Yuka's coaxing voice, Izumi-san finally breaks out of her stupor and slowly raises her head.
+JP: 優夏の穏やかな声を聞き、いづみさんはようやく我にかえったようにゆっくりと顔を上げた。%K%P
+
+[89]
+EN: Umm...
+JP: いづみ「えーっと……」%K%P
+
+[90]
+EN: Where was I?
+JP: いづみ「どこまで話したっけ？」%K%P
+
+[91]
+EN: You were up to the part where you initially thought it was nothing more than a myth.
+JP: 優夏「『いづみさんも、最初は作り話だろうと思ってた……』って、そこまで」%K%P
+
+[92]
+EN: I see... Yes, that's right. When I first heard that story, I was also doubtful. But then...
+JP: いづみ「そっか……。うん、そう。私も、最初に話を聞いた時には疑ってたの。だけどね……」%K%P
+
+[93]
+EN: But then, I heard more from the local fisherman, the old farmer lady, and several other people.
+JP: いづみ「だけど、それから地元の漁師さんとか農家のお婆ちゃんとか、いろいろな人から話を聞くうちに」%K%P
+
+[94]
+EN: I couldn't dismiss it as a simple myth anymore when I learned that in reality, several incidents had occurred at that shrine...
+JP: いづみ「ただの作り話じゃ済まされないないような事件が、現実に、あの神社で発生してることが分かってきて……」%K%P
+
+[95]
+EN: Everyone, do you know what it means to be ‘spirited away’?
+JP: いづみ「みんなは『神隠し』って知ってるかなぁ？」%K%P
+
+[96]
+EN: Spirited away?
+JP: 優夏「かみかくし？」%K%P
+
+[97]
+EN: It's when a person suddenly disappears without warning.
+JP: 遙「何の前触れもなく、人がこつ然と姿を消すこと」%K%P
+
+[98]
+EN: Right. Nowadays, it's called an ‘disappearance’ or an ‘absconding’...
+JP: いづみ「そう。今では『蒸発』とか『失踪』とかって呼ばれてるけど……」%K%P
+
+[99]
+EN: The truth is, something like ‘spiriting away’ happened at that shrine.
+JP: いづみ「実は、その『神隠し』がね？　あの神社では起こるらしいのよ」%K%P
+
+[100]
+EN: Putting it simply, several people... no, several dozens of people traveled to that shrine over time, and never came back.
+JP: いづみ「簡単に言ってしまうと、あの神社に出掛けて行って、戻って来なかった人が何人も…ううん…何十人もいるっていうこと」%K%P
+
+[101]
+EN: That's impossible!
+JP: 億彦「まさか、そんなことっ」%K%P
+
+[102]
+EN: It isn't. It really happened.
+JP: いづみ「あるの。現実にあったの」%K%P
+
+[103]
+EN: Not only was it published in the local papers, but also announced on national news. Still, countless disappearances have happened over time... again... and again...
+JP: いづみ「地元の新聞だけでなく、全国紙にまで掲載されてるんだから。その事件のことが…何度も…何度も…」%K%P
+
+[104]
+EN: I even confirmed this information with the records at the island's town hall.
+JP: いづみ「これは、私が島の役場まで行って、実際に自分の目で確かめてきたことだから、絶対に確かなのよ」%K%P
+
+[105]
+EN: ...
+JP: 億彦「…………」%K%P
+
+[106]
+EN: The people on this island say that this series of ‘spiriting away’ incidents were from the people being ‘cursed’, or ‘dragged to hell by the Demon of Death’.
+JP: いづみ「島の人達は、その一連の『神隠し事件』のことを『死鬼の神の祟りだ』とか『死鬼の神が地獄に引きずり込んだのだ』とか、そんなふうに言ってる」%K%P
+
+[107]
+EN: Of course, I don't quite share the same beliefs...
+JP: いづみ「さすがに私も、死鬼の神がどうこうってところまでは信じられないけれど……」%K%P
+
+[108]
+EN: Even so, ever since that, no one goes near the ‘Shiki no Mori Shrine’ anymore.
+JP: いづみ「まあとにかく、そのことがあって以来、あの神社……『司紀の杜神社』には誰も近寄らなくなってしまった、というわけ」%K%P
+
+[109]
+EN: Hmm...
+JP: みんな「ふ〜ん……」%K%P
+
+[110]
+EN: The cold night's wind stirs the beach's sands.
+JP: 冷たい夜風に、浜辺の砂がさらさらと流れていた。%K%P
+
+[111]
+EN: Every few seconds, the lighthouse's revolving beacon passes through the deep blue darkness.
+JP: 数秒毎に巡る灯台の明かりが、紺色の闇をめくるように通り過ぎていく。%K%P
+
+[112]
+EN: The perpetual, continuing sound of the waves still echoes solemnly.
+JP: 絶え間なく続く波の音は、相変わらず重々しい響きだった。%K%P
+
+[113]
+EN: Hey, guys...?
+JP: くるみ「ねえ、みんな……？」%K%P
+
+[114]
+EN: After this, do you wanna go on a Mystery Tour?
+JP: くるみ「これからミステリーツアー、行かない？」%K%P
+
+[115]
+EN: Kurumi's sudden question breaks the silence.
+JP: ふいに、くるみが沈黙を破ってそう問いかけた。%K%P
+
+[116]
+EN: ‘Mystery Tour’?
+JP: 誠「ミステリーツアー？」%K%P
+
+[117]
+EN: Yep. Kurumi wants to go check out that so-called ‘Shiki no Mori Shrine’ and see if the rumors are true or not.
+JP: くるみ「うん。その問題の『司紀の杜神社』とか言う所に行ってみてぇ、噂が本当かどうか確かめてみるの」%K%P
+
+[118]
+EN: Well? It sounds kinda fun, doesn't it?
+JP: くるみ「ね？　なんだか面白そうでしょ？」%K%P
+
+[119]
+EN: Just then...
+JP: すると……%K%P
+
+[120]
+EN: No way! Absolutely not!
+JP: いづみ「ダメよっ！　絶対にダメッ！」%K%P
+
+[121]
+EN: ... Izumi-san admonishes Kurumi with an unusually serious expression.
+JP: ……いづみさんは、いつになく真剣な表情でくるみを戒めた。%K%P
+
+[122]
+EN: Huh, why not?
+JP: くるみ「ええ〜っ、なんでぇ〜」%K%P
+
+[123]
+EN: ‘Why not’!?
+JP: いづみ「なんでも！」%K%P
+
+[124]
+EN: Weren't you listening, Kurumi? That story I told you just now wasn't a joke. Do you understand that?
+JP: いづみ「いい、くるみ？　今私が言ったことは、冗談なんかじゃないのよ？　分かってるの？」%K%P
+
+[125]
+EN: Kurumi understands... But... if we only look at it from a distance, then...
+JP: くるみ「分かってるよぉ……。だけど…遠くから眺めるぐらいならぁ…」%K%P
+
+[126]
+EN: See, you don't understand. You don't understand at all!
+JP: いづみ「ほら、分かってない。全然分かってないじゃない」%K%P
+
+[127]
+EN: But...
+JP: くるみ「だってぇ……」%K%P
+
+[128]
+EN: No buts! No means no!
+JP: いづみ「だってじゃないのっ！%Nとにかくダメなもんはダメッ！」%K%P
+
+[129]
+EN: All right? Do you understand?
+JP: いづみ「いい？　分かった？」%K%P
+
+[130]
+EN: Boo...
+JP: くるみ「ぶぅ……」%K%P
+
+[131]
+EN: Honestly speaking, there's no reason behind Izumi-san being so upset.
+JP: 正直言って、いづみさんの言葉には、理屈も何もありはしなかった。%K%P
+
+[132]
+EN: Regardless, as an outsider, her words have such a threatening, coercive feeling to them that is so terrifying that it makes me tremble with fear.
+JP: けれども、はたから見ているこちらまでもが戦慄してしまいそうな程の、強圧的な凄味があった。%K%P
+
+[133]
+EN: Is the Shiki no Mori Shrine really that dangerous?
+JP: それほどまでに、司紀の杜神社という所は危険だと言うのか？%K%P
+
+[134]
+EN: It's a bit hard for me to understand...
+JP: オレにはイマイチ理解し難かった……。%K%P

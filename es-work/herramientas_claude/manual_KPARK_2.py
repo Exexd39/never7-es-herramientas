@@ -1,0 +1,17 @@
+ES = {
+0: "Kurumi pasa la tarde contando historias tontas.",
+1: "Cuando todos regresan, han pasado más de tres horas desde que terminó el almuerzo...",
+3: "No sé qué pasó, pero Yuka se ríe a carcajadas como una anciana en un programa de compras.",
+4: "Oye, ¿Yuka? ¿Podrías bajar el volumen?",
+6: "Yuka me golpea los hombros como respuesta.",
+7: "(Maldita sea, ¿qué le pasa...)",
+8: "Intento preguntarle a Izumi-san, que está sentada a mi lado, sobre Yuka.",
+11: "... Izumi-san dice esto mientras se ve un poco perturbada.",
+12: "Según ella, Yuka tomó como unas diez copas de cerveza junto a la piscina.",
+13: "(Así que Yuka es tan resistente al alcohol, eh...)",
+14: "(Y pensar que Yuka es tan mala para la bebida...)",
+15: "Me quedo algo asombrado.",
+18: "Por supuesto, yo soy el único que sabe que esas palabras son una mentira.",
+19: "Pero, como prometí, no digo ni una palabra al respecto.",
+20: "Kurumi, fingiendo que se está recuperando en este momento, sostiene en su mano derecha una taza con una delgada capa de leche caliente.",
+}

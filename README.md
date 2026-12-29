@@ -1,84 +1,71 @@
-This project ports translations of the Infinity visual novel series to the PSP.
+# Never7 (PSP) — traducción al español
 
-As of now, the following games are supported:
-- Never7: English
-- Ever17: English, Russian
-- Remember11: English, Simplified Chinese
+Traducción al español de Never7 -the end of infinity-, hecha sobre el parche inglés v0.3 y con ayuda de IA.
 
-### Credits
-Without these people, this project would not have existed.
-- [Lemnisca Translations](https://web.archive.org/web/20180905090319/http://tlwiki.org/index.php?title=Never_7): English translation of Never7.
-- Hirameki International, [Himmel Edition](https://www.reddit.com/r/InfinitySeries/comments/mbkbhn/ever17_himmel_edition_repost/) Team: English translation of Ever17.
-- [dsp2003 & SanLtd Team](http://wks.arai-kibou.ru/ever17.php): Russian translation of Ever17.
-- [R11 Translation Team](https://web.archive.org/web/20180819171103/https://tlwiki.org/?title=Remember11_-_the_age_of_infinity): English translation of Remember11.
-- [R11 Gestalt Edition Team](https://old.reddit.com/r/InfinitySeries/comments/mbk11z/remember11_gestalt_edition_repost): Improved translation of Remember11.
-- [dreambottle](https://github.com/dreambottle): Remember11 translation port, initial engine research and public tools for modifying the game.
-- [malucart](https://github.com/malucard): Never7 translation port, BIP image format research.
-- [Phantom](https://github.com/PhantomZero9): Ever17 translation edits.
-- [R11 Team](https://m.vk.com/wall-76654048_1217): Cyrillic font, Russian menu translations.
-- [TimTH98](https://github.com/TimTH98): Russian graphics for the Ever17 translation port.
-- [Nightdavisao](https://github.com/nightdavisao): English UI graphics for Ever17.
-- [MKCA](https://github.com/MKCAMK): removal of the character limit from the text log of Ever17.
-- [badspot](https://github.com/badspott): English UI graphics for Never7 and Remember11, font glyphs for typographic quotation marks.
-- [Qlonever](https://github.com/Qlonever): English UI graphics for Never7, Remember11 BGM research.
+Parte de [Infinity-PSP-TL](https://github.com/bibarub/Infinity-PSP-TL): el guion en inglés y las herramientas
+originales son de sus autores.
 
-### Useful Links
+## Jugar
 
-[**Patch Downloads**](https://github.com/bibarub/Infinity-PSP-English/releases)
+El parche y los pasos están en [`parche/`](parche/LEEME.md). Hace falta tu propia ISO del juego: aquí no hay ninguna.
+¿Encontraste un error? Abre un *issue* con una captura.
 
-...
+## Estado
 
-Current status
------------
+| Parte | Avance |
+|---|---|
+| Guion (222 capítulos, 39.271 bloques) | 100 % |
+| Glosario (112 entradas), resúmenes, nombres, rutas y títulos | 100 % |
+| Opciones, ayudas y mensajes del sistema (349) | 100 % |
+| Botones, pestañas, ayuda de controles y tarjetas de día (imágenes) | 100 % |
 
-Scenes: Translated  
-Append stories (N7): Okuhiko Cure and Yuka Cure are translated. Other append stories have speaker names replaced in them.  
-Backgrounds/CGs (E17): Translated  
-Shortcuts (init.bin): Translated  
-TIPS (init.bin): Translated. Ever17 tips translation is ongoing.  
-Names (init.bin): Translated  
-Chronology (R11) (init.bin): Not translated in English. Translated in Chinese.  
-Menus (BOOT.BIN): Translated. Help messages for the settings are not translated.  
-Font (FONT00.FOP): Tweaked for English text, reduced spacing. EN glyphs are brightened and sharpened. Japanese quotation marks for speech are replaced with typographical quotes.
+Lo que sigue sin traducir porque el parche inglés tampoco lo traduce: 44 escenas de historias extra
+(`USER*`, en japonés), las letras de las canciones y los textos que van dentro de los videos.
 
+El guion completo se leyó y corrigió línea por línea contra el inglés (y el japonés cuando el inglés no era
+claro), y después se pasaron comprobaciones automáticas de ortografía, signos, códigos y ancho de cuadro.
 
-For Developers
------------
+## Editor
 
-This project is a bunch of scripts and programs in bash, python and C. Python and C programs unpack and repack game resources, decode text, fonts etc. Shell scripts automate the process of applying the translation. They should should work both on macos and linux.
+```bash
+herramientas/editor/abrir.sh
+```
 
-For the full run:
+Se abre en el navegador y funciona sin internet. Sirve para editar guion, menús, glosario, mensajes e
+imágenes, ver cómo quedan en el juego, buscar y reemplazar, deshacer y crear la ISO.
+Guía: `herramientas/editor/LEEME.md`.
 
-0. After cloning the repository, run `git submodule update --init --recursive`. This is only required once.
+## Crear la ISO
 
-1. Put your ISO at `iso/Never7-jap.iso`, `iso/Ever17-jap.iso`, or `iso/Remember11-jap.iso`
+```bash
+bash es-work/build/hacer_iso_es.sh "juego_og/Never 7 - The End of Infinity (English v0.3).iso"
+```
 
-2. Set the `GAME` environment variable to `n7`, `e17`, or `r11`, depending on the game you are patching. Example: `export GAME=e17`
+Hace falta Linux con `gcc`, `python3`, `numpy` y `Pillow`, y la ISO inglesa v0.3 en `juego_og/`.
+El resultado es `es-build/Never7_ES_prueba.iso`. Detalles: `herramientas/compilar/LEEME.md`.
 
-3. Set the `TL_SUFFIX` environment variable to `en`, `cn`, or `ru`. Language support varies by game.
+## Reglas de estilo
 
-4. Run `./make.sh`
+- Español neutro latinoamericano, trato de "tú". Se conservan los honoríficos y los nombres propios.
+- Comillas `“ ”` por fuera y `‘ ’` por dentro. En los diálogos el juego ya pone las de fuera.
+- Raya `―` (U+2015). No existen en la letra del juego `« »`, `—` ni `º`. Para porcentajes, `％`.
+- Las mayúsculas con tilde (Á É Í Ó Ú Ñ Ü) **sí** se pueden usar.
+- Los códigos `%K %N %P %TSnnn` deben quedar igual que en inglés.
+- Cuadro de diálogo: 4 líneas de 420 px. El corte de línea es automático.
 
-5. The resulting iso will be in the `iso` folder.
+Más en `docs/GUIA_ESTILO.md` y `docs/GLOSARIO.md`.
 
-`./generate-patches.sh` can be used to generate xdelta3 diff files.
+## Dónde está cada cosa
 
-`./generate-eboot-pbp.sh` can generate a EBOOT.PBP file that runs on OFW.
+| Carpeta o archivo | Para qué |
+|---|---|
+| `text/chapters-psp-n7/` | Guion por capítulo (JP/EN/CN/RU/ES): es lo que se compila |
+| `es-work/tips_es_*.txt`, `menu_es.txt`, `sinopsis_es.txt`, `boot_es.txt` | Glosario, menús, resúmenes y mensajes |
+| `es-work/imagenes/` | Imágenes en español (PNG); las dibuja `es-work/build/dibujar_es.py` |
+| `es-work/build/` | Compilación (`herramientas/compilar/` es una copia) |
+| `herramientas/editor/` | El editor |
+| `herramientas/revisar/` | Revisión automática y lista de arreglos |
+| `text/validar_es.py` | Validador de capítulos |
 
-For further details, read the contents of shell scripts (and other source files).
-
-##### Dependencies:
-
-The following tools should be available in your PATH:
-
-`7z mkisofs gcc python3 xdelta3 make cmake`
-
-The library `zlib1g-dev` should be installed
-
-The `pillow` python module should be installed, either via pip or your distro's package manager.
-
-- `mkisofs` is a part of the `cdrtools` package.
-
-- Brew command for macos to install dependencies: `brew install cdrtools python3 xdelta`.
-
-- Last tested to be working with python 3.12, will likely work with later versions as well.
+`text/other-psp-n7-es/` y las secciones `~es` de `text/tips-psp-n7.txt` se generan al compilar: no se editan a mano.
+No se suben al repositorio las ISO, `es-build/`, `juego_og/` ni las carpetas `n7_*`.

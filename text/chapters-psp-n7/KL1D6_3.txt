@@ -2,724 +2,869 @@
 I ascend the long staircase.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Subo la larga escalinata.
 
 夜はすっかりと明けている。%K%N
 The night has been completely vanquished by the dawn.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El amanecer ya venció del todo a la noche.
 
 雨に煙る境内に、人影はなかった。%K%P
 I can't see anyone in the shrine grounds, hazy from the rain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En el recinto del santuario, borroso por la lluvia, no se ve a nadie.
 
 大地に激しく打ちつける大粒の雨……。%K%N
 The ground is violently pounded by swarms of large rain drops...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Enjambres de gotas enormes golpean con violencia el suelo...
 
 その雨音は、世界中の一切の音という音をかき消してしまっていた。%K%P
 The sound of the rainfall is so loud that it feels like it could erase the whole world itself.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llueve con tanta fuerza que el ruido parece borrar el mundo entero.
 
 湿った空気を吸い込む。%K鼻腔の奥に冷気が沁みる。%K%P
 I take a breath of the wet air.%K My nasal cavities are pierced by the cold.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Respiro el aire húmedo.%K El frío me atraviesa la nariz.
 
 ……境内は、一面の大きな水たまりだった。%K%P
 ... The whole grounds have become one large water puddle.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Todo el recinto es un enorme charco.
 
 １歩、また１歩と、ゆっくりと水たまりの中を歩いて行く。足を運ぶたびに…ぴちゃ…ぴちゃ…と冷たい音が霧の中に響いた。%K%P
 I take two steps, slowly walking into the puddle of water. The cold sound of my footsteps as I walk across the water echoes in the mist.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Avanzo despacio por el agua, un paso, dos. El sonido frío de mis pisadas resuena en la niebla.
 
 幻のように白くぼやけた神社が、徐々に近づいて来る。%K%N
 I get closer and closer to the dim, white mirage-like shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me voy acercando al santuario, blanquecino y borroso como un espejismo.
 
 あやふやだったその輪郭が、次第にあらわになっていく。%K%P
 Its vague features gradually start to become clearer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Poco a poco se le va definiendo la forma.
 
 開け放たれた神社の扉が見える。%K%N
 I can see that the door to the shrine has been thrown open.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y veo que la puerta está abierta de par en par.
 
 扉の奥にはふわふわと埃の舞う闇があった。%K%P
 Dust from inside the door flutters about in the darkness.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El polvo flota en la oscuridad del interior.
 
 その１歩を運ぶごとに、中の様子が鮮やかに浮かび上がってくる。%K%P
 With each step forward that I take, the inner details of the shrine become clearer and clearer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A cada paso que doy, distingo mejor lo que hay adentro.
 
 まるで吸い取られるかのように、闇の粒子はすうっと音もなく消え失せていった……。%K%P
 It's as if all the particles of darkness in the shrine disappeared swiftly and soundlessly, like they were sucked up by something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es como si algo absorbiera, rápido y sin ruido, todas las partículas de oscuridad.
 
 やがて……%K%N
 Before long...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y al cabo de un rato...
 
 ……見つけた。%K%P
 ... I find her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...La encuentro.
 
 神社の中に、ひっそりとたたずむ１人の少女の姿を……。%W%W%W%K%P
 I see a girl silently standing still inside the shrine...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hay una chica de pie dentro del santuario, en silencio...
 
 ……くるみ……。%K%N
 ... It's Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Es Kurumi...
 
 ……くるみ……。%K%P
 ... Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Kurumi...
 
 誠「くるみぃーっ！！！」%K%P
 KURUMI!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡KURUMI!!!
 
 大地を蹴った。%K%N
 I kick off the ground.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tomo impulso.
 
 しのつく雨をかきわけるようにして走る。%K%N
 I run in order to push my way through the pelting rain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Corro, abriéndome paso entre la lluvia que me golpea.
 
 渾身の力を込めて、足を振り上げる。%K%P
 I use whatever energy I have left to sprint towards her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Corro hacia ella con las fuerzas que me quedan.
 
 水たまりに足元をすくわれながら、よろめいてもなお走り続ける。%K%P
 Even though I trip and stumble over puddles, I still keep running.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tropiezo en los charcos, pero no me detengo.
 
 誠「くるみぃーーーっ！！！」%K%P
 KURUMIIIIIIIII!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡KURUMIIIIIIIII!!!
 
 再び叫んだ。%K%N
 I scream again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Grito otra vez.
 
 しかし無情にも、雨音がオレの声をさえぎった。%K%N
 But the ruthless sound of the rain drowns out my voice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero el ruido despiadado de la lluvia ahoga mi voz.
 
 くるみはオレのことに気づいていない。%K%P
 Kurumi doesn't notice me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi no se da cuenta de que estoy aquí.
 
 神社の床の中央で、人形のように固まったまま、悄然と立ち尽くしていた。%K%P
 She's standing stock still in the middle of the shrine dejectedly, as stiff as a doll.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está inmóvil en medio del santuario, abatida, rígida como una muñeca.
 
 ……だが、もうすぐだ。%K%N
 ... But I'm almost there.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ya casi llego.
 
 もうすぐそこ……%W%W%W目の前に、くるみがいる。%K%N
 I'm almost there... Kurumi is right before my eyes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya casi llego... Kurumi está justo ahí delante.
 
 あと数歩で、その短い階段に足が届く。%K%P
 Just a few more steps, and I'll have reached that short staircase.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Unos pasos más, y estaré en la pequeña escalera.
 
 誠「くるみっ！」%K%P
 Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kurumi!
 
 息を切らしながら、かろうじて声を絞り出した。%K%P
 Nearly out of breath, I barely manage to wring out my voice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin aliento, apenas consigo sacar la voz.
 
 くるみが……%W%W%W静かに振り向く。%K%N
 Kurumi... quietly turns around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi... se da la vuelta despacio.
 
 そうっと、%W%W%W流れるように……。%K%P
 Gently, without a sound...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con suavidad, sin hacer ruido...
 
 くるみ「お兄ちゃん……」%K%P
 Onii-chan...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Onii-chan...
 
 ぽつりと……%W%W%Wつぶやいた……。%K%N
 She... mutters this in a lonely voice...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...murmura con una voz llena de soledad.
 
 ──その瞬間！%K%P
 —At that very instant!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Y justo en ese instante...!
 
 大地が揺れた。%K%N
 The earth shakes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La tierra tiembla.
 
 体勢を崩し、前のめりになって転がった。%K%P
 I lose my footing and fall forward, crashing onto the ground face first.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pierdo el equilibrio y caigo de bruces al suelo.
 
 荒れ狂うような地震……。%K%N
 It's a raging earthquake...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es un terremoto tremendo...
 
 激しい揺れが、波打つように襲って来る。%K%P
 The violent tremors come in waves.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las sacudidas llegan una detrás de otra, como olas.
 
 のたうちまわる怪物の腹……。%K%N
 It feel like I'm in the belly of a writhing monster...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es como estar en el vientre de un monstruo que se retuerce...
 
 悶え、苦しみ、暴れる大地……。%K%N
 The suffering, anguished, raging earth...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La tierra sufre, se angustia, se enfurece...
 
 太い柱がミシミシと音をたてながら軋んだ。%K%P
 The thick pillars make a creaking sound as they grate.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los gruesos pilares crujen y rechinan.
 
 天井から細かい木片がボロボロボロボロとこぼれ落ちている。%K%N
 Small splinters come falling from the ceiling as it tears apart.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El techo se desgarra, y caen astillas.
 
 見上げれば、今や神社は陽炎のようにゆらゆらと、右に左に傾いでいた。%K%P
 When I look up, I see that the shrine is now slanting left and right, like a swaying heat haze.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Levanto la vista. El santuario se inclina a un lado y a otro, temblando como el aire caliente.
 
 ──崩れる……。%K%N
 —It's collapsing...
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Se está derrumbando...
 
 ──神社が……%W%W%W崩れる……。%K%P
 —The shrine... is collapsing...
 CN PLACEHOLDER
 RU PLACEHOLDER
+―El santuario... se está derrumbando...
 
 （くるみ……）%K%P
 (Kurumi...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Kurumi...)
 
 ──このままじゃくるみが！！！%K%N
 —At this rate, Kurumi will...!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¡¡Si sigue así, Kurumi...!!!
 
 両手をつき、立ち上がろうとしたその時……。%K%P
 I push myself up with my hands, but the moment I try to stand up...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me apoyo en las manos para levantarme, pero en ese momento...
 
 瓦礫の山……。%K%N
 A mountain of rubble...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una montaña de escombros...
 
 そこにあったのは、見るも無惨な瓦礫の山だった。%K%N
 Where the shrine once stood is now a cruel mountain of rubble.%K%P
 CN PLACEHOLDER
 RU PLACEHOLDER
+Donde estaba el santuario hay ahora una cruel montaña de escombros.%K%P
 
 折れた柱……粉々に砕けた屋根の残骸……。%K%P
 The broken pillars... the wreckage of the roof that's been smashed to pieces...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los pilares rotos... Los restos del tejado, hecho pedazos...
 
 １枚の分厚い板に手をかけた。%K%N
 I start to reach for a thick plank of wood.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Agarro una tabla gruesa.
 
 力を込め、その板を持ち上げようと踏ん張る。%K%P
 With all of my strength, I brace myself as I try to lift it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiro de ella con todas mis fuerzas.
 
 しかし、そこにのしかかった太い柱はあまりにも重く、板は微動だにしない。%K%P
 However, the plank is way too heavy, and won't budge an inch.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero pesa demasiado. No se mueve ni un centímetro.
 
 さらに力を振り絞る。全身の力を腕に集める。%K%N
 I muster even more strength as I try to put everything I've got into lifting it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hago todavía más fuerza, con todo lo que tengo.
 
 ギギーッと重々しい音が響いた。%K%P
 The grave sound of creaking echoes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se oye un crujido sordo.
 
 ……雨に濡れた手が滑る。%K%P
 ... My hands, wet from the rain, slip.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Se me resbalan las manos, mojadas por la lluvia.
 
 爪がパチパチと弾け飛んだ。%K%N
 My fingernails burst open and pop off.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se me arrancan las uñas.
 
 鋭い痛み……。爪を剥ぎ取られた指先からは、真っ赤な鮮血がしたたっている。%K%P
 I feel a sharp pain... bright red, fresh blood comes pouring from the fingertips that have had their nails torn off.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento un dolor agudo... y de la punta de los dedos me brota la sangre, de un rojo vivo.
 
 それでもオレはあきらめない。%K%N
 Even so, I don't give up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aun así, no me rindo.
 
 痛みなんか、今のオレには関係なかった。%K%N
 I mustn't be bothered with the pain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El dolor no importa.
 
 骨が砕け、肉が引き千切れてもかまわない。%K%P
 I don't care if my bones break or if my flesh is torn off.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me da igual que se me rompan los huesos o se me desgarre la carne.
 
 最後の力……%W%W%W血管が破裂しそうなほどの凶暴な力を込めて、その分厚い板を持ち上げた……。%K%P
 I'll use everything I've got... I put so much brutal power into my body that my blood vessels almost rupture, and use it to lift up the thick plank...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con todo lo que tengo... con tanta fuerza que las venas están a punto de estallarme, levanto la tabla...
 
 くるみ……。%K%N
 Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi...
 
 透き通るようなくるみの白い頬は、触れたら壊れてしまいそうな程に、はかなく見えた。%K%P
 Looking at Kurumi's ghastly pale, almost transparent cheeks, I feel like she might shatter into a thousand pieces if I touched her cheek.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi tiene las mejillas pálidas, casi transparentes. Siento que, si las toco, se van a romper en mil pedazos.
 
 それはあたかも、ガラス細工の人形のようで……。%K%N
 As if she were a doll made of glass...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como si fuera una muñeca de cristal...
 
 重く垂れ下がったその手の平には、小さな光の欠片（かけら）が握りしめられていた。%K%P
 Her heavily dangling palm is clutching onto a small fragment of light.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la mano, que le cuelga pesada, sujeta un pequeño fragmento de luz.
 
 ──鈴。%K%N
 —The bell.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―La campana.
 
 あの鈴だった……。%K%N
 It's that bell...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esa campana...
 
 銀色の冷たい光……。%W%W%W色あせた紅色のひも……。%K%P
 That cold, silver light... That dull, crimson string...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esa luz fría, plateada... Ese cordón rojo apagado...
 
 やがて手の平から、そうっとすり抜けるようにして……%K%N
 Before long, the bell begins to quietly slip out of the palm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Poco a poco, la campana se le va resbalando de la mano...
 
 …………%W%W%W鈴は…………%W%W%Wこぼれ落ちた。%K%P
 ... It then... slips out and falls.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...y entonces... cae.
 
 オレはくるみの胸に顔をうずめた。%K%N
 I bury my face into Kurumi's chest.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hundo la cara en el pecho de Kurumi.
 
 小刻みに、激しく体を震わせていた。%K%P
 My body's trembling gradually intensifies.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El cuerpo me tiembla cada vez más.
 
 腕の中に、冷たく濡れた肌の感触……。%K%N
 In my arms, I can feel her cold, wet skin...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento entre mis brazos su piel, fría y mojada...
 
 硬直した細い肢体……。%K%N
 Her thin limbs are stiff...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiene los brazos y las piernas rígidos...
 
 くるみの……%W%W%W脱け殻……。%K%P
 This is Kurumi's... empty shell...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esto no es más que... un cuerpo vacío...
 
 誠「どうして%W…%W…」%K%P
 Why...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué...?
 
 重く沈み込むような声だけが、虚しく宙をただよう……。%K%P
 My hoarse voice alone fills this empty void...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Solo mi voz ronca llena este vacío...
 
 …………………………………………。%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「まんまるお月様は、ひとりぼっちで淋しくて、夜の闇の中で泣きました。%Nしくしく…%W%W%Wしくしく…%W%W%Wと……」%K%P
 Because the moon was all alone, it was lonely, and would cry during the night. ‘Sob, sob... sob, sob’...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La luna estaba siempre sola, y por las noches lloraba de tristeza. ‘Buaa, buaa... buaa, buaa’...
 
 くるみ「まんまるお月様は、それでもまだ淋しくて、涙の中に子供を生みました。たくさんの子供達……」%K%P
 Even so, the moon was still lonely, and so its tears gave birth to children. A lot of children...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ni así se le iba la tristeza, y de sus lágrimas nacieron hijos. Muchísimos hijos...
 
 くるみ「海の月と書いて、くらげ……」%K%P
 The child of the moon and the sea, the jellyfish...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los hijos de la luna y del mar: las medusas...
 
 くるみ「くるみは、くらげを見てたの」%K%P
 Kurumi was looking at the jellyfish.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi estaba mirando las medusas.
 
 …………………………………………。%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「くるみの夢はねぇ……」%K%P
 Kurumi's dream...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El sueño de Kurumi...
 
 くるみ「お嫁さんになること♪」%K%P
 Is to become a wife♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡es casarse!♪
 
 くるみ「だんなさんのあったかい胸に顔をうずめて……夜はすやすやと眠るんだぁ……」%K%P
 At night, Kurumi will bury her face in her husband's warm chest... and sleep soundly...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y por la noche, Kurumi se dormirá tranquila, al lado de su esposo...
 
 くるみ「ねぇ、%W%Wお兄ちゃん？」%K%P
 Hey, Onii-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, Onii-chan.
 
 くるみ「……お兄ちゃんの胸は……%W%W%Wあったかいよね？」%K%P
 ... Your chest... is it warm?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Tú también... quieres una familia cálida?
 
 …………………………………………。%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「で〜きたっと♪」%K%P
 It's done!♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Listo!♪
 
 くるみ「名付けて、くるみ１７号！」%K%P
 Kurumi will call it Kurumi Unit 17!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kurumi le va a poner ‘Kurumi 17’!
 
 くるみ「あっ……%W%Wだけどこの折り方、企業秘密だから、絶対誰にも教えちゃダメだよ？」%K%P
 Ah... but this folding method is a trade secret. You mustn't tell anyone about it, no matter what.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... Pero la forma de doblarlo es un secreto. No se la puedes contar a nadie, pase lo que pase.
 
 くるみ「くるみも、まだ誰にも教えてないんだから……」%K%P
 Kurumi still hasn't told anyone either, so...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi tampoco se la ha contado a nadie, así que...
 
 …………………………………………。%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「これは……」%K%P
 This is...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esto es...
 
 くるみ「……お兄ちゃん」%K%P
 ... Onii-chan.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Onii-chan.
 
 くるみ「お兄ちゃんが、笑ったところ！」%K%P
 This is Onii-chan when he's smiling!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es Onii-chan sonriendo!
 
 オレはポケットの中に手を入れた。%K%N
 I put my hand into my pocket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Meto la mano en el bolsillo.
 
 くるみの折った『オレ』を取り出す。%K%P
 I pull out the “me” out that Kurumi folded.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saco el “yo” que dobló Kurumi.
 
 手の平の上に乗った……%W%W%W『オレ』。%K%N
 I place... “me” on my palm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Me” pongo... en la palma de la mano.
 
 ぐしゃりと握りつぶした……。%K%P
 I grasp it with all my might...
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Me” aprieto con todas mis fuerzas...
 
 （くるみ…………%W%W%Wどうして…………）%K%P
 (Kurumi... why...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Kurumi... ¿por qué...?)
 
 くるみ「ゆぅ〜びきぃ〜りげぇ〜んまぁ〜んう〜そついたらっ♪」%K%P
 Cross-my-heart-and-hope-to-die If-you-lie...♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Promesa-de-meñique Si-mientes...♪
 
 くるみ「あっ……%W%W%W嘘ついたら、どうしよっか？」%K%P
 Ah... what should we do if you lie?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... ¿Y qué pasa si mientes?
 
 くるみ「そうだなぁ……」%K%P
 Let's see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A ver...
 
 くるみ「ほいじゃあ、ほっぺにちゅう……%W%W%Wね？」%K%P
 If you lie, kiss Kurumi on the cheek... okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si mientes, le das un beso en la mejilla a Kurumi... ¿sí?
 
 約束しただろ……。%W%W%Wゆびきりしたじゃないか……。%K%N
 We made a promise, right...? We pinkie-swore it, didn't we...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo prometimos, ¿no...? Con el meñique...
 
 お化け屋敷……いっしょに行こうって……。%K%P
 To go to a haunted house... together...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Que íbamos a ir juntos... a una casa embrujada...
 
 遊園地……%W%W%Wどうすんだよ……。%K%N
 To the amusement park... What should I do...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al parque de diversiones... ¿Qué hago...?
 
 ──どうすんだよ、くるみ！！%K%P
 —What should I do, Kurumi!!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¡¿Qué hago, Kurumi?!!
 
 くるみ「ねぇ？　お兄ちゃん？」%K%P
 Hey, Onii-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, Onii-chan.
 
 くるみ「くるみ……%W%W%W見せたいものがあるんだけど？」%K%P
 Kurumi... wants to show you something, okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi... quiere enseñarte algo, ¿sí?
 
 くるみ「お兄ちゃんになら、見せてもいいかなって……」%K%P
 If it's you, Onii-chan, then she can show you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A ti sí te lo puede enseñar, Onii-chan...
 
 くるみ「いいの……%W%W%W何も言わなくて……」%K%P
 It's all right... you don't have to say anything...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tranquilo... No hace falta que digas nada...
 
 くるみ「くるみが勝手に見せたいって、思っただけだから……」%K%P
 All you have to do is think ‘Kurumi was selfish for wanting to show it to me’...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tú piensa solo que ‘Kurumi se puso caprichosa y te la quiso enseñar’...
 
 くるみ「見てもらえただけで……%W%W%Wそれでいいの……」%K%P
 Just seeing it... is enough...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con que la hayas visto... basta...
 
 くるみ……。%K%N
 Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi...
 
 オレは……。%K%N
 I...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo...
 
 オレは…………。%K%P
 I...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo...
 
 くるみ「もう嘘つかないで！」%K%P
 Stop lying already!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Deja ya de mentir!
 
 くるみ「だいっきらい！」%K%P
 I hate you!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Te odio!
 
 くるみ「みんな、だいっきらい！！」%K%P
 I HATE EVERYONE!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡LOS ODIO A TODOS!!!
 
 オレは大地を呪った。%K%N
 I curse the earth.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Maldigo a la tierra.
 
 天を呪い、神を呪った。%K%N
 I curse the heavens. I curse God.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Maldigo al cielo. Maldigo a Dios.
 
 そして…%W%W%Wオレ自身に対する嫌悪…%W%W%W憎悪…%W%W%W憤怒…。%K%P
 And... I feel disgust... hatred... and indignation... towards myself...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y... siento asco... odio... y rabia... por mí mismo...
 
 胸をかきむしり、心臓をえぐり出して、この両手で、この両手で、力の限りひねり潰してしまいたい……。%K%P
 I tear at my chest, wanting to gouge out my heart and crush it as hard as I can with my own hands...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me desgarro el pecho. Quisiera arrancarme el corazón y aplastarlo con mis propias manos...
 
 やり場のない怒りに悶え、うち震えた。%K%N
 Without an outlet to voice my rage, my whole body shudders as I try to restrain it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé adónde echar toda esta rabia. Intento contenerla, y me tiembla el cuerpo entero.
 
 奥歯をギリギリと噛みしめ、口の中からどす黒い血があふれた。%K%P
 I gnaw and grind my molars, and dark blood comes overflowing out of my mouth.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Rechino los dientes, y la boca se me llena de una sangre oscura.
 
 （もしも……）%K%P
 (If...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Si...)
 
 （もしも願いが叶うなら……）%K%P
 (If I could have one wish granted...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Si pudiera pedir un solo deseo...)
 
 （くるみの笑顔を……）%K%P
 (It would be...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...sería...)
 
 （天使のようなくるみの笑顔を……）%K%P
 (To see Kurumi's angelic smile...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...ver la sonrisa de ángel de Kurumi...)
 
 （…………%W%W%W再び…………）%K%P
 (... once again...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...una vez más...)
 
 天をにらみ、激しく牙をむく。%K%N
 I glare at the sky, and bare my teeth.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro al cielo con furia, enseñando los dientes.
 
 張り裂けんばかりの叫び声をあげながら……%K%P
 As I scream at the top of my lungs, wringing out every single emotion from within me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y mientras grito con toda el alma, sacando todo lo que llevo dentro...
 
 やがてオレは……%K%N
 I soon...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...poco a poco...
 
 地獄の底へと……%K%N
 begin to fall...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...voy cayendo...
 
 落ちて行った……。%K%P
 to the bottom of hell...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...al fondo del infierno...
 

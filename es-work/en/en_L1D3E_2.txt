@@ -1,0 +1,1075 @@
+[1]
+EN: Once I finish changing, I throw myself onto the bed. Haruka's face faintly forms on the ceiling.
+JP: 部屋で着替え終えたオレは、ベッドに身を投げた。天井にぼんやり遙の顔が浮かんだ。%K%P
+
+[2]
+EN: What do I think of Haruka?
+JP: オレは遙をどう思っているんだろう？%K%P
+
+[3]
+EN: Do I really just think of her like a daughter?
+JP: 本当に娘みたいに思っているだけなのだろうか？%K%P
+
+[4]
+EN: Even so, we kissed... No, it was just on the forehead.
+JP: そのくせ、キスなんかして……。%Kいや、キスっていっても額だった。%K%P
+
+[5]
+EN: Why didn't I kiss her on the lips back then?
+JP: どうしてオレはあの時、遙の艶やかな唇に触れようとしなかったのだろう？%K%P
+
+[6]
+EN: At that moment, I hear Okuhiko's voice. As I get out of bed, I wonder what's going on.
+JP: その時だ。%N億彦の声が聞こえた。%Nみんなが帰ってきたのか？　とオレは身を起こす。%K%P
+
+[7]
+EN: He sounds furious. I open the window to find Okuhiko on the terrace.
+JP: しかし、億彦の声しか聞こえない。%N窓を開けてみると、テラスに億彦の姿が見えた。%K%P
+
+[8]
+EN: He is approaching someone against the wall while yelling at them.
+JP: 誰かを壁際に寄りかからせて、%N何やら強く話している。%K%P
+
+[9]
+EN: I'm getting a bad feeling about this, so I rush out of my room.
+JP: オレは何となく嫌な予感がして、%N部屋から駆け出した。%K%P
+
+[10]
+EN: I open the front door, and look towards the terrace.
+JP: 玄関を出たオレは、テラスのほうに目を向けた。%K%P
+
+[11]
+EN: I can see Okuhiko's back. He's talking to... Haruka. From here, I can hear their conversation clearly.
+JP: 億彦の背中が見えた。%Nその向こうでうなだれているのは%W……遙だった。%Nここからだと話の内容がツツヌケだ。%K%P
+
+[12]
+EN: Why did you go fishing with Ishihara? What do you see in that asshole?
+JP: 億彦「どうして石原なんかと釣りに行ったの？　あいつのどこがいいわけ？」%K%P
+
+[13]
+EN: Makoto... is kind to me...
+JP: 遙「誠は……%W%Wやさしくしてくれる……」%K%P
+
+[14]
+EN: Kind? Ishihara? He's nothing but a vulgar bastard. In any case, it's clear as day that he has a ulterior motive.
+JP: 億彦「やさしい？%W%W　石原が？%W%W　あいつは低俗なだけだ。%Nどうせ何か魂胆があるに決まってるさ」%K%P
+
+[15]
+EN: We trust each other. You wouldn't understand...
+JP: 遙「私達は信じあっているの。%N億彦にはわからない……」%K%P
+
+[16]
+EN: You're the one who doesn't understand about Ishihara.
+JP: 億彦「遙ちゃんこそ石原のこと、わかってないよ」%K%P
+
+[17]
+EN: What's going on between me and Makoto is none of your concern.
+JP: 遙「私と誠のことは、億彦には関係ない」%K%P
+
+[18]
+EN: You're wrong! It does concern me! Haruka-chan, I...!
+JP: 億彦「いや、ある！　関係あるよ！　遙ちゃん、僕は君のことを……！」%K%P
+
+[19]
+EN: Just then, Haruka shoves him aside as she tries to walk away.
+JP: と、迫った億彦を遙が押し退けて歩き出す。%K%P
+
+[20]
+EN: Before she can, Okuhiko turns around and quickly grabs her by the arm.
+JP: 億彦が振り返って、すがるように遙の腕をつかんだ。%K%P
+
+[21]
+EN: At that time, their eyes lock onto me. A blush rapidly spreads across Haruka's face.
+JP: その時、オレは初めて２人と目が合った。%N遙の顔に、パッと赤みが広がった。%K%P
+
+[22]
+EN: Okuhiko loudly clicks his tongue, and lets go of Haruka's arm.
+JP: 億彦は露骨に舌打ちして、遙の腕を放した。%K%P
+
+[23]
+EN: When I step onto the terrace, Haruka runs right towards me.
+JP: オレがテラスに入ると、遙が飛び込むように%N近寄ってきた。%K%P
+
+[24]
+EN: Wow, you sure do have a way with the ladies, Almighty Okuhiko-kun.
+JP: 誠「天下の億彦くんにしちゃ、ずいぶんみっともないことしてるじゃないの？」%K%P
+
+[25]
+EN: Shut up. You don't have the right to say anything.
+JP: 億彦「うるさい。石原に言われる筋合いはないね」%K%P
+
+[26]
+EN: Whatever. Haruka, let's go.
+JP: 誠「ああ、そうですか。%N──遙、行こ？」%K%P
+
+[27]
+EN: Wait. Tell him straight.
+JP: 遙「待って。ちゃんと誠が言って」%K%P
+
+[28]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[29]
+EN: About me and you. About how we trust each other, no matter what happens... isn't that right?
+JP: 遙「私と誠。信じあってるってこと。どんなことがあっても……そうでしょう？」%K%P
+
+[30]
+EN: Wait a min-
+JP: 誠「ちょっと待て、遙」%K%P
+
+[31]
+EN: Tell Okuhiko. Tell him it doesn't concern him. Tell him we're the only ones who understand.
+JP: 遙「億彦に言ってあげて。億彦には関係ないんだって。私達にしかわからないんだって」%K%P
+
+[32]
+EN: Hey, what's all this about?
+JP: おいおい、何だこの展開は？%K%P
+
+[33]
+EN: Why aren't you saying anything?
+JP: 遙「どうして黙ってるの？」%K%P
+
+[34]
+EN: Is she trying to confirm my feelings for her?
+JP: オレの気持ちを確かめようとしているのか？%K%P
+
+[35]
+EN: Up until earlier, wasn't she was the one who said she didn't understand that!? In my silence, Haruka delivers the final blow.
+JP: さっきまでそんなことわからないって言ってた筈の遙が！　黙っているオレに、遙は追い討ちをかけてきた。%K%P
+
+[36]
+EN: Are you saying we can't trust each other?
+JP: 遙「私達、信じあえてないってこと？」%K%P
+
+[37]
+EN: That's not it, that's not...
+JP: 誠「そうじゃない、そうじゃないけどな……」%K%P
+
+[38]
+EN: So you don't think anything of me at all... even though you gave me a kiss...
+JP: 遙「私のこと、何とも思ってないの%W%W……キスもしてくれたのに……」%K%P
+
+[39]
+EN: ...!
+JP: 誠「……！」%K%P
+
+[40]
+EN: Y-You kissed her... Ishihara, you son of a bitch!
+JP: 億彦「キ、キスだって……石原ぁ、君って男は！」%K%P
+
+[41]
+EN: Listen, Haruka. It wasn't like that at all earlier.
+JP: 誠「いいか、遙。%Nさっきのはそういうことじゃないんだ」%K%P
+
+[42]
+EN: What do... you mean?
+JP: 遙「どういう……意味？」%K%P
+
+[43]
+EN: It wasn't about how I felt about you. It was because...
+JP: 誠「遙のことどう思ってるとか、そういう意味でしたんじゃないんだ、あれは……」%K
+
+[44]
+EN: “Because you told me to kiss you...”
+JP: 『遙がキスしてくれって言ったから……』
+
+[45]
+EN: “Because...”
+JP: あれは……
+
+[46]
+EN: Because you told me to ki...
+JP: 誠「遙がキスしてくれって……」%K%P
+
+[47]
+EN: ... Wh-What the hell am I saying?
+JP: ……オ、オレはなにを言っているんだ？%K%P
+
+[48]
+EN: I can't understand why I'm saying this.
+JP: オレは、なぜ自分がそんな言葉を発したのか、わからなくなってしまった。%K%P
+
+[49]
+EN: Fortunately, I am interrupted by Okuhiko suddenly punching me. He hits me, and I fall to my knees.
+JP: 幸いなことに、オレの言葉は突然襲ってきた億彦のパンチによって中断された。急襲されたオレは、膝をついてしまう。%K%P
+
+[50]
+EN: I quickly look towards Haruka, and although her face is as expressionless as ever, there's a hint of sorrow in her eyes.
+JP: ふと、遙の方を見る。あいかわらずの無表情。%Nでも、少し悲しそうな瞳。%K%P
+
+[51]
+EN: She probably heard what I said.
+JP: 遙はオレの言葉を聞いてしまったのだろうか？%K%P
+
+[52]
+EN: Because...
+JP: あれは……%K%P
+
+[53]
+EN: At that instant. Okuhiko punches me right in my face, making me fall to my knees.
+JP: その瞬間。億彦のパンチがオレの顔を直撃した。急襲されたオレは、膝をついてしまった。%K%P
+
+[54]
+EN: How could you do that to Haruka-chan...! She doesn't belong to you, dammit!
+JP: 億彦「遙ちゃんに何てことをするんだ……！%N君の持ち物じゃないんだぞ！」%K%P
+
+[55]
+EN: I spit out saliva and stand up. Okuhiko has seized Haruka's shoulders.
+JP: オレは唾を吐いて立ち上がる。億彦が遙の両肩をつかんだ。%K%P
+
+[56]
+EN: Haruka-chan, what's so good about this irresponsible bastard?
+JP: 億彦「遙ちゃん、こんないい加減な奴の%Nどこがいいんだ？」%K%P
+
+[57]
+EN: ...
+JP: 遙「……」%K%P
+
+[58]
+EN: I'm different. I'm beyond a level of trust with you. I love you...!
+JP: 億彦「僕は違う。信じるなんてレベルじゃない。%N愛しているんだ……！」%K%P
+
+[59]
+EN: ...
+JP: 遙「……」%K%P
+
+[60]
+EN: You don't understand? Look at me! The man who loves you is right here!
+JP: 億彦「わからないのかい？　僕を見るんだ！%N君を愛している男がここにいる！」%K%P
+
+[61]
+EN: Haruka turns her head away from Okuhiko, and looks at me. Her expression darkens.
+JP: 遙は億彦から顔をそむけ、オレのほうを見た。すっと表情が消えていった。%K%P
+
+[62]
+EN: I... don't understand... because... I have no heart...
+JP: 遙「私……%W%Wわからない……%W%Wないから……%W%W心が、ないから……」%K%P
+
+[63]
+EN: Haruka-chan...!
+JP: 億彦「遙ちゃん……！」%K%P
+
+[64]
+EN: Stop it, Okuhiko! Haruka is starting to find her ‘heart’!
+JP: 誠「やめろ、億彦。%N遙は『心』を見つけかけてるんだ！」%K%P
+
+[65]
+EN: Stay out of this. You don't even love her.
+JP: 億彦「引っ込んでいたまえ。遙ちゃんのこと、愛してもいないくせに」%K%P
+
+[66]
+EN: Y-You've already got plenty of other girls, you know... What about Saki? Why are you constantly hitting on her if you don't even like her?!
+JP: 誠「お、お前だっていろんな女の子に手当り次第……。沙紀のことはどうなんだ？%K%N愛してもいないくせに、調子いいことばっかり言いやがって！」%K%P
+
+[67]
+EN: You're just trying to take advantage of Haruka-chan's good will.
+JP: 億彦「あれは君、彼女の好意に応えてやったまでのことじゃないか」%K%P
+
+[68]
+EN: Don't screw with me! You've just been jealous ever since Haruka and I made our promise, right? That's why you chose Saki! Just what do you think Saki is?
+JP: 誠「ふざけるな！　お前は、遙がオレとの約束に%Nこだわったのが面白くなかっただけだろ！%K%Nだから沙紀の相手をしたんだ！　%N沙紀を何だと思ってるんだ！」%K%P
+
+[69]
+EN: Saki... Not Saki...
+JP: 遙「沙紀……%W%W沙紀はいや……」%K%P
+
+[70]
+EN: ...!?
+JP: 誠「……！？」%K%P
+
+[71]
+EN: She's... always... stealing... from me...
+JP: 遙「とり……%W%Wあげるから……%W%Wいつも……%W%Wだから……」%K%P
+
+[72]
+EN: It's all right, Haruka-chan. Saki-chan has nothing to do with this. I don't care about her. I couldn't give a shit about her...!
+JP: 億彦「大丈夫だよ、遙ちゃん。%W%W%N沙紀ちゃんのことは関係ない。僕はあの子のことなんかどうでもいい。何とも思っちゃいないんだ……！」%K%P
+
+[73]
+EN: A dry sound echoes.
+JP: 乾いた音が響く。%K%P
+
+[74]
+EN: Taken aback, we all turn towards the sound. Saki is standing frozen by the front door, carrying her basket.
+JP: オレ達は、ハッと振り返った。玄関脇に沙紀が立ちつくしていた。バスケットを持って。%K%P
+
+[75]
+EN: By her feet are tennis rackets, scattered about.
+JP: 足許には、テニスのラケットが転がっている。%K%P
+
+[76]
+EN: I... I'll be going now... Farewell.
+JP: 沙紀「私……%W%Wそ、それじゃ……%W%Wごきげんよう」%K%P
+
+[77]
+EN: Y-You're wrong, Saki-chan. There's a reason for...!
+JP: 億彦「ち、違うんだ、沙紀ちゃん。これにはわけが……！」%K%P
+
+[78]
+EN: Saki begins to run away, and Okuhiko rushes after her.
+JP: 走り出そうとした沙紀に、億彦が駆け寄った。%K%P
+
+[79]
+EN: She violently slaps Okuhiko's extended hand away. I frantically jump out of the front door.
+JP: 差し出した億彦の手を、沙紀が激しくはねつけた。オレも慌てて玄関前に飛び降りる。%K%P
+
+[80]
+EN: At that time, Yuka and Kurumi return while laughing about something.
+JP: その時、優夏とくるみが何やら笑いあいながら帰ってきた。%K%P
+
+[81]
+EN: Saki throws the basket onto the staircase. She then vexingly crushes it with her foot.
+JP: 沙紀がバスケットを階段に叩き付けた。そのまま激しく踏み潰す。%K%P
+
+[82]
+EN: She crushes it! The sound of wood snapping is heard. The basket has now broken apart. Plastic tableware scatters everywhere.
+JP: 踏み潰す！　踏み潰す！！%Nグニャグニャに歪むバスケット！%N散らばるプラスチックの食器！%K%P
+
+[83]
+EN: Saki-san...!
+JP: くるみ「沙紀さん……！」%K%P
+
+[84]
+EN: Wh-What's wrong!?
+JP: 優夏「ど、どうしちゃったの！？」%K%P
+
+[85]
+EN: Yuka and Kurumi rush over to us, their expressions completely changed.
+JP: 表情を変えて、優夏とくるみが駆け寄ってきた。%K%P
+
+[86]
+EN: Saki won't calm down...
+JP: 沙紀は静まらない……。%K%P
+
+[87]
+EN: Shit... What should I do?
+JP: くっ……、どうすればいい？%K
+
+[88]
+EN: Hold her down with all my might.
+JP: 力ずくでも沙紀を押さえつける
+
+[89]
+EN: Persuade her to calm down.
+JP: 説得して怒りを静める
+
+[90]
+EN: I restrain Saki's body with a full nelson. Despite this, she still tries to crush each of the tableware one by one.
+JP: オレも、羽交い締めにするように沙紀の体を取り押さえる。それでも沙紀は、食器もひとつひとつ踏み潰そうとする。%K%P
+
+[91]
+EN: Saki! Dammit, calm down!!
+JP: 誠「沙紀！　落ち着け！　沙紀！！」%K%P
+
+[92]
+EN: Don't touch me!
+JP: 沙紀「私に触らないで！」%K%P
+
+[93]
+EN: Saki sends me flying with tremendous strength. In a daze, I shrink back to the front door.
+JP: オレは凄まじい力で跳ね飛ばされた。%N玄関先まで後退って、オレは茫然とした。%K%P
+
+[94]
+EN: Saki glares at all of us. Alarmed, Yuka and Kurumi cling to each other.
+JP: 沙紀が、ジロリとオレ達を見回す。優夏とくるみは、思わず寄り添うように身を寄せた。%K%P
+
+[95]
+EN: Okuhiko is trembling pathetically. As soon as I open my mouth, Saki explodes.
+JP: 億彦は、情けないほど震え上がっている。オレが口を開きかけた途端、沙紀が浴びせた。%K%P
+
+[96]
+EN: Don't talk until I say so!
+JP: 沙紀「私がいいって言うまで話さないで！」%K%P
+
+[97]
+EN: Saki, calm down! Getting angry and going on a rampage won't accomplish anything!
+JP: 誠「沙紀、落ち着け！　なっ。ここで怒って暴れてもしょうがないだろ？」%K%P
+
+[98]
+EN: ...
+JP: 沙紀「…………」%K%P
+
+[99]
+EN: Saki looks at me. The anger in her eyes is still blazing like an inferno.
+JP: 沙紀はオレの方を見る。%N瞳には依然として怒りの炎がチラついている。%K%P
+
+[100]
+EN: ... Holy shit... Saki's face all boiled up in rage is truly terrifying.
+JP: ……こ、怖い……。%N怒りに燃えた沙紀の表情は本当に恐ろしかった。%K%P
+
+[101]
+EN: It's because of her strong feelings towards Okuhiko...
+JP: ここまで沙紀を怒らせた億彦への想いとは……。%K%N
+
+[102]
+EN: It's obvious that she hates him for the heartbreak he just put her through.
+JP: 憎しみとは愛情の裏返しである、とはよく言ったものだ。%K%P
+
+[103]
+EN: Saki... san. Please... calm down for now.
+JP: 誠「沙紀……%W%Wさん。とりあえず……%W%W%W落ち着こう」%K%P
+
+[104]
+EN: Come on, this might just be a huge misunderstanding on everyone's part. Maybe if we talk about it together, we can sort this out and say, ‘Oh, so that's all it was’ later on.
+JP: 誠「ほら、もしかしたら、いろいろと誤解しているのかもしれないし、きちんと話し合えば『なーんだそんなことだったの〜』%W%Wで済んじゃうかもしれないだろ？」%K%P
+
+[105]
+EN: ... Talk about this... together.
+JP: 沙紀「……話し合い……%W%Wねぇ」%K%P
+
+[106]
+EN: Yes, that's good. Let's do it. Right, Saki...
+JP: 誠「そうそう、それがいい。そうしよう。%W%W%Wな、%W%W沙紀……」%K%P
+
+[107]
+EN: I place a hand on Saki's shoulder... In that instant, Saki violently flings my hand off of her.
+JP: オレは沙紀の肩にポンと手を当てた。……その瞬間、沙紀は激しくオレの手を払いのける。%K%P
+
+[108]
+EN: Don't touch me like I'm your friend!!
+JP: 沙紀「なれなれしく触らないで！！」%K%P
+
+[109]
+EN: Saki's expression is even angrier than before. Did I just add fuel to the fire?
+JP: 沙紀の表情に、より一層の怒りが浮かぶ。オレは火に油を注いでしまったのだろうか？%K%P
+
+[110]
+EN: Hmph... Talk about it together? And just where the hell would we do that? I'm fed up of playing buddy-buddy with all of you!!
+JP: 沙紀「フン……、話し合いですって？　そんな余地がどこにあるっていうの？　お友達ごっこはもうウンザリだわ！！」%K%P
+
+[111]
+EN: I try to open my mouth to see if I can fix the situation, but Saki doesn't even let me do that.
+JP: オレはなんとか場を取り直そうと口を開きかけるが、沙紀はそれすらも許さなかった。%K%P
+
+[112]
+EN: Don't talk until I say so!
+JP: 沙紀「私がいいって言うまで話さないで！」%K%P
+
+[113]
+EN: What are you saying, Saki!?
+JP: 優夏「何言ってるの、沙紀！」%K%P
+
+[114]
+EN: Shut up, Yuka! Why don't you just go draw your little pictures like you did back then...!?
+JP: 沙紀「うるさいわね、優夏！　あなたは黙って絵、描いてなさいよ……！」%K%P
+
+[115]
+EN: ... Saki!
+JP: 優夏「……沙紀！」%K%P
+
+[116]
+EN: ...!?
+JP: 誠「……！？」%K%P
+
+[117]
+EN: Saki glares at Okuhiko, whose shoulders shoot up with a start.
+JP: 沙紀が億彦を見た。億彦がギクッと肩をすくめる。%K%P
+
+[118]
+EN: Kurumi runs over to Saki and clings to her.
+JP: くるみが駆け寄って、沙紀に抱きついた。%K%P
+
+[119]
+EN: Saki-san, stop! No... Kurumi doesn't want to see you like this...!
+JP: くるみ「沙紀さん、やめて！　やだよぉ……こんなの見たくないよ……！」%K%P
+
+[120]
+EN: Don't touch me!
+JP: 沙紀「私に触らないで！」%K%P
+
+[121]
+EN: In the next instant, Saki violently thrusts Kurumi away.
+JP: 次の瞬間、沙紀はくるみを激しく突き飛ばしていた。%K%P
+
+[122]
+EN: She throws Kurumi right onto the stairs! Kurumi gasps loudly, and stares dumbfoundedly at Saki.
+JP: 階段に叩き付けられるくるみの体！　くるみは大きく息を呑んで、唖然と沙紀を見つめた。%K
+
+[123]
+EN: “Saki...! How could you...!?”
+JP: 『沙紀……！　お前、なんてことを……』
+
+[124]
+EN: Run over to Kurumi.
+JP: くるみの元に駆け寄る
+
+[125]
+EN: Saki...! How could you...!?
+JP: 誠「沙紀……！　お前、なんてことを……」%K%P
+
+[126]
+EN: ...
+JP: 沙紀「…………」%K%P
+
+[127]
+EN: Saki's expression warps into shock. I think she probably realizes what she had just done.
+JP: 沙紀の表情に僅かに戸惑いが生じる。自分がやったことにやっと気づいたのかもしれない。%K%P
+
+[128]
+EN: Kurumi-!
+JP: 誠「くるみーっ！」%K%P
+
+[129]
+EN: I run over to Kurumi. Saki is in a daze, standing stock still.
+JP: くるみの元に駆け寄る。沙紀は呆然と立ち尽くしたままだ。%K%P
+
+[130]
+EN: Just then, Haruka comes rushing down the terrace, and quickly helps Kurumi up.
+JP: その時だ。テラスから駆け降りてきた遙が、くるみを素早く抱き起こした。%K%P
+
+[131]
+EN: The slender Haruka takes her hands and gently strokes Kurumi's back.
+JP: か細い遙の手が、くるみの背中をやさしく撫でた。%K%P
+
+[132]
+EN: Are you all right?
+JP: 遙「大丈夫？」%K%P
+
+[133]
+EN: *Hic*. Kurumi begins to sob heavily.
+JP: ヒクッ。%Nくるみは、堰を切ったようにしゃくりあげ始めた。%K%P
+
+[134]
+EN: Haruka glares sharply at Saki.
+JP: 遙が、沙紀に強い視線を向けた。%K%P
+
+[135]
+EN: She stands up. She starts to get closer and closer to Saki.
+JP: 立ち上がった。%N近づく。%Nぐいぐい近寄っていく。%K%P
+
+[136]
+EN: I automatically hold my breath.
+JP: オレは、思わず息をつめた。%K%P
+
+[137]
+EN: Stay away from me.
+JP: 沙紀「私に近寄らないで」%K%P
+
+[138]
+EN: ...
+JP: 遙「……」%K%P
+
+[139]
+EN: What is it? Get the hell away from me! I have no business with you, you damn clone...!
+JP: 沙紀「何よ。%W来ないでよ。%Nクローンに用はないわ……！」%K%P
+
+[140]
+EN: —!
+JP: 遙「──！」%K%P
+
+[141]
+EN: —!
+JP: 誠「──！」%K%P
+
+[142]
+EN: —Ah...
+JP: 億彦「──あ」%K%P
+
+[143]
+EN: —Huh?
+JP: 優夏「──え？」%K%P
+
+[144]
+EN: —Clone?
+JP: くるみ「──く、ろーん？」%K%P
+
+[145]
+EN: In that instant, it feels like the world has stopped.
+JP: 空気が一瞬、凍りついた感じだった。%K%P
+
+[146]
+EN: —She says Haruka's a clone.
+JP: ──クローンだって？%K%P
+
+[147]
+EN: An existence created by using part of some person's cells to artificially fertilize an egg.
+JP: 誰か人間の細胞の一部分を使って、人工的に受精させて作り上げた存在。%K%P
+
+[148]
+EN: Duplication, so to speak.
+JP: いわば複製。%K%P
+
+[149]
+EN: Copies...
+JP: コピー……。%K%P
+
+[150]
+EN: Haruka's a clone?
+JP: 遙が、そのクローンだっていうのか？%K%P
+
+[151]
+EN: I recall memories of Haruka from two days ago.
+JP: オレの脳裏に、一昨日からの遙の姿が甦った。%K%P
+
+[152]
+EN: The Haruka who watched the water dripping from the faucet.
+JP: 水道の蛇口からしたたる水滴を見つめていた遙。%K%P
+
+[153]
+EN: The Haruka who drenched her feet in the breaking waves on the beach.
+JP: 砂浜の波打ち際に、素足を浸した遙。%K%P
+
+[154]
+EN: Haruka's sweating face as she pedaled the bike.
+JP: 自転車を漕いでいた遙の横顔。流れ落ちた汗。%K%P
+
+[155]
+EN: The enthusiastic Haruka who forgot herself as much as she could when she went fishing with me.
+JP: 我を忘れるほど、釣りに熱中していた遙。%K%P
+
+[156]
+EN: The Haruka who asked me to kiss her.%N—That face. That blushing face.
+JP: キスをせがんだ遙。%N──その顔。赤らめた頬。%K%P
+
+[157]
+EN: That same Haruka is a clone?
+JP: その遙が、クローンだっていうのか？%K%P
+
+[158]
+EN: I look at Haruka, her expression unwavered, as if she's accepting it...
+JP: オレは遙を見た。遙は、全く表情を変えて%Nいなかった。あるものを受け入れるように……。%K%P
+
+[159]
+EN: Me and the others look at Saki with dubious eyes.
+JP: オレは沙紀を見た。みんなも見る。疑わしげな目つきだ。%K%P
+
+[160]
+EN: I'm not lying. I know about it. I know...!
+JP: 沙紀「嘘じゃないわ。私は知ってる。知ってるの……！」%K%P
+
+[161]
+EN: ... I can't believe it.
+JP: 億彦「……信じられないな」%K%P
+
+[162]
+EN: Why don't you look at her face? It's practically written all over it.
+JP: 沙紀「その子の顔、見たらどう？　%N認めているって顔だわ」%K%P
+
+[163]
+EN: Ugh...
+JP: 億彦「う……」%K%P
+
+[164]
+EN: ...
+JP: 遙「……」%K%P
+
+[165]
+EN: Do you understand, Okuhiko-kun? This is the true nature of that girl you claim to love.
+JP: 沙紀「わかった、億彦くん？　あなたが愛している女の正体が」%K%P
+
+[166]
+EN: Suppose Haruka-chan is a clone... So what? Times have changed. Everyone knows that there's currently about 1-2 clones for every 1000 human grade school kids.
+JP: 億彦「仮にね、遙ちゃんがクローンだとしても……%N珍しい話じゃないよ。１０年前とは違うんだから。今や小学生１０００人中１人や２人の割合ってのが常識だよ」%K%P
+
+[167]
+EN: Also, nine years ago, a law was passed that legalized the fertilization of clones.
+JP: 優夏「確かに、９年前からクローン受精は、法律で認められてるのよね」%K%P
+
+[168]
+EN: That's right. Saki-chan, it'd be best not to say such trite things. This is something our generation sees as normal, not as something to be scorned.
+JP: 億彦「そうだよ。沙紀ちゃんも古くさいこと言わないほうがいいよ。僕達の世代にはそういう意識はないのが普通だからね」%K%P
+
+[169]
+EN: That's right. The existence of clones is legal.
+JP: その通りだった。クローンの存在は合法なのだ。%K%P
+
+[170]
+EN: In the past, those who created clones were accused as having committed a grave sin, and the clones themselves were also persecuted by humans...
+JP: 過去には、クローン受精をした者は重大な罪に問われたらしいし、クローン自体も人々から迫害を受けていたようだが……。%K%P
+
+[171]
+EN: —But why?
+JP: ──しかし、どうしてだろう？%K%N
+
+[172]
+EN: Okuhiko's and Yuka's defense sounded a bit off.
+JP: 億彦も優夏もどこか不自然だった。%K%P
+
+[173]
+EN: It sounded empty. Forced.
+JP: 慌てていた。誤魔化すような感じだった。%K%P
+
+[174]
+EN: It sounded like Haruka was the first clone they'd actually known was a clone, so they just pulled whatever facts they had on hand to create a so-called “defense”.
+JP: あるのを知ってて見ようとしていなかったものを、初めて見つけたふりをしている……。%K%P
+
+[175]
+EN: Though... I'm no better. She's the first person I've known was a clone as well.
+JP: それは……オレも同じ気持ちだった。%K%P
+
+[176]
+EN: Saki's whole body shakes as she opens her mouth.
+JP: ぶるぶると全身を震わせていた沙紀が口を開いた。浴びせるように言い放った。%K%P
+
+[177]
+EN: Splendid... What a splendid group of companions this seminar has!
+JP: 沙紀「立派ね……ご立派なゼミ仲間だわ！」%K%P
+
+[178]
+EN: Ah, wait, Saki...!
+JP: 優夏「あ、待って、沙紀……！」%K%P
+
+[179]
+EN: When she sees Saki begin to run, Yuka chases after her. They head down the road towards the summer house.
+JP: 走り出した沙紀を見て、弾かれたように優夏が追う。別荘への道を。%K%P
+
+[180]
+EN: —I can't see Yuka anymore. She runs past us faster than a raging storm, leaving us stranded.
+JP: ──優夏の姿が見えなくなった。残されたオレ達は、嵐が過ぎ去った後のようだった。%K%P
+
+[181]
+EN: An awkward atmosphere hangs in the air.
+JP: 気まずい空気が漂っている。%K%P
+
+[182]
+EN: Though Okuhiko had said clones were not unusual in our society, he still looked rather shocked.
+JP: 億彦は、クローンは珍しくないとか%N言っておきながら、かなりショックを%N受けているようだった。%K%P
+
+[183]
+EN: The girl he liked is a clone. It's obviously not something familiar to him, so of course he's bothered by it.
+JP: 好きになった女の子がクローン。やっぱりまだ身近にはないことだ。気にならないわけがない。%K%P
+
+[184]
+EN: Kurumi continues to sob heavily. She probably still doesn't comprehend what had just happened.
+JP: くるみのほうは、ずっとしゃくりあげ続けていた。%N目の前で起きたことに、まだ整理が%Nついていないのだろう。%K%P
+
+[185]
+EN: I pick up the pieces of the broken basket.
+JP: オレは、バラバラになったバスケットを拾い上げた。%K%P
+
+[186]
+EN: I suddenly feel someone glancing at me, so I raise my head to find Haruka staring straight at me.
+JP: ふっと視線を感じた。顔を上げると、遙がまっすぐにオレを見つめていた。%K%P
+
+[187]
+EN: Is... what Saki said earlier true?
+JP: 誠「本当なのか、遙。その……さっきの話」%K%P
+
+[188]
+EN: That's why I have no heart...
+JP: 遙「だから、私には心がないの……」%K%P
+
+[189]
+EN: Haruka...
+JP: 誠「遙……」%K%P
+
+[190]
+EN: Because I'm just somebody's replacement.
+JP: 遙「誰かの代わりだから」%K%P
+
+[191]
+EN: ...
+JP: 誠「……」%K%P
+
+[192]
+EN: Because I'm nothing more than a copy.
+JP: 遙「コピーに過ぎないから」%K%P
+
+[193]
+EN: ... That's not-
+JP: 誠「……そんなこと」%K%P
+
+[194]
+EN: Surprised?
+JP: 遙「驚いた？」%K%P
+
+[195]
+EN: That's not true.
+JP: 誠「そんなことないよ」%K%P
+
+[196]
+EN: ...
+JP: 遙「……」%K%P
+
+[197]
+EN: That's not true...!
+JP: 誠「そんなこと、ない……！」%K%P
+
+[198]
+EN: I see...
+JP: 遙「そう……」%K%P
+
+[199]
+EN: Haruka quickly looks away from me, and slowly opens the front door. I automatically run after her.
+JP: すっとオレから視線を外した遙は、ゆっくりと玄関を開けた。オレは思わず駆け寄る。%K%P
+
+[200]
+EN: Haruka!
+JP: 誠「遙！」%K%P
+
+[201]
+EN: ...
+JP: 遙「……」%K%P
+
+[202]
+EN: Umm... how do I put this...
+JP: 誠「えっと……何だ……」%K%P
+
+[203]
+EN: ...
+JP: 遙「……」%K
+
+[204]
+EN: “Don't worry about it.”
+JP: 『気にするなよ』
+
+[205]
+EN: “Honestly... I was a bit surprised.”
+JP: 『本当は……、ちょっとビックリした』
+
+[206]
+EN: ... Don't worry about it. Whether you're a clone or a copy, Haruka is Haruka. Even if you don't have a heart.
+JP: 誠「……アレだよ、気にするなよ。クローンだろうがコピーだろうが、遙は遙じゃないか。たとえ心がないなんてことがあっても」%K%P
+
+[207]
+EN: ...
+JP: 遙「……」%K%P
+
+[208]
+EN: ...
+JP: 誠「……」%K%P
+
+[209]
+EN: Haruka becomes surprised and takes in a sharp breath.
+JP: 遙は息を呑み、びっくりしたような表情をしていた。%K%P
+
+[210]
+EN: After that, I feel a little hesitant...%K%NAfter that...%K After that, I've run out of things to say.
+JP: それから、少し迷っているような感じになって……%K%Nそれから、%K……それから、もうオレには%N読めなくなった。%K%P
+
+[211]
+EN: ... I'm happy.
+JP: 遙「……嬉しい」%K%P
+
+[212]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[213]
+EN: I'm happy to hear that from you, Makoto...
+JP: 遙「誠に、そう言ってもらえて……」%K%P
+
+[214]
+EN: ...
+JP: 誠「……」%K%P
+
+[215]
+EN: She closes the door, the sound of her footsteps fading...
+JP: 扉が閉まった。遙の足音だけが遠ざかっていく……。%K%P
+
+[216]
+EN: I stand frozen in place.
+JP: オレは、そのまま立ちつくしていた。%K%P
+
+[217]
+EN: I'm worried about Haruka's expression just now. She didn't look happy at all...
+JP: 気になっていた。さっきの遙の顔が。ちっとも嬉しそうじゃなかった……。%K%P
+
+[218]
+EN: Honestly... I was a bit surprised.
+JP: 誠「本当は……、ちょっとビックリした」%K%P
+
+[219]
+EN: Though my own words surprise me, I feel that I should be completely honest.
+JP: オレは自分の言葉に驚きを覚えつつも、やっぱり感じたことをちゃんと伝えるべきだと思った。%K%P
+
+[220]
+EN: Haruka is waiting for me to continue.
+JP: 遙は、オレの次の言葉を待っている。%K%P
+
+[221]
+EN: I don't know much about clones, I admit.%K Since this is new to me, of course I'm surprised. But... But you know...
+JP: 誠「やっぱり身近な存在じゃないものな、クローンって。%Kビックリするなっていう方が無理だよ。%Kでも……%W%Wでもな」%K%P
+
+[222]
+EN: I try to carefully choose my next words.
+JP: オレは言葉を選びながら、慎重に答えていく。%K%P
+
+[223]
+EN: Even if you're a clone, Haruka is Haruka. Nothing has changed between us.
+JP: 誠「たとえクローンだったとしても、遙は遙じゃないか。%Kオレ達は何も変わらないよ」%K%P
+
+[224]
+EN: ...
+JP: 遙「……」%K%P
+
+[225]
+EN: ... Nothing will change.
+JP: 誠「……何も変わらない」%K%P
+
+[226]
+EN: Haruka becomes surprised and takes in a sharp breath.
+JP: 遙は息を呑み、びっくりしたような表情をしていた。%K%P
+
+[227]
+EN: ... I'm happy.
+JP: 遙「……嬉しい」%K%P
+
+[228]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[229]
+EN: I'm happy to hear that from you, Makoto...
+JP: 遙「誠に、そう言ってもらえて……」%K%P
+
+[230]
+EN: ...
+JP: 誠「……」%K%P
+
+[231]
+EN: She closes the door, her footsteps fading...
+JP: 扉が閉まった。遙の足音だけが遠ざかっていく……。%K%P
+
+[232]
+EN: I stand frozen in place.
+JP: オレは、そのまま立ちつくしていた。%K%P
+
+[233]
+EN: I'm worried about Haruka's expression just now. She didn't look very happy...
+JP: 気になっていた。さっきの遙の顔が。あまり嬉しそうじゃなかった……。%K%P
+
+[234]
+EN: I go to Saki's summer house. The chilly late afternoon air pierces my body.
+JP: オレは沙紀の別荘へ来ていた。夜を運ぶ冷たい空気が身に沁みてくる。%K%P
+
+[235]
+EN: —After Haruka went inside, I calmed down the sobbing Kurumi, and tried going to Haruka's room. I called out to her many times, but she didn't leave her room.
+JP: ──あれからオレは泣きじゃくるくるみをなだめ、遙の部屋に行ってみた。何度呼びかけても、遙は部屋から出てこようとしなかった。%K%P
+
+[236]
+EN: Did I say something wrong?
+JP: オレは、遙に何かまずいことを言ったのだろうか？%K%P
+
+[237]
+EN: I then became curious about Saki, who had suddenly exploded in anger.
+JP: そして、突如爆発した沙紀のことも気になっていた。%K%P
+
+[238]
+EN: In the first place, how did she know that Haruka was a clone?
+JP: だいたい沙紀は、どうして遙がクローンだっていうことを知っていたんだろう？%K%P
+
+[239]
+EN: I intend to get that answer out of her.
+JP: オレはそれを聞き出すつもりだった。%K%P
+
+[240]
+EN: Just as I'm about to try opening the door, Yuka comes out of from inside.
+JP: オレが扉を開けようとしたとき、中から優夏が%N出てきた。%K%P
+
+[241]
+EN: Yuka! How's Saki doing?
+JP: 誠「優夏！　どうだ、沙紀の様子？」%K%P
+
+[242]
+EN: Until she calms down, I don't think it'll be any good. It was like this in the past too.
+JP: 優夏「落ち着くまでダメだと思う。昔からああなのよ」%K%P
+
+[243]
+EN: In the past... you mean when you and Saki used to draw together?
+JP: 誠「昔って……さっき沙紀が絵がどうとかって言ってたけど、そのこと？」%K%P
+
+[244]
+EN: Huh? Well, I guess that's true... Anyway, how's Haruka?
+JP: 優夏「え？　まあ、あれもそうね……それより遙は？」%K%P
+
+[245]
+EN: She still hasn't left her room.
+JP: 誠「まだ部屋に入ったっきりだけど」%K%P
+
+[246]
+EN: I see...
+JP: 優夏「そう……」%K%P
+
+[247]
+EN: I can't talk to Saki as she is now.
+JP: オレは、今は沙紀とは話せないな、と思った。%K%N
+
+[248]
+EN: We head back towards the lodge.
+JP: オレ達は、ロッジへ歩き出した。%K%P
+
+[249]
+EN: Hey, Yuka. Is there really that much of a difference between clones and humans?
+JP: 誠「なあ、優夏。%Nクローンと人間って、そんなに違うのか？」%K%P
+
+[250]
+EN: Let's see... The only difference I see is how they're born. If they're a copy of someone else's genetic information, then they're like a twin, right?
+JP: 優夏「どうなんだろ……生まれ方が違うって言えば%N違うよね。だからって差別するわけじゃないけど。%N誰かの遺伝情報のコピーって、双子みたいな%Nものでしょ？」%K%P
+
+[251]
+EN: But Haruka says that because she's a copy, she has no ‘heart’...
+JP: 誠「けど遙は、コピーだから『心』がないって言ってる……」%K%P
+
+[252]
+EN: I've never heard of normal clones ever saying that. There's no way it's possible to not have a ‘heart’...
+JP: 優夏「そんなこと、普通のクローンは言わないんだけどなぁ。『心』がないなんてこと、第一あるわけないと思うし……」%K%P
+
+[253]
+EN: I agree. There's absolutely no way she doesn't have a ‘heart’.
+JP: 誠「オレもそう思う。遙に『心』がないなんてこと、絶対ないよ」%K%P
+
+[254]
+EN: Kinda feels like a delusion.
+JP: 優夏「なんだか妄想って感じだよね？」%K%P
+
+[255]
+EN: A delusion?
+JP: 誠「妄想だって？」%K%P
+
+[256]
+EN: Like what if Haruka's convinced that she's some kind of special being?
+JP: 優夏「遙、自分を何か特別な存在だと思い込んでるんじゃない？」%K%P
+
+[257]
+EN: A special being...
+JP: 誠「特別な存在……」%K%P
+
+[258]
+EN: Yeah. I have a hunch that she has held on to that delusion...
+JP: 優夏「うん。そういう妄想を抱いてるって気がするんだけどなぁ……」%K%P
+
+[259]
+EN: ...
+JP: 誠「……」%K%P
+
+[260]
+EN: When we return to the lodge, we see Izumi-san jogging up towards us.
+JP: オレ達がロッジに戻ってきたとき、小走りにいづみさんがやってくるのが見えた。%K%P
+
+[261]
+EN: In her hand, she's carrying a bag full of some ingredients.
+JP: 手には何やら食材でいっぱいの袋をさげている。%K%P
+
+[262]
+EN: Makoto-kun! Yuka-chan!
+JP: いづみ「誠くん！　優夏ちゃーん！」%K%P
+
+[263]
+EN: Izumi-san? What about the shop?
+JP: 優夏「いづみさん？　お店は？」%K%P
+
+[264]
+EN: I closed it early. It's not like any customers would come anyway. Ah, I'm sorry for troubling you with Kurumi, especially you, Makoto-kun!
+JP: いづみ「早仕舞いしてきちゃった。どうせお客なんて来ないしネ。あ、くるみ、面倒かけたでしょ、特に誠くんに！」%K%P
+
+[265]
+EN: Huh? No, uh... Sorry, please excuse me.
+JP: 誠「え？　いや、それは……ちょっと、すいません」%K%P
+
+[266]
+EN: I'm in no mood to talk to the unusually cheerful Izumi-san right now.
+JP: オレは妙に明るいいづみさんと話す気に%Nなれなかった。%K%P
+
+[267]
+EN: Lightly bowing my head, I head back to my room. Izumi-san might think badly of me, but...
+JP: 軽く頭を下げると、優夏に任せて部屋に戻ってしまった。いづみさんには悪いと思ったけど……。%K%P
+
+[268]
+EN: Is something wrong?
+JP: いづみ「どうかしたの？」%K%P
+
+[269]
+EN: I can hear Izumi-san asking Yuka this from behind my back.
+JP: と、優夏に訊くいづみさんの声が、背中に聞こえていた。%K%P

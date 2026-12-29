@@ -1,0 +1,141 @@
+# SCYARI: 140 bloques sin traduccion global (de 146)
+0|I exit the shop.
+1| Saki is waiting there.
+2|Well then, ready to go?
+3|Just as I take a step forward...
+4|Wait a minute!
+6|Sorry, I forgot! Buy these as well!
+7|She hands me a small scrap of paper. It's covered in writing.
+8|Huh? There's so much stuff on here. We have to buy all of this?
+9|Also, we have a bike by the side of the shop. Please use it. It'd be easier to bring the groceries back that way.
+10|True. Just carrying the 22 pounds of rice alone does seem like a pain...
+11|The key's attached to it. Well then, you two take care.
+12|Thank you very much.
+13|I thankfully bow my head as she walks back into the shop.
+14|All right then, Saki... san?
+15|I lift my head, but I don't see her anymore.%K%NI try looking around.
+16|The setting sun illuminates the road by the shop.
+17|On it is Saki, who has already walked far ahead.
+18|Huh? What's this? What's going on?
+19|I quickly straddle the bike, and chase after Saki.
+20|Saki steps away from the bike and continues to walk.
+21|What's wrong? You can ride in the back, you know.
+22|I'm fine.
+23|You don't want to go shopping?
+24|I never said that.
+25|Don't tell me a bike is too ‘unseemingly’ for you.
+26|Not really... That's not what I meant, but-
+27|Then get on.
+28|When I stretch out my hand, Saki steps back again. She seems to be trembling.
+29|Huh? Oh, I see... Now I understand...
+31|You're scared of bikes?
+32|N-No way! You're wrong!
+33|Heh heh... is that so...
+34|Stop laughing, you creep! —I'll do it. I'll get on. Hurry up and head straight there.
+35|Yes, ma'am.
+36|I wait as Saki slowly sits on the luggage carrier in a side saddle fashion.
+37|She looks really nervous. I start silently pedaling.
+38|Seeing Saki like this, I...
+39|Get the urge to tease her a bit.
+40|No, I shouldn't be so mean.
+41|KYAA!
+42|Saki instinctively clings to my back.
+43|Mission accomplished! For a while, I pedal steadily.%K Then I start to pick up speed.%K The pleasant afternoon breeze runs through my whole body.
+44|The feeling of Saki's breasts pressed against my back isn't so bad, either.
+45|Stop! Slow down!
+46|Huh? What was that?
+47|I pretend not to hear her. We're coming in on an easy hill, so I increase the bike's speed more and more.
+48|We're almost there; I can see the shopping district ahead of the curve. Saki screams louder as I pedal harder.
+49|I don't care. I'm getting excited. She's kind of cute when she's upset like this.
+50|That's enough! Let me off!
+51|No can do, missy.
+52|L-L-Look out!
+53|She suddenly turns my head with her hand. Don't! I can't see!
+54|I-Idiot! We could've crashed into something. Let go!!
+56|Saki immediately clings to my back. Just as I thought. It seems Saki has a phobia of bikes... no, a phobia of speed.
+57|I don't want to torment her, so I pedal slowly.
+58|At first, Saki was so scared that her arms were wound tight around me, but she got used to it after a while. Now, she has a single hand lightly propped against my back.
+60|... Hey...?
+62|... No... it's nothing.
+64|It's quiet between us.
+65|Whenever I try to talk to her, Saki just bluntly retaliates. This isn't getting anywhere...
+66|The atmosphere's become quite awkward. Guess this the opposite of “time flies when you're having fun”, huh...?
+67|If I had known things would be going this slow, then should I have sped up even if it would have scared her...?
+68|As I'm thinking about that, we soon approach a long decline.
+69|It's neither steep nor is it gentle. Because of our combined weight, the bike is going to speed up from the decline.
+70|We're going to go faster. Hang on tight.
+71|... O-Okay.
+72|Saki responds with a faint, trembling voice and nods. She wraps her arms around me again.
+73|I begin to pedal towards the hill.
+74|Whoosh!
+75|KYAA!!
+76|Shit! We're going too fast!
+77|We're sliding down the hill road faster than I expected.
+78|Saki clings to my body with all of her might.
+79|With this bulging sensation against my back, I start to think that this isn't so bad.
+80|No!! You're going too fast!
+81|I reluctantly reach for the brakes after hearing Saki scream this over and over.
+82|Where are the brakes... ah, here. ... Huh?
+83|Click, click... I start to get the feeling that something is wrong when nothing happens.
+84|The bike shows no signs of slowing down at all.%K%NOh... crap...
+85|The brakes!! Hurry up! Slow us down!!
+86|Saki screams hysterically.
+88|Wh-What's wrong!? Hurry up!!
+89|... Umm...
+91|It seems... the brakes... aren't working.
+94|... No way...
+95|I'm... dead serious.
+96|To say that the bike needs fixing is putting it lightly.
+97|There are parts loose here and there, and the chain is disconnected and loose.
+98|Izumi-san needs to learn how to take better care of vehicles.
+99|But wait... if the brakes aren't working...
+100|... N... NOOOO!!!
+101|Saki's scream echoes around us.
+102|Her grip tightens even more.
+103|Shit...!
+104|I try to think of ways on how I can reduce our speed. ... But I'm drawing a blank.
+105|STOOOOOP!!
+106|Saki's loud screams continue.
+107|The bike's rampage continues. Suddenly, I see a curve ahead of us.
+108|I instantly turn the handles...
+109| but my arms are being pinned down due to Saki's arms.
+110|We... We can't turn!!
+111|Stop! Stop it!!
+112|It seems Saki's terror has reached its peak, as she's fallen into panic. Naturally, she can't see the curve in front of us.
+113|I-Idiot! Let go of my arm!! There's a curve!!
+114|Huh!? ... K-KYAAA!!
+115|—And so, we've finally come back.
+116|We drag the bike, with its bent handles, warped saddle, and smashed basket.
+117|The bike's tire, along with the rice, saffron, fresh cream, and other groceries that were on the bike have become ridiculously squashed. Obviously, riding the bike back was impossible.
+118|Yuka and Izumi-san run over to us.
+119|Izumi-san takes the shopping bags from my hands.
+120|Just then, I lose my strength and fall down.
+122|I heard from Saki. I guess the bike wasn't in a condition to be rode like that.
+123|Is Saki... mad?
+124|I don't think so.
+126|If that's so, then I'm grateful.
+127|At that time, Saki comes out from inside.
+128|Our eyes meet...
+129|Try giving her a little smile.
+130|Look away.
+131|Our eyes meet, and I try giving her a little smile.
+132|Saki gives a “hmph”, and averts her eyes. She doesn't say a word.
+133|(Wait a minute... Yuka!)
+134|What the hell, Yuka? You said she wasn't ma-
+135|As I'm saying this, Izumi-san sprays disinfectant into the wound on my forehead.
+136|OWWWW!
+137|Put up with it...!
+138|She slaps me lightly on the head.
+139|Yuka turns her head, snickering.
+140|I feel like somebody is glaring at me.
+141|Saki is staring at me intently.
+142|I look at her, but she averts her eyes again.
+143|Something then occurs to me.
+144|Why does Saki's face look so pained?
+145|Our eyes meet, and I immediately look away.
+146|It was because of my carelessness that she got hurt.
+147|Yuka said otherwise, but she's obviously mad...
+148|And at that time, a sharp pain runs through my forehead. Izumi-san sprayed disinfectant into the wound on my forehead.
+152|Yuka turns her head, snickering. I can suddenly feel a pair of eyes glaring at me.
+154|I look at her, but it's Saki this time who looks away.
+156|Why does Saki look so pained?

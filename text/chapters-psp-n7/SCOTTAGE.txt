@@ -2,1594 +2,1913 @@
 Though I came all this way to the summer house, my uneasiness is preventing me from pressing the buzzer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque vine hasta la casa de veraneo, los nervios no me dejan tocar el timbre.
 
 するとすぐに、インターホン越しに沙紀の声が聞こえてきた。%K%P
 With a deep breath, I press the button. Saki immediately responds over the intercom.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Respiro hondo y aprieto el botón. Saki contesta de inmediato por el interfono.
 
 誠「あ、オレ。誠だけど」%K%P
 Ah, it's me. It's Makoto.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, soy yo. Makoto.
 
 沙紀「……ちょっと待っててくれる？」%K%P
 ... Could you wait a minute?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Puedes esperar un momento?
 
 インターホンが切れた。%K%P
 She turns off the intercom.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Apaga el interfono.
 
 （おっ、やけに機嫌が良さそうだ。これなら部屋には入れてくれるだろう）%K%P
 (Oh, it seems she's in a good mood. She'll probably let me inside.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Vaya, parece que está de buen humor. A lo mejor hasta me deja entrar.)
 
 オレはバスケットを抱えたまま、別荘を見渡した。%K%P
 As I hold the basket, I examine the house.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con la cesta en las manos, observo la casa.
 
 昨夜は気づかなかったが悪くない。オレは思った。%K%P
 I didn't notice it last night, but it's not half bad.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Anoche no me fijé, pero es muy bonita.
 
 『朝倉家』がどれだけ金持ちなのか、オレには想像もつかないけれど、この建物を見る限り不快感はなかった。%K%P
 I can't imagine how wealthy this “Asakura family” is, but judging by this house, I get the feeling that they're pretty well off.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé hasta qué punto será rica la “familia Asakura” pero, a juzgar por la casa, deben de vivir muy bien.
 
 古くさい言い方だが、成金趣味といった感じが全くない。豪華な造りではあるのだが、そう、どこか自然とうまく調和している。%K%P
 The summer house is incredible. I feel like it could have been designed by Frank Lloyd Wright, as rather than being over-the-top lavish, it seems to be organic and in sync with nature.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es una casa increíble. Podría haberla diseñado Frank Lloyd Wright: no tiene nada de ostentosa, y está en perfecta armonía con la naturaleza.
 
 自然か……。ふっとオレは、沙紀に初めて会った日を思い出していた。%K%P
 Nature, huh... I suddenly remember the day I first met Saki.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La naturaleza... De pronto me acuerdo del día en que conocí a Saki.
 
 月屋ホテルや温水プールを見て、『虚飾』だとか『俗悪』とか言っていた沙紀。%K%P
 When she saw Tsukiya Hotel and the heated pool, she scoffed and used words like “affectation” and “worldly.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando vio el Hotel Tsukiya y la piscina climatizada, dijo con desprecio que eran “pretenciosos” y “vulgares”.
 
 いくら人間があがいたって、自然の美しさには及ばないとも言っていた。%K%P
 She said that no matter how hard humans try, there's no way they can match up to natural beauty.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Que, por mucho que se esfuercen, los humanos nunca van a igualar la belleza de la naturaleza.
 
 言い方は高慢窮まりなく、性格モロ出しという感じだったが、意外と心の底には別な何かがあったりするのかもしれない。%K%P
 She's very arrogant and rude, but I'm starting to think that her words were more sincere than condescending.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es muy arrogante y grosera al hablar, pero a lo mejor, en el fondo, hay algo más.
 
 とすれば、このバスケットを見て、ひょっとすると沙紀は……。%K%P
 If that's right, then when she sees this basket, Saki will be like...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y en ese caso, cuando vea esta cesta, Saki va a decir algo así...
 
 沙紀「まあ、ありがとう。これ、気に入ってて、%N実はどうしようかと思ってたの。嬉しい。%N誠くんって器用なのね」%K%P
 Wow, thank you. This is my favorite basket; I'm glad you fixed it. Honestly, I was worried about what I was going to do with it, but you're quite the handy one.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ay, gracias! Me gusta mucho esta cesta, y no sabía qué hacer con ella. Qué alegría. Eres muy habilidoso, Makoto-kun.
 
 誠「いやあ、それほどでもないけどね」%K%P
 No, it wasn't that big of a deal.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, no es para tanto.
 
 沙紀「ううん、こういうことってお金に代えられないもの」%K%P
 No, This kind of thing can't be replaced with money.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, esto no se paga con dinero.
 
 誠「そうだろう？　モノってのはこれくらい大切にすべきなんだ」%K%P
 Is that so? Things like this should be treated with care.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Verdad que sí? Las cosas hay que cuidarlas.
 
 沙紀「よくわかったわ……私、昨日はあんなこと言って……ごめんなさい」%K%P
 I know... And to think I said all of those things to you yesterday... I'm very sorry.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya lo entendí... Y yo, que ayer te dije todo aquello... Perdóname.
 
 誠「わかりゃいいんだよ、わかりゃあ……」%K%P
 It's all right. I understand...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No pasa nada. Mientras lo entiendas...
 
 てな感じになって、あとはもう、オレのペースよ。%K%P
 ... From there, everything will go exactly my way.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Y a partir de ahí, la conversación va por donde yo quiero.
 
 沙紀「ペースって何？」%K%P
 Whose way?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por dónde?
 
 誠「それはだなあ……………………え？」%K%P
 Well, that's... huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pues... ¿Eh?
 
 ──グワアアアッ！　いつの間に！？%K%P
 —GWAAAAA! When did she get here!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡UAAAAH! ¡¿Desde cuándo está aquí?!
 
 沙紀「で、用事って何？」%K%P
 So, what are you doing here?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y? ¿Qué haces aquí?
 
 オレは慌ててバスケットを見せ、誤魔化すようにヘラヘラ笑ってしまった。%K%P
 I frantically show her the basket as I force a fake laugh.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me río para disimular y le enseño la cesta a toda prisa.
 
 沙紀「それ……どうしたの？」%K%P
 What... about it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y... esto qué?
 
 誠「どうしたって……ええと、これ、きっと沙紀のお気に入りだろうと思って、つまり、何だ、そういう気持ちってのは金に代えられないわけで……」%K%P
 ‘What about it’... umm, I thought for sure that this was probably your favorite, so I figured that, uhhh, it must have been priceless, so...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cómo que ‘qué’...? Es que... seguro que esta cesta te gusta mucho, y esas cosas, pues, no se pagan con dinero, así que...
 
 沙紀「それで？」%K%P
 And?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y qué?
 
 マズイ。これじゃ完璧に沙紀のペースだ。%K%P
 Crap. This is completely going at Saki's pace!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay, no. ¡Me está llevando por donde ella quiere!
 
 誠「だから……昨日は悪かったってことにして、それでだな、こういうモノも大切にするんだって、わかりゃいいのよ」%K%P
 So... I decided I'd apologize about yesterday, and since I thought this was important to you, I figured that, umm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que... te perdono lo de ayer, y tú, pues... las cosas hay que cuidarlas, y con que entiendas eso...
 
 イカン。何を言ってるのかさっぱりわからなくなってきた。%K%P
 Double crap. I no longer have any clue what the hell I'm saying...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay, no, no. Ya no sé ni lo que estoy diciendo...
 
 沙紀が軽く鼻で笑うように息をつき、くるりと踵を返した。さっさと中に入っていく。%K%P
 Saki snorts as if she's scornfully mocking me and turns around. She immediately begins to head back inside.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki suelta un bufido, como burlándose de mí, se da la vuelta y se mete en la casa.
 
 誠「おい。ちょっと待てよ、沙紀！」%K%P
 Hey, wait, Saki!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, espera, Saki!
 
 オレは沙紀を追いかけた。%K%P
 I chase after her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Voy tras ella.
 
 別荘の中に入ったオレは、リビングを歩いて行く沙紀に、ドタドタとついて行った。%K%P
 I enter the summer house and follow Saki into the living room.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entro en la casa y la sigo hasta la sala.
 
 すると振り返りざま、沙紀が鋭く切り込んできた。%K%P
 She turns around, furious.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki se da la vuelta, furiosa.
 
 沙紀「誰が入って来ていいって言ったの？」%K%P
 Who the hell said it was okay for you to come in?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Quién te dio permiso para entrar?
 
 誠「そ、そっちが話も聞かずに行くからだよ。オレの話は、まだ済んだわけじゃっ」%K%P
 Y-You just left without even fully hearing me out. It's not like I'm done talk-
 CN PLACEHOLDER
 RU PLACEHOLDER
+E-Es que te fuiste sin terminar de escucharme. Todavía no he acabado de habl―
 
 沙紀「私がいいって言うまで話さないで」%K%P
 I thought I told you not to talk until I say so.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Creía haberte dicho que no hablaras hasta que yo lo dijera.
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 コノヤロ。全く相変わらずじゃないか。こいつにくるみみたいな反応を期待したオレが甘かった。%K%P
 This bitch. She's the same as always, isn't she? I was naïve if I was expecting some sort of Kurumi-like reaction from her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué antipática. No ha cambiado nada. Fui un ingenuo al esperar que reaccionara como Kurumi.
 
 オレは、自分でもわかるくらいムッとした顔をしていた。%K%P
 I sulk in my defeat.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hasta yo me doy cuenta de la cara de enojo que tengo.
 
 沙紀が、バスケットにチラリと目を向けた。%K%P
 Saki glances at the basket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki mira la cesta de reojo.
 
 沙紀「それ、直してくれたってわけ……ふーん……」%K%P
 You fixed it, huh... hmm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La arreglaste, ¿eh...? Mmm...
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 沙紀「いいのに。そんなもの、もう捨てたつもりでいたから」%K%P
 It's all right. I was going to throw it out anyway.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Da igual. De todos modos la iba a tirar.
 
 誠「そんなもの？」%K%P
 Really?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿De verdad?
 
 沙紀「どこでも買えるじゃない？　所詮人間が作ったものなんだから」%K%P
 You can buy these anywhere, right? They're mass produced. It's not like they're unique.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se puede comprar en cualquier parte, ¿no? Las hacen en serie. Tampoco es que sea única.
 
 誠「そりゃ買えるかもしれないけどな。たまにはこういうモノも……」%K%P
 Well, true, but still, sometimes these things can be...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, comprarla, sí, pero a veces estas cosas...
 
 沙紀「大切にすべきだとでも言うの？」%K%P
 ‘Sentimental’, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Hay que ‘cuidarlas’? ¿Eso ibas a decir?
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 沙紀「図星って顔。誠くんが考えそうなことだよね」%K%P
 It's written all over your face. You're quite an easy person to read.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo llevas escrito en la cara. Muy típico de ti, Makoto-kun.
 
 誠「なにぃ？」%K%P
 What!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué?!
 
 沙紀「庶民レベルが言いそうだってこと」%K%P
 You talk at a commoner's level.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Muy típico de un plebeyo.
 
 （くっ……こっちが下手に出てりゃいい気になりやがって！）%K%P
 (Damn it... I'm trying to be modest here, and yet she's as full of herself as always!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Maldita sea... ¡Yo tratando de ser amable, y ella tan creída como siempre!)
 
 誠「ああそうか。んなら別に%N無理して使ってもらわなくったって……」%K%P
 Oh, really. Well then, I guess you're under no obligation to use this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, ¿sí? Pues, si no la quieres, no hace falta que la uses...
 
 アホくさくなってきた。もうつきあってられるか。オレはバスケットを持ったまま、出て行こうとした。%K%P
 I feel like a dumbass. I'm fed up of dealing with this shit. I go to leave, still holding the basket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me siento como un idiota. Ya no la aguanto. Me dispongo a irme, con la cesta en las manos.
 
 やっぱりこんな奴の心配なんかしたオレが間違っていた。%K%P
 It really was a mistake for me to even worry about her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No tendría que haberme preocupado por ella.
 
 沙紀「待ちなさいよ」%K%P
 Wait.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Espera.
 
 誠「何だよ！？」%K%P
 What!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué?!
 
 沙紀「私は別に、もう使わないなんて言ってない」%K%P
 It's not like I said I wasn't going to use it anymore.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No he dicho que no la vaya a usar.
 
 誠「……はあ？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 沙紀「置いていきなさいよ」%K%P
 Put it down.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Déjala ahí.
 
 誠「じゃあ、受け取れ」%K%P
 Take it yourself.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tómala tú.
 
 沙紀「わかったから、そこに置いていって」%K
 Just put it down over there.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Que la dejes ahí.
 
 『……わかったよ』
 “... All right.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“...Bueno.”
 
 『ちゃんと沙紀の手で受け取れよ』
 “You should take it with your own hands.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Tómala tú con tus manos.”
 
 誠「……わかったよ」%K%P
 ... All right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Bueno.
 
 オレは無造作に近くの机にバスケットを置いた。%K%P
 I casually place the basket on a nearby desk.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dejo la cesta en un escritorio que hay cerca, como si nada.
 
 チラリと沙紀の表情を盗み見る。%K%P
 I sneak a fleeting glance at Saki's face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y miro un instante la cara de Saki.
 
 沙紀の顔に、ほっとしたような安堵の色が浮かんだ。と言っても、注意して見なければわからない程度だが。%K%P
 She seems to look almost relieved. Granted, the gesture was so slight, I could have mistaken it for something else.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Casi parece aliviada, aunque se le nota tan poco que a lo mejor me equivoco.
 
 誠「そこそこいい感じだろ？　元通りってわけにはいかないけど」%K%P
 Looks pretty good, huh? There's no way it's as good as before, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Quedó bastante bien, ¿no? Como antes no va a quedar nunca, pero...
 
 沙紀「まあ……悪くはないわね」%K%P
 Well... it's not bad.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno... no está mal.
 
 思ったとおりだ。沙紀はまたしても変な意地を張っているだけなのだ。%K%P
 Just as I thought. Saki is just being strangely stubborn again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo que yo pensaba. Solo se está haciendo la terca.
 
 『ありがとう』……たったひと言で済むことなのに……やれやれ。%K%P
 A “thank you” would have been nice... Oh, well.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con lo fácil que es decir “gracias”... En fin.
 
 そこでオレは、沙紀からは見えない反対側も見せてあげようと、バスケットをくるりと回して見せた。%K%P
 I turn the basket around to show off the other side of it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le doy la vuelta a la cesta para enseñarle el otro lado.
 
 その時だ……。お守りの鈴が激しく鳴った。%K%P
 Just then... The bell in the charm rings loudly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y justo entonces... la campana del amuleto suena con fuerza.
 
 ──突然、沙紀の顔色が変わった。%K%P
 —Suddenly, Saki's complexion changes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―De repente, Saki se pone pálida.
 
 沙紀「イヤアァッ……！」%K%P
 Noooo...!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Nooooo...!
 
 悲鳴をあげてバスケットに駆け寄る沙紀。バスケットをわしづかみにすると、凄い形相で鈴の音のありかを探し始めた。%K%P
 Saki screams, runs over to the basket, grabs it, and with a haunted expression, begins searching for the source of the sound.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki grita, corre hacia la cesta, la agarra y, con la cara desencajada, se pone a buscar de dónde viene ese sonido.
 
 誠「置いてけなんて言い方あるかよ。ちゃんと沙紀の手で受け取れよ」%K%P
 Telling me to put it down? Don't get conceited. Take it yourself, Saki.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Que la deje ahí? Esas no son maneras de pedirlo. Tómala tú con tus manos, Saki.
 
 沙紀はオレの前に来ると、手を突き出した。オレの方も、つっけんどんにバスケットを渡す。%K%P
 When Saki comes over to me, she thrusts her hands out. I curtly give her the basket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki se me acerca y extiende las manos de golpe. Yo tampoco soy muy amable al dársela.
 
 沙紀はバスケットを手にした途端、包み込むように抱えた。その顔に、ほっとしたような笑みがこぼれたのを、オレは見逃さなかった。%K%P
 Saki clings to the basket as if she were holding a newborn baby. She tries to suppress a relieved grin, but I still catch it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En cuanto la tiene, la abraza con mucho cuidado. Se le escapa una sonrisa de alivio, y yo me doy cuenta.
 
 誠「そこそこいい感じだろ？　元通りってわけにはいかないけど」%K%P
 Looks pretty good, huh? There's no way it's as good as before, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Quedó bastante bien, ¿no? Como antes no va a quedar nunca, pero...
 
 沙紀「まあ……悪くはないわね」%K%P
 Well... it's not bad.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno... no está mal.
 
 やれやれ。どうして沙紀は、嬉しいなら嬉しいと素直に言えないんだろう？%K%P
 Cut me some slack... If she's happy, why can't she just be honest and say so?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Uf... Si está contenta, ¿por qué no lo dice y ya?
 
 まあ、くるみみたいにやたらと素直すぎるのも、それはそれで困りものだが……。%K%P
 Well, if it turned out she was extremely honest, like Kurumi, that'd be quite worrisome...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, si fuera tan sincera como Kurumi, también sería un problema...
 
 沙紀が、くるりとバスケットを回して見た。%K%P
 Saki examines the basket, rotating it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki le da vueltas a la cesta y la examina.
 
 その時だ……。お守りの鈴が激しく鳴った。%K%P
 Just then... The bell in the charm rings loudly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y justo entonces... la campana del amuleto suena con fuerza.
 
 ──突然、沙紀の顔色が変わった。%K%P
 —Suddenly, Saki's complexion changes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―De repente, Saki se pone pálida.
 
 沙紀「イヤアァッ……！」%K%P
 Noooo...!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Nooooo...!
 
 悲鳴をあげて、とっさにバスケットを手放す沙紀。しかしすぐに、再びそれをわしづかみにすると、凄い形相で鈴の音のありかを探し始めた。%K%P
 Saki screams and instantly drops the basket. The color drains from her face as she frantically grabs it and begins to search for the source of the sound.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki grita y suelta la cesta. Pálida, la recoge a toda prisa y se pone a buscar de dónde viene ese sonido.
 
 やがて、沙紀はお守りを見つけた。%Nぶら下がった鈴を、激しく引きちぎる！　%Nバスケットが手から滑り落ちた！%K%P
 Before long, Saki finds the charm. She violently tears off the dangling bell! The basket slips out of her hands!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Enseguida encuentra el amuleto. ¡Le arranca la campana de un tirón! ¡La cesta se le cae de las manos!
 
 ブルブルッと体を震わせ、窓際へ駆け寄る！　窓を開け放ち、叩き付けるように鈴を投げ捨てた！%K%P
 With her body visibly trembling, she runs over to the window! She swings it open, and throws the bell away!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Temblando de pies a cabeza, corre hacia la ventana! ¡La abre de golpe y tira la campana con todas sus fuerzas!
 
 ほぉっ……。沙紀は大きく息をついた。%Nオレが近づくと、ビクッとなって身を引く。%K%P
 Haah... Saki takes a deep breath. When I approach her, she backs away from me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haa... Saki respira hondo. Cuando me acerco, se sobresalta y retrocede.
 
 沙紀「あのクローンに頼まれたの！？」%K%P
 Did that clone give it to you!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Te mandó ese clon?!
 
 誠「何のことだ？」%K%P
 What are you talking about?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿De qué hablas?
 
 沙紀「だからあのクローンよ！」%K%P
 I'm talking about that clone!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ese clon!
 
 誠「遙のことか？」%K%P
 You mean Haruka?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Hablas de Haruka?
 
 沙紀「名前なんか何だっていいの！」%K%P
 Her name doesn't matter!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Me da igual cómo se llame!
 
 誠「遙と何があるんだ！？」%K%P
 What does Haruka have to do with it!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué tiene que ver Haruka con esto?!
 
 沙紀「ずっと……ずっと追いかけて来る！」%K%P
 She's always... she's always chasing me!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siempre... ¡Siempre viene detrás de mí!
 
 誠「沙紀、落ち着け！」%K%P
 Saki, calm down!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Saki, cálmate!
 
 沙紀「取り上げても、取り上げても、ずっと！」%K%P
 Always, even though I keep taking it and taking it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Se la quito, y se la vuelvo a quitar, y ella sigue detrás de mí!
 
 誠「沙紀！」%K%P
 Saki!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Saki!
 
 沙紀「あんなもの、ただの遊びだったのに！」%K%P
 Even though that thing's just a damn plaything!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Si solo era un juego!
 
 誠「あんなものって何だ？」%K%P
 What is ‘that thing’?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué era un juego?
 
 沙紀「やめて……」%K%P
 Stop...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya basta...
 
 誠「何なんだ！？」%K%P
 What is it!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué era?!
 
 沙紀「やめて！」%K%P
 STOP!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡YA BASTA!
 
 沙紀「近寄らないで……」%K%P
 Stay away from me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No te me acerques...
 
 誠「沙紀！」%K%P
 Saki!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Saki!
 
 オレは構わず距離をつめた。後退る沙紀が、壁に背中をぶつける。%K%P
 I unconsciously approach her. Saki draws back until her back hits a wall.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me acerco a ella sin darme cuenta. Saki retrocede hasta quedar contra la pared.
 
 オレがぐっと近寄ろうとしたその時……ゴォーッと地の底からうなるような音が響いた。%K%P
 Just when I close in on her... I hear a sound that sounds like a roar from the bottom of the earth.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando ya casi estoy a su lado... se oye un estruendo que sale del fondo de la tierra.
 
 激しく床が揺れている。%K%N
 The floor violently shakes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El piso tiembla con violencia.
 
 ──地震だ！%K%P
 —It's an earthquake!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Un terremoto!
 
 沙紀「キャア！」%K%P
 Kyaa!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kyaa!
 
 鋭い声をあげてふらつく沙紀を、オレはしっかり抱き止めた。%K%P
 I firmly restrain the stumbling Saki as she lets out a sharp scream.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki se tambalea con un grito agudo, y yo la sujeto con fuerza.
 
 オレ達はそのまま１歩も動けず、じっとしていた。%K%P
 We stay still like that without taking a step.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nos quedamos así, quietos, sin dar ni un paso.
 
 どのくらいそうしていただろう……。%K%P
 I wonder how long it's been...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cuánto tiempo habrá pasado...?
 
 ……気がついたとき、地震はすっかり静まっていた。%K%P
 ... When I come to my senses, the earthquake has completely subsided.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Cuando vuelvo en mí, el terremoto ya ha terminado.
 
 オレは、そっと沙紀を覗き込んだ。沙紀もオレを見ていた。%K%P
 I quietly look at Saki. Our eyes meet.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro a Saki en silencio. Nuestros ojos se encuentran.
 
 オレは気持ちを落ち着かせ、言葉を探した。とにかく何か喋らなくちゃ……。しかし、沙紀の方が先に口を開いた。%K%P
 Now that my nerves have settled down, I try to search for the right words to say... However, Saki beats me to it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya más tranquilo, busco las palabras... pero ella se me adelanta.
 
 沙紀「……そろそろ、離して」%K%P
 ... You can let go now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ya puedes soltarme.
 
 誠「え？　あ、ああ……」%K%P
 Huh? R-Right...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? A-Ah, sí...
 
 オレが手を広げると、沙紀はすっと離れて%N背を向けた。%K%P
 When I do, Saki quickly moves away and turns her back on me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En cuanto la suelto, Saki se aparta y me da la espalda.
 
 沙紀「帰って」%K%P
 Go home.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vete a casa.
 
 誠「えっ？　……いや、だけどさっきの話っ」%K%P
 Huh...? But we're not done tal-
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh...? Pero no hemos terminado de habl―
 
 沙紀「このあと、用事があるの」%K%P
 I have something to do after this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tengo algo que hacer.
 
 誠「沙紀……」%K%P
 Saki...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki...
 
 沙紀「帰って」%K%P
 Go home.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vete a casa.
 
 『もう何も話す気はない』──沙紀の瞳がそう言っている。%K%P
 The look in her eyes makes it clear that she isn't in the mood to talk.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sus ojos lo dicen todo: “ya no quiero hablar más”.
 
 仕方がない……。オレは出口へと足を向けた。%K%P
 It can't be helped... I walk towards the exit.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué remedio... Voy hacia la puerta.
 
 途中で１度だけ振り返った。%K%P
 On my way, I turn around just once.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Antes de salir, me volteo una vez.
 
 誠「その……用事って長くかかるのか？」%K%P
 Um... will your business take long?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye... ¿vas a tardar mucho en eso?
 
 沙紀「いいでしょ、別に」%K%P
 It's fine, it doesn't matter.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y a ti qué te importa?
 
 誠「……みんな、今日の夕方５時に『ルナビーチ』に集まることになってるんだ。よかったら来いよ」%K%P
 ... Everyone's will be meeting this evening at 5:00 at Lunabeach. If you'd like, you're welcome to join.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Hoy a las 5:00 nos reunimos todos en Lunabeach. Ven, si quieres.
 
 沙紀「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 返事はなかった。だが、ここは黙って引き下がるしかない。オレはそう思って、沙紀の別荘を後にした。%K%P
 She doesn't reply. All I can do is quietly leave. With that thought, I leave Saki's summer house.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me contesta. Lo mejor es irme sin decir nada más, así que salgo de su casa de veraneo.
 
 ロッジの前まで戻ると、そこには遙がいた。%K%P
 When I return to the lodge, I find Haruka outside the front.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando vuelvo al albergue, me encuentro con Haruka en la entrada.
 
 誠「よっ」%K%P
 Yo!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Hola!
 
 オレは努めて軽快に声をかけた。ついさっきまでの沙紀との気まずいやり取りを、振り払うように……。%K%P
 I greet her as casually as possible. It's as if I'm trying to forget what had happened between me and Saki just a short while ago...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La saludo con toda la naturalidad que puedo. Como si quisiera olvidar lo que acaba de pasar con Saki...
 
 遙「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 だが、遙は何も答えない。%K%P
 But Haruka doesn't answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka no contesta.
 
 誠「何だよ？　どうしたんだ？」%K%P
 What? Is something wrong?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué? ¿Pasa algo?
 
 遙「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 遙がちらっとオレの方を見た。何だか蔑むような視線だ。%K%P
 Haruka glances at me. For some reason, her eyes are filled with scorn...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka me mira un instante. No sé por qué, pero hay desprecio en sus ojos...
 
 そうして口をきゅっと結んだまま、遙は林道に向かってスタスタと歩き出して行く。%K%P
 Without saying a word, she briskly starts walking towards the forest road.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y, sin decir nada, echa a andar deprisa hacia el camino del bosque.
 
 誠「……遙？」%K%P
 ... Haruka?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Haruka?
 
 遙「……」%K
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 『ちょっと待てよ！』
 “Wait a minute!”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“¡Un momento!”
 
 黙って遙を見送った
 Silently see off Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dejar que se vaya
 
 誠「ちょっと待てよ！」%K%P
 Wait a minute!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Un momento!
 
 遙「何？」%K%P
 What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué?
 
 誠「何って……どっか行くのか？」%K%P
 ‘What’... Are you going somewhere?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cómo que ‘qué’...? ¿Vas a algún sitio?
 
 遙「うん」%K%P
 Yes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí.
 
 誠「どこ行くんだ？」%K%P
 Where are you going?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Adónde vas?
 
 遙「別に」%K%P
 Nowhere really.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A ningún sitio.
 
 誠「別にって……」%K%P
 ‘Nowhere really’...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿‘A ningún sitio’...?
 
 遙「じゃ、行くから」%K%P
 Well then, I'm going.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, me voy.
 
 誠「おい、ちょっと……」%K%P
 Hey, wait...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, espera...
 
 遙を追いかけようとしたオレは、後ろから肩をつかまれた。振り向くと、億彦だった。%K%P
 I try to run after Haruka when someone grabs me on the shoulders from behind. When I turn around, I see that it's Okuhiko.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Voy a correr detrás de ella, pero alguien me agarra del hombro. Me volteo, y es Okuhiko.
 
 億彦「石原ぁ。遙ちゃん、迷惑がってるのがわからないのか？」%K%P
 Ishihara. Don't you understand you're bothering Haruka-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ishihara, ¿no te das cuenta de que estás molestando a Haruka-chan?
 
 誠「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 億彦「イヤだね、つくづく女の子の気持ちがわからない奴は……」%K%P
 Damn, you really don't understand girls' feelings, do you...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué horror, la gente que no entiende los sentimientos de las chicas...
 
 オレは殴りたくなる気持ちを抑えながら、億彦を振り切って林道に向かった。遙の姿は、もう見えなくなっていた。%K%P
 While resisting the urge to punch Okuhiko, I shake him off and head towards the forest road. I've lost sight of Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me aguanto las ganas de darle un puñetazo, me lo quito de encima y corro hacia el camino del bosque. Ya he perdido de vista a Haruka.
 
 オレは黙って遙を見送った。%K%P
 I silently see Haruka off.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro en silencio cómo se aleja.
 
 やがて、遙の後ろ姿は見えなくなる。%K%P
 Before long, she disappears.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al poco rato desaparece.
 
 行くあてを失ったオレは途方に暮れ、何をするわけでもなく、テラスへと上がった。%K%P
 Having lost my destination, and having nothing to do and nowhere to go, I go up to the terrace.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin nada que hacer ni adónde ir, subo a la terraza.
 
 テラスから見える海は、なんだかやけに青く見えた。%K%P
 I can see the deep blue ocean from the terrace.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Desde ahí se ve el mar, de un azul profundo.
 
 ぼんやりと海を見ながら、オレは沙紀と遙のことを考えていた。%K%P
 As I vacantly gaze out at the ocean, my thoughts drift to Saki and Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo miro distraído, pensando en Saki y en Haruka.
 
 沙紀は、あのお守りの鈴の音を聞いて、ひどく取り乱していた。%K%P
 When Saki heard the sound of the bell on the charm, she really freaked out.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando oyó la campana del amuleto, Saki se puso como loca.
 
 かたや遙は、オレが沙紀の別荘から帰って来るなり、急によそよそしくなってしまった。%K%P
 On the other hand, as soon as I got back from Saki's summer house, Haruka became cold to me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y Haruka, en cuanto volví de casa de Saki, se puso muy fría conmigo.
 
 （いったい２人の間には何があったと言うんだ？）%K%P
 (Just what happened between those two?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Qué habrá pasado entre esas dos?)
 
 考え疲れたオレがふっと林道の方を見ると、足早に歩いて行く沙紀の後ろ姿が見えた。%K%P
 Tired of thinking, I look towards the forest path, and see Saki's retreating figure, walking at a quick pace.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cansado de pensar, miro hacia el camino del bosque y veo a Saki, que se aleja a paso rápido.
 
 （そう言えば、何やら用事があると%N言っていたが……）%K%P
 (Now that I think about it, she did say she had something to do...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Es verdad, dijo que tenía algo que hacer...)
 
 オレは気になった。%K%P
 I'm curious.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me pica la curiosidad.
 
 よし。思い切って、後を尾けてみよう……。%K%P
 All right. Resolving myself, I decide to try to tail her...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Muy bien. Me decido a seguirla...
 
 沙紀は林道を抜けると、海岸線へ出た。そのまま５分ほど東へ歩いて脇道に入る。%K%P
 When Saki exits the forest road, she arrives at the coastline. She walks east for nearly five minutes, then goes down a side road.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki sale del camino del bosque a la costa. Camina unos cinco minutos hacia el este y se mete por una calle lateral.
 
 その道は、桜並木だった。くるみを追いかけた時にも通った、あの桜並木だ。%K%P
 The street has cherry blossom trees. It's the cherry blossoms I passed when I was chasing Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En esa calle hay cerezos. Son los mismos que vi cuando perseguía a Kurumi.
 
 その道は、桜並木だった。%K%P
 The street has cherry blossom trees.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En esa calle hay cerezos.
 
 （こんなところに桜が咲いてたのか……）%K%P
 (There were cherry blossoms in a place like this...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Había cerezos aquí...?)
 
 しかし、今は花見をしている場合ではない。%K%P
 But now isn't the time to be admiring them.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero no es momento de admirarlos.
 
 オレは視線を沙紀の背中だけに集中し、%N追跡を続けた。%K%P
 I concentrate my gaze only on Saki's back, and resume the pursuit.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vuelvo a clavar los ojos en la espalda de Saki y sigo tras ella.
 
 ……やがてその並木道を抜け、展望公園に辿り着いた。%K%P
 ... Before long, I exit the tree-lined street, and arrive at at Viewpoint Park.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Al poco rato, salgo de la calle de los cerezos y llego al Parque Mirador.
 
 青く雄大な海が一望のもとに見渡せる。%K%P
 It offers an unbroken view of the grand blue sea that lies before me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El mar inmenso y azul se extiende ante mí hasta donde alcanza la vista.
 
 沙紀は、公園の中央に立った灯台の方へと向かっていた。%K%P
 Saki heads towards the lighthouse standing in the center of the park.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki va hacia el faro, en el centro del parque.
 
 すると、その陰からあとひとつ、人影が現れた。%K%P
 Just then, another person appears from the shadow of the lighthouse.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo entonces, alguien más aparece detrás del faro.
 
 オレは思わず、声を洩らしそうになった。%K%P
 I instinctively almost let out a gasp.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Casi se me escapa un grito.
 
 遙だったのだ……。%K%P
 It's Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es Haruka...
 
 すぐさま沙紀と遙は、何やら言い合いを始めた。%K%P
 Saki and Haruka immediately begin to quarrel for some reason.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Enseguida se ponen a discutir.
 
 あの時と同じだ。防波堤に高波が押し寄せる直前の２人そのものだった。%K%P
 It's the same as back then... just before the monstrous wave struck that pier...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es igual que aquella vez... En el muelle, justo antes de la ola monstruosa...
 
 オレは心臓が高鳴るのを感じた。%K%P
 I feel my heart beating loudly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oigo los latidos de mi propio corazón.
 
 ２人に気づかれないよう大きく回り込んで、灯台の反対側に身をひそめる。%K%P
 I take a large roundabout path so they don't notice me, and hide myself on the opposite side of the lighthouse.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Doy un gran rodeo para que no me vean y me escondo al otro lado del faro.
 
 言い争う２人の声がよく聞こえる位置だった……。%K%P
 It's a place where I can hear their argument very well...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Desde aquí se oye muy bien lo que dicen...
 
 沙紀「言いがかりはやめて。もう私はあんなもの持ってないわ」%K%P
 Stop accusing me. I don't have it anymore.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me eches la culpa. Ya no la tengo.
 
 遙「嘘。あなたが取り上げたんだから」%K%P
 You're lying. You took it away.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mientes. Tú me la quitaste.
 
 沙紀「ずっと、私を脅し続けるつもり？」%K%P
 Do you intend to threaten me forever?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Me vas a amenazar toda la vida?
 
 遙「返してくれないなら」%K%P
 Then just give it back to me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pues devuélvemela.
 
 沙紀「私だって、２度と見たくないんだから！」%K%P
 I didn't want to see it again!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Yo no quería volver a verla!
 
 遙「お願い。嘘つかないで！」%K%P
 Please, stop lying!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ya deja de mentir!
 
 沙紀「嘘じゃないわ！」%K%P
 I'm not lying!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No es mentira!
 
 遙「嘘！　嘘！　返して！　あの『鈴』返して！」%K%P
 You're lying! You're lying! Give it back! Give me back that ‘bell’!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Mentira! ¡Mentira! ¡Devuélvemela! ¡Devuélveme esa ‘campana’!
 
 ──鈴？？？%K%P
 —Bell???
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¿¿¿“Campana”???
 
 （そう言えば、沙紀はさっきもお守りの鈴の音を聞いて……）%K%P
 (Now that I think about it, when Saki heard that bell on the charm...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Es verdad, antes, cuando Saki oyó la campana del amuleto...)
 
 と、その瞬間！%K%P
 And, in that instant!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Y en ese instante...!
 
 オレの脳裏をよぎった光景……。%K%P
 A scene flies by my mind...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una escena me cruza por la mente...
 
 １日の朝に見た……あの絶望的な……夢……。%K%P
 That hopeless... dream I had... on the morning of the 1st...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aquel sueño sin esperanza... de la mañana... del 1...
 
 （まさか鈴って……あの鈴のことなのか！？）%K%P
 (It couldn't be that the bell they're talking about... is THAT bell!?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡¿No será que la campana de la que hablan... es ESA campana?!)
 
 いや、そんな筈はない……。%K%N
 No, that's impossible...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, es imposible...
 
 そんな筈は……。%K%P
 That's impossible...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No puede ser...
 
 オレは何度も首を振って、妄想を振り払った。%K%P
 I shake my head countless times to get rid of that delusion.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sacudo la cabeza una y otra vez para quitarme esa idea.
 
 （とにかく今は、この状況をどうするかだ……）%K%P
 (Anyway, right now, I've got to do something about this situation...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Lo primero es hacer algo con estas dos...)
 
 そう思ったオレは、灯台の陰から顔を出し、２人の様子を覗き見た。%K%P
 When I think that, I peek out from the shade of the lighthouse, and observe those two.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Asomo la cabeza por detrás del faro y las observo.
 
 今、沙紀と遙はつかみ合い、もつれるようにして争っている。%K%P
 Their quarrel has now gotten to a physical level, for the two are grappling.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La discusión ya llegó a las manos. Están forcejeando.
 
 と、沙紀が遙の手を振り払った。じりじりと後退る沙紀。%K%P
 Saki manages to shake Haruka's hands off her, and slowly draws back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki consigue soltarse de Haruka y retrocede despacio.
 
 遙は、沙紀を突き刺すようににらみつけながら、ぐんぐんと距離を縮めて行く。%K%P
 Haruka steadily closes the distance between her and Saki as she throws a furious glare at her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka se le va acercando sin quitarle de encima una mirada furiosa.
 
 沙紀は首を横に小刻みに振っている。%K%P
 Saki slowly shakes her head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki niega despacio con la cabeza.
 
 遙が、沙紀の手をまたつかもうとしたそのとき。──沙紀が思い切り遙を突き飛ばした！%K%P
 Haruka grabs Saki's hand again, but this time Saki thrusts Haruka away with all her strength!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka vuelve a agarrarla de la mano, pero esta vez... ¡Saki la empuja con todas sus fuerzas!
 
 遙の体は、きれいに真後ろに倒れた。そのまま全く動かない。%K%P
 Haruka falls flat on her back. She's not moving at all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka cae de espaldas y se queda inmóvil.
 
 沙紀はまた、首をぶるぶると横に振って、パッと駆け出して行った。%K%P
 Saki shakes her head once again, trembling slightly, and immediately breaks off into a run.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki niega otra vez con la cabeza, temblando un poco, y sale corriendo.
 
 オレは物陰から飛び出した。遙のかたわらに%N駆け寄る。遙は気を失っているようだ。%K%P
 I come out from the shade and immediately rush over to Haruka's side.%K It seems she's lost consciousness.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Salgo de mi escondite y corro hacia Haruka.%K Parece que perdió el conocimiento.
 
 オレは遙を抱き起こして体を揺すった。%K%P
 I lift Haruka up in my arms and shake her body.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La tomo en brazos y la sacudo.
 
 誠「遙！　遙！　しっかりしろ！」%K%P
 Haruka! Haruka! Hang in there!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Haruka! ¡Haruka! ¡Aguanta!
 
 騒ぎに気づいた人々が、ザワザワと声を出し始めている。%K%P
 The people who've noticed the uproar begin talking.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La gente se ha dado cuenta del alboroto y empieza a murmurar.
 
 誠「遙！」%K%P
 Haruka!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Haruka!
 
 ふっと、遙が目を開けた。瞳がきょときょとと動く。%K%P
 Suddenly, Haruka's eyes open and move around restlessly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De repente, Haruka abre los ojos y mira a un lado y a otro, inquieta.
 
 遙「誠……？」%K%P
 Makoto...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Makoto...?
 
 オレはうなずいて見せた。遙は半身を起こし、ぼんやりとオレを見つめた。オレもそのまま見る。とたん、じわっと遙の目に涙が浮かんだ。%K%P
 I silently nod. Haruka raises half her body up, and blankly stares into my eyes. Just then, Haruka's eyes suddenly overflow with tears.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Asiento en silencio. Haruka se incorpora y me mira a los ojos, medio ausente. De repente, se le llenan de lágrimas.
 
 誠「遙……」%K%P
 Haruka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka...
 
 力を込めようとしたオレの手を、遙が静かに%N押し戻す。%K%P
 I hold out my hand to help her get to her feet, but she pushes it away.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le tiendo la mano para ayudarla a levantarse, pero ella me la aparta.
 
 誠「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 遙「構わないで」%K%P
 Don't worry about me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Déjame en paz.
 
 誠「え？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 遙はオレを避けるように離れ、立ち上がった。%K%P
 Haruka stands up and moves away as if to avoid me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka se levanta y se aleja, como si huyera de mí.
 
 誠「何言ってるんだ？」%K%P
 What are you saying?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué dices?
 
 遙「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「オレ、見てたんだぞ、今」%K%P
 I saw what happened just now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vi lo que acaba de pasar.
 
 遙「誠には……関係ない」%K%P
 It doesn't... concern you, Makoto.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es... asunto tuyo, Makoto.
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 遙「関係ないから……」%K%P
 It doesn't concern you, so...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es asunto tuyo...
 
 遙はオレから目を逸らし、歩き出した。すっすっと速度を早め、どんどんオレから遠ざかって行く。オレは何故か追うこともできず、茫然と見送ってしまった。%K%P
 Haruka looks away from me and walks off. She quickens her smooth pace, and starts getting farther and farther from me.%K For some reason, all I can do is stare at her dumbfoundedly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka aparta la mirada y echa a andar. Va cada vez más rápido, más y más lejos de mí.%K No sé por qué, pero no puedo seguirla. Solo me quedo mirándola, atónito.
 
 気がついたときには、遙の姿はもうなかった。%Nオレは何だかぐったりとした気分で、来た道を%Nとぼとぼと戻った。%K%P
 When I come to my senses, Haruka is already gone. Feeling somewhat senseless, I trudge down the road I came and head back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando vuelvo en mí, ya no está. Medio aturdido, vuelvo por donde vine arrastrando los pies.
 
 桜並木を抜け、海岸線に出る。%K%P
 I exit the tree-lined road and come out to the coastline.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dejo atrás la calle de los cerezos y salgo a la costa.
 
 すると、どこからか視線を感じた。月浜方面に目を向けると、沙紀がじっとこちらを見ていた。%K%P
 Just then, I feel a stare from somewhere. When I shift my attention towards the direction of Moon Beach, I see Saki firmly staring at me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces siento que alguien me observa. Miro hacia Moon Beach, y ahí está Saki, con los ojos clavados en mí.
 
 オレは、思わず立ちすくんでしまった。そのくらい強烈な視線だった。%K%P
 I am instinctively paralyzed by her intense gaze.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es una mirada tan intensa que me deja paralizado.
 
 沙紀「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 沙紀は、すぐに視線をそらして、月浜の方へと走り出した。オレも、弾かれたように後を追った。%K%P
 Saki soon averts her gaze, and starts running in the direction of Moon Beach. I quickly chase after her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero enseguida la aparta y echa a correr hacia Moon Beach. Voy tras ella.
 
 沙紀は速度を緩めなかった。オレが全力で走っても追いつけない。%K%P
 Saki doesn't slow down. Even though I'm running as fast as I can, I can't catch up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki no afloja el paso. Corro lo más rápido que puedo, y ni así la alcanzo.
 
 どうしてだ？　どうして逃げるんだ？　オレは走りながらそればかり考えていた。%K%P
 Why? Why is she running away? It's all I can think about.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué? ¿Por qué huye? No puedo pensar en otra cosa.
 
 自分がどうして沙紀を追いかけているのかさえ、わからなかった。%K%P
 I don't even understand why I'm chasing after Saki in the first place.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero es que yo tampoco sé por qué la persigo.
 
 沙紀は海岸線から月浜を抜け『ルナビーチ』の前を通り過ぎた。そのまま月屋ホテルの方へと向かう。%K%P
 Saki gets onto Moon Beach from the coastline and passes right in front of Lunabeach. She makes a beeline towards Tsukiya Hotel.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki baja a Moon Beach, pasa por delante de Lunabeach y va derecho hacia el Hotel Tsukiya.
 
 その間、スピードは全く落ちなかった……。%K%P
 Not once does she slow down.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En ningún momento afloja el paso.
 
 ホテルに着くと、沙紀は正面玄関からロビーへと駆け込んで行った。%K%P
 When we reach the hotel, Saki rushes into the lobby from the front entrance.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al llegar al hotel, entra corriendo en el vestíbulo.
 
 オレも必死で後を追う。%K%P
 I desperately chase after her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Voy tras ella, desesperado.
 
 その時、ロビーから出て来た女性と、出会い頭にぶつかってしまった。%K%P
 Just then, a woman comes out from the lobby, and we crash into each other.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo entonces sale una mujer, y chocamos.
 
 オレとその女性は重なり合って倒れた。%K%P
 The woman and I fall on top of each other.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los dos caemos al suelo.
 
 ？？「きゃっ！」%K%P
 Kyaa!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kyaa!
 
 誠「すいません！」%K%P
 Sorry!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Perdón!
 
 慌てて立ち上がり女性に手を差し出したオレは、思わずほっと息をついた。%K%P
 As I frantically get up and lend a helping hand to the woman, I breathe a sigh of relief.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me levanto a toda prisa y le tiendo la mano. Entonces respiro aliviado.
 
 いづみさんだったのだ。格好から見るに、ホテルにピザか何かを届けに来ていたらしい。%K%P
 It's Izumi-san. Judging from her appearance, it seems she was delivering a pizza or something to the hotel.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es Izumi-san. Por la ropa, parece que vino a entregar una pizza o algo así.
 
 いづみ「何だ？　誠くんだったの？」%K%P
 Oh, if it isn't Makoto-kun?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vaya, ¿eres tú, Makoto-kun?
 
 誠「大丈夫ですか、いづみさん？　大丈夫ならオレ、ちょっと！」%K%P
 Are you all right, Izumi-san? If so, then I've got to go!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Estás bien, Izumi-san? ¡Entonces, me voy!
 
 沙紀を追って中へ行こうとするオレの手を、いづみさんはグイッとつかんだ。%K%P
 But before I can, Izumi-san tightly grabs my hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ella me agarra de la mano con fuerza.
 
 いづみ「ちょっと待った。見たぞ、さっきの表情」%K%P
 Wait a minute. I saw your expression earlier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un momento. Vi la cara que pusiste.
 
 誠「え？　表情って？」%K%P
 Huh? ‘Expression’?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Qué cara?
 
 いづみ「罰としてこれから手伝ってくれる？」%K%P
 As a penalty, would you help me from now on?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como castigo, ¿me vas a ayudar?
 
 何だかよくわからないが、とにかく今は沙紀を追わなくちゃ！%K%P
 I don't really get it, but I've got to catch Saki right now!
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé de qué habla, ¡pero tengo que alcanzar a Saki!
 
 誠「ゴ、ゴメン、いづみさん！　%Nオレ今、急いでるから！」%K%P
 S-Sorry, Izumi-san! I'm in a hurry right now!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡P-Perdona, Izumi-san! ¡Es que tengo prisa!
 
 いづみ「いいじゃない？　どうせ夕方にはみんなでうちに来ることになってるんでしょ？」%K%P
 It's fine, isn't it? At any rate, it's been decided that we'll all gather tonight at the shop, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué más da? De todos modos, hoy nos reunimos todos en el local, ¿no?
 
 誠「いや、だけど……」%K%P
 Yes, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, pero...
 
 いづみ「誠くん！」%K%P
 Makoto-kun!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Makoto-kun!
 
 誠「はい……」%K%P
 Yes, ma'am...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí...
 
 いづみ「今日の私とくるみ、２人で１人前なのよね。姉妹そろって睡眠不足」%K%P
 Last night, Kurumi and I pulled an all nighter, and have treaded along all day exhausted.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hoy Kurumi y yo no damos para más. Las dos hermanas nos pasamos la noche sin dormir.
 
 いづみ「どうしてだかわかるよね？　……誠くんなら」%K%P
 Do you know why? ... You should, Makoto-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y sabes por qué? ...Seguro que tú lo sabes, Makoto-kun.
 
 そ、そうかぁ……。あのバスケット……。%K%P
 I-I see... That basket...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-Ah, ya veo... La cesta...
 
 だいたいオカシイと思ったんだよな。%K%N
 I thought it was strange at first.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya decía yo que era raro.
 
 あのくるみがいくら徹夜したって、ひと晩であそこまで直せるわけないもんな。%K%P
 I thought that even if Kurumi pulled an all-nighter, there's no way she could have fixed it by herself in one night.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque Kurumi se pasara la noche en vela, no podía haberla arreglado ella sola.
 
 誠「でも、ほんとに急用がっ」%K%P
 But I really have urgent busi—
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero es que tengo algo urgente que hac―
 
 いづみ「えーっ……誠くん、私達姉妹を見捨てちゃうつもりなの？」%K%P
 Whaaat? ... Makoto-kun, do you plan to abandon us sisters?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eeeh? ...Makoto-kun, ¿nos vas a abandonar a las dos?
 
 いづみさんは目を潤ませ、かよわい乙女に変貌した。%K%P
 Izumi-san's eyes get moist, and she suddenly transforms into a frail young woman...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A Izumi-san se le humedecen los ojos, y se convierte en una frágil doncella.
 
 な……なぜだ！？　なぜ、そうなる？%K%P
 Wh... Why!? Why has it turned out this way?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿P... Por qué? ¡¿Por qué me pasa esto?!
 
 これじゃまるで、オレがいづみさんをいじめてるみたいじゃないか。%K%P
 It feels like I'm being mean to Izumi-san, doesn't it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que yo fuera el malo...
 
 いづみ「私もくるみも、本当に困ってるのに……誠くんの助けが必要なのに……」%K%P
 Even though Kurumi and I are really in trouble... even though we need your help, Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con el apuro que estamos pasando Kurumi y yo... Con la falta que nos hace tu ayuda, Makoto-kun...
 
 （うぅっ……いづみさん、そんな目でオレを見ないでくれ）%K%P
 (Nooo... Izumi-san, please don't look at me with those eyes!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Ay... Izumi-san, ¡no me mires así, por favor!)
 
 いづみ「誠くんは私達を利用するだけ利用して……」%K%P
 Makoto-kun only sees us as tools to be used...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun solo nos utiliza...
 
 いづみ「用がなくなれば、使い終わった歯磨き粉のチューブのように捨ててしまうつもりなのね……」%K%P
 When we run out of use, he plans to throw us out like used-up, empty tubes of toothpaste...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y cuando ya no le sirvamos, nos va a tirar como a un tubo de pasta de dientes vacío...
 
 誠「い……いや……あの……その……」%K%P
 N... No... Umm... Err...
 CN PLACEHOLDER
 RU PLACEHOLDER
+N... No... Este... Eh...
 
 オレがしどろもどろになっていると、いづみさんはさらなる追い討ちをかけてきた。%K%P
 When I become flustered, Izumi-san continues to attack me while I'm cornered.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me ve acorralado y nervioso, y sigue atacando.
 
 いづみ「もういい……わかった。今日は衰弱した体に鞭打って、くるみと２人だけで働く」%K%P
 It's fine... I understand. Kurumi and I will just work our delicate and frail bodies to the bone.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está bien... Lo entiendo. Kurumi y yo, tan frágiles, tan delicadas, vamos a trabajar hasta quedarnos en los huesos.
 
 いづみ「でも、もし私達が過労で倒れてしまったら……その時くらいは看病してね？」%K%P
 But when we collapse from overworking ourselves... could you at least nurse us back to health?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero si nos desplomamos de cansancio... por lo menos ven a cuidarnos, ¿sí?
 
 いづみさんはくるりと振り向くと、弱々しい足取りでルナビーチの方へと歩き出した。%K%P
 Izumi-san turns around, and starts frailly walking back towards Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san se da la vuelta y echa a andar hacia Lunabeach con paso débil.
 
 もはや……沙紀を追うのはあきらめる……しかなかった。%K%P
 I should probably... just give up... on chasing Saki.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Será mejor... que me olvide... de seguir a Saki.
 
 はぁ〜……。%K%P
 Haah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Uf...
 
 誠「あ、あの……いづみさん。オレ、やっぱり心配だから、手伝いますよ……」%K%P
 U-Umm... Izumi-san. I really am worried about you, so I'll help you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+E-Eh... Izumi-san. Me preocupan ustedes, de verdad, así que te ayudo...
 
 すると、いづみさんは素早くオレの方へと%N向き直った。にこやかな笑顔を浮かべながら……。%K%P
 Just then, Izumi-san quickly turns towards me while a smile rises to her face...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y al momento, Izumi-san se voltea hacia mí con una gran sonrisa...
 
 いづみ「あれ？　急用はどうなったのかな？」%K%P
 Huh? What about your urgent business?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Y eso tan urgente que tenías que hacer?
 
 誠「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「沙紀ちゃんのことが心配なんでしょ？」%K%P
 You're worried about Saki-chan, aren't you?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te preocupa Saki-chan, ¿verdad?
 
 （なんでわかるかなぁ……）%K%P
 (How does she know that...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Cómo lo sabe...?)
 
 いづみ「大丈夫。きっと沙紀ちゃんも来るわよ！　私の勘だけどね？」%K%P
 It's fine. Saki-chan will also definitely come! My intuition says so.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No te preocupes. ¡Seguro que Saki-chan también viene! Me lo dice mi intuición.
 
 いづみ「それじゃ、買い出しにでも行きますか？」%K%P
 Well then, let's go shopping!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, ¡vamos de compras!
 
 誠「？？？」%K%P
 ???
 CN PLACEHOLDER
 RU PLACEHOLDER
+???
 
 いづみ「誠くん、今日のバーベキューの話、%N聞いてるでしょ？」%K%P
 Makoto-kun, you've heard about today's barbecue, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun, ya sabes que hoy hay barbacoa, ¿no?
 
 誠「バーベキュー？」%K%P
 Barbecue?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Barbacoa?
 
 いづみ「今日、５時にルナビーチ集合って、聞いてない？」%K%P
 You haven't heard? Everyone's gathering today at Lunabeach at 5:00.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No te enteraste? Hoy a las 5:00 nos reunimos todos en Lunabeach.
 
 誠「ああ……それは聞いてるけど……」%K%P
 Yeah... I heard about it, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... Eso me lo dijeron, pero...
 
 誠「……ってことは、今日はみんなで%Nバーベキューをする、ってこと？」%K%P
 ... So we're all having a barbecue today?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿O sea que hoy hay barbacoa?
 
 いづみさんは深くうなずいて示しながら、%Nこう続けた。%K%P
 Izumi-san continues while giving me a deep nod.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san asiente y continúa.
 
 いづみ「だから、その前にいろいろと準備しなくちゃならないわけで……」%K%P
 That's why we have a lot of preparations to make before then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso tenemos tantas cosas que preparar...
 
 いづみ「でも、車が動かない今となっては、材料とかを買いに行っても、私ひとりでは持ち切れないじゃない？」%K%P
 But because the car isn't working now, I don't think I'm capable of carrying all the groceries I'm going shopping for all on my own.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, como el auto no funciona, no puedo traer todas las compras yo sola.
 
 いづみ「だから、その買い出しのとき、誠くんにも一緒に来てもらいたいの」%K%P
 It would mean a lot if you could come with me, Makoto-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que me vendría muy bien que me acompañaras, Makoto-kun.
 
 誠「は、はあ……なるほど……」%K%P
 O-Oh... I see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-Ah... Ya veo...
 
 結局オレ、この人にはかなわないんだな……。%K%P
 In the end, I'm no match for Izumi-san...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al final, contra Izumi-san no puedo...
 
 かくして、オレはバーベキューの準備の為、材料の買い出しなどに奔走することとなったのだった。%K%P
 Thus, it's decided that I go running about, shopping for ingredients in order to prepare for the barbecue.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y así, me toca ir de un lado a otro haciendo las compras para la barbacoa.
 
 ………………。%N…………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 

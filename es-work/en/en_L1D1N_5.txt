@@ -1,0 +1,215 @@
+[1]
+EN: ... After that, we talk about many things.
+JP: ……その後、話は大いに盛り上がった。%K%P
+
+[2]
+EN: We're all chatting like the best of friends despite it only being our first meeting.
+JP: オレ達７人は、初対面とは思えないほどに意気投合した。%K%P
+
+[3]
+EN: After listening to everyone's fun stories, I've slowly stopped worrying about my premonitions.
+JP: みんなの楽しい話を聞くうちに、いつの間にか、予知のことなんかどうでもよくなっていた。%K%P
+
+[4]
+EN: ... Well, isn't it about time we all went home?
+JP: 沙紀「……さっ、%Nそれじゃあそろそろ帰りましょうか？」%K%P
+
+[5]
+EN: Saki brings this up as the conversation dies down.
+JP: 話の節目で、沙紀が切り出した。%K%P
+
+[6]
+EN: Izumi-san, aren't we taking up your time?
+JP: 沙紀「いづみさんは、私達みたいに暇じゃないんだから」%K%P
+
+[7]
+EN: But this shop will be closed tomorrow. Don't worry about me, it's fine!
+JP: いづみ「だけどこのお店、明日はお休みなの。だから、私のことは気にしないでいいのよ？」%K%P
+
+[8]
+EN: Huh? Really?
+JP: 誠「え？　そうなんですか？」%K%P
+
+[9]
+EN: Yes. The shop is normally closed on Tuesdays, so...
+JP: いづみ「うん。火曜日が定休日だから……」%K%P
+
+[10]
+EN: ... Oh! If that's the case, then I've got an idea!
+JP: 優夏「……あっ！　それなら、こういうのはどう？」%K%P
+
+[11]
+EN: Why don't we try going to the pool tomorrow?
+JP: 優夏「明日、ここにいる７人みんなで、さっきのプールに行ってみるっていうのは？」%K%P
+
+[12]
+EN: I... want to go to the pool.
+JP: 遙「私……プール行きたい」%K%P
+
+[13]
+EN: The first one to agree is Haruka. That's a rare sight.
+JP: 真っ先に賛成したのは遙だった。珍しいこともあるもんだ。%K%P
+
+[14]
+EN: Sounds like a plan, Yuka.
+JP: 沙紀「いいこと言うじゃない、優夏？」%K%P
+
+[15]
+EN: Saki also seems eager.
+JP: 沙紀も乗り気と見える。%K%P
+
+[16]
+EN: Makoto?
+JP: 優夏「誠は？」%K%P
+
+[17]
+EN: I don't really care, so sure.
+JP: 誠「オレも別に構わないけど？」%K%P
+
+[18]
+EN: I don't have a reason to oppose this.
+JP: 反対する理由なんかどこにもなかった。%K%P
+
+[19]
+EN: It's only natural, but if we're going to the pool, then everyone will likely be in their swimsuits.
+JP: 当たり前のことだが、プールに行けば、みんなは水着に着替えるだろう。%K%P
+
+[20]
+EN: That's an opportunity simply too tempting for a guy to pass up...
+JP: オレもやっぱり男なわけで……。%K%P
+
+[21]
+EN: What about you, Okuhiko-kun?
+JP: 優夏「億彦くんはどう？」%K%P
+
+[22]
+EN: Sorry, but I'm afraid I'll have to pass. I plan on going diving tomorrow.
+JP: 億彦「悪いけど、僕は辞退させてもらうよ。%N明日はダイビングをする予定なんだ」%K%P
+
+[23]
+EN: Diving?
+JP: 優夏「だいびんぐ？」%K%P
+
+[24]
+EN: Yeah. There seems to be a place in the shopping district where you can rent scuba gear...
+JP: 億彦「ああ。商店街に、スキューバの道具を貸してくれるところがあるらしいから……」%K%P
+
+[25]
+EN: You can't, Okuhiko-kun.
+JP: いづみ「それは無理よ、億彦くん？」%K%P
+
+[26]
+EN: Huh, why not? I've already got my license, if that's what you're worried about.
+JP: 億彦「えっ、どうしてですか？　ライセンスなら、%Nちゃんと持ってますよ、僕」%K%P
+
+[27]
+EN: That's not it. It's because there'll be high waves tomorrow.
+JP: いづみ「そうじゃなくて、明日は波が高いから」%K%P
+
+[28]
+EN: Waves?
+JP: 億彦「波が？」%K%P
+
+[29]
+EN: Right. There's an unseasonable tropical cyclone coming in from the south, so it seems the waves will be high tomorrow.
+JP: いづみ「そう。南の方に、季節外れの熱帯低気圧が%N来てて、明日からうねりが高くなるらしいの」%K%P
+
+[30]
+EN: I heard about it from Gen-san, the fisherman, so there's no doubt about it.
+JP: いづみ「漁師の源さんが言ってたことだから、%N間違いないわ」%K%P
+
+[31]
+EN: He complained that he wouldn't be able to go out to sea and fish because of the storm.
+JP: いづみ「『沖の方が荒れてるから、漁に出れない』って、ぼやいてたもの……」%K%P
+
+[32]
+EN: Also, because this cyclone's migration velocity is slow, it'll be like this for about a week.
+JP: いづみ「それに、今回の低気圧……移動速度が遅いから、１週間ぐらいはダメかもよ？」%K%P
+
+[33]
+EN: What!? Are you sure!?
+JP: 億彦「ええっ！？　そうなんですかぁ！？」%K%P
+
+[34]
+EN: Izumi-san slowly nods.
+JP: いづみさんはゆっくりとうなずいた。%K%P
+
+[35]
+EN: Damn... I was really looking forward to this...
+JP: 億彦「はぁ……楽しみにしてたのになぁ……」%K%P
+
+[36]
+EN: Well, forget about that then... Guess I'll join up with you guys as well.
+JP: 億彦「まっ、それなら仕方ないかぁ……。%N僕も、メンバーに加わることにするよ」%K%P
+
+[37]
+EN: Okuhiko reluctantly agrees.
+JP: 億彦はしぶしぶ承諾した。%K%P
+
+[38]
+EN: Kurumi-chan, what about you?
+JP: 優夏「くるみちゃんは、どうかなぁ？」%K%P
+
+[39]
+EN: Kurumi will...
+JP: くるみ「くるみは……」%K%P
+
+[40]
+EN: ...?
+JP: 優夏「……？」%K%P
+
+[41]
+EN: ...
+JP: くるみ「……………………」%K%P
+
+[42]
+EN: Hmm?
+JP: 優夏「ん？」%K%P
+
+[43]
+EN: ... Kurumi will also go to the pool.
+JP: くるみ「……くるみも、プール行く」%K%P
+
+[44]
+EN: Kurumi...
+JP: いづみ「くるみ……」%K%P
+
+[45]
+EN: Izumi-san looks at Kurumi.
+JP: いづみさんは、くるみを見つめている。%K%P
+
+[46]
+EN: For a split second, her eyebrows narrow.
+JP: ほんの少しだけ、まゆが垂れ下がっていた。%K%P
+
+[47]
+EN: Is it just me, or does she want to say something...?
+JP: 何か言いたそうにも見えるが……？%K%P
+
+[48]
+EN: ... Then... I'll go with you all too.
+JP: いづみ「……それなら私も……一緒に行かせてもらおうかな？」%K%P
+
+[49]
+EN: Glad to hear it♪ Then it's decided.
+JP: 優夏「よかった♪　これで決まりだね？」%K%P
+
+[50]
+EN: Yuka's in a very good mood.
+JP: 優夏はとても上機嫌だ。%K%P
+
+[51]
+EN: Then we'll meet up here tomorrow...
+JP: 優夏「じゃあ明日、ここに迎えに来ますから……」%K%P
+
+[52]
+EN: As for now, I guess we'll call it a day and go back.
+JP: 優夏「今日のところは、ひとまず帰ります」%K%P
+
+[53]
+EN: Right. Well then, please be careful.
+JP: いづみ「うん。それじゃあ、気をつけてね？」%K%P
+
+[54]
+EN: We say goodbye to Kurumi and Izumi-san, then leave Lunabeach...
+JP: オレ達は、くるみといづみさんに挨拶をし、ルナビーチを出た……。%K%P

@@ -2,839 +2,1007 @@
 As I wake up, I kick the covers off the bed with all my strength.
 CN PLACEHOLDER
 Проснувшись, я изо всех сил потянулся на кровати.
+Al despertar, aparto las cobijas de una patada con todas mis fuerzas.
 
 しばし茫然として虚空を眺める。%K%P
 Still half asleep, I blankly stare at the ceiling.
 CN PLACEHOLDER
 Всё ещё в полудрёме я какое-то время тупо смотрю на потолок.
+Todavía medio dormido, miro el techo sin pensar en nada.
 
 見慣れない天井……。%K%N
 The ceiling looks unfamiliar...
 CN PLACEHOLDER
 На такой незнакомый потолок...
+Un techo desconocido...
 
 斜めに等間隔で貼り付けられていたのは、表面が%Nツルリと磨かれた木の板だった。%K%P
 It's slanted and made up of several polished wooden boards that are stuck together and equally spaced.
 CN PLACEHOLDER
 Наискось, через равные промежутки, были прикреплены деревянные доски, поверхность которых была гладко отполирована.
+Es inclinado, y está hecho con tablas de madera pulida, todas a la misma distancia.
 
 まだ建てられて間も無いのだろうか。生木特有の、%N陽だまりのような香りがほのかに漂っている。%K%P
 These boards were probably built with no space between them. The faint scent of the wood lingers in the air.
 CN PLACEHOLDER
 Похоже, здание построили совсем недавно. В воздухе витает лёгкий аромат древесины.
+El albergue debe de ser bastante nuevo. En el aire flota un aroma suave a madera recién cortada.
 
 気がつけば、体中がぐっしょりと汗に覆われていて、やけに冷たかった。%K%P
 I realize I'm freezing, my body soaked with sweat all over.
 CN PLACEHOLDER
 Придя в себя, я понял, что весь в холодном поту.
+Estoy helado, con todo el cuerpo empapado en sudor.
 
 大きく息を吸い込み、そして静かに吐き出す。%K%N
 I take a deep breath and slowly exhale.
 CN PLACEHOLDER
 Я глубоко вдохнул, затем медленно выдохнул.
+Respiro hondo y suelto el aire despacio.
 
 温かい木の香りが、鼻腔の奥から脳の中心へと%N沁み込んでいく。%K%P
 The warm scent of wood goes through my nose and fills my head.
 CN PLACEHOLDER
 Тёплый аромат древесины свкозь ноздри проник прямо в мою голову.
+El cálido olor a madera me entra por la nariz y me llena la cabeza.
 
 これを３回繰り返したおかげで、オレはようやく%N状況を把握することができるようになった。%K%P
 It takes me three more breaths until I reach the point where I can realize where I am.
 CN PLACEHOLDER
 Трижды повторив эту процедуру, я наконец понял, где нахожусь.
+Respiro así tres veces más, y por fin entiendo dónde estoy.
 
 （そうだ……。%T030オレは、%T015合宿に来てたんだった……）%K%P
 (That's right... I'm at the camp...)
 CN PLACEHOLDER
 (Точняк... Я в лагере...)
+(Ah, sí... Estoy en el campamento...)
 
 ゆっくりと上体を起こし、ベッドサイドに腰かける。%K%P
 I slowly sit up by my bedside.
 CN PLACEHOLDER
 Я осторожно приподнялся и сел на кровать.
+Me incorporo despacio y me siento al borde de la cama.
 
 蹴り飛ばされた布団が、床の上にだらしなく%N転がっていた。%K%P
 The sheets that I kicked off are now on the floor.
 CN PLACEHOLDER
 Одеяло, что я скинул с себя, теперь лежало на полу.
+Las cobijas que aparté de una patada están en el suelo.
 
 しかし、それを拾い上げるほどの気力はまだ無い。%K%P
 I should pick them up, but I don't have the strength to do so.
 CN PLACEHOLDER
 Но пока у меня нет сил его поднять.
+Tendría que recogerlas, pero no tengo fuerzas.
 
 とにかく全身がだるかった。%K%N
 My whole body feels sluggish.
 CN PLACEHOLDER
 Тело ощущается таким вялым.
+Siento todo el cuerpo pesado.
 
 喉はカラカラに渇いてるし……。%K%Nまるで二日酔いの朝みたいだ。%K%P
 My parched throat begs for water...%K%NIt feels like I'm waking up with a hangover.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tengo la garganta seca, me muero por un poco de agua...%K%NEs como despertar con resaca.
 
 左手を無理矢理に持ち上げ、腕時計を見やった。%K%P
 Despite my body's protests, I raise my left arm to check the time on my watch.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me duele todo, pero levanto el brazo izquierdo para mirar la hora.
 
 デジタル時計の文字盤には……%K%N
 The digital reading says...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la pantalla digital dice...
 
 『１日　ＭＯＮ　０９：１７』%W%Wと表示されている。%K%P
 (1 MON 9:17 A.M.) on its display.
 CN PLACEHOLDER
 RU PLACEHOLDER
+(1 LUN 9:17 A.M.).
 
 腕を下ろし……%K%N
 I lower my arm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bajo el brazo...
 
 『ふーっ……』%K%N
 (Whew...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Uf...)
 
 ……再び大きく息を吐く。%K%P
 ... And take in another deep breath.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Vuelvo a respirar hondo.
 
 （それにしても、嫌な夢を見たもんだ……）%K%P
 (What an awful nightmare...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Qué pesadilla tan horrible...)
 
 ──ん？%K%P
 —Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¿Eh?
 
 ふと、漠然とした何かが心に引っかかった。%K%P
 Suddenly, I start to feel a bit worried.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De pronto siento una vaga inquietud.
 
 『夢』%K%N
 But why?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ¿por qué?
 
 『夢』という言葉。%K%P
 It was just a dream.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Solo fue un sueño.
 
 自分でも、何が気がかりなのかわからない。%K%N
 I shouldn't get shaken over some dream!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No tengo que ponerme así por un sueño!
 
 ただ、心を掻き乱すような微かなざわめきを、%Nどうしても感じずにはいられなかったのだ。%K%P
 Still, deep down, I can't help but feel a little disturbed.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, en el fondo, no puedo evitar sentirme un poco intranquilo.
 
 （……夢）%K%P
 (... A dream.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...Un sueño.)
 
 （だけど本当にあれは『夢』だったのか……？）%K%P
 (But was it really just that...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Pero ¿de verdad fue solo eso...?)
 
 『４月６日土曜日』%K%P
 (Saturday, April 6th.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Sábado, 6 de abril.)
 
 （５日後、か……）%K%P
 (In five days, huh...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Faltan cinco días...)
 
 オレの右手が、いつの間にか土曜日までの日数を%N指折り数えていた。%K%P
 Unconsciously, I start counting the number of days up until Saturday on my right hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin darme cuenta, me pongo a contar con los dedos los días que faltan para el sábado.
 
 （ははっ、何やってんだろ……。ひょっとして、まだ%N寝ぼけてんのかな、オレ？）%K%P
 (Pffft, what the hell am I doing? I must still be half asleep.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Bah, ¿qué diablos hago? Debo de estar medio dormido todavía.)
 
 口元を歪め、冷ややかに自嘲する。%K%P
 I coldly smirk, mocking myself.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me río con frialdad, burlándome de mí mismo.
 
 ──と、その時！%K%P
 —But, just then!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Pero en ese momento...!
 
 壊れてしまいそうな程の暴力的な勢いで、部屋の%Nドアが開け放たれた。%K%P
 The door to my room is violently thrown open with enough force to break it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...la puerta de mi cuarto se abre con tanta fuerza que casi se rompe.
 
 見ると、そこに立っていたのは……%K%N
 Standing in the doorway, I see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y en la entrada veo a...
 
 立っていたのは……………………%K%P
 I see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Veo a...
 
 ……………………%W%W誰だっけ、%W%W%Wこいつ？%K%P
 ... Um, who is she again?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Eh, ¿quién era ella?
 
 そして唐突に、彼女はこんなことを言った。%K%P
 All of a sudden, she says something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De repente, la chica dice:
 
 ？？「ど%W%W……どういうこと！？」%K%P
 Wh... What's going on!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Q... Qué está pasando?!
 
 何かに追い詰められている、といった感じの切迫した言い方だ。%K%P
 She sounds like she's frantically chasing after something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Suena desesperada, como si algo la persiguiera.
 
 ？？「どうして……！？」%K%P
 Why...!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Por qué...?!
 
 繰り返す彼女。%K%N
 The girl repeats herself.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...repite la chica.
 
 しかし当然、オレには何を言ってるのかさっぱり%Nわからない。%K%P
 Obviously, I have no clue what she's talking about.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero yo no tengo ni idea de lo que habla.
 
 誠「……は、%W%Wはい？」%K%P
 ... C-Come again?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿C-Cómo dices?
 
 我ながら、間の抜けた返事だ、と思った。%K%N
 I think I sound really stupid, but it's too late to take my words back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sé que sonó muy tonto, pero ya es tarde para retirarlo.
 
 その返事を聞いたとたん、彼女が『はっ』と息を%N呑み込む。%K%P
 The girl is startled by my reply and takes in a deep breath.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al oír mi respuesta, la chica se sobresalta y contiene el aliento.
 
 そうしてじっと固まったまま、何も言わずにオレの目を見つめていた。%K%P
 She says nothing, but instead stares directly into my eyes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No dice nada. Se me queda mirando fijamente a los ojos.
 
 ……何だかぎこちない空気だった。%K%P
 ... This is kind of awkward.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Qué situación más incómoda.
 
 デパートの食料品売り場で『パパ〜♪』と言いながら、オレの太ももにぎゅっとしがみついてきた見ず知らずの幼い女の子に気づいたときのような……%K%Nそんな困惑した空気に似ている。%K
 It's almost like this one time at the grocery store when a little girl I didn't know tightly clinged to my leg while saying “Daddy〜♪”...%K%NYeah, this situation feels the same.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se parece a aquella vez en el supermercado, cuando una niñita que no conocía se me agarró a la pierna y me dijo “¡Papá〜!♪”...%K%NSí, es la misma sensación.
 
 ニッコリ微笑んでみる
 Try giving her a comforting smile.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sonreírle para tranquilizarla
 
 『何か、あった？』と穏やかに聞いてみる
 Calmly ask her “Did something happen?”
 CN PLACEHOLDER
 RU PLACEHOLDER
+Preguntarle con calma: “¿Pasó algo?”
 
 オレは、かつてデパートの食料品売り場で%Nそうしたときと同じように、彼女に向かってニッコリと微笑んで見せた。%K%P
 I give her the same comforting smile that I gave to the little girl.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le sonrío, igual que le sonreí a aquella niñita.
 
 すると……%K%P
 Just then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces...
 
 ？？「え…？%W%W%W　そう…%W%Wなの…？%Nそういう…%W%Wこと…%W%Wなの…？」%K%P
 Huh...? Is... that it...? So it... was just... that...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh...? ¿Así que... era eso...? ¿Era... solo... eso...?
 
 今度のは『オレに問い掛ける』と言うよりも、むしろ%N『自問自答している』といったふうな口調だった。%K%P
 Judging by the tone of her voice, I think she's only addressing herself.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por el tono, parece que se lo pregunta a sí misma.
 
 まあどっちにしろ、理解不能なことに変わりはない。%K%P
 Either way, I still don't know what the hell is going on.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De todas formas, sigo sin entender nada.
 
 ？？「じゃあ、あれは……%W%Wあれは……」%K%P
 Then, that was... that was...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, aquello... aquello...
 
 ここに来て、オレはようやく彼女の言動の理由を%N察することができた。%K%P
 Oh, now I get it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, ya entiendo.
 
 簡単なことだ。恐らく、彼女は寝ぼけて%Nいるんだろう。%K%P
 It's so obvious. She's probably still half asleep.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está claro. Seguro que todavía está medio dormida.
 
 朝起きたら、いつもと違うベッドの上にいた。いつもと違う匂い……いつもと違う光……。%K%P
 When she woke up this morning, she was in a completely different bed with a completely different smell... and a completely different lighting...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esta mañana se despertó en una cama distinta, con un olor distinto... y una luz distinta...
 
 状況をうまく呑み込むことができず、まるで夢の%N続きを見ているような気分になる。%K%P
 She probably felt like she was still dreaming.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y seguramente creyó que seguía soñando.
 
 旅先ではよくあることだ。%K%N
 It happens a lot when you sleep in a new environment.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es algo que pasa mucho cuando uno duerme fuera de casa.
 
 オレだって、ついさっきまで同じような錯覚を%N抱いてた訳だし……。%K%P
 After all, I had the same delusion just now...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo mismo acabo de tener esa sensación...
 
 誠「大丈夫か？」%K%P
 Are you all right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Estás bien?
 
 そう尋ねたときも、もちろん微笑みは%N絶やさなかった。%K%P
 I ask this, still smiling.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...le pregunto, sin dejar de sonreír.
 
 ？？「あ、ああ……えっとぉ……」%K%P
 A-Ah... Um...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... Eh...
 
 ？？「……うん。大丈夫」%K%P
 ... Yes. I'm fine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí, estoy bien.
 
 誠「あんまり大丈夫そうに見えないけど？」%K%P
 Are you sure? You don't look too well to me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Seguro? No tienes muy buena cara.
 
 ？？「そう……%W%Wかなぁ？」%K%P
 You... think so?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Tú crees?
 
 誠「顔色、悪いし」%K%P
 Yeah, your face is really pale.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, estás muy pálida.
 
 ？？「え？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 彼女はそう言って、頬に両手を当て……%K%N
 She immediately draws her hand towards her cheek...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Enseguida se lleva las manos a las mejillas...
 
 ……しかし急にその表情をくずして吹き出した。%K%P
 ... But then she unexpectedly bursts into laughter.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...pero de repente se echa a reír.
 
 ？？「でも、そう言う誠だって、墓場の底から出て来た%Nみたいな顔してるよ？」%K%P
 You say that, Makoto, but looking at your face, you'd think you just came crawling out from the bottom of a grave!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Mira quién habla, Makoto! ¡Si tú tienes cara de haber salido de una tumba!
 
 誠「え？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 思わずオレも、彼女の真似をするように、自分の頬に両手を当てていた。%K%P
 I instantly raise a hand to my cheek, mimicking the girl's previous action.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin pensarlo, yo también me llevo las manos a las mejillas.
 
 ──って、ちょっと待てよ！？%K%N
 —Wait, hold on!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Oye, un momento!
 
 危く聞き流してしまう所だった。%K%P
 I almost missed it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Casi se me escapa.
 
 『誠』%K%N
 “Makoto”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Makoto”.
 
 今彼女は確かにそう言った。%K%N『まこと』って……。%K%P
 She definitely said that just now.%K%NSaying ‘Makoto’ just like that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso fue lo que dijo, sin ninguna duda.%K%N“Makoto”, a secas...
 
 誠「なあ、あのさっ」%K%P
 Hey, you know...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, eso de...
 
 ？？「ううん、いいのいいの……」%K%P
 No, it's okay...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, no pasa nada...
 
 彼女はオレの言葉をさえぎって続ける。%K%P
 The girl interrupts me and continues.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...me interrumpe la chica, y sigue hablando:
 
 ？？「ほんと、何でもないから気にしないで！」%K%P
 Really, it was nothing, so don't worry about it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡En serio, no es nada, no te preocupes!
 
 誠「いや、そのことじゃなくてっ」%K%P
 No, I'm not talking about-
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, no me refiero a―
 
 ？？「ゴメンね。何か、いきなり押しかけちゃって」%K%P
 I'm sorry for suddenly intruding on you like that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdona por haber entrado así, tan de repente.
 
 ？？「ちょっと…何て言うか…勘違いって言うか……」%K%P
 It's just... how do I put it... I guess you could say I just made a misunderstanding...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que... ¿cómo te lo explico...? Me confundí...
 
 ？？「うん。まあとにかく、このことは忘れちゃって%N下さい」%K%P
 Right. Well, anyway, please forget that this ever happened.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, en fin, olvida lo que pasó, ¿sí?
 
 誠「忘れちゃって、って」%K%P
 Forget about it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cómo que lo olvide?
 
 ？？「そういうことだから、それじゃ、また後で」%K%P
 If you don't mind. Well then, I'll see you later.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si no te importa... Bueno, nos vemos luego.
 
 誠「だからちょっとまっ」%K%P
 W-wait a se-
 CN PLACEHOLDER
 RU PLACEHOLDER
+E-Espera un mo―
 
 『ちょっと待て』とオレが告げる前に、既に彼女は%Nドアを閉めていた。%K%P
 But before I could finish, she has already left and closed the door.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, antes de que termine de decirlo, ya salió y cerró la puerta.
 
 誠「ふぅーっ……ったく……」%K%P
 Hmph... Geez...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Uf... Vaya...
 
 それにしても、ちょっと馴れ馴れし過ぎるんじゃ%Nないか？%K%P
 Still, doesn't she think she's being a little too familiar with me?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ¿no es demasiado confianzuda?
 
 『まこと』って%W%W……いきなり呼び捨てかよ！%K%P
 “Makoto”... don't go addressing people you barely know without a “-kun” or something!
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Makoto”, a secas... ¡A la gente que apenas conoces no se la llama así, sin un “-kun” ni nada!
 
 そりゃ、いくらなんでも失礼だろ？%K%N昨日会ったばっかりだってえのに……。%K%P
 Isn't that really rude?%K%NWe just met yesterday...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No es una falta de respeto?%K%NNos conocimos ayer...
 
 誠「何か、あった？」%K%P
 Did something happen?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Pasó algo?
 
 こういうときは、なるべく穏やかに聞いた方がいい。%K%N
 It's at times like this when it's important to stay calm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En momentos así, lo importante es mantener la calma.
 
 これ以上気まずい状況にしたくなければ……。%K%P
 I don't want the situation to get any more awkward...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No quiero que la situación sea todavía más incómoda...
 
 すると……%K%P
 Just then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces...
 
 ？？「え？　そうだった…の…？」%K%P
 Huh? Was that... it...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Era... eso...?
 
 ？？「じゃあ、つまりあれって……」%K%P
 Then, in other words, that was...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, o sea, aquello...
 
 言いながら、視線をさまよわせる彼女。ひどく混乱しているようだ。%K%P
 As she speaks, her eyes wander around the room. She looks really confused.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mientras habla, recorre el cuarto con la mirada. Parece muy confundida.
 
 ？？「ただの『夢』……だったってこと？」%K%P
 It was just a... ‘dream’?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Solo fue... un ‘sueño’?
 
 誠「大丈夫？」%K%P
 Are you all right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Estás bien?
 
 誠「ひょっとして、寝ぼけてた？」%K%P
 You're still half asleep, aren't you?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todavía estás medio dormida, ¿no?
 
 オレはそう言って、ちょっと冷やかすように笑って見せた。%K%P
 I say this as I give her a sympathetic grin.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...le digo, con una sonrisa comprensiva.
 
 ？？「寝ぼけて……」%K%P
 Half asleep...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Medio dormida...
 
 ？？「……うん。そうかも。そうだったみたい」%K%P
 ... Yeah. That might be it. It seems that way.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Sí, debe de ser eso. Parece que sí.
 
 とは言うものの、イマイチ現実を上手く呑み込めていないらしい。%K%P
 Although she says that, it looks like she hasn't yet grasped that this is reality.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso dice, pero creo que todavía no se convence de que esto es la realidad.
 
 誠「どんな夢？」%K%P
 What kind of dream was it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y qué clase de sueño era?
 
 オレは尋ねた。%K%P
 I ask her this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...le pregunto.
 
 ？？「え？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 彼女が驚いたように聞き返す。%K%P
 She seems surprised, so I ask again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se sorprende, así que se lo pregunto otra vez.
 
 誠「どんな夢だったの？」%K%P
 Your dream. What was it about?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tu sueño. ¿De qué era?
 
 ？？「う、うん……。それが……あんまりよく覚えてないんだよね」%K%P
 R-Right. It was... Well, I don't really remember it all that well.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... Era... Bueno, no me acuerdo muy bien.
 
 ？？「ついさっきまでは、しっかりと覚えてたような気がするんだけど……」%K%P
 It's weird, though. I felt like I could remember it when I woke up...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero qué raro. Cuando me desperté, creo que sí me acordaba...
 
 彼女はそう言って、頬に人差し指を当てた。%K%P
 She thoughtfully taps her cheek with her index finger.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pensativa, se da golpecitos en la mejilla con el dedo.
 
 誠「よくあるよな、そういうことって……」%K%P
 I know what you mean...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te entiendo...
 
 誠「例えば、夢の中で大笑いして目覚めたんだけど、目覚めてから、何がそんなに面白かったのか、思い出そうとしても全然思い出せない%W%W……とかね」%K%P
 Like when you wake up from a dream cracking up, but then can't remember what was so funny... or something like that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es como cuando te despiertas muerto de risa, y luego no te acuerdas de qué era lo que tenía tanta gracia... o algo así.
 
 誠「ただ漠然とした、愉快な感覚だけが残ってて……」%K%P
 All that would be left behind would be a vague, pleasant feeling...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Solo te queda una sensación vaga y agradable...
 
 ？？「そう。ほんとにそんな感じ。でも、私の場合は愉快な感覚なんかじゃなくて……」%K%P
 Right, kind of like that. Except, in my case, it wasn't a very happy one...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, algo así. Solo que lo mío no era muy agradable...
 
 誠「……？」%K%P
 ...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...?
 
 ？？「……絶望感%W%W……だったと思う」%K%P
 ... I think it was... hopelessness.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Creo que era... desesperanza.
 
 彼女の表情が一瞬にして曇った。%K%P
 At that moment, her expression becomes dim.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al decirlo, se le ensombrece la cara.
 
 （絶望感……）%K%P
 (“Hopelessness”...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(“Desesperanza”...)
 
 そう言えば、オレが今朝見たのも、%Nひどく嫌な『夢』だったっけ……。%K%P
 Now that she mentions it, I also woke up this morning from a rather grim “dream”...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora que lo dice, yo también me desperté de un “sueño” bastante triste...
 
 ？？「でもよかったぁ」%K%P
 But I'm glad.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero qué bueno.
 
 今度は急に顔をほころばせる彼女。%K%P
 Suddenly, she begins to smile widely.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De repente, sonríe de oreja a oreja.
 
 ？？「夢でよかったよ、ほんとに」%K%P
 I'm really glad it was just a dream.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué bueno que solo fue un sueño.
 
 誠「ん？　じゃ、やっぱり覚えてるんじゃないか、夢の内容？」%K%P
 Huh? But didn't you say you don't remember what happened in it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? Pero ¿no dijiste que no te acordabas de lo que pasaba?
 
 ？？「ううん、そういうんじゃなくて……。%W%W何て言うんだろ？%W%W　正確に言うと、夢が終わってくれてよかったなぁ……って」%K%P
 No, that's not it... How do I put this? I mean that I'm glad that the dream's finally over...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, no es eso... ¿Cómo te lo explico? Lo bueno es que el sueño ya se acabó...
 
 ？？「よく覚えてないけど、とにかく最低な夢だったってことは確かだから」%K%P
 Even though I don't remember it, I'm sure it was the worst nightmare I ever had.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me acuerdo, pero estoy segura de que fue la peor pesadilla de mi vida.
 
 よく見ると、彼女の全身がじっとりと汗に濡れているのがわかる。%K%P
 Looking closely at her, I realize that her entire body is soaked with sweat.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al mirarla bien, me doy cuenta de que está empapada en sudor.
 
 まるで病院から逃げ出して来た入院患者みたいだ。%K%N
 She looks like a patient who just escaped from a hospital.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece una paciente recién escapada del hospital.
 
 顔色も、よくないし……。%K%P
 Her face is pale too...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y además está pálida...
 
 ？？「ゴメンね。いきなり押しかけちゃって」%K%P
 Anyway, sorry for suddenly intruding on you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En fin, perdona por haber entrado así.
 
 誠「いや、別に。%Nオレもちょうど起きたところだったから」%K%P
 No, I don't mind. I myself just woke up as well.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, no importa. Yo también me acababa de despertar.
 
 ？？「ちょっと恥ずかしいよね。いきなり訳のわかんないこと言ったりして……これじゃなんか……夢遊病の人みたいだよ」%K%P
 I'm a little embarrassed right now, after spouting all of that gibberish out of the blue... It's like I was a sleepwalker.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué vergüenza, venir de repente a decirte todas esas tonterías... Parecía sonámbula.
 
 彼女は照れ笑いを浮かべながら、少し寝癖のついた髪を右手で撫でつけていた。%K%P
 She gives me a flustered grin as she tries to comb her messy bed hair with her right hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sonríe, avergonzada, y se arregla con la mano el pelo revuelto.
 
 オレもつられて微笑む。%K%P
 In return, I smile back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo también le sonrío.
 
 ？？「まあこのことは、無かったことにしといて！　誠と私だけの秘密ってことで」%K%P
 Let's just say this never happened, okay? This is a secret between you and me, Makoto.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hagamos como que esto no pasó, ¿sí? Es un secreto entre tú y yo, Makoto.
 
 『うん』とオレが軽くうなずくのを確認して、彼女は部屋を出ていった。%K%P
 After I give a slight nod in agreement, she leaves the room.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le digo que sí con la cabeza, y ella sale del cuarto.
 
 ……%N…………%N
 ...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...%N...
 
 ………………%W%Wって、ちょっと待てよ！？%K%P
 ... Wait, hold on!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡Oye, un momento!
 
 危く聞き流してしまう所だった。%K%P
 I almost missed it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Casi se me escapa.
 
 『誠』%K……今彼女は確かにそう言った。%K%N『まこと』って……。%K%P
 “Makoto”.%K She definitely said that just now.%K%NLike we're best friends, or something...
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Makoto”.%K Eso fue lo que dijo, sin ninguna duda.%K%NComo si fuéramos amigos de toda la vida...
 
 昨日会ったばっかだってえのに、いきなり呼び捨てかよ！%K%P
 We only just met yesterday; why are you calling me that without a “-kun” or something!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Si nos conocimos ayer! ¡¿Por qué me llamas así, sin un “-kun” ni nada?!
 
 （う〜ん……。でも、まっ、いっか）%K%P
 (Meh, whatever.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Bah, qué más da.)
 
 （そういう子なんだろう、きっと彼女は……）%K%P
 (Maybe she's just that kind of girl...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Será que ella es así...)
 
 （誰にでもすぐに打ち解けちゃうような……）%K%P
 (The really friendly type...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(De las que se hacen amigas de todo el mundo...)
 
 （それに、悪い子じゃなさそうだしな）%K%P
 (Though she seems all right.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Y no parece mala persona.)
 
 ……オレは大きく伸びをしながら立ち上がり、そして考えた。%K%P
 ... I stretch, stand up, and begin thinking.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Me estiro, me levanto y me pongo a pensar.
 
 （えーっと、彼女……名前何て言ったっけな……？）%K%P
 (Um, what did she say her name was again..?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Eh, ¿cómo dijo que se llamaba...?)
 
 確か、頭に『ゆ』がついたような気が……。%K%N
 I definitely think that it started with a “Yu”...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estoy seguro de que empezaba con “Yu”...
 
 ゆりこ……%W%Wゆきえ……%W%Wゆみ……%W%Wゆえ……%W%Wゆうか……%K%P
 Yuriko... Yukie... Yumi... Yue... Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuriko... Yukie... Yumi... Yue... Yuka...
 
 ──ゆうか……？%K%N
 —Yuka...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¿Yuka...?
 
 そうだ、『優夏』だ『優夏』！　思い出した。%K%P
 Yeah, that's right! It was “Yuka”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Eso es! ¡“Yuka”!
 
 間違いない。%K%N
 I remember now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya me acordé.
 
 昨日の晩、自己紹介した時にそう言ってたっけ。%K%P
 She said so when she introduced herself last night.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo dijo anoche, cuando se presentó.
 
 で、名字は…『川島』%W%W…だったかな？%K%P
 And her last name was... “Kawashima”... wasn't it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y el apellido era... “Kawashima”... ¿no?
 
 『川島優夏』か……。%K%P
 Yuka Kawashima, huh...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka Kawashima...
 
 ……………………。%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「さてと……」%K%P
 Well then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno...
 
 ひと言つぶやいて、オレはリビングへと出ることにした。%K%P
 Muttering those words, I head out to the living room.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...murmuro, y salgo a la sala.
 

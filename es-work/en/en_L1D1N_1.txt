@@ -1,0 +1,535 @@
+[1]
+EN: All right, it's ready〜!
+JP: いづみ「さっ、できたわよぉ〜」%K%P
+
+[2]
+EN: As Izumi-san says this, she places down many different dishes. I can see just by looking that they're all of superb quality.
+JP: と言っていづみさんが運んできた料理の数々は、見ただけでも絶品とわかる出来栄えだった。%K%P
+
+[3]
+EN: There is a charming, rich aroma coming from the steaming pumpkin soup...
+JP: アツアツのパンプキンスープからは、とろけるようにまろやかで濃厚な香りが……%K%P
+
+[4]
+EN: The Italian salad is garnished with dressing, and the plates of garlic and olive oil have an amazing smell...
+JP: イタリアンサラダに添えられたドレッシングからは、ガーリックとオリーブオイルの芳じゅんな香りが……%K%P
+
+[5]
+EN: There are a wide variety of fish included with the paella, many adorned with the characteristic seashore scent of bouillabaisse.
+JP: そして魚介類をふんだんに盛り込んだパエリアからは、ブイヤベースのあの独特の磯の香りが立ち昇っている。%K%P
+
+[6]
+EN: My mouth quickly begins to water like crazy as I breathe in those delicious scents.
+JP: 早くも、オレの口の中には溢れんばかりの唾液が込み上げてきていた。%K%P
+
+[7]
+EN: Let's eat!
+JP: 誠「いっただっきま〜す！」%K%P
+
+[8]
+EN: I instantly begin to stuff my face with the steaming pumpkin soup.
+JP: 早速、アツアツのパンプキンスープをひとさじ、口に含んでみる。%K%P
+
+[9]
+EN: Ooooooh...!
+JP: 誠「うぅぅぅっ……」%K
+
+[10]
+EN: It feels like I'm going to faint.
+JP: そのまま失神してしまうかと思った
+
+[11]
+EN: Faint.
+JP: そのまま失神してしまった
+
+[12]
+EN: Ooooooh...!
+JP: 誠「うぅぅぅっ……」%K%P
+
+[13]
+EN: It feels like I'm going to faint.
+JP: そのまま失神してしまうかと思った。%K%N
+
+[14]
+EN: It's too damn good...
+JP: 美味すぎて……。%K%P
+
+[15]
+EN: There's a world of difference between this and the food Yuka made for lunch (if you could call that food).
+JP: 昼に優夏が作った料理（あれが料理と呼べるなら）と比べると、雲泥の差だった。%K%P
+
+[16]
+EN: The difference between the two is overwhelming.
+JP: こんなにも美味しく感じてしまうのは、あるいはそのギャップのせいなのかもしれない。%K%P
+
+[17]
+EN: Izumi-san, this is amazing!
+JP: 誠「いづみさん、これ最高だよ！」%K%P
+
+[18]
+EN: I eagerly shout this.
+JP: 感きわまって叫ぶオレ。%K%P
+
+[19]
+EN: I'm fainting. It's too damn good...
+JP: そのまま失神してしまった。美味すぎて……。%K%P
+
+[20]
+EN: I pass out momentarily, and before long, I wake up to the sight of the others hovering over me.
+JP: オレは、しばらくの間意識を失っていたが、やがてみんなに介抱される。%K%P
+
+[21]
+EN: A-Are you all right, Makoto-kun?
+JP: いづみ「だ、大丈夫？　誠くん」%K%P
+
+[22]
+EN: Oh, yeah, I'm all right. It's just that your food was tastier beyond my imagination...
+JP: 誠「あ、いや……大丈夫です。いづみさんの料理が想像以上に美味かったから、つい……」%K%P
+
+[23]
+EN: Aren't you overreacting? It seems kinda contrived...
+JP: 優夏「普通、そこまでオーバーなリアクションする〜？　%Nなーんか、ワザとらしい……」%K%P
+
+[24]
+EN: Yuka looks stunned.
+JP: 優夏が呆れ顔でオレに非難を浴びせる。%K%P
+
+[25]
+EN: Well, after making me eat that crap you call food, this is like a feast cooked by the gods!
+JP: お前に食べさせられた料理の後だから、なお更なんだよ！%K%P
+
+[26]
+EN: I didn't say that, but I sure as hell thought of it.
+JP: オレは心の中で、そう付け加えるのを忘れなかった。%K%P
+
+[27]
+EN: Oh, so that's all. I thought for certain that because I used a few expired vegetables, you had gotten food poisoning.
+JP: いづみ「なーんだ。%W%W私てっきり、ちょっと日付のたったお野菜使ったから、食あたりしたのかと思っちゃった」%K%P
+
+[28]
+EN: ...!!
+JP: ………………！！%K%P
+
+[29]
+EN: Those words make us all shudder.
+JP: オレたちはその言葉に戦慄を覚えた。%K%P
+
+[30]
+EN: I... Izumi-san... Is that true?
+JP: 誠「い……%W%Wいづみさん……。%W%W%Wそれ、本当？」%K%P
+
+[31]
+EN: Okuhiko's face twitches with a frightened expression.
+JP: 億彦などは顔が引きつり、情けない表情を浮かべている。%K%P
+
+[32]
+EN: N... No! I'm just kidding! Geez, it's no good if you all take me seriously.
+JP: いづみ「い……いや〜ね！　冗談よ冗談！%Nも〜、みんな真に受けたらダメよ〜」%K%P
+
+[33]
+EN: Izumi-san frantically waves her hands, desperately trying to explain herself.
+JP: いづみさんはパタパタと手を振りながら、必死に弁解する。%K%P
+
+[34]
+EN: Come on, don't scare me like that, Izumi-san! I even had seconds!
+JP: 優夏「なーんだ、いづみさん冗談きついなー！　私、おかわりまでしちゃったのに」%K%P
+
+[35]
+EN: Well, with your iron stomach, you have nothing to fear.
+JP: 安心しろ。優夏の鉄の胃袋だったら、そのくらい屁のカッパだ。%K%P
+
+[36]
+EN: Onee-chan, you've got a sick mind!
+JP: くるみ「お姉ちゃーん、趣味悪〜い！」%K%P
+
+[37]
+EN: Kurumi pouts in protest.
+JP: くるみが口を尖らせて抗議する。%K%P
+
+[38]
+EN: Geez, I know that was wrong... I'm sorry, everyone.
+JP: いづみ「もぉ〜、悪かったわよ……。ゴメンね、みんな」%K%P
+
+[39]
+EN: It's fine. But this cooking is seriously the best I've ever had!
+JP: 誠「もういいよ、いづみさん。でもこの料理、マジで最高だよ！」%K%P
+
+[40]
+EN: I try to back her up.
+JP: フォローも兼ねて、そう言うオレ。%K%P
+
+[41]
+EN: I'm so glad that you like it.
+JP: いづみ「よかったぁ、喜んでもらえて」%K%P
+
+[42]
+EN: Izumi-san happily watches us eat.
+JP: いづみさんは、オレ達の食べる姿を嬉しそうに見守っていた。%K%P
+
+[43]
+EN: With this, even you can't complain, right, Saki?
+JP: 優夏「これなら、さすがの沙紀だって%N文句はないでしょ？」%K%P
+
+[44]
+EN: Yuka then speaks to Saki.
+JP: と、沙紀に向かって声をかける優夏。%K%P
+
+[45]
+EN: Hmm, well... it's not bad.
+JP: 沙紀「う〜ん、まあ……悪くはないわね」%K%P
+
+[46]
+EN: As she says this, she eats seconds after seconds enthusiastically.
+JP: そう言ってるわりには、すごい勢いで、次から次へと料理を口に運んでいる。%K%N
+
+[47]
+EN: Since her pizza never arrived, she might not have eaten any lunch.
+JP: ピザも来なかったことだし、もしかしたら昼ゴハンを食べていないのかもしれない。%K%P
+
+[48]
+EN: As Saki is eating heartily, Izumi-san is indeed satisfied.
+JP: その沙紀の豪快な食べっぷりに、いづみさんはいかにも満足そうだった。%K%P
+
+[49]
+EN: Diagonally from me, Haruka and Kurumi are sitting next to each other.
+JP: オレの斜め前には、遙とくるみが並んで座っている。%K%P
+
+[50]
+EN: Hey? Isn't Onee-chan's cooking the best?
+JP: くるみ「ね？　お姉ちゃんの作った料理って最高でしょ？」%K%P
+
+[51]
+EN: The smiling Kurumi asks Haruka this.
+JP: くるみはにこやかに、隣の遙に問いかけた。%K%P
+
+[52]
+EN: Just then...
+JP: すると……%K%P
+
+[53]
+EN: ... Haruka suddenly stops moving,
+JP: ……遙はふいに動きを止め、
+
+[54]
+EN:  and then quietly places the spoon in her right hand on top of the plate.
+JP: そして静かに、右手に持ったスプーンを皿の上へと戻した。%K%P
+
+[55]
+EN: All of us fall silent...
+JP: とたんに静まり返る一同……。%K%P
+
+[56]
+EN: What's wrong, Haruka?
+JP: 誠「どうしたんだ、遙？」%K%P
+
+[57]
+EN: I ask her this, but Haruka's lips remain firmly shut and don't move.
+JP: オレが尋ねるが、遙の唇はしっかりと閉じられたまま動かない。%K%P
+
+[58]
+EN: Kurumi observes Haruka's expression with wonder.
+JP: くるみも不思議そうに、遙の横顔をうかがっている。%K%P
+
+[59]
+EN: ... I'm sorry.
+JP: 遙「……ごめんなさい」%K%P
+
+[60]
+EN: She says this in a quiet voice that's like a whisper.
+JP: ささやくように小さな声がこぼれた。%K%P
+
+[61]
+EN: Are you not feeling well?
+JP: 億彦「具合でも悪いのかい？」%K%P
+
+[62]
+EN: Okuhiko asks this in concern.
+JP: 億彦が心配そうに声をかける。%K%P
+
+[63]
+EN: ... Y-Yes.
+JP: 遙「……う、うん」%K%P
+
+[64]
+EN: Her face certainly looks pretty pale.
+JP: つぶやいた遙の顔色は、確かにひどかった。%K%P
+
+[65]
+EN: Now that I think about it, when we got here, it felt like Haruka was acting a little weird.
+JP: そう言えば、ここに来たときから、遙の様子は少しおかしかったような気もする。%K%P
+
+[66]
+EN: ... I'm really... sorry about this.
+JP: 遙「……ほんとに……ごめんなさい」%K%P
+
+[67]
+EN: Haruka leaves her seat as she says this.
+JP: 遙はそう言って席を立った。%K%P
+
+[68]
+EN: Are you all right?
+JP: いづみ「大丈夫？」%K%P
+
+[69]
+EN: Worried, Izumi-san nestles over next to Haruka.
+JP: いづみさんが不安気な表情を浮かべ、遙のかたわらに寄り添う。%K%P
+
+[70]
+EN: Haruka leans on Izumi-san's arm as she is led far away from the table... and quietly sits down in the seat at the farthest corner of the counter.
+JP: 遙はいづみさんに抱えられるようにして、オレ達のいる大テーブルから最も離れた位置……カウンターの一番隅っこのイスに、静かに腰をかけた。%K%P
+
+[71]
+EN: Did... Kurumi say something wrong...?
+JP: くるみ「くるみ……何かイケナイこと、言ったかなぁ……」%K%P
+
+[72]
+EN: Kurumi looks puzzled, as if she doesn't know what to do.
+JP: くるみは『どうしたらいいのかわからない』といった感じで、きょとんとしている。%K%P
+
+[73]
+EN: Her bright, large eyes are still filled with innocence.
+JP: まだあどけなさの残る大きな瞳は清らかに%N澄んでいた。%K%P
+
+[74]
+EN: Ha ha! That's not it. It's all right, Kurumi-chan, it's not your fault!
+JP: 優夏「ははっ、そんなことないよぉ。大丈夫。くるみちゃんのせいじゃないって！」%K%P
+
+[75]
+EN: Yuka's gentle voice dispels the gloomy atmosphere for the time being.
+JP: 優夏の優しい声音が、とりあえずはこの場の雰囲気を救ってくれた。%K%P
+
+[76]
+EN: We returned to sitting around the huge table, fully enjoying our wonderful dinner.
+JP: 豪華なディナーを満喫したオレ達は、さっきと同じように、大テーブルを囲む形で座っていた。%K%P
+
+[77]
+EN: Haruka has also calmed down, and is now sitting in her original seat.
+JP: 遙も気分が落ち着いたらしく、今は元の席に戻っている。%K%P
+
+[78]
+EN: Izumi-san clears everything away when we've finished, and serves us some after-dinner black tea.
+JP: いづみさんは全ての後片付けを終えてから、オレ達に食後の紅茶を運んでくれた。%K
+
+[79]
+EN: “Is it all right to accept this?”
+JP: 『ここまでしてもらって、いいのかな？』
+
+[80]
+EN: I have nothing in particular to say.
+JP: 特に何も言わなかった
+
+[81]
+EN: Izumi-san clears everything away when we've finished, and serves us some after-dinner black tea.
+JP: いづみさんは全ての後片付けを終えてから、オレ達に食後の紅茶を運んでくれた。%K%P
+
+[82]
+EN: Is it all right for us to accept this?
+JP: 誠「何か、こんなにしてもらっちゃって、いいのかな？」%K%P
+
+[83]
+EN: I speak up.
+JP: とオレは言った。%K%P
+
+[84]
+EN: I told you, it's fine! It's the least I could do to make up for earlier.
+JP: いづみ「だからいいんだってば！　せめてもの償いにと思って御馳走したんだから」%K%P
+
+[85]
+EN: Izumi-san's probably talking about the pizza incident.
+JP: いづみさんは、昼のピザの一件を指してそう言ってくれてるんだろう。%K%P
+
+[86]
+EN: But while I can understand her repaying Saki, I don't think we deserve such hospitality...
+JP: だけど、沙紀に償うっていうのはよくわかるけど、オレ達に対してまで同じようなほどこしをする必要はないと思うんだが……。%K%P
+
+[87]
+EN: Is this enough tea?
+JP: いづみ「紅茶の数、足りてるよね？」%K%P
+
+[88]
+EN: Izumi-san makes sure we all have teacups.
+JP: いづみさんは、人数と紅茶の数を確認する。%K%P
+
+[89]
+EN: Just then...
+JP: すると……%K%P
+
+[90]
+EN: I'm really sorry about all the trouble.
+JP: 億彦「ほんとに、申し訳ないなぁ」%K%P
+
+[91]
+EN: ... Okuhiko says this.
+JP: ……と億彦。%K%P
+
+[92]
+EN: It doesn't seem like there's much shyness in the way he said that...
+JP: なんだか言ってるわりには、あまり悪怯れているふうには見えないけど……。%K%P
+
+[93]
+EN: By the way, Izumi-san?
+JP: 億彦「ところでいづみさん？」%K%P
+
+[94]
+EN: Hmm?
+JP: いづみ「ん？」%K%P
+
+[95]
+EN: You said this earlier, didn't you? ‘When it's night time, the shop is both a restaurant and a bar.’...
+JP: 億彦「さっきは確か、こんな事を言ってましたよね？%N『夜になるとこの店はレストランを兼ねた%Nバーになる』って……」%K%P
+
+[96]
+EN: I did, what of it?
+JP: いづみ「言ってたけど、それが？」%K%P
+
+[97]
+EN: Then could it be that you closed the shop earlier today for us?
+JP: 億彦「ってことはひょっとして、今日は僕らの為に、特別に早く店を閉めてくれたんですか？」%K%P
+
+[98]
+EN: Huh?
+JP: いづみ「えっ？」%K%P
+
+[99]
+EN: Now that he mentions it, he's right.
+JP: そう言えばそうだ。%K%P
+
+[100]
+EN: In the time it took us to eat, there hasn't been a single customer...
+JP: オレ達が食事をしている間、客は１人も訪れていないし……。%K%P
+
+[101]
+EN: Then does that mean you reserved the place just for us?
+JP: 誠「じゃあ、わざわざ貸し切りにしてくれたんだぁ」%K%P
+
+[102]
+EN: Kyahahahaha! Wrong, wrong!
+JP: くるみ「きゃははははっ！　ちがうちがうっ！」%K%P
+
+[103]
+EN: Kurumi suddenly bursts out into laughter, holding her sides.
+JP: いきなりくるみが腹を抱えて笑い出した。%K%P
+
+[104]
+EN: We've been completely open this whole time! This is normal for the shop!
+JP: くるみ「今だって、全然営業中だってば！　うちの店ではこれが普通なの！」%K%P
+
+[105]
+EN: In other words, we're open, but not getting any business.
+JP: くるみ「つまり、開店休業状態ってこと」%K%P
+
+[106]
+EN: Well... it is night.
+JP: いづみ「まあ……夜はね」%K%P
+
+[107]
+EN: True... but we don't get many customers even during the day, you know?
+JP: くるみ「夜は、って……昼間だって、あんまりお客さん来ないじゃな〜い？」%K%P
+
+[108]
+EN: Well... it's off season.
+JP: いづみ「まあ……シーズンオフだからね」%K%P
+
+[109]
+EN: Izumi-san doesn't look happy to admit it.
+JP: いづみさんはちょっときまりが悪そうだった。%K%P
+
+[110]
+EN: But it's strange that this place doesn't get much business in spite of the great food...
+JP: 沙紀「でもこの味で繁盛してないっていうのも、何か不思議な気がするけど……？」%K%P
+
+[111]
+EN: That's because almost everyone goes to... Tsukiya.
+JP: くるみ「みんな取られちゃうんだよ……月屋に」%K%P
+
+[112]
+EN: ‘Tsukiya’?
+JP: 沙紀「『月屋』？」%K%P
+
+[113]
+EN: You can see it from here. It's that huge building!
+JP: くるみ「ほら、ここからでも見えるでしょ？　あのデッカイ建物！」%K%P
+
+[114]
+EN: Looking in the direction Kurumi's pointing, we can see a brightly lit white wall structure in the darkness.
+JP: くるみの指差した方向を見ると、そこには確かに、暗闇の中に煌々（こうこう）と明かりを灯した白亜の建造物があった。%K%P
+
+[115]
+EN: That's Tsukiya Hotel. It's this shop's main competition.
+JP: くるみ「あれが月屋ホテル。この店の商売敵ってわけ」%K%P
+
+[116]
+EN: Hmm...
+JP: 誠「ふーん……」%K%P
+
+[117]
+EN: It may look extravagant, but it's actually an economically priced hotel.
+JP: くるみ「見た感じは豪華に見えるけど、%N実はけっこう庶民的なホテルなの」%K%P
+
+[118]
+EN: On the top floor is a viewpoint restaurant, which is not only cheaper than here, but the view is simply amazing...
+JP: くるみ「最上階にある展望レストランは、ここよりも断然値段が安いし、それに見晴らしも最高で……」%K%P
+
+[119]
+EN: But it has no dignity.
+JP: 沙紀「だけど、品がないわね」%K%P
+
+[120]
+EN: Saki boldly states this.
+JP: たったひと言で、一刀両断して見せる沙紀。%K%P
+
+[121]
+EN: The scenery here is just as good. That place is nothing but gaudy...
+JP: 沙紀「ここの景観と全く合ってないもの。%Nただケバケバしいだけで……」%K%P
+
+[122]
+EN: All they have is what's called ‘affectation’.
+JP: 沙紀「ああいうのを『虚飾』っていうのよ」%K%P
+
+[123]
+EN: Right? That's very very very very true!
+JP: いづみ「でしょ？　そうそうそうそうそうなのよ！」%K%P
+
+[124]
+EN: Impressive, Saki-chan. You have a good eye!
+JP: いづみ「さすが沙紀ちゃん、見る目あるねぇ！」%K%P
+
+[125]
+EN: Izumi-san showers Saki with praise.
+JP: いづみさんが、ここぞとばかりに加勢する。%K%P
+
+[126]
+EN: ... No, it's not like I'm defending this shop of anything.
+JP: 沙紀「……いや、だからって私は、何もこの店を弁護して言ってるわけじゃないからね？」%K%P
+
+[127]
+EN: However, it's obvious she's lying.
+JP: けれど、その言葉はどうも、オレには本心であるとは思われない。%K%P
+
+[128]
+EN: She dislikes being agreed with, so she's denying it...
+JP: 人に賛成されることを嫌い、故意にヒラリと身をかわす……。%K%P
+
+[129]
+EN: She's definitely just the kind of person who says the opposite of what she means.
+JP: きっと、そんなアマノジャクな性格なのだろう、沙紀という子は。%K%P
+
+[130]
+EN: Izumi-san smiles cheerfully as her hands fiddle with a teaspoon.
+JP: 一方、いづみさんは、ほがらかな笑みを%N浮かべながら、ティースプーンを%N両手でいじっている。%K%P
+
+[131]
+EN: She seems to understand the true meaning behind Saki's words.
+JP: 沙紀の言葉の真意を、いづみさんはちゃんと理解しているのだ。%K%P
+
+[132]
+EN: Besides, they've got a heated pool there as well!
+JP: くるみ「それに、温水プールだって%Nついてるんだからぁ！」%K%P
+
+[133]
+EN: Kurumi's seems to be the only serious one here.
+JP: ひとりムキになっているのは、くるみだけだった。%K%P
+
+[134]
+EN: Immediately after hearing that random statement, we all spontaneously laugh out loud...
+JP: その場違いな発言を受けて、あたりからは自然と笑い声がわきあがった……。%K%P

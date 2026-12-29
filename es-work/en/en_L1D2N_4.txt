@@ -1,0 +1,255 @@
+[1]
+EN: When I return to the lodge, I take a bath, and once I'm out, I decide to try inviting Haruka to my room so I can directly ask her about what happened between her and Saki.
+JP: ロッジに戻り、風呂から出たオレは、沙紀との事が気になったので、遙を部屋に招いて直接聞いてみようと思った。%K%P
+
+[2]
+EN: I think asking her straight will be the best way.
+JP: オレは、ストレートに聞くのが一番だと思った。%K%P
+
+[3]
+EN: If I tell her that I saw her and Saki arguing at the pier, then I can settle this right away.
+JP: 防波堤で遙が沙紀に激しく話しかけているのを見たことを伝え、ズバリと切り込んだ。%K%P
+
+[4]
+EN: What were you talking to Saki about?
+JP: 誠「沙紀と何を話してたんだ？」%K%P
+
+[5]
+EN: ...
+JP: 遙「……」%K%P
+
+[6]
+EN: ... It's fine if you don't want to tell me...
+JP: 誠「……いや、話したくなきゃ、それはそれでいいんだけど……」%K%P
+
+[7]
+EN: I thought she could teach me how to fish... but she wouldn't teach me.
+JP: 遙「釣りのやり方、教わろうと思って……けど、教えてくれなくて……」%K%P
+
+[8]
+EN: That's not true.
+JP: 違うな。%K%N
+
+[9]
+EN: I clearly understand that. Even so, the words that come out of my mouth are...
+JP: オレはハッキリわかっていた。それなのにオレの口から出た言葉は……%K%P
+
+[10]
+EN: Talk about a spoiled rich girl.
+JP: 誠「沙紀の奴、お嬢様だからな」%K%P
+
+[11]
+EN: Even though that's not the problem here...
+JP: そういう問題じゃないのに……。%K%P
+
+[12]
+EN: It's fine... Because I'm different...
+JP: 遙「いいの……私は違うし……」%K%P
+
+[13]
+EN: How so?
+JP: 誠「何が？」%K%P
+
+[14]
+EN: Because I have... no heart...
+JP: 遙「ないから……心が……」%K%P
+
+[15]
+EN: ...
+JP: 誠「……」%K%P
+
+[16]
+EN: It's fine if I can't fish...
+JP: 遙「釣りなんか、できなくてもいいの……」%K
+
+[17]
+EN: “I-I'll teach you.”
+JP: 『オ、オレが教えてやるよ』
+
+[18]
+EN: “You have no... heart?”
+JP: 『心が……ない？』
+
+[19]
+EN: I-I'll teach you.
+JP: 誠「オ、オレが教えてやるよ」%K%P
+
+[20]
+EN: ... Really?
+JP: 遙「……本当？」%K%P
+
+[21]
+EN: I give her a nod.
+JP: オレはうなずいた。%K%N
+
+[22]
+EN: Now that I think about it, up until now, I've never really tried to learn about Haruka.
+JP: 考えてみれば、オレは今まで遙のこと何も知ろうとしてなかった。%K%P
+
+[23]
+EN: If she wants to learn how to fish, then I'll give her all the help she needs.
+JP: 釣りを覚えたいなら、とことんつきあってやろうじゃないか。%K%P
+
+[24]
+EN: I want to get to know her better and start to understand her feelings.
+JP: そうやって遙のことを、遙の気持ちをわかっていくことが先決だ。%K%P
+
+[25]
+EN: I want to understand the depths of the emotions of this girl who says she has no “heart”. After that, won't it be all right to ask her about Saki?
+JP: 『心』がないなんて言ってる子の、%N気持ちの奥底を。%Kそれから沙紀とのことを聞いたっていいじゃないか。%K%P
+
+[26]
+EN: That's what I think.
+JP: オレはそう思った。%K%P
+
+[27]
+EN: You have no... heart?
+JP: 誠「心が……ない？」%K%P
+
+[28]
+EN: ... None.
+JP: 遙「…………ないの」%K%P
+
+[29]
+EN: She “doesn't have a heart”... Just what does that mean?
+JP: 心がない……いったいどういうことだろう？%K%N
+
+[30]
+EN: Haruka seems to be dwelling on something by herself.
+JP: 遙はオレ達にはない何かを抱え込んでいるように見えた。%K%P
+
+[31]
+EN: Haruka has never opened her heart to us. Is it because she really thinks she has no heart? Well then, if that's the case...
+JP: オレ達に決して心を開かない遙。それは彼女が言うように心がないから？　いや、それならばいっそ……。%K%P
+
+[32]
+EN: I'll teach you.
+JP: 誠「オレが教えてやるよ」%K%P
+
+[33]
+EN: ... Huh?
+JP: 遙「……え？」%K%P
+
+[34]
+EN: How to fish. You wanted to learn how to fish, right?
+JP: 誠「釣り。遙、釣り教えて欲しいんだろ？」%K%P
+
+[35]
+EN: Haruka nods.
+JP: コクリと頷く遙。%K%P
+
+[36]
+EN: Will you really teach me?
+JP: 遙「本当に、教えてくれるの？」%K%P
+
+[37]
+EN: This time, I'm the one to nod. Now that I think about it, up until now, I've never really tried to learn about Haruka.
+JP: 今度はオレの方がうなずいた。考えてみれば、オレは今まで遙のこと何も知ろうとしてなかった。%K%P
+
+[38]
+EN: If she wants to learn how to fish, then I'll give her all the help she needs. I want to get to know her better and start to understand her feelings.
+JP: 釣りを覚えたいなら、とことんつきあってやろうじゃないか。そうやって遙のことを、遙の気持ちをわかっていくことが先決だ。%K%P
+
+[39]
+EN: I want to understand the depths of the emotions of this girl who says she has no “heart”.
+JP: 『心』がないなんて言ってる子の、気持ちの奥底を。%K%P
+
+[40]
+EN: After that, won't it be all right to ask her about Saki? That's what I think.
+JP: それから沙紀とのことを聞いたっていいじゃないか。オレはそう思った。%K%P
+
+[41]
+EN: Tomorrow, the two of us will go fishing.
+JP: 誠「明日、２人で釣りに行こう」%K%P
+
+[42]
+EN: ...
+JP: 遙「……」%K%P
+
+[43]
+EN: Right? It's a promise.
+JP: 誠「な？　約束だぞ？」%K%P
+
+[44]
+EN: A promise...
+JP: 遙「約束……」%K%P
+
+[45]
+EN: That's right, a promise.
+JP: 誠「そうだ。約束だ」%K%P
+
+[46]
+EN: How can we make something like a promise?
+JP: 遙「どうして約束なんてできるの？」%K%P
+
+[47]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[48]
+EN: You don't know what will happen tomorrow... right?
+JP: 遙「明日のことなんかわからない……んじゃない？」%K%P
+
+[49]
+EN: We'll go tomorrow, no matter what happens. That's what we've decided.
+JP: 誠「明日、何があっても行くんだよ。そう２人で決めるんだ」%K%P
+
+[50]
+EN: How can you decide that?
+JP: 遙「どうして決められるの？」%K%P
+
+[51]
+EN: That's... because I trust you.
+JP: 誠「それは……オレが遙を信じてるからだよ」%K%P
+
+[52]
+EN: Trust...
+JP: 遙「信じる……」%K%P
+
+[53]
+EN: And you trust me too.
+JP: 誠「遙もオレを信じるんだ」%K%P
+
+[54]
+EN: I trust you too...
+JP: 遙「私も、信じる……」%K%P
+
+[55]
+EN: That's right. Without mutual trust, a promise means nothing.
+JP: 誠「そうだよ。そうやって信じあわなきゃ、約束なんてできない」%K%P
+
+[56]
+EN: Mutual trust...
+JP: 遙「信じあう……」%K%P
+
+[57]
+EN: Yeah...
+JP: 誠「うん……」%K%P
+
+[58]
+EN: So then, you... and I... can trust each other?
+JP: 遙「私と……誠……これで信じあえたの？」%K%P
+
+[59]
+EN: That's right.
+JP: 誠「そうだよ」%K%P
+
+[60]
+EN: When tomorrow comes, don't forget this promise. Keep it, no matter what happens. All right?
+JP: 誠「明日になってもこの約束を忘れないこと。%K%Nどんなことがあっても守ること。いいな？」%K%P
+
+[61]
+EN: Haruka slowly nods.
+JP: 遙はゆっくりうなずいた。%K%N
+
+[62]
+EN: It looks like she wanted to say something.
+JP: 噛みしめるように。%K%P
+
+[63]
+EN: Like this, she'll learn more and more. Slowly, but surely, her “heart” will be born. Even Haruka should be able to realize that.
+JP: こうやって少しずつ覚えていけばいい。%Nそうすればいつか『心』が生まれる。それが遙にも%N自覚できる筈だ。%K%P
+
+[64]
+EN: That's what I think...
+JP: オレはそう思っていた……。%K%P

@@ -138,7 +138,21 @@ def init(game: str) -> dict:
     if not game in game_names_dicts:
         raise Exception(f"Game {game} is not supported.")
     names_dict = names_dict_generic | game_names_dicts[game]
+    load_es_names(game)
     return names_dict
+
+# Los nombres en espanol salen del init.bin ya traducido: el juego compara el nombre de la
+# escena con esa tabla para dibujar la placa, asi que tienen que ser identicos.
+names_es = {}
+def load_es_names(game: str):
+    names_es.clear()
+    path = os.path.join(os.path.dirname(__file__), "..", "..", "text", f"other-psp-{game}-es", "init.bin.utf8.txt")
+    if not os.path.exists(path): return
+    lines = open(path, encoding="utf-8-sig").read().replace("\r", "").split("\n")
+    for i, ln in enumerate(lines[:-1]):
+        parts = ln.split(";", 3)
+        if len(parts) == 4 and parts[0] == "" and parts[3] in names_dict and lines[i+1] and lines[i+1][0] != ";":
+            names_es.setdefault(parts[3], lines[i+1])
 
 # tl_lang should be one of TlNames field names: "en", "cn", or "ru"
 def detectJpSpeakerAndBrackets(jp_line: str, tl_lang: str) -> str:
@@ -164,6 +178,6 @@ def detectJpSpeakerAndBrackets(jp_line: str, tl_lang: str) -> str:
             break
         if jp_speaker:
             # if jp_leading_bracket != "「": print("debug: funny leading bracket", jp_line)
-            tl_speaker = getattr(names_dict[jp_speaker], tl_lang)
+            tl_speaker = names_es.get(jp_speaker) or names_dict[jp_speaker].en if tl_lang == 'es' else getattr(names_dict[jp_speaker], tl_lang)
             break
     return (jp_speaker, jp_leading_bracket, jp_trailing_bracket, tl_speaker)

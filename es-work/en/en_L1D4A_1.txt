@@ -1,0 +1,215 @@
+[1]
+EN: I wake up feeling unusually refreshed.
+JP: オレにしては珍しくすっきりと目覚めた。%K%P
+
+[2]
+EN: It's probably because I woke up so peacefully...
+JP: あまりにも心地よい目覚めだったので……%K%P
+
+[3]
+EN: (Maybe I should even try going for a walk.)
+JP: （ちょっくら散歩でもしてみるかぁ）%K%P
+
+[4]
+EN: ... With this prospect in mind, I jump out of bed.
+JP: ……そんなことを思い、オレは勢いよくベッドから飛び起きた。%K%P
+
+[5]
+EN: As I grasp the doorknob, I think about last night.
+JP: ドアノブへ手をかけたとき、ふと、オレは昨夜のことを思い出した。%K%P
+
+[6]
+EN: How Kurumi left with the basket after saying she'd fix it...
+JP: 修理すると言ってバスケットを持って帰ったくるみ……。%K%P
+
+[7]
+EN: However, she probably hasn't finished yet.
+JP: いくらなんでも、まだ直ってはいないだろう。%K%P
+
+[8]
+EN: That basket is vital to my plan...
+JP: 作戦を予定通り遂行するには、バスケットは必要不可欠……。%K%P
+
+[9]
+EN: (Should I wait for Kurumi to fix it?)
+JP: （ならば、くるみが直し終わるのを待とうか？）%K%P
+
+[10]
+EN: (... Or should I go see Saki?)
+JP: （……それとも、とにかく沙紀に会うべきか？）%K%P
+
+[11]
+EN: While thinking about this, I swing the door open with all my might to get some fresh air.
+JP: そんなことを考えながら、オレは外の空気を吸う為、思い切り部屋の扉を開けた。%K%P
+
+[12]
+EN: Kyaa!
+JP: くるみ「きゃあ！」%K%P
+
+[13]
+EN: Kurumi is in front of me.
+JP: 目の前にはくるみがいた。%K%P
+
+[14]
+EN: Because I pulled the door inward, Kurumi loses her balance and stumbles into the room.
+JP: 内開きのドアを引いたせいで、くるみは体勢を崩して部屋の中に吸い込まれた。%K%P
+
+[15]
+EN: As she tries to stop herself from falling, she desperately tries to protect the basket in her hands...
+JP: 転びそうになりながら、手に持ったバスケットを必死でかばうくるみ……。%K%P
+
+[16]
+EN: Geez, you're so rough when it comes to opening doors!
+JP: くるみ「もう。開け方、乱暴！」%K%P
+
+[17]
+EN: Sorry, I didn't think there'd be anyone there... Huh? Don't tell me you already fixed it?
+JP: 誠「ごめん、ごめん、まさかそんなところにいるなんて……。アレ？　まさかそれ、もう直しちゃったのか？」%K%P
+
+[18]
+EN: Heheh, what do you think? It's KuruKuru Kurumi Magic♪
+JP: くるみ「へへーん、どうだ。くるくるくるみマジック♪」%K%P
+
+[19]
+EN: She thrusts the basket into my chest.
+JP: と、バスケットを突き出してみせた。%K%P
+
+[20]
+EN: I take the basket and examine it.
+JP: オレは受け取って、ぐるりと回して見る。%K%P
+
+[21]
+EN: There are some torn parts here and there, but it's usable.
+JP: ところどころ綻びているが、まあ使えるレベルには直っていた。%K%P
+
+[22]
+EN: Good job.
+JP: 誠「やるもんだなぁ」%K%P
+
+[23]
+EN: Kurumi's gained a few points in your book, hasn't she!?
+JP: くるみ「見直したでしょう！」%K%P
+
+[24]
+EN: Wait, don't tell me...!?
+JP: 誠「けど、ひょっとして……！？」%K%P
+
+[25]
+EN: What?
+JP: くるみ「なに？」%K%P
+
+[26]
+EN: I swallow my words.
+JP: オレは言葉を呑み込んだ。%K%P
+
+[27]
+EN: I just noticed it.
+JP: 気づいたからだ。%K%P
+
+[28]
+EN: Kurumi's eyes... are red.
+JP: 覗き込んできたくるみの目が……赤いことに。%K%P
+
+[29]
+EN: No... it's fine. You worked really hard. Thank you, Kurumi.
+JP: 誠「いや……いいんだ。すごいよ、がんばったな。ありがと、くるみ」%K%P
+
+[30]
+EN: Yaay! Kurumi's so happy! Onii-chan, you're the best!
+JP: くるみ「やったぁ。嬉しい。お兄ちゃん、最高！」%K%P
+
+[31]
+EN: Kurumi embraces me. Hey, I'm a guy first and foremost, you know...
+JP: ギュゥッ。くるみが抱きついてくる。おいおい。オレも一応男なんですけどね……。%K%P
+
+[32]
+EN: Kurumi's legs are trembling... She might not have gotten much sleep.
+JP: いつもより足元がおぼつかないくるみ。……ほとんど寝てないのかもしれない。%K%P
+
+[33]
+EN: I take another look at the basket.
+JP: オレは改めてバスケットを見た。%K%P
+
+[34]
+EN: There is a small charm tied to the side.
+JP: 横に小さなお守りがくくりつけられている。%K%P
+
+[35]
+EN: It wasn't there yesterday.
+JP: 昨日まではなかったものだ。%K%P
+
+[36]
+EN: (Must have been Kurumi who put it on...)
+JP: （くるみだな……）%K%P
+
+[37]
+EN: I inspect it further. It's just an ordinary charm.
+JP: そう思いながら手に取ってみる。何の変哲もない、ごく普通のお守りだ。%K%P
+
+[38]
+EN: Ring, ring... There's a small bell attached to it that rings every time it sways...
+JP: リンリン……。お守りについた小さな鈴が、音をたてて揺れていた……。%K%P
+
+[39]
+EN: ... I place the fixed basket on top of my bed, and decide to go with Kurumi to the living room for now.
+JP: ……オレは直してもらったバスケットを部屋のベッドの上に置き、ひとまず、くるみと一緒にリビングに出ることにした。%K%P
+
+[40]
+EN: Onii-chan!
+JP: ？？「お兄ちゃん！」%K%P
+
+[41]
+EN: Hey, Onii-chan!
+JP: ？？「お兄ちゃんってばぁ！」%K%P
+
+[42]
+EN: Hmm? ... Zzz...
+JP: 誠「ん？　……う〜ん……」%K%P
+
+[43]
+EN: Geez, if you don't wake up soon, aren't you going to be late!?
+JP: ？？「もうっ、早く起きないと遅刻しちゃうよ！？」%K%P
+
+[44]
+EN: —L-Late!?
+JP: ──ち、ちこく！？%K%P
+
+[45]
+EN: Once I realize the meaning of those words, I frantically jump to my feet.
+JP: 言葉の意味を認識し、オレは慌てて飛び起きた。%K%P
+
+[46]
+EN: ... K-Kurumi?
+JP: 誠「………………く、くるみ？」%K%P
+
+[47]
+EN: Eheh♪
+JP: くるみ「えへっ♪」%K%P
+
+[48]
+EN: ...
+JP: 誠「……………………」%K%P
+
+[49]
+EN: ...
+JP: くるみ「……………………」%K%P
+
+[50]
+EN: ... Hey... what the hell would I be late for!!?
+JP: 誠「……って、んなわけあるかぁ！！」%K%P
+
+[51]
+EN: Damn it, if only I'd realized it sooner...
+JP: もっと早く気づけよ、オレ……。%K%P
+
+[52]
+EN: But this is something Kurumi wanted to try just once!
+JP: くるみ「だってぇ、１回こういうの、やってみたかったんだも〜ん」%K%P
+
+[53]
+EN: Don't you see this type of event in a lot of games?♪
+JP: くるみ「よくゲームとかであるじゃない？%Nこういう展開って♪」%K%P
+
+[54]
+EN: J-Just what kind of games are you playing...?
+JP: お、お前はいったい、どんなゲームを%Nやってんだ……。%K%P

@@ -1,0 +1,319 @@
+0||Though I came all this way to the summer house, my uneasiness is preventing me from pressing the buzzer.
+1||With a deep breath, I press the button. Saki immediately responds over the intercom.
+2|誠|Ah, it's me. It's Makoto.
+3|沙紀|... Could you wait a minute?
+4||She turns off the intercom.
+5||(Oh, it seems she's in a good mood. She'll probably let me inside.)
+6||As I hold the basket, I examine the house.
+7||I didn't notice it last night, but it's not half bad.
+8||I can't imagine how wealthy this “Asakura family” is, but judging by this house, I get the feeling that they're pretty well off.
+9||The summer house is incredible. I feel like it could have been designed by Frank Lloyd Wright, as rather than being over-the-top lavish, it seems to be organic and in sync with nature.
+10||Nature, huh... I suddenly remember the day I first met Saki.
+11||When she saw Tsukiya Hotel and the heated pool, she scoffed and used words like “affectation” and “worldly.”
+12||She said that no matter how hard humans try, there's no way they can match up to natural beauty.
+13||She's very arrogant and rude, but I'm starting to think that her words were more sincere than condescending.
+14||If that's right, then when she sees this basket, Saki will be like...
+15|沙紀|Wow, thank you. This is my favorite basket; I'm glad you fixed it. Honestly, I was worried about what I was going to do with it, but you're quite the handy one.
+16|誠|No, it wasn't that big of a deal.
+17|沙紀|No, This kind of thing can't be replaced with money.
+18|誠|Is that so? Things like this should be treated with care.
+19|沙紀|I know... And to think I said all of those things to you yesterday... I'm very sorry.
+20|誠|It's all right. I understand...
+21||... From there, everything will go exactly my way.
+22|沙紀|Whose way?
+23|誠|Well, that's... huh?
+24||—GWAAAAA! When did she get here!?
+25|沙紀|So, what are you doing here?
+26||I frantically show her the basket as I force a fake laugh.
+27|沙紀|What... about it?
+28|誠|‘What about it’... umm, I thought for sure that this was probably your favorite, so I figured that, uhhh, it must have been priceless, so...
+29|沙紀|And?
+30||Crap. This is completely going at Saki's pace!
+31|誠|So... I decided I'd apologize about yesterday, and since I thought this was important to you, I figured that, umm...
+32||Double crap. I no longer have any clue what the hell I'm saying...
+33||Saki snorts as if she's scornfully mocking me and turns around. She immediately begins to head back inside.
+34|誠|Hey, wait, Saki!
+35||I chase after her.
+36||I enter the summer house and follow Saki into the living room.
+37||She turns around, furious.
+38|沙紀|Who the hell said it was okay for you to come in?
+39|誠|Y-You just left without even fully hearing me out. It's not like I'm done talk-
+40|沙紀|I thought I told you not to talk until I say so.
+41|誠|...
+42||This bitch. She's the same as always, isn't she? I was naïve if I was expecting some sort of Kurumi-like reaction from her.
+43||I sulk in my defeat.
+44||Saki glances at the basket.
+45|沙紀|You fixed it, huh... hmm...
+46 =dup41|誠|...
+47|沙紀|It's all right. I was going to throw it out anyway.
+48|誠|Really?
+49|沙紀|You can buy these anywhere, right? They're mass produced. It's not like they're unique.
+50|誠|Well, true, but still, sometimes these things can be...
+51|沙紀|‘Sentimental’, right?
+52 =dup41|誠|...
+53|沙紀|It's written all over your face. You're quite an easy person to read.
+54|誠|What!?
+55|沙紀|You talk at a commoner's level.
+56||(Damn it... I'm trying to be modest here, and yet she's as full of herself as always!)
+57|誠|Oh, really. Well then, I guess you're under no obligation to use this...
+58||I feel like a dumbass. I'm fed up of dealing with this shit. I go to leave, still holding the basket.
+59||It really was a mistake for me to even worry about her.
+60|沙紀|Wait.
+61 =dup54|誠|What!?
+62|沙紀|It's not like I said I wasn't going to use it anymore.
+63|誠|... Huh?
+64|沙紀|Put it down.
+65|誠|Take it yourself.
+66|沙紀|Just put it down over there.
+67||“... All right.”
+68||“You should take it with your own hands.”
+69|誠|... All right.
+70||I casually place the basket on a nearby desk.
+71||I sneak a fleeting glance at Saki's face.
+72||She seems to look almost relieved. Granted, the gesture was so slight, I could have mistaken it for something else.
+73|誠|Looks pretty good, huh? There's no way it's as good as before, but...
+74|沙紀|Well... it's not bad.
+75||Just as I thought. Saki is just being strangely stubborn again.
+76||A “thank you” would have been nice... Oh, well.
+77||I turn the basket around to show off the other side of it.
+78||Just then... The bell in the charm rings loudly.
+79||—Suddenly, Saki's complexion changes.
+80|沙紀|Noooo...!
+81||Saki screams, runs over to the basket, grabs it, and with a haunted expression, begins searching for the source of the sound.
+82|誠|Telling me to put it down? Don't get conceited. Take it yourself, Saki.
+83||When Saki comes over to me, she thrusts her hands out. I curtly give her the basket.
+84||Saki clings to the basket as if she were holding a newborn baby. She tries to suppress a relieved grin, but I still catch it.
+85 =dup73|誠|Looks pretty good, huh? There's no way it's as good as before, but...
+86 =dup74|沙紀|Well... it's not bad.
+87||Cut me some slack... If she's happy, why can't she just be honest and say so?
+88||Well, if it turned out she was extremely honest, like Kurumi, that'd be quite worrisome...
+89||Saki examines the basket, rotating it.
+90 =dup78||Just then... The bell in the charm rings loudly.
+91 =dup79||—Suddenly, Saki's complexion changes.
+92 =dup80|沙紀|Noooo...!
+93||Saki screams and instantly drops the basket. The color drains from her face as she frantically grabs it and begins to search for the source of the sound.
+94||Before long, Saki finds the charm. She violently tears off the dangling bell! The basket slips out of her hands!
+95||With her body visibly trembling, she runs over to the window! She swings it open, and throws the bell away!
+96||Haah... Saki takes a deep breath. When I approach her, she backs away from me.
+97|沙紀|Did that clone give it to you!?
+98|誠|What are you talking about?
+99|沙紀|I'm talking about that clone!
+100|誠|You mean Haruka?
+101|沙紀|Her name doesn't matter!
+102|誠|What does Haruka have to do with it!?
+103|沙紀|She's always... she's always chasing me!
+104|誠|Saki, calm down!
+105|沙紀|Always, even though I keep taking it and taking it!
+106|誠|Saki!
+107|沙紀|Even though that thing's just a damn plaything!
+108|誠|What is ‘that thing’?
+109|沙紀|Stop...
+110|誠|What is it!?
+111|沙紀|STOP!
+112|沙紀|Stay away from me...
+113 =dup106|誠|Saki!
+114||I unconsciously approach her. Saki draws back until her back hits a wall.
+115||Just when I close in on her... I hear a sound that sounds like a roar from the bottom of the earth.
+116||The floor violently shakes.
+117||—It's an earthquake!
+118|沙紀|Kyaa!
+119||I firmly restrain the stumbling Saki as she lets out a sharp scream.
+120||We stay still like that without taking a step.
+121||I wonder how long it's been...
+122||... When I come to my senses, the earthquake has completely subsided.
+123||I quietly look at Saki. Our eyes meet.
+124||Now that my nerves have settled down, I try to search for the right words to say... However, Saki beats me to it.
+125|沙紀|... You can let go now.
+126|誠|Huh? R-Right...
+127||When I do, Saki quickly moves away and turns her back on me.
+128|沙紀|Go home.
+129|誠|Huh...? But we're not done tal-
+130|沙紀|I have something to do after this.
+131|誠|Saki...
+132 =dup128|沙紀|Go home.
+133||The look in her eyes makes it clear that she isn't in the mood to talk.
+134||It can't be helped... I walk towards the exit.
+135||On my way, I turn around just once.
+136|誠|Um... will your business take long?
+137|沙紀|It's fine, it doesn't matter.
+138|誠|... Everyone's will be meeting this evening at 5:00 at Lunabeach. If you'd like, you're welcome to join.
+139 =dup41|沙紀|...
+140||She doesn't reply. All I can do is quietly leave. With that thought, I leave Saki's summer house.
+141||When I return to the lodge, I find Haruka outside the front.
+142|誠|Yo!
+143||I greet her as casually as possible. It's as if I'm trying to forget what had happened between me and Saki just a short while ago...
+144 =dup41|遙|...
+145||But Haruka doesn't answer.
+146|誠|What? Is something wrong?
+147 =dup41|遙|...
+148||Haruka glances at me. For some reason, her eyes are filled with scorn...
+149||Without saying a word, she briskly starts walking towards the forest road.
+150|誠|... Haruka?
+151 =dup41|遙|...
+152||“Wait a minute!”
+153||Silently see off Haruka.
+154|誠|Wait a minute!
+155|遙|What?
+156|誠|‘What’... Are you going somewhere?
+157|遙|Yes.
+158|誠|Where are you going?
+159|遙|Nowhere really.
+160|誠|‘Nowhere really’...?
+161|遙|Well then, I'm going.
+162|誠|Hey, wait...
+163||I try to run after Haruka when someone grabs me on the shoulders from behind. When I turn around, I see that it's Okuhiko.
+164|億彦|Ishihara. Don't you understand you're bothering Haruka-chan?
+165|誠|Huh?
+166|億彦|Damn, you really don't understand girls' feelings, do you...?
+167||While resisting the urge to punch Okuhiko, I shake him off and head towards the forest road. I've lost sight of Haruka.
+168||I silently see Haruka off.
+169||Before long, she disappears.
+170||Having lost my destination, and having nothing to do and nowhere to go, I go up to the terrace.
+171||I can see the deep blue ocean from the terrace.
+172||As I vacantly gaze out at the ocean, my thoughts drift to Saki and Haruka.
+173||When Saki heard the sound of the bell on the charm, she really freaked out.
+174||On the other hand, as soon as I got back from Saki's summer house, Haruka became cold to me.
+175||(Just what happened between those two?)
+176||Tired of thinking, I look towards the forest path, and see Saki's retreating figure, walking at a quick pace.
+177||(Now that I think about it, she did say she had something to do...)
+178||I'm curious.
+179||All right. Resolving myself, I decide to try to tail her...
+180||When Saki exits the forest road, she arrives at the coastline. She walks east for nearly five minutes, then goes down a side road.
+181||The street has cherry blossom trees. It's the cherry blossoms I passed when I was chasing Kurumi.
+182||The street has cherry blossom trees.
+183||(There were cherry blossoms in a place like this...?)
+184||But now isn't the time to be admiring them.
+185||I concentrate my gaze only on Saki's back, and resume the pursuit.
+186||... Before long, I exit the tree-lined street, and arrive at at Viewpoint Park.
+187||It offers an unbroken view of the grand blue sea that lies before me.
+188||Saki heads towards the lighthouse standing in the center of the park.
+189||Just then, another person appears from the shadow of the lighthouse.
+190||I instinctively almost let out a gasp.
+191||It's Haruka...
+192||Saki and Haruka immediately begin to quarrel for some reason.
+193||It's the same as back then... just before the monstrous wave struck that pier...
+194||I feel my heart beating loudly.
+195||I take a large roundabout path so they don't notice me, and hide myself on the opposite side of the lighthouse.
+196||It's a place where I can hear their argument very well...
+197|沙紀|Stop accusing me. I don't have it anymore.
+198|遙|You're lying. You took it away.
+199|沙紀|Do you intend to threaten me forever?
+200|遙|Then just give it back to me.
+201|沙紀|I didn't want to see it again!
+202|遙|Please, stop lying!
+203|沙紀|I'm not lying!
+204|遙|You're lying! You're lying! Give it back! Give me back that ‘bell’!
+205||—Bell???
+206||(Now that I think about it, when Saki heard that bell on the charm...)
+207||And, in that instant!
+208||A scene flies by my mind...
+209||That hopeless... dream I had... on the morning of the 1st...
+210||(It couldn't be that the bell they're talking about... is THAT bell!?)
+211||No, that's impossible...
+212||That's impossible...
+213||I shake my head countless times to get rid of that delusion.
+214||(Anyway, right now, I've got to do something about this situation...)
+215||When I think that, I peek out from the shade of the lighthouse, and observe those two.
+216||Their quarrel has now gotten to a physical level, for the two are grappling.
+217||Saki manages to shake Haruka's hands off her, and slowly draws back.
+218||Haruka steadily closes the distance between her and Saki as she throws a furious glare at her.
+219||Saki slowly shakes her head.
+220||Haruka grabs Saki's hand again, but this time Saki thrusts Haruka away with all her strength!
+221||Haruka falls flat on her back. She's not moving at all.
+222||Saki shakes her head once again, trembling slightly, and immediately breaks off into a run.
+223||I come out from the shade and immediately rush over to Haruka's side.%K It seems she's lost consciousness.
+224||I lift Haruka up in my arms and shake her body.
+225|誠|Haruka! Haruka! Hang in there!
+226||The people who've noticed the uproar begin talking.
+227|誠|Haruka!
+228||Suddenly, Haruka's eyes open and move around restlessly.
+229|遙|Makoto...?
+230||I silently nod. Haruka raises half her body up, and blankly stares into my eyes. Just then, Haruka's eyes suddenly overflow with tears.
+231|誠|Haruka...
+232||I hold out my hand to help her get to her feet, but she pushes it away.
+233|誠|?
+234|遙|Don't worry about me.
+235 =dup165|誠|Huh?
+236||Haruka stands up and moves away as if to avoid me.
+237|誠|What are you saying?
+238 =dup41|遙|...
+239|誠|I saw what happened just now.
+240|遙|It doesn't... concern you, Makoto.
+241 =dup41|誠|...
+242|遙|It doesn't concern you, so...
+243||Haruka looks away from me and walks off. She quickens her smooth pace, and starts getting farther and farther from me.%K For some reason, all I can do is stare at her dumbfoundedly.
+244||When I come to my senses, Haruka is already gone. Feeling somewhat senseless, I trudge down the road I came and head back.
+245||I exit the tree-lined road and come out to the coastline.
+246||Just then, I feel a stare from somewhere. When I shift my attention towards the direction of Moon Beach, I see Saki firmly staring at me.
+247||I am instinctively paralyzed by her intense gaze.
+248 =dup41|沙紀|...
+249 =dup41|誠|...
+250||Saki soon averts her gaze, and starts running in the direction of Moon Beach. I quickly chase after her.
+251||Saki doesn't slow down. Even though I'm running as fast as I can, I can't catch up.
+252||Why? Why is she running away? It's all I can think about.
+253||I don't even understand why I'm chasing after Saki in the first place.
+254||Saki gets onto Moon Beach from the coastline and passes right in front of Lunabeach. She makes a beeline towards Tsukiya Hotel.
+255||Not once does she slow down.
+256||When we reach the hotel, Saki rushes into the lobby from the front entrance.
+257||I desperately chase after her.
+258||Just then, a woman comes out from the lobby, and we crash into each other.
+259||The woman and I fall on top of each other.
+260 =dup118|？？|Kyaa!
+261|誠|Sorry!
+262||As I frantically get up and lend a helping hand to the woman, I breathe a sigh of relief.
+263||It's Izumi-san. Judging from her appearance, it seems she was delivering a pizza or something to the hotel.
+264|いづみ|Oh, if it isn't Makoto-kun?
+265|誠|Are you all right, Izumi-san? If so, then I've got to go!
+266||But before I can, Izumi-san tightly grabs my hand.
+267|いづみ|Wait a minute. I saw your expression earlier.
+268|誠|Huh? ‘Expression’?
+269|いづみ|As a penalty, would you help me from now on?
+270||I don't really get it, but I've got to catch Saki right now!
+271|誠|S-Sorry, Izumi-san! I'm in a hurry right now!
+272|いづみ|It's fine, isn't it? At any rate, it's been decided that we'll all gather tonight at the shop, right?
+273|誠|Yes, but...
+274|いづみ|Makoto-kun!
+275|誠|Yes, ma'am...
+276|いづみ|Last night, Kurumi and I pulled an all nighter, and have treaded along all day exhausted.
+277|いづみ|Do you know why? ... You should, Makoto-kun.
+278||I-I see... That basket...
+279||I thought it was strange at first.
+280||I thought that even if Kurumi pulled an all-nighter, there's no way she could have fixed it by herself in one night.
+281|誠|But I really have urgent busi—
+282|いづみ|Whaaat? ... Makoto-kun, do you plan to abandon us sisters?
+283||Izumi-san's eyes get moist, and she suddenly transforms into a frail young woman...
+284||Wh... Why!? Why has it turned out this way?
+285||It feels like I'm being mean to Izumi-san, doesn't it?
+286|いづみ|Even though Kurumi and I are really in trouble... even though we need your help, Makoto-kun...
+287||(Nooo... Izumi-san, please don't look at me with those eyes!)
+288|いづみ|Makoto-kun only sees us as tools to be used...
+289|いづみ|When we run out of use, he plans to throw us out like used-up, empty tubes of toothpaste...
+290|誠|N... No... Umm... Err...
+291||When I become flustered, Izumi-san continues to attack me while I'm cornered.
+292|いづみ|It's fine... I understand. Kurumi and I will just work our delicate and frail bodies to the bone.
+293|いづみ|But when we collapse from overworking ourselves... could you at least nurse us back to health?
+294||Izumi-san turns around, and starts frailly walking back towards Lunabeach.
+295||I should probably... just give up... on chasing Saki.
+296||Haah...
+297|誠|U-Umm... Izumi-san. I really am worried about you, so I'll help you...
+298||Just then, Izumi-san quickly turns towards me while a smile rises to her face...
+299|いづみ|Huh? What about your urgent business?
+300 =dup41|誠|...
+301|いづみ|You're worried about Saki-chan, aren't you?
+302||(How does she know that...?)
+303|いづみ|It's fine. Saki-chan will also definitely come! My intuition says so.
+304|いづみ|Well then, let's go shopping!
+305|誠|???
+306|いづみ|Makoto-kun, you've heard about today's barbecue, right?
+307|誠|Barbecue?
+308|いづみ|You haven't heard? Everyone's gathering today at Lunabeach at 5:00.
+309|誠|Yeah... I heard about it, but...
+310|誠|... So we're all having a barbecue today?
+311||Izumi-san continues while giving me a deep nod.
+312|いづみ|That's why we have a lot of preparations to make before then...
+313|いづみ|But because the car isn't working now, I don't think I'm capable of carrying all the groceries I'm going shopping for all on my own.
+314|いづみ|It would mean a lot if you could come with me, Makoto-kun.
+315|誠|O-Oh... I see...
+316||In the end, I'm no match for Izumi-san...
+317||Thus, it's decided that I go running about, shopping for ingredients in order to prepare for the barbecue.
+318||...%N...%N...

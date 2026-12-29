@@ -2,1619 +2,1943 @@
 ... The barbecue is finally set up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Por fin está todo listo para la barbacoa.
 
 みんなは手に手に紙コップを持っている。%K%N
 Everyone is holding their own paper cup.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cada uno tiene en la mano un vaso de papel.
 
 中にはよく冷えたビール。%K%P
 Inside them is ice cold beer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Adentro hay cerveza bien fría.
 
 （ただし、くるみと遙はオレンジジュース）%K%P
 (However, Kurumi and Haruka have orange juice.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Menos en los de Kurumi y Haruka, que tienen jugo de naranja.)
 
 鉄板からジュワーッと香ばしい煙が立ち昇っていた。%K%P
 Savory smoke begins to rise from the iron plate.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De la plancha empieza a subir un humo delicioso.
 
 いづみ「それじゃあ、乾杯しましょうか？」%K%P
 Well then, shall we make a toast?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, ¿brindamos?
 
 いづみ「乾杯の音頭は……そうね、ここは川島班の班長さんに、お願いしようかな？」%K%P
 The one to lead off the toast will be... right. Leader of the Kawashima Party, would you do the honors?
 CN PLACEHOLDER
 RU PLACEHOLDER
+El brindis lo hace... a ver... La líder del Equipo Kawashima, por favor.
 
 優夏「えっ？　私が？」%K%P
 Huh? Me?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Yo?
 
 みんなの視線が、一斉に優夏の方へと向けられた。%K%P
 Everyone's gazes immediately turn to Yuka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todas las miradas se vuelven de inmediato hacia Yuka.
 
 優夏「よしっ。まかせて！」%K%P
 All right! Leave it to me!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Muy bien! ¡Déjenmelo a mí!
 
 優夏「……だけど……何に乾杯すれば、いいのかな？」%K%P
 ... But... what should I toast to?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Pero... ¿por qué brindamos?
 
 くるみ「もう、そういうのは自分で考えるもんだよ、優夏さん？」%K%P
 Geez, you're supposed to think it up yourself, Yuka-san!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ay, Yuka-san, eso lo tienes que pensar tú!
 
 優夏「そっかぁ……。それもそうね」%K%P
 I see... You're right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, ya... Es verdad.
 
 優夏「う〜んと……」%K%P
 Let's see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A ver...
 
 優夏「じゃあ、こうしてみんなが巡り会えたことに……」%K%P
 All right, then to our chance meeting...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, por habernos conocido...
 
 優夏「それから、ちょっと遅いけど、沙紀の快気祝いの意味も込めて……」%K%P
 And it's a little late, but also to Saki's recovery...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y, aunque sea un poco tarde, porque Saki se recuperó...
 
 優夏「それじゃあ、乾杯っ♪」%K%P
 Well then, cheers♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, ¡salud!♪
 
 みんな「かんぱ〜い！」%K%P
 Cheers!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Salud!
 
 声を合わせ、紙コップを掲げるみんな……。%K%N
 With their voices in unison, everyone touts their paper cups...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todos lo decimos a la vez y levantamos los vasos...
 
 それぞれに笑顔を浮かべながら……。%K%N
 ... They're all smiling...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Todos sonríen...
 
 笑顔を……%T030浮かべながら……？%K%P
 They're... smiling...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Sonríen...?
 
 オレはふと気づいた。今さらながら……。%K%P
 I only realized it just now...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Recién ahora me doy cuenta...
 
 きっとあまりにもみんなの様子が自然だったから気づかなかったのだろう。%K%P
 I must not have realized it because everyone's acting so naturally.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todos se comportan con tanta naturalidad que no me había fijado.
 
 沙紀と遙の嬉しそうな顔……。%K%N
 Saki and Haruka's happy faces...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las caras felices de Saki y Haruka...
 
 昨日あれだけのことがあったのに、２人が嬉しそうにしているのはどういうことだ？%K%P
 Why do they seem so happy, even though they fought only yesterday?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cómo pueden estar tan contentas, si ayer mismo se pelearon?
 
 誠「くるみ、くるみ……ちょっと……」%K%P
 Kurumi, Kurumi... come here...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi, Kurumi... ven un momento...
 
 くるみ「ん？　な〜に？」%K%P
 Hmm? What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Mm? ¿Qué?
 
 他のみんなが会話に夢中になっているのを見計らって、オレはくるみをさり気な〜く隅っこの方に呼び出した。%K%P
 When everyone else becomes engrossed in conversation with each other, I pick that time to casually call Kurumi over towards a nook.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando los demás están distraídos charlando, llamo a Kurumi a un rincón, como quien no quiere la cosa.
 
 誠「つかぬことを聞くけど……」%K%P
 This may be an abrupt question, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdona que te lo pregunte así, de repente, pero...
 
 くるみ「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 誠「沙紀と遙って、オレがルナビーチに来る前から、あんな感じだったのか？」%K%P
 Were Saki and Haruka in this kind of mood before I arrived at Lunabeach?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Saki y Haruka ya estaban así antes de que yo llegara a Lunabeach?
 
 オレは、輪になっているみんなの方にチラッと視線を向けた。%K%P
 I quickly glance towards the circle of people that has now formed by the plate.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro de reojo a los demás, que están en círculo alrededor de la plancha.
 
 くるみ「あっ、そっかぁ……。%Nお兄ちゃん、知らないんだぁ……」%K%P
 Oh, that's right... Onii-chan, you don't know...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, claro... Tú no lo sabes, Onii-chan...
 
 誠「なんか、あったのか？」%K%P
 Did something happen?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Pasó algo?
 
 くるみ「うん。あのね？」%K%P
 Yeah. Guess what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. ¿Sabes qué?
 
 そう言うと、くるみは急に声をひそめて話し始めた。%K%P
 When she says that, Kurumi suddenly begins to whisper.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y, al decirlo, Kurumi baja de repente la voz.
 
 くるみ「沙紀さん……本当はルナビーチに来るつもりは%Nなかったみたいなの」%K%P
 Truth is, it seems Saki-san... had no intention of coming to Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La verdad es que... parece que Saki-san no tenía ninguna intención de venir a Lunabeach.
 
 誠「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 くるみ「それで、お兄ちゃんが来る前……って言っても４時ぐらいだけど……」%K%P
 And then, before you came, Onii-chan... Kurumi thinks it was just about 4:00.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces, antes de que llegaras, Onii-chan... Kurumi cree que eran como las 4:00...
 
 くるみ「お姉ちゃんが、沙紀さんの別荘に行って、なんとか説得して……」%K%P
 Onee-chan went to Saki-san's summer house, and managed to persuade her somehow...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Onee-chan fue a la casa de veraneo de Saki-san y, no se sabe cómo, la convenció...
 
 誠「で、沙紀は機嫌を直した、と……」%K%P
 So that put Saki back in a good mood...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y a Saki se le pasó el mal humor...
 
 くるみ「そういうこと。ほら、お姉ちゃんって、そういうの得意でしょ？」%K%P
 That's right. See, that's Onee-chan's specialty, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso. Ya sabes que esas cosas a Onee-chan se le dan muy bien, ¿no?
 
 誠「……だけど遙の方は、それでＯＫだったのか？」%K%P
 ... But is Haruka okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Pero ¿y Haruka? ¿Está bien?
 
 くるみ「うん。遙さんは、あんまり気にしてないみたいだったよ？」%K%P
 Yeah. It seems you don't have to worry much about Haruka-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Parece que Haruka-san no le da mucha importancia.
 
 誠「じゃあ、２人は仲直り、したのかな？」%K%P
 Then those two have made peace?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, ¿ya hicieron las paces?
 
 くるみ「う〜ん……それはどうかなぁ……。%Nそこまではいってないと思うけど……」%K%P
 Hmm... Kurumi wonders about that... Kurumi doesn't think she would go as far as to say that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Quién sabe... Kurumi no cree que hayan llegado a tanto...
 
 くるみ「なんだかんだ言っても、沙紀さんの方は、やっぱりちょっと引っかかってるみたいだし……」%K%P
 Saki-san does seem to be a little upset...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que a Saki-san todavía le molesta un poco...
 
 誠「そうなのか？」%K%P
 Really?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿De verdad?
 
 くるみ「あっ……別にこれと言って、%N理由があるってわけじゃないんだけど……」%K%P
 Ah... it's not like Kurumi can tell if she feels that way or not...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... No es que Kurumi lo sepa seguro...
 
 くるみ「ただくるみには……そう思えちゃうんだよ%Nねぇ……なんとなく……」%K%P
 It's just what Kurumi... happens to... think...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es solo que... a Kurumi... le da esa impresión...
 
 誠「ふーん……なるほど」%K%P
 Hmm... I see.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Ya veo.
 
 誠「ありがとな、くるみ！」%K%P
 Thank you, Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Gracias, Kurumi!
 
 そう言って、オレはくるみの頭を撫でてやった。%K%P
 I pat her on the head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le acaricio la cabeza.
 
 沙紀の嬉しそうな顔……。%K%N
 Saki seems happy...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki parece contenta...
 
 さっきあれだけのことがあったのに、沙紀が嬉しそうにしているのはどういうことだ？%K%P
 She was fighting with Haruka mere hours ago. How's this possible?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hace apenas unas horas se estaba peleando con Haruka. ¿Cómo es posible?
 
 誠「くるみ、くるみ……ちょっと……」%K%P
 Kurumi, Kurumi... come here...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi, Kurumi... ven un momento...
 
 くるみ「ん？　な〜に？」%K%P
 Hmm? What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Mm? ¿Qué?
 
 他のみんなが会話に夢中になっているのを見計らって、オレはくるみをさり気な〜く隅っこの方に呼び出した。%K%P
 When everyone else becomes engrossed in conversation with each other, I pick that time to casually call Kurumi over towards a nook.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando los demás están distraídos charlando, llamo a Kurumi a un rincón, como quien no quiere la cosa.
 
 誠「つかぬことを聞くけど……」%K%P
 This may be an abrupt question, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdona que te lo pregunte así, de repente, pero...
 
 くるみ「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 誠「沙紀って、オレと遙がルナビーチに来る前から、あんな感じだったのか？」%K%P
 Was Saki in this kind of mood before Haruka and I arrived at Lunabeach?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Saki ya estaba así antes de que Haruka y yo llegáramos a Lunabeach?
 
 オレは、沙紀の方にチラッと視線を向けた。%K%P
 I quickly glance towards Saki.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro de reojo a Saki.
 
 くるみ「あっ、そっかぁ……。%Nお兄ちゃん、知らないんだぁ……」%K%P
 Oh, that's right... Onii-chan, you don't know...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, claro... Tú no lo sabes, Onii-chan...
 
 誠「なんか、あったのか？」%K%P
 Did something happen?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Pasó algo?
 
 くるみ「うん。あのね？」%K%P
 Yeah. Guess what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. ¿Sabes qué?
 
 そう言うと、くるみは急に声をひそめて話し始めた。%K%P
 When she says that, Kurumi suddenly begins to whisper.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y, al decirlo, Kurumi baja de repente la voz.
 
 くるみ「沙紀さん……本当はルナビーチに来るつもりはなかったみたいなの」%K%P
 Truth is, it seems Saki-san... had no intention of coming to Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La verdad es que... parece que Saki-san no tenía ninguna intención de venir a Lunabeach.
 
 誠「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 くるみ「それで、お兄ちゃんが来る前……って言っても４時ぐらいだけど……」%K%P
 And then, before you came, Onii-chan... Kurumi thinks it was just about 4:00.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces, antes de que llegaras, Onii-chan... Kurumi cree que eran como las 4:00...
 
 くるみ「お姉ちゃんが、沙紀さんの別荘に行って、なんとか説得して……」%K%P
 Onee-chan went to Saki-san's summer house, and managed to persuade her somehow...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Onee-chan fue a la casa de veraneo de Saki-san y, no se sabe cómo, la convenció...
 
 誠「で、沙紀を連れて来た、と……」%K%P
 So she brought Saki along...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y así la trajo...
 
 くるみ「そういうこと。ほら、お姉ちゃんって、そういうの得意でしょ？」%K%P
 That's right. See, that's Onee-chan's specialty, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso. Ya sabes que esas cosas a Onee-chan se le dan muy bien, ¿no?
 
 誠「……じゃあ沙紀は、もうすっかり機嫌を直したってことか？」%K%P
 ... Then does that mean that completely put Saki in a good mood?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Entonces, ¿a Saki ya se le pasó del todo el mal humor?
 
 くるみ「う〜ん……それはどうかなぁ……。%Nそこまではいってないと思うけど……」%K%P
 Hmm... Kurumi wonders about that... Kurumi doesn't think she would go as far as to say that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Quién sabe... Kurumi no cree que hayan llegado a tanto...
 
 （まぁ……そりゃそうだよな……）%K%P
 (Well... that's a given...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Bueno... es normal...)
 
 いづみさんがどうやって沙紀を説得したのかはわからないが、今日の遙との言い争いを見た限りでは、そう簡単に沙紀が機嫌を直すとは思えない。%K%P
 I don't know how Izumi-san managed to persuade Saki. Given that she quarreled with Haruka today, it would have taken a miracle to cheer her up so much.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé cómo la convenció Izumi-san. Después de la pelea de hoy con Haruka, haría falta un milagro para que se le pasara así, sin más.
 
 くるみ「あっ……別にこれと言って、理由があるってわけじゃないんだけど……」%K%P
 Ah... it's not like Kurumi can tell if she feels that way or not...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... No es que Kurumi lo sepa seguro...
 
 くるみ「ただくるみには……そう思えちゃうんだよ%Nねぇ……なんとなく……」%K%P
 It's just what Kurumi... happens to... think...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es solo que... a Kurumi... le da esa impresión...
 
 誠「ふーん……なるほど」%K%P
 Hmm... I see.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Ya veo.
 
 誠「ありがとな、くるみ！」%K%P
 Thank you, Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Gracias, Kurumi!
 
 そう言って、オレはくるみの頭を撫でてやった。%K%P
 I pat her on the head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le acaricio la cabeza.
 
 沙紀と遙の嬉しそうな顔……。%K%N
 Saki and Haruka's happy faces...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las caras felices de Saki y Haruka...
 
 さっきあれだけのことがあったのに、２人が嬉しそうにしているのはどういうことだ？%K%P
 How are they both so happy when they fought mere hours ago?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cómo pueden estar tan contentas, si hace apenas unas horas se estaban peleando?
 
 誠「くるみ、くるみ……ちょっと……」%K%P
 Kurumi, Kurumi... come here...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi, Kurumi... ven un momento...
 
 くるみ「ん？　な〜に？」%K%P
 Hmm? What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Mm? ¿Qué?
 
 他のみんなが会話に夢中になっているのを見計らって、オレはくるみをさり気な〜く隅っこの方に呼び出した。%K%P
 When everyone else becomes engrossed in conversation with each other, I pick that time to casually call Kurumi over towards a nook.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando los demás están distraídos charlando, llamo a Kurumi a un rincón, como quien no quiere la cosa.
 
 誠「つかぬことを聞くけど……」%K%P
 This may be an abrupt question, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdona que te lo pregunte así, de repente, pero...
 
 くるみ「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 誠「沙紀と遙って、最初から、あんな感じだったっけ？」%K%P
 Have Saki and Haruka been in this mood since the beginning?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Saki y Haruka estuvieron así desde el principio?
 
 オレは、輪になっているみんなの方にチラッと視線を向けた。%K%P
 I quickly glance towards the circle of people that has now formed by the plate.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro de reojo a los demás, que están en círculo alrededor de la plancha.
 
 くるみ「あっ、そっかぁ……。%Nお兄ちゃん、知らないんだぁ……」%K%P
 Oh, that's right... Onii-chan, you don't know...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, claro... Tú no lo sabes, Onii-chan...
 
 誠「なんか、あったのか？」%K%P
 Did something happen?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Pasó algo?
 
 くるみ「うん。あのね？」%K%P
 Yeah. Guess what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. ¿Sabes qué?
 
 くるみは声をひそめて話し始めた。%K%P
 When she says that, Kurumi suddenly begins to whisper.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y, al decirlo, Kurumi baja de repente la voz.
 
 その話によると、どうやら沙紀は、最初ルナビーチに来るつもりはなかったようだ。%K%P
 According to her, Saki originally had no intention of coming to Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Según me cuenta, Saki no tenía ninguna intención de venir a Lunabeach.
 
 そこで億彦が、沙紀をなだめ、なんとか説得して連れて来たらしい。%K%P
 But then Okuhiko managed to calm her down, and persuaded her to come along with him.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero Okuhiko la calmó, y consiguió convencerla de que viniera con él.
 
 （あの沙紀を説得するとは……）%K%P
 (Okuhiko actually managed to persuade Saki...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Conque Okuhiko logró convencer a Saki...)
 
 （億彦もなかなかやるもんだ……）%K%P
 (Damn, he's good...!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Vaya, sí que es bueno...)
 
 オレは少しだけ感心した。%K%P
 I feel a bit of admiration.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo admiro un poquito.
 
 誠「……だけど遙の方は、それでＯＫだったのか？」%K%P
 ... But is Haruka okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Pero ¿y Haruka? ¿Está bien?
 
 くるみ「うん。遙さんは、あんまり気にしてないみたいだったよ？」%K%P
 Yeah. It seems you don't have to worry much about Haruka-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Parece que Haruka-san no le da mucha importancia.
 
 （遙は……気にしてない？）%K%P
 (Don't worry... about Haruka?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Haruka... no le da importancia?)
 
 誠「じゃあ……まさかとは思うけど……２人は仲直りした、とか？」%K%P
 Then... are you saying that... those two have made peace?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces... ¿me estás diciendo que... ya hicieron las paces?
 
 くるみ「う〜ん……それはどうかなぁ……。%Nそこまではいってないと思うけど……」%K%P
 Hmm... Kurumi wonders about that... Kurumi doesn't think she would go as far as to say that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Quién sabe... Kurumi no cree que hayan llegado a tanto...
 
 くるみ「なんだかんだ言っても、沙紀さんの方は、やっぱりちょっと引っかかってるみたいだし……」%K%P
 To put it some way or another, at the very least, Saki does seem a little bothered by it all after all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Digan lo que digan, parece que a Saki-san todavía le molesta un poco...
 
 （まあ、そうだろうな……）%K%P
 (Well, that's probably true...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Sí, seguro que es verdad...)
 
 今日の展望公園での言い争いを見た限りでは、そう簡単に２人が仲直りするとは思えない。%K%P
 Given that she quarreled with Haruka today at Viewpoint Park, it would have taken a miracle to cheer her up so much.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Después de la pelea de hoy con Haruka en el Parque Mirador, haría falta un milagro para que se le pasara así, sin más.
 
 くるみ「あっ……別にこれと言って、理由があるってわけじゃないんだけど……」%K%P
 Ah... it's not like Kurumi can tell if she feels that way or not...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... No es que Kurumi lo sepa seguro...
 
 くるみ「ただくるみには……そう思えちゃうんだよ%Nねぇ……なんとなく……」%K%P
 It's just what Kurumi... happens to... think...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es solo que... a Kurumi... le da esa impresión...
 
 誠「ふーん……なるほど」%K%P
 Hmm... I see.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Ya veo.
 
 誠「ありがとな、くるみ！」%K%P
 Thank you, Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Gracias, Kurumi!
 
 そう言って、オレはくるみの頭を撫でてやった。%K%P
 I pat her on the head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le acaricio la cabeza.
 
 沙紀と遙の嬉しそうな顔……。%K%N
 Saki and Haruka's happy faces...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las caras felices de Saki y Haruka...
 
 昨日あれだけのことがあったのに、２人が嬉しそうにしているのはどういうことだ？%K%P
 Why do they seem so happy, even though they fought only yesterday?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cómo pueden estar tan contentas, si ayer mismo se pelearon?
 
 誠「くるみ、くるみ……ちょっと……」%K%P
 Kurumi, Kurumi... come here...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi, Kurumi... ven un momento...
 
 くるみ「ん？　な〜に？」%K%P
 Hmm? What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Mm? ¿Qué?
 
 他のみんなが会話に夢中になっているのを見計らって、オレはくるみをさり気な〜く隅っこの方に呼び出した。%K%P
 When everyone else becomes engrossed in conversation with each other, I pick that time to casually call Kurumi over towards a nook.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando los demás están distraídos charlando, llamo a Kurumi a un rincón, como quien no quiere la cosa.
 
 誠「つかぬことを聞くけど……」%K%P
 This may be an abrupt question, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdona que te lo pregunte así, de repente, pero...
 
 くるみ「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 誠「沙紀と遙って、最初から、あんな感じだったっけ？」%K%P
 Have Saki and Haruka been in this mood since the beginning?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Saki y Haruka estuvieron así desde el principio?
 
 オレは、輪になっているみんなの方にチラッと視線を向けた。%K%P
 I quickly glance towards the circle of people that has now formed by the plate.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro de reojo a los demás, que están en círculo alrededor de la plancha.
 
 くるみ「あっ、そっかぁ……。%Nお兄ちゃん、知らないんだぁ……」%K%P
 Oh, that's right... Onii-chan, you don't know...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, claro... Tú no lo sabes, Onii-chan...
 
 誠「なんか、あったのか？」%K%P
 Did something happen?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Pasó algo?
 
 くるみ「うん。あのね？」%K%P
 Yeah. Guess what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. ¿Sabes qué?
 
 くるみは声をひそめて話し始めた。%K%P
 When she says that, Kurumi suddenly begins to whisper.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y, al decirlo, Kurumi baja de repente la voz.
 
 その話によると、どうやら沙紀は、最初ルナビーチに来るつもりはなかったようだ。%K%P
 According to her, Saki originally had no intention of coming to Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Según me cuenta, Saki no tenía ninguna intención de venir a Lunabeach.
 
 そこで億彦が、沙紀をなだめ、なんとか説得して連れて来たらしい。%K%P
 But then Okuhiko managed to calm her down, and persuaded her to come along with him.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero Okuhiko la calmó, y consiguió convencerla de que viniera con él.
 
 （あの沙紀を説得するとは……）%K%P
 (Okuhiko actually managed to persuade Saki...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Conque Okuhiko logró convencer a Saki...)
 
 （億彦もなかなかやるもんだ……）%K%P
 (Damn, he's good...!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Vaya, sí que es bueno...)
 
 オレは少しだけ感心した。%K%P
 I feel a bit of admiration.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo admiro un poquito.
 
 誠「……だけど遙の方は、それでＯＫだったのか？」%K%P
 ... But is Haruka okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Pero ¿y Haruka? ¿Está bien?
 
 くるみ「うん。遙さんは、あんまり気にしてないみたいだったよ？」%K%P
 Yeah. It seems you don't have to worry much about Haruka-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Parece que Haruka-san no le da mucha importancia.
 
 誠「じゃあ、２人は仲直り、したのかな？」%K%P
 Then those two have made peace?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, ¿ya hicieron las paces?
 
 くるみ「う〜ん……それはどうかなぁ……。%Nそこまではいってないと思うけど……」%K%P
 Hmm... Kurumi wonders about that... Kurumi doesn't think she would go as far as to say that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Quién sabe... Kurumi no cree que hayan llegado a tanto...
 
 くるみ「なんだかんだ言っても、沙紀さんの方は、やっぱりちょっと引っかかってるみたいだし……」%K%P
 Saki-san does seem to be a little upset...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que a Saki-san todavía le molesta un poco...
 
 誠「そうなのか？」%K%P
 Really?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿De verdad?
 
 くるみ「あっ……別にこれと言って、理由があるってわけじゃないんだけど……」%K%P
 Ah... it's not like Kurumi can tell if she feels that way or not...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... No es que Kurumi lo sepa seguro...
 
 くるみ「ただくるみには……そう思えちゃうんだよ%Nねぇ……なんとなく……」%K%P
 It's just what Kurumi... happens to... think...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es solo que... a Kurumi... le da esa impresión...
 
 誠「ふーん……なるほど」%K%P
 Hmm... I see.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Ya veo.
 
 誠「ありがとな、くるみ！」%K%P
 Thank you, Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Gracias, Kurumi!
 
 そう言って、オレはくるみの頭を撫でてやった。%K%P
 I pat her on the head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le acaricio la cabeza.
 
 再びみんなの輪の中に戻る。%K%P
 I go back into the circle with everyone.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vuelvo al círculo con los demás.
 
 言われてみると、確かに沙紀の表情には、何か納得のいかない思いを抱いているような、そんな陰りが見て取れる。%K%P
 Now that Kurumi's mentioned it, it's easy to tell by Saki's expression that there's definitely something bothering her about this whole situation.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora que Kurumi me lo dijo, se le nota en la cara: hay algo en todo esto que a Saki no la convence.
 
 それは、言われてみなければ気づかないほど、微妙な陰りだったのだけれど……。%K%P
 If Kurumi hadn't told me, I wouldn't have noticed it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si Kurumi no me hubiera dicho nada, ni me habría dado cuenta...
 
 すると、ふいに遙が口を開いた……。%K%P
 Just then, Haruka suddenly speaks...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y, de repente, Haruka habla...
 
 遙「これ……」%K%P
 This...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miren...
 
 そう言って遙が掲げたものは、どこかで拾ってきたような、薄汚れた透明のビニール袋だった。%K%P
 Haruka dangles a slightly dirty, clear plastic bag in front of her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka levanta una bolsa de plástico transparente, un poco sucia.
 
 中には、何やらウヨウヨと蠢く小さな生き物がびっしりと詰め込まれている。%K%P
 Inside is a wriggling group of small, living creatures, closely packed and jammed in the bag.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Adentro se retuerce un montón de criaturitas, todas apretujadas.
 
 みんなは口をポカ〜ンと開けて、絶句していた……。%K%P
 Everyone's jaws drop...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todos nos quedamos con la boca abierta...
 
 誠「な、なんだよ、それ……？」%K%P
 Wh-What are those...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Q-Qué es eso...?
 
 オレは思い切って聞いてみた。%K%P
 Resolving myself, I decide to try asking her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me decido a preguntarle.
 
 遙「フナムシ」%K%P
 Sea roaches.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cucarachas de mar.
 
 あっさりと答える遙。%K%P
 Haruka quickly answers.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...contesta Haruka, como si nada.
 
 億彦「そ、そ、そ、それを、ど、どうするつもりなんだい、遙ちゃん？」%K%P
 Wh-Wh-Wh-What d-do you intend to do with them, Haruka-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Q-Q-Q-Qué p-piensas hacer con eso, Haruka-chan?
 
 すると返ってきた答は……%K%P
 Soon enough, she responds with...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y la respuesta es...
 
 遙「食べるの」%K%P
 Eat them.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Comérmelas.
 
 億彦「…………え？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 優夏「…………え？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 いづみ「…………え？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 沙紀「…………え？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 誠「…………ええっ！？」%K%P
 ... Huuuh!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡¿Eeeeh?!
 
 くるみ「……だけど、意外と美味しいかもよ？」%K%P
 ... But they might be surprisingly tasty!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡...A lo mejor están riquísimas!
 
 くるみがポツリとつぶやいた。%K%P
 Kurumi mutters this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...murmura Kurumi.
 
 沙紀「お、美味しいわけないでしょ、そんなもの！」%K%P
 Th-There's no way something like that would be good!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡E-Es imposible que eso esté rico!
 
 遙「……焼いてみよ？」%K%P
 ... Shall I try grilling them?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Las aso?
 
 沙紀「ちょっとあんた、人の話聞いてるの！？」%K%P
 Hey, listen to what people are saying, dammit!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, escucha lo que te dicen!
 
 くるみ「焼こぉ、焼こぉ、フナムシ焼こぉ♪」%K%P
 Grill them, grill them, grill the sea roaches♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Que las ase, que las ase, que ase las cucarachas de mar!♪
 
 沙紀「焼かないの！」%K%P
 Don't grill them!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No las ases!
 
 完全に２人のペースだ……。%K%P
 Haruka ignores her pleas...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka no le hace ni caso...
 
 そんなことを言ってる間にも、遙は黙々と、結わいたビニールの口をほどこうとしていた。%K%P
 As Saki protests, Haruka has almost finished opening the plastic bag.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mientras Saki protesta, Haruka casi ha terminado de abrir la bolsa.
 
 いづみ「ちょっと遙ちゃん……？」%K%P
 Hold on, Haruka-chan..?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un momento, ¿Haruka-chan...?
 
 優夏「やめなさい、遙！」%K%P
 Stop it, Haruka!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Para, Haruka!
 
 優夏が手を伸ばし、遙の手からビニール袋を奪おうとする。%K%P
 Yuka reaches her arm out, and tries to snatch the plastic bag out of Haruka's hands.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka estira el brazo para quitarle la bolsa.
 
 ──と、その瞬間だった！%K%P
 And in that instant!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Y en ese instante...!
 
 ビニールの口がガバッと開き、フナムシの大群が飛び散ったのだ。%K%P
 The opening to the plastic bag opens up, and the large group of sea roaches scatter.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La bolsa se abre y las cucarachas de mar salen corriendo en todas direcciones.
 
 億彦「ぐわぁーーーっ！！！」%K%P
 GUWAAAAAAA!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡UAAAAAAAH!!!
 
 最も大きな声をあげたのは億彦だった。%K%P
 Okuhiko screams in an extremely loud voice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El que más grita es Okuhiko.
 
 慌てふためく一同……超速で四方八方へと逃げ出していく。%K%P
 We all panic, and begin to frantically run away.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todos salimos corriendo, muertos de pánico.
 
 クモの子を散らすようとは、まさにこのことだ。%K%N
 We're like spiders running away from a fire.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parecemos hormigas a las que les pisaron el hormiguero.
 
 飛び散ったフナムシは、運よく鉄板の上には乗らず、砂浜の上を右往左往しながら……%K%P
 Fortunately, none of the sea roaches land on top of the iron plate as they scatter away...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por suerte, ninguna cae en la plancha; se van cada una por su lado...
 
 ……やがて、岩場の方へと消えて行った。%K%P
 ... And before long, they've all disappeared in the direction of the rocks.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...y, al rato, desaparecen entre las rocas.
 
 誠「おーい、もう大丈夫だぞぉ！」%K%P
 Heeey, it's all right now!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oigaaan, ya pasó!
 
 オレの声を聞いて、みんなは恐る恐る戻って来た。%K%P
 When they hear my voice, everyone timidly comes back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al oír mi voz, todos van volviendo con cautela.
 
 優夏「もう！　遙！？　くるみちゃん！？」%K%P
 Sheesh! Haruka!? Kurumi-chan!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ay, de verdad! ¡¿Haruka?! ¡¿Kurumi-chan?!
 
 優夏が戻って来るなり一喝する。%K%P
 As soon as Yuka comes back, she cries in a thunderous voice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En cuanto vuelve, Yuka las regaña con voz de trueno.
 
 遙「だって……」%K%P
 But...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero...
 
 くるみ「……食べたかったんだもん」%K%P
 ... We wanted to eat them.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Queríamos comérnoslas.
 
 遙とくるみは、しゅんと肩を落としていた……。%K%P
 Haruka and Kurumi slump their shoulders in disappointment...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka y Kurumi dejan caer los hombros, decepcionadas...
 
 あれから１時間以上が経った。%K%N
 About an hour has passed since then.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ha pasado como una hora.
 
 宴もたけなわ、と言ったところか？%K%P
 I guess you could say the party's in full swing?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Se podría decir que la fiesta está en su mejor momento?
 
 あのフナムシ事件は、かえってみんなの心をヒートアップさせたようだった。%K%P
 On contrary to what you'd expect, it seems that sea roach incident only caused everyone's hearts to become heated up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo de las cucarachas de mar, en vez de enfriar los ánimos, los calentó.
 
 いい意味でのヒートアップ──つまり、さっきよりもますます活気が出てきたということだ。%K%P
 I mean “heated up” in a good way—in other words, it's even livelier than before.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Calentar” en el buen sentido, o sea: hay todavía más ambiente que antes.
 
 お互いに、茶化したり、おどけてみたりの和やかな雰囲気。%K%P
 Everything is calm as we fool around and poke fun at each other.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hacemos tonterías, nos tomamos el pelo... Todo es de lo más apacible.
 
 いや、和やかな、という表現を遥かに超えて、やかましいぐらいの大騒ぎだ。%K%P
 No, calling it “calm” is too much of a stretch, as there's still a noisy clamor about.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, “apacible” es mucho decir: hay un alboroto tremendo.
 
 特に……%K優夏。%K%P
 Particularly from... Yuka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sobre todo por parte de... Yuka.
 
 優夏「プッハーッ！　やっぱバーベキューにはビールれしょ？　ね？　ね？」%K%P
 Phaaa! Beer goshe well wif barbecuesh, doeshen't it? Right? Right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Paaah! ¡Con la barbacoa, lo mejor esh la cervesha! ¿Verdad? ¿Verdad?
 
 彼女にとっては、小一時間もあれば、出来上がるのには十分だった。%K%P
 To her, one short hour must be more than enough time to get plastered.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A ella le basta y le sobra con una horita para ponerse así.
 
 優夏「くるみたんも、のむ？」%K%P
 Kurumi-tan, yuu want a drink?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi-tan, ¿quieresh un trago?
 
 言いながら、オレンジジュースの入った%Nくるみの紙コップに、ビールを注ごうとする優夏。%K%P
 As she says this, she takes Kurumi's paper cup filled with orange juice and tries to pour in beer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y se pone a echarle cerveza en el vaso, que todavía tiene jugo de naranja.
 
 誠「おいおい、未成年に勧めるなよ！」%K%P
 Hey, hey, don't encourage minors!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, oye, no les des alcohol a los menores!
 
 優夏「もう、かたいこといっちゃってぇ〜」%K%P
 Sheesh, yer shou shtiff.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay, qué aburrido eresh.
 
 優夏「のみがたらないんらないれすか？　まこったん？」%K%P
 Yuu haven't had enuff to drink yet, have yuu, Mako-tan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tú bebishte muy poco todavía, ¿no, Mako-tan?
 
 今度はオレの方に、ビールの缶を向ける。%K%P
 This time, she thrusts a beer can towards me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora me pone delante una lata de cerveza.
 
 （ったく、優夏に酒は禁物だな）%K%P
 (Geez, Yuka should be banned from alcohol...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Caray, a Yuka habría que prohibirle el alcohol...)
 
 （ちゃんと監視しとくべきだった……）%K%P
 (I should've kept a close eye on her...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Tendría que haberla vigilado mejor...)
 
 誠「はぁ……」%K%P
 Haah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Uf...
 
 いつの間にか、ため息が出ていた。%K%P
 I release a weary sigh.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se me escapa un suspiro de cansancio.
 
 優夏「あっ、ま〜たそうやってすぐしぼむぅぅぅ」%K%P
 Ahh, if yer like dat, yer gonna widder away shooooooon.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aaah, shi te ponesh ashí, te vash a marchitaaaar.
 
 優夏「あんたはシイタケかっつーの！」%K%P
 Yuu'll bee like a shiitake!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Te vash a quedar como un shiitake!
 
 億彦「だっはっはっはっは♪　シイタケはいいね、%N優夏ちゃん？」%K%P
 Dahahahaha♪ Aren't shiitakes nice, Yuka-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ja ja ja ja ja!♪ ¡Lo del shiitake está muy bueno, Yuka-chan!
 
 億彦に笑われたせいで、何だか腹が立ってきた。%K%P
 Thanks to Okuhiko's laugh, I'm kind of pissed off.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Que se ría Okuhiko me pone de mal humor.
 
 その腹立たしさをまぎらわそうと、焼けた牛肉に箸を伸ばすオレ。%K%P
 In an attempt to sway off my irritation, I reach my chopsticks out for a grilled piece of beef.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para que se me pase, estiro los palillos hacia un trozo de carne asada.
 
 ところがその際、誤って手を滑らし、箸を鉄板の上に落っことしてしまった。%K%P
 But just as I'm on the verge of grabbing it, my hand slips accidentally, and the chopsticks fall on top of the iron plate.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, justo cuando voy a tomarlo, se me resbala la mano y los palillos caen en la plancha.
 
 くるみ「もう、お兄ちゃん、酔っ払ってるんじゃないのぉ？」%K%P
 Geez, Onii-chan, you sure you're not drunk?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay, Onii-chan, ¿no será que estás borracho?
 
 酔っ払ってる？%K%N
 Drunk?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Borracho?
 
 ……うーん……確かにそうかもな。%K%N
 ... Hmm... that's certainly possible.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Mmm... Puede que sí.
 
 コップを倒したり、箸を落としたりするのは、酔ってきた兆候だ。%K%P
 Doing things such as knocking over cups and dropping my chopsticks are signs that I could be drunk.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Volcar vasos, dejar caer los palillos... Son señales de que uno está borracho.
 
 （もう少し自制しなくちゃな……）%K%P
 (I need to show a little more self-control...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Tengo que controlarme un poco más...)
 
 そんなことを思いながら……%K%N
 While I'm thinking this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso pienso...
 
 ……しかし何を血迷ったか、オレはいきなり、素手で鉄板の上の箸をつかもうとしてしまった。%K%P
 ... I seem to have lost my mind, as I suddenly try to grab my chopsticks off the iron plate with my bare hands.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...pero no sé en qué tengo la cabeza, porque de pronto voy a sacar los palillos de la plancha con la mano.
 
 誠「あっち！！」%K%P
 HOT!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡QUEMA!!
 
 慌てて手を離すオレ。%K%P
 I frantically jerk my hand away.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aparto la mano a toda prisa.
 
 くるみ「キャハハハッ♪　しょうがないなぁ、もう……くるみが取ってあげるよぉ♪」%K%P
 Kyahahaha♪ Geez, you're so helpless... Kurumi will get them for you♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kya ja ja ja!♪ Ay, qué desastre eres... Ahora te los saca Kurumi.♪
 
 くるみは自分の箸を使って、%Nオレの箸を取ってくれた。%K%P
 Kurumi picks up my chopsticks using her own.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi recoge mis palillos con los suyos.
 
 すると……%K%P
 Just then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo entonces...
 
 優夏「あっ！！」%K%P
 Ahh!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Ah!!
 
 ……突然、優夏が身を乗り出すようにして、軽い火傷を負ったオレの手の平をビシッと指差した。%K%P
 ... Suddenly, Yuka tries to bend herself forward, and points at my lightly burnt hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...De repente, Yuka se inclina hacia adelante y señala mi mano, un poco quemada.
 
 それも人差し指と中指、２本の指を使って……。%K%P
 She points at me using her middle and index fingers...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La señala con dos dedos, el índice y el del medio...
 
 優夏「わたくし、たったいま、ものすごいことにきづいてしまいましたっ！」%K%P
 Eye have jusht come up wif shomefing amashin'!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡She me acaba de ocurrir algo increíble!
 
 くるみ「……えっ？」%K%P
 ... Huh?!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡¿Eh?!
 
 優夏「焼けた石原は、シイタケや！」%K%P
 Whaa doo yuu call a burnt Ishihara?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cómo she llama un Ishihara quemado?
 
 くるみ「……へっ？」%K%P
 ... What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Qué?
 
 優夏「かいぶんよ、か・い・ぶ・ん！」%K%P
 Ish a joke, a joke!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Esh un chishte, un chishte!
 
 優夏「『やけたいしはらはシイタケや』……ぎゃくからよんれも『やケタイシはらはしいたけや』」%K%P
 Whaa doo yuu call a burnt Ishihara? An ‘Ishiitakehara’!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cómo she llama un Ishihara quemado? ¡‘Ishiitakehara’!
 
 くるみ「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「……ま、またかよ……」%K%P
 ... Th-That's pretty weak...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...E-Eso estuvo malísimo...
 
 くるみ「う〜ん……優夏さん、それ、ちょっとイマイチかも」%K%P
 Hmm... Yuka-san, sorry, but it's not really that funny.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Perdón, Yuka-san, pero no tiene mucha gracia.
 
 優夏「ええーっ！　ウソォー！%Nけっこうじしんあったのにぃー！　ぶぅ……」%K%P
 Huuuuh! Yer kiddin'! Even dough I fought it wash radder clever! Boo...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Eeeh?! ¡No puede sher! ¡Con lo ingeniosho que me parecía! Buuu...
 
 ぶぅたれている……。%K%P
 She's booing again...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y se queda refunfuñando...
 
 まあ、オレ的にはとりあえず安心した。%K%N
 Well, for the time being, I'm relieved.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, por ahora respiro tranquilo.
 
 優夏＆くるみの最強タッグが組まれると、後々かなり厄介だからな。%K%P
 If Yuka and Kurumi were in perfect synch, then I'd fear for the future of this planet.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si Yuka y Kurumi formaran equipo, temería por el futuro del planeta.
 
 優夏「う〜〜〜〜〜〜〜ん」%K%P
 Hmmm〜〜〜〜〜〜〜mmmm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmmm〜〜〜〜〜〜〜mmmm.
 
 優夏「なら、こういうのはどう？」%K%P
 Den haush dish?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y qué tal eshto?
 
 瞳を輝かせる優夏。%K%P
 Yuka's eyes sparkle.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A Yuka le brillan los ojos.
 
 ──と、その時！%K%P
 —And at that time!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Y en ese momento...!
 
 今度は沙紀がヘマをやらかした。%K%N
 This time, Saki's the one who commits a blunder.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora es Saki la que mete la pata.
 
 右手に持っていた紙コップを左手に持ち替えようとした拍子に、手を滑らせてしまったのだ。%K%P
 The instant she tries to transfer the paper cup in her right hand to her left hand, her hand slips.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al pasarse el vaso de la mano derecha a la izquierda, se le resbala.
 
 そして、その最大かつ唯一の犠牲者となったのは、隣に立っていた優夏だった。%K%P
 Her beer splashes all over Yuka, who was standing right next to her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y la cerveza le cae encima a Yuka, que está justo a su lado.
 
 胸元から下の部分……ほぼ全身に、大量のビールを浴びている。%K%P
 From her chest to her lower sections... almost her entire body has been soaked by a large amount of beer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Del pecho para abajo... casi toda ella queda empapada de cerveza.
 
 優夏「……ちょ、ちょっと、さきぃぃぃ……」%K%P
 ... H-Hey, Shakiiiiii...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...O-Oye, Shakiiiiii...
 
 沙紀「……ご、ごめん」%K%P
 ... S-Sorry.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...P-Perdón.
 
 あたりは水を打ったような静けさだった。%K%P
 Everyone becomes completely silent.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todos se quedan callados.
 
 億彦「だけど、これぞまさに『水もしたたるいい女』じゃないか？」%K%P
 But I guess you could say she's ‘soaking up the beer’, right? That's not much of a difference.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, por dentro ya estaba ‘empapada de cerveza’, ¿no? Ahora también lo está por fuera.
 
 億彦が余計なことを言う。%K%N
 Okuhiko makes an unnecessary joke.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...dice Okuhiko, que podría haberse callado.
 
 それを聞いた沙紀は……%K%P
 When Saki hears that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al oírlo, Saki...
 
 沙紀「ふふっ」%K%P
 Hee hee...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ji ji...
 
 ……含み笑いをした。%K%P
 ... She giggles.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...se ríe por lo bajo.
 
 優夏「もう、笑いごとじゃないよぉ」%K%P
 Geesh, dish ish no laffin' matter!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ay, eshto no tiene ninguna grashia!
 
 沙紀「……ほんとに、ごめん」%K%P
 ... Really, I'm sorry.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...De verdad, perdón.
 
 沙紀「だって億彦くんが、ふふっ、変なこと…言うから……」%K%P
 It's just what Okuhiko-kun, hee hee, said was... kinda true...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que Okuhiko-kun, ji ji, dice unas cosas...
 
 ──言ったとたん、さっきとは別の方角から何かが飛んだ！%K%P
 —The instant she says this, something comes flying from a different direction!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Nada más decirlo, algo sale volando desde otra dirección!
 
 オレンジ色の液体……ジュースだ。%K%N
 It's an orange colored liquid... juice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un líquido naranja... Es jugo.
 
 そのオレンジジュースは、まるで個体のように真っ直ぐ飛んで、沙紀に直撃していた。%K%P
 That orange juice flies straight as if it were a living being, landing a direct hit on Saki.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El jugo vuela en línea recta, como si tuviera vida propia, y le da de lleno a Saki.
 
 それが発射された方角を一斉に見る一同……。%K%P
 We all simultaneously look in the direction of where the juice was thrown...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todos miramos a la vez hacia el lugar de donde vino...
 
 そこには、空になった紙コップを手にした遙の姿があった。%K%P
 Standing there is Haruka, holding an empty paper cup.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahí está Haruka, con un vaso de papel vacío en la mano.
 
 沙紀「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 沙紀は、何が起こったのか分からない、といった感じで茫然としている。%K%P
 Saki seems bewildered, as if she doesn't fully understand what just happened.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki está aturdida, como si no entendiera lo que acaba de pasar.
 
 遙「悪いと思って……ないみたいだったから」%K%P
 You don't seem... to feel bad about what you did.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que no parecía... que lo sintieras.
 
 沙紀「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 遙「同じことしてあげないと……分からないんじゃないかと、思ったから」%K%P
 I didn't think you'd understand... unless the same thing was done to you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pensé que no lo ibas a entender... si no te hacían lo mismo.
 
 沙紀「な……な……なにすんのよ！」%K%P
 Wh... Wh... What the hell's your problem!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Q... Qu... Qué diablos te pasa?!
 
 沙紀「悪いと思ってたわよ！%Nだから何度も何度も謝ったじゃない！」%K%P
 I did feel bad! That's why I apologized countless times!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Claro que lo sentía! ¡Por eso me disculpé incontables veces!
 
 遙「謝ってない……２回しか」%K%P
 Only apologizing twice... is hardly what you'd call ‘countless’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Disculparse solo dos veces... no es precisamente ‘incontables’.
 
 沙紀「２回も謝れば十分でしょ！%Nこんなみっともない酔っ払いに！」%K%P
 Twice is enough for this shameful drunkard, right?!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Con esta borracha sinvergüenza, dos veces son más que suficientes!
 
 優夏「みっともない酔っ払い！？」%K%P
 Shameful drunkahd!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Borrasha shinvergüensha?!
 
 優夏「酔っ払いはそっちでしょ！？　そうじゃなきゃビールなんかこぼしたりするわけないんだから！」%K%P
 Aren't yuu de drunk wan here!? If yuu weren't, den dere'sh nah wei yuu would have shpilled beer over me!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡La borracha eresh tú! ¡Shi no, no me habríash echado la cervesha enshima!
 
 優夏「それとも、わざとやったって言うの！」%K%P
 Or ah yuu shayin' yuu did it on purposhe!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿O me vash a deshir que lo hishishte a propóshito?!
 
 沙紀「わざとそんなことする人がどこにいるのよ！？」%K%P
 What kind of person would do that on purpose!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Quién va a hacer algo así a propósito?!
 
 沙紀「そうよ！　人間だったらそんなこと、故意にやったりしないのよ！」%K%P
 That's right! If you're a ‘human’, then you'd never do something like that on purpose!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Eso es! ¡Un ‘humano’ nunca haría una cosa así a propósito!
 
 沙紀「クローンっていう人種は、どうやら違うみたいだけどね！」%K%P
 But somehow, it seems that ‘clones’ are different in that regard, aren't they!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pero, por lo visto, los ‘clones’ son diferentes!, ¿verdad?
 
 すると……%K%P
 Just then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo entonces...
 
 いづみ「いい加減にしなさいっ！！！」%K%P
 ENOUGH!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡YA BASTA!!!
 
 ……遂に見かねたいづみさんが、大声をはりあげた。あの穏和ないづみさんが、だ。%K%N
 ... Finally, Izumi-san raises her voice, unable to watch any longer. That same gentle Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Al final, Izumi-san no puede más y alza la voz. Izumi-san, siempre tan dulce.
 
 そのひと言で、あたりに再び静寂が訪れた……。%K%P
 Her roar immediately shuts us up...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con ese grito nos callamos todos al instante...
 
 いづみ「もうみんな大人なんだから、そんな下らないことでケンカしないの！」%K%P
 You're all adults here, so don't fight over such a trivial thing!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ya son todos adultos! ¡No se peleen por una tontería así!
 
 例の３人は、さすがにいづみさんには%N刃向うことができないと見えて、%Nぐっと押し黙ったまま下を向いてしまった。%K%P
 The three of them are overwhelmed and can't face Izumi-san's deathly glare, staying firmly silent while staring at the ground.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ninguna de las tres puede con la mirada fulminante de Izumi-san. Se quedan calladas, con la vista clavada en el suelo.
 
 嫌な空気が流れる……。%K%N
 This is really awkward...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué ambiente tan incómodo...
 
 第三者のオレでさえ逃げ出したくなるような、ぎこちない空気だ。%K%P
 Even though I'm a third party, I really want to run away...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo no tengo nada que ver, pero me dan ganas de salir corriendo...
 
 いや、第三者だったからこそ、逃げ出したかったのかもしれない。%K%P
 No, I might want to run away exactly because I'm a third party.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, quizás me dan ganas justamente porque no tengo nada que ver.
 
 そんな最悪の雰囲気の中……やがて沙紀は、こうつぶやいた。%K%P
 It couldn't possibly get any worse... Saki breaks the silence and mutters something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Peor no podría estar la cosa... Entonces Saki rompe el silencio y murmura:
 
 沙紀「とにかく……」%K%P
 Anyway...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En fin...
 
 沙紀「……私はもう帰るから」%K%P
 ... I'm going home now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...yo me voy a casa.
 
 足元に置いた自分のバッグを拾い上げる沙紀。%K%P
 Saki picks up her bag, which she'd placed at her feet.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki recoge el bolso que había dejado a sus pies.
 
 その弾みで、バッグの中から何かがこぼれ落ちた。%K%P
 She accidently drops something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y, al hacerlo, se le cae algo.
 
 砂の上を見る。%K%N
 I look on top of the sand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro en la arena.
 
 そこにあったのは、なんと、みんなで割り勘していづみさんに買って来てもらった…………『牛肉のパック』だった。%K%P
 Sprawled on the beach is the “Beef Bag”... the bag full of beef that we all paid Izumi-san to buy.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahí está el “paquete de carne”... la carne de res que pagamos entre todos y que le encargamos a Izumi-san.
 
 どうして沙紀が……？%K%P
 Why does Saki...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué la tiene Saki...?
 
 遙「そんなの盗んで……どうするつもり？」%K%P
 What are you planning to do... by stealing that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué piensas hacer... robándote eso?
 
 遙は何のためらいも見せずにそう言い放った。%K%P
 Haruka asks her this unfalteringly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...le suelta Haruka, sin vacilar.
 
 沙紀「盗んだんじゃないわよ！」%K%P
 I'm not stealing!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No me la estoy robando!
 
 遙「じゃあ……もらったんだ？」%K%P
 Then... you're taking it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces... ¿te la dieron?
 
 沙紀「……うるさいわね！　どうだっていいでしょ、そんなこと！」%K%P
 ... Shut up! It's not worth worrying over, is it!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡Cállate! ¡¿Y eso qué más da?!
 
 遙「よくないよ……」%K%P
 You can't do that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No da igual...
 
 遙「みんなでお金出して……買ったんだから」%K%P
 Because everyone chipped in... to buy this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que la compramos... entre todos.
 
 沙紀「もうっ、うるさいのよ、あんたイチイチ！！」%K%P
 Geez, shut your damn mouth, you bitch!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Ay, cierra la maldita boca, desgraciada!!
 
 沙紀「だったら警察にでもなんでも通報すれば！？」%K%P
 Then why don't you report me to the police!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pues denúnciame a la policía!
 
 沙紀「私は逃げも隠れもしないっ！　あの別荘にずっといるから！」%K%P
 I won't run or hide, because I'll always be in that summer house!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No voy a huir ni a esconderme! ¡Voy a estar siempre en esa casa de veraneo!
 
 沙紀は何かを断ち切るようにきゅっと振り向くと、砂を巻き上げながら坂道に向かって駆けて行ってしまった……。%K%P
 Saki turns around as if she's blocking something, and runs towards the hill road while kicking up sand...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki se da la vuelta, como cortando con todo, y se va corriendo cuesta arriba, levantando la arena...
 
 砂浜に残された牛肉が、まるでロウ細工の作り物のように見える。%K%P
 The beef left on the sandy beach looks artificial, like waxwork.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La carne tirada en la arena parece de mentira, como hecha de cera.
 
 鉄板の下の火は、今にも消えてしまいそうな程にほのかだ。%K%P
 The fire under the iron plate seems like it could go out any time now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El fuego de la plancha está a punto de apagarse.
 
 ……１分経っても、２分経っても、１０分経っても、誰ひとりとして口を開く者はいなかった。%K%P
 ... One minute, two minutes, and even ten minutes pass without a single person opening their mouths.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Pasa un minuto, pasan dos, pasan diez, y nadie abre la boca.
 
 どうしてこんなことになってしまったんだろう？%K%N
 Why did things turn out this way?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué tuvo que acabar así?
 
 ついさっきまで、あんなに楽しそうに笑いあっていたのに……。%K%P
 Just a few mere minutes ago, the air was covered with the sound of our happy laughter...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hace apenas unos minutos nos estábamos riendo todos, tan contentos...
 
 結局、やっぱり沙紀と遙は、例の一件を引きずっていたのだ。%K%P
 In the end, it seems the tension between Saki and Haruka really was still weighing heavily on their minds.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al final, lo que pasó entre Saki y Haruka les seguía pesando a las dos.
 
 （なんとかしなくちゃいけない……）%K%P
 (I need to do something...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Tengo que hacer algo...)
 
 （けれど、オレにいったい何ができる……？）%K%P
 (But what can I even do...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Pero ¿qué puedo hacer yo...?)
 
 そんなことを思いながら、オレはふと、遠くの岩陰へと視線を移した。%K%P
 As I think this, my gaze suddenly shifts towards the shadow of a distant rock.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mientras lo pienso, miro sin querer hacia una roca, a lo lejos.
 
 そこには、ひっそりとうずくまったくるみの姿が……。%K%P
 Over there, alone and filled with sadness, is Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahí, sola y muy triste, está Kurumi...
 
 彼女は今、小さな背中を丸めながら、肩を揺らして泣いている。%K%P
 Right now, she's curled up her small back while her shoulders shake as she cries.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está encogida, de espaldas, y le tiemblan los hombros. Está llorando.
 
 込み上げる鳴咽を懸命にこらえて……しくしく…しくしく…と……。%K%P
 She lets out the sobs that have been welling up inside of her... *Sob*, *sob*... *sob*, *sob*...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se le escapan los sollozos que intenta aguantar... *Sniff*, *sniff*... *Sniff*, *sniff*...
 
 オレには、くるみの悲しみが痛いほどよく分かった。%K%Nこんな醜い言い争いに、耐えられるような子じゃないのだ、くるみは……。%K%P
 I understand Kurumi's torment so well that it almost hurts.%K%NKurumi's the kind of kid who can't bear such an ugly argument like that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entiendo tan bien su tristeza que me duele.%K%NKurumi no es una chica que pueda soportar una pelea tan fea...
 
 駆け寄って慰めようかとも思ったが、かけるべき言葉が見つからなかった。%K%N
 I think of running up to her and comforting her, but I can't think of any words I should use to do so.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pienso en correr a consolarla, pero no encuentro las palabras.
 
 今は……そっとしておくしかない……。%K%P
 Right now... I have no choice but to stay silent...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora... lo único que puedo hacer es dejarla tranquila...
 
 絶え間無く打ち寄せる細波の音は、海の嘆きの音だった。%K%P
 The sound of the waves incessantly breaking on the shore is the sound of the sea's lamentations.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El rumor incesante de las olas es el lamento del mar.
 

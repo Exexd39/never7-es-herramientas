@@ -1,0 +1,474 @@
+# Correcciones de la revision final, tanda 1.
+# Formato: CAPITULO:bloque|texto nuevo
+# (texto sin acentos en mayusculas: la fuente no tiene esos glifos)
+#
+YL2D2_1:27|Aggh... yo no olvido eshto...
+YL2D2_1:28|¡Oye, ¿pero qué hachesh...?!
+YL2D2_1:31|G-G-Grrrr...
+YL2D2_1:78|¿Eh? ¿Ya nosh vamosh, chicosh?
+YL2D2_1:81|¿Frío? ¿Tienesh frío?
+YL2D2_1:82|Pero shi yo no tengo nada de frío.
+YL2D2_1:95|¡Eshtá bien, eshtá bien!
+YL2D2_1:96|Shi no vamosh a peshcar, no pasha nada, ¿verdad?
+YL2D2_1:97|... ¿De verdad puedo confiar en esas palabras...?
+YL2D2_2:5|¡Shí, ya lo shé, ya lo shé!
+YL2D2_2:13|Oh, Kurumi-tan... ¿Cómo te shientesh?
+YL2D2_2:15|¡Ohhhh! Qué bueno, qué bueno, ¡nahahahaha!♪
+YL2D2_2:19|¡She me acaba de ocurrir algo increíble!
+YL2D2_2:24|¡Gyahahahahahahaha!♪ Makoto... eresh muy diverthido...♪
+YL2D2_2:26|Acabash de inventar un juego de palabrash...♪
+YL2D2_2:27|Makoto, eresh demashiado...♪
+YL2D2_2:29|Está claro que esas dos están completamente sumidas en su propio mundo.
+YL2D2_2:59|Quiero ver... la torre del faro...
+YL2D2_2:60|¡¡Quiero ver la torre del faro!!
+YL2D2_2:66|¡Bien! ... Esho eh lo que me gushtaría deshir, pero...
+YL2D2_2:67|Shi vamosh sholo losh dosh, esh un poco trishte...
+YL2D2_2:68|¡Ashí que, todosh...!
+YL2D2_2:69|¡¿Qué lesh parece, chicosh?! ... Jeje♪
+YL2D2_2:70|¡¿E-Eh...?!
+YL2D2_2:71|No puede ser...
+YL2D4_2:75|¿Qué pasha, Mako-tan? ¿Tienesh algún ashuntito conmigo?
+YL2D4_2:79|... A ver... ¿esh una declarashión de amor?
+YL2D4_2:81|Vamosh, Mako-tan♪ Shi esh esho, apúrate y dilo♪
+YL2D4_2:83|Mako-tan, la verdad esh... que yo también te...
+YL2D4_2:87|Esho fue mentira, una broma♪
+YL2D4_2:90|Eresh tan lindo... cuando te ponesh nerviosho♪
+YL2D4_2:92|¿Y? ¿Qué esh esho tan importante que queríash contarme?
+YL2D4_2:96|Ya veo. Con que esh esho...
+YL2D4_2:100|¡Que shí, eshtá bien!
+YL2D4_2:101|¡Tú déjamelo a míii! Nahahahaha...♪
+YL2D4_2:104|―¡Y en ese momento!
+YL2D4_2:89|Penshé que shería divertido burlarme un poco de ti♪
+C_YUKA4:310|¿Qué pasha, Mako-tan? ¿Tienesh algún ashuntito conmigo?
+C_YUKA4:314|...A ver... ¿esh una declarashión de amor?
+C_YUKA4:316|Vamosh, Mako-tan♪ Shi esh esho, apúrate y dilo♪
+C_YUKA4:318|Mako-tan, la verdad esh... que yo también te...
+C_YUKA4:324|Esho fue mentira, una broma♪
+C_YUKA4:325|Penshé que shería divertido burlarme un poco de ti♪
+C_YUKA4:326|Eresh tan lindo... cuando te ponesh nerviosho♪
+C_YUKA4:329|¿Y? ¿Qué esh esho tan importante que queríash contarme?
+C_YUKA4:341|Ya veo. Con que esh esho...
+C_YUKA4:343|¡Por shupueshto!
+C_YUKA4:345|¡Que shí, eshtá bien!
+C_YUKA4:346|¡Tú déjamelo a míii! Nahahahaha...♪
+C_YUKA4:349|Quizás está pensando: “Debí esperar a que se le pasara la borrachera”.
+C_YUKA4:350|―¡Y, en ese momento!
+C_YUKA4:50|Sin embargo, el auto no funciona y la bicicleta se descompuso el otro día.
+C_YUKA2:107|¡Ni loco! ¡¿Cuántas veces tengo que decírtelo para que lo entiendas?!
+C_YUKA2:109|¡Aaaah! ¡¡¿Q-Qué demoniosh hachesh?!!
+C_YUKA2:111|¡Eshto esh mío!
+C_YUKA2:122|No shé.
+C_YUKA2:132|¡Eshtá bien, eshtá bien!
+C_YUKA2:133|Shi no vamosh a peshcar, no pasha nada, ¿verdad?
+C_YUKA2:135|¡Te digo que eshtá bien!
+C_YUKA2:139|¡Déjamelo a mí! Nahahahaha...♪
+C_YUKA2:258|¡Bueeenos días!
+C_YUKA2:262|¡She me acaba de ocurrir algo increíble!
+C_YUKA2:267|Acabash de inventar un juego de palabrash...♪
+C_YUKA2:277|...¿Oh?%K%N¿Por qué Makoto parece echar espuma por la boca...?
+C_YUKA2:48|Frunzo el ceño mientras salgo de la piscina.
+C_YUKA2:522|Saki descruza los brazos y se acerca lentamente a nosotros.
+C_YUKA2:525|Su tono parece increíblemente agudo e hiriente...
+C_IL2D4_3:1|Todo está tranquilo mientras nos divertimos y nos burlamos el uno del otro... Es tan ruidoso como siempre.
+C_IL2D4_3:72|Q-Quizásh...
+C_IL2D4_3:94|Lash tomé preshtadash hace rato♪
+C_IL2D4_3:95|... Lash herramientash, digo♪
+C_IL2D4_3:98|¿Eh? ¿Quéee?
+C_IL2D4_3:103|¿Eh? ¿‘La Almeja Lunática’?
+C_IL2D4_3:104|Shí, shí, había una vezh una almeja que un día she volvió completamen―
+C_IL2D4_3:105|¡Oye, eso no es!
+C_IL2D4_3:106|¡No existe tal historia! ¡En primer lugar, aunque una almeja se volviera loca, ¿qué podría hacer?!
+C_IL2D4_3:108|Ah, shí, shí...
+C_IL2D4_3:109|La Duna y...
+C_IL2D4_3:110|... la Bruja Apeshtosha, ¿no?
+C_IL2D4_3:111|Shí, shí. Había una vezh una bruja muy apeshtosha que vivía en el desierto y―
+C_IL2D4_3:112|¡Oye, eso es simplemente raro!
+C_IL2D4_3:113|¡Es imposible que una historia tan rara sea tan conocida!
+C_IL2D4_3:133|... Sus palabras son una disculpa sincera.
+C_IL2D4_3:35|¡Vaya, ¿qué pasa?! ¿Por qué trajiste a Kurumi para acá de repente?
+C_IL2D4_3:30|Te perdiste a ti mismo cuando miraste la suave piel de esta joven doncella iluminada por la hoguera, ¿verdad?
+C_IL2D4_3:136|Vaya, Shaki, ¿eshtásh shegura de que no eshtásh borracha?♪
+C_IL2D4_2:47|Quieres a Onee-chan, ¿verdad?
+C_IL2D4_2:48|¡¿E-Eres idiota?! ¡¿Qué es es―?!
+C_IL2D5_3:117|―¡Es el santuario!
+C_IL2D5_3:118|―¡El Santuario Shiki no Mori ha desaparecido!
+C_IL2D5_3:203|―¿Esto es ficción? ―¿Esto es realidad?
+C_IL2D5_3:204|―¿Esto es un delirio? ―¿Esto es de verdad?
+C_IL2D5_3:141|He perdido por completo los sentidos...
+C_IL2D5_3:151|Me sorprende.
+C_IL2D6_1:2|―Delirio.―Fantasía.―Ilusión.
+C_IL2D6_1:4|―La campana.
+C_IL2D6_1:6|―Las cartas.
+C_IL2D6_1:10|―El santuario.
+C_IL2D6_1:15|“Sería bueno que no hubiera ningún santuario.”―Quizás fui yo quien lo deseó con más fuerza.
+C_IL2D6_1:16|“No hay ningún santuario.”―Quizás esa mentira era algo que yo mismo quería creer.
+C_IL2D6_1:17|―Si lo deseas desde el fondo del corazón, una mentira puede volverse verdad...
+C_IL2D6_1:18|―Y mi estado mental en esos momentos...
+C_IL2D6_1:22|―¿Esto―es una “ilusión”?
+C_IL2D6_2:22|(―¡¿Acaso no lo juré?!)
+C_IL2D6_2:104|―Los tres granos de estrellas...
+C_IL2D6_2:171|―Calor...
+C_IL2D6_2:172|―La prueba de que estamos justo aquí, justo ahora.
+C_IL2D6_2:177|“Declara tus sentimientos en el Cabo del Amor y llévalos a cabo en la Ensenada del Amor.”
+C_IL2D6_2:179|―llevando a cabo nuestros sentimientos.
+C_IL2D6_2:189|―Es la botellita de vidrio.
+C_IL2D6_2:190|La que tiene las tres estrellas adentro.
+C_IL2D6_2:221|―¡Entonces, un segundo después!
+C_IL2D6_3:21|―¡E inmediatamente después!
+C_IL2D6_3:28|―¡¿Qué?!
+C_IL2D6_3:73|(―¡Kurumi nunca fue secuestrada!)
+C_IL2D6_3:76|(¡¿Entonces―qué hay de Haruka?!)
+C_IL2D6_3:77|(―¡¿Qué hay de la existencia de Haruka?!)
+C_IL2D6_3:80|(―¡¿Eso significa que Haruka―no existe en esta historia?!)
+C_IL2D6_3:187|(―¡No, eso no es así!)
+C_IL2D6_3:188|(―¡No voy a aceptar algo tan ridículo!)
+C_IL2D6_3:189|(―¡Haruka está aquí, sin duda!)
+C_IL2D6_3:190|(―¡Sin duda está... en alguna parte!)
+C_IL2D6_3:205|―¡Y entonces, de repente!
+C_IL2D6_3:311|―¡¡Es Izumi-san!!
+C_IL2D6_3:322|―¡Una luz blanca brilla al final del camino!
+C_IL2D6_3:325|(―¡¡¡A este paso, Izumi-san va a...!!!)
+C_IL2D6_3:328|(―¡¡¡A este paso, Izumi-san va a...!!!)
+C_IL2D6_3:343|(―¡¡¡A este paso, Izumi-san va a...!!!)
+C_IL2D6_3:341|(―¡Cálmate! ―¡Cálmate y piensa!)
+C_IL2D6_3:342|―¡Y en cuanto pienso eso!
+C_IL2D6_3:363|Justo entonces―%T030una escena increíble ocurre ante mis ojos.
+C_IL2D6_3:422|―¡¿Qué?! ―¡¿Onee-chan?!
+C_IL2D6_3:452|―De pronto, pierdo las fuerzas.
+C_IL2D6_3:472|(―¡Esto es malo!)
+C_IL2D6_3:473|―¡En el instante en que pienso eso!
+C_IL2D6_3:483|Justo entonces―una escena increíble ocurre ante mis ojos.
+C_IL2D6_3:490|―¡En ese instante, me impulso desde el suelo con todas mis fuerzas!
+C_IL2D6_2:228|E-Eso es... ¡A-A-A-ACHIS!
+C_IL1D6_3:143|Me aferro llorando a la espalda de Izumi-san mientras el temblor de mi cuerpo se intensifica gradualmente.
+SL2D2_1:42|Le doy unas palmadas en las mejillas a Saki.
+C_YUKA3:697|Hay un viejo cementerio cerca♪
+C_YUKA3:698|¡¡¿Qué tal hacer una Prueba de Valor ahí?!!
+C_YUKA3:701|Olvidé por completo... que esta noche había una Prueba de Valor.
+C_YUKA3:738|No tengo la menor idea de qué clase de conversación tuvieron esos dos durante la Prueba de Valor.
+C_YUKA3:82|Muy bien, entendido. ¿Por qué no voy allí ahora mismo?
+C_YUKA3:181|¡Muy bien, voy a comprar este!♪
+C_YUKA3:203|¿Eh? ¿Es esta? Es esta, ¿verdad, Yuka-san?
+C_YUKA3:490|¡Pero el primero era un gatito pequeño y el segundo un gatito gordo, así que no se parecen en nada, ¿verdad?!
+C_YUKA3:389|¿Eh? ...Ah, ¿ese llavero?
+C_YUKA1:123|H-Hmm... Ultimamente ando con pésima memoria...
+C_YUKA1:135|Responderme a mí misma.
+C_YUKA1:284|Justo entonces, Makoto me dice algo en mímica sin palabras. Sin embargo, es solo una sílaba, así que no entiendo qué quiere decir. Cuando encojo los hombros, Makoto empieza a deletrear las letras.
+C_YUKA1:565|Pero... de cualquier modo, si actuamos de manera egoísta, todo será en vano. ¿Entiendes?
+C_YUKA1:772|¡Heeey, Yukaaaaa, ¿la encontrasteeee?!
+C_YUKA1:798|¿Ves?♪
+C_YUKA1:984|¡Q-Qué grosero! ¡No peso tanto!
+C_YUKA1:985|¡N-No! ¡Te equivocas! No es por ti, Saki...
+C_YUKA1:1034|Perdimos la conciencia en el santuario, y cuando despertamos, estábamos en este albergue.
+C_YUKA5:78|Al poco rato, aprieto los labios y corto lo que me queda de vacilación.
+C_YUKA5:199|Vamos, preparémonos...
+C_YUKA5:379|Así que decidí intentar confirmarlo durante la Prueba de Valor.
+C_YUKA5:386|Así que de eso hablaban esos dos en el camino a la Prueba de Valor...
+C_YUKA5:387|Cuando comenzó la Prueba de Valor y después de que los dos nos fuimos, primero pensé en intentar sacar el tema de ese chico.
+C_YUKA5:391|Pero... durante la Prueba de Valor, tú te entrometiste...
+C_YUKA5:510|Solo Saki y yo estamos en la habitación...%K%NEl comedor está quieto como la muerte...
+C_YUKA5:513|“¿Y bien?”%K%NSus ojos me están preguntando eso.
+C_YUKA5:525|¡¡¡Siempre me has estado engañando!!!
+C_YUKA6:116|Por fin alcancé a Makoto.
+C_IL2D7:18|¡Ese no es el problema! ¡Espiaste, espiaste!
+C_IL2D7:21|Me dijo que por más que la lavara, no podía quitarle el olor a alcohol...
+C_IL2D7:204|No sé dónde me desvié, pero Okuhiko y Saki probablemente tomaron el camino correcto y terminaron en el “Santuario Shiki no Mori”.
+C_IL2D7:56|Yo también decidí ir.
+C_IL2D1A:91|Ya decidí a dónde ir.
+C_IL2D1A:308|Por favor... ¿sí?
+C_IL2D1B_2:2|Las miradas de todos están clavadas en mí.
+C_IL2D1B_4:40|Yo quiedo comer toro...
+C_IL2D1B_4:41|¡¡Yo quiedo comer toroooo!!
+C_IL2D2_3:16|Mientras las figuras de todos se alejan y se hacen más pequeñas, me pongo a pensar.
+C_IL2D2_4:12|¡Kurumi ha decidido llamarle ‘Okkun’ a Okuhiko-kun a partir de ahora!♪
+C_IL2D2_4:14|¡Y ha decidido llamarle ‘Onii-chan’ a Makoto-kun!♪
+C_YUKA2:344|¡Y ha decidido llamarle ‘Onii-chan’ a Makoto-kun!♪
+C_IL2D3_2:111|¿‘Nin Nin Qué Sé Yo’, o algo así?
+C_IL2D3_2:112|¿Eh? ¿Qué se supone que es eso?
+C_IL2D3_2:313|¡Haah! ¡Esta doncella os ofrece humildemente su ayuda!
+C_IL2D3_2:314|Y ahora, retroceda, Lord Makoto...
+C_IL2D3_3:8|Haruka enrolla el carrete lenta pero constantemente...
+C_IL2D3_4:125|¡¿Qué?! ¡Ese es el hombre que aconsejó a Tom...!
+C_IL2D3_6:41|Es porque tenías que dar lógica y credibilidad a este pasado imaginario. Y entonces, decidiste producir la historia ficticia de un ‘bucle infinito’.
+C_IL2D5_1:43|Te has dejado ver, Misterioso Hombre Lavadora Hi-Tech...
+C_IL2D5_1:59|Siento que su resplandor se me clava en los ojos.
+C_IL2D5_1:49|¡Por cien... son más de un millón!♪ ¡Es Okkuman!♪ ... ¡Okkuman!
+C_IL2D5_1:336|La joven y admirable Izumi-san, que cuidaba atentamente a esas dos...
+C_IL2D5_2:46|¿Y si... y si, en ese momento...?
+C_IL2D5_3:165|Kurumi vino de visita al albergue.
+C_IL2D5_3:168|Es verdad, en el último bucle Kurumi sí vino al albergue este día...
+C_YUKA0:100|¿Por qué... Por qué, Yuka...?
+C_YUKA3:138|¿Y si...?%K ¿Y si ocurre un accidente inesperado?%K ¿Y si la vida de Makoto corre peligro?
+YL2D5:54|... Pero... eso ya está hech―
+YL2D5:176|(¡¿Ella... está hablando de ese desgraciado otra vez?!)
+YL2D5:177|Seguro dije esto durante la Prueba de Valor también, pero...
+YL2D5:250|... te amé...
+YL2D3_3:0|Después de terminar de comer el curry de Izumi-san, nos vamos a la Prueba de Valor que sugirió Kurumi.
+YL2D3_3:1|Después de terminar de comer el estofado de crema de Izumi-san, nos vamos a la Prueba de Valor que sugirió Kurumi.
+YL2D3_3:2|Después de terminar de comer el estofado de carne con papas de Izumi-san, nos vamos a la Prueba de Valor que sugirió Kurumi.
+YL2D3_3:21|Entonces de verdad vamos a hacer esta Prueba de Valor, ¿verdad?
+YL2D3_3:23|Y en una Prueba de Valor, la gente normalmente se divide en parejas, ¿verdad?
+YL2D3_3:29|N-No, en una Prueba de Valor anterior, alguien me pidió que hiciera eso como una manera de emparejarse conmigo.
+YL2D3_3:39|Ahora que lo pienso, Saki no estaba aquí durante la Prueba de Valor anterior...
+YL2D3_3:79|O-Oye... no me digas que otra vez ese desgraciado engreído...
+YL2D3_3:94|¡¿Qué demonios?! ¡¿Cómo pueden llamarnos parecidos si ni siquiera nos parecemos ni actuamos igual?!
+YL2D3_3:106|Saki y yo nos damos la vuelta al escuchar detrás de nosotros un grito que hiela la sangre.
+YL2D3_3:114|C-Ca-Cabeza, cabeza...
+YL2D4_1:20|... Ahora que lo pienso, ayer, durante la Prueba de Valor... al final, ¿qué fue lo que Saki intentó decir?
+YL2D1A_1:40|Nos aferramos el uno al otro con fuerza, como si quisiéramos fundirnos y volvernos uno.
+YL2D1B_1:143|¿Qué, van a pescar?
+YL2D1B_2:18|¿Por qué las cosas salieron de esa manera...? Makoto, ¿sabes por qué?
+YL2D7_1:24|Tímidamente levanto mi brazo izquierdo.
+YL1D6_1:34|“Por eso, ¿sí? Por favor... ¡no vengas detrás de mí!”
+YL1D6_2:76|¿Por qué... por qué tú...?
+YHANA:18|Pero es aburrido ir sola〜...
+YHANA:142|Dibujar en ese lugar silencioso y vacío me calmaba por alguna razón.
+YHANA:158|A la 1:00, la paloma derecha piaba una vez, y a las 2:00, solo el ave izquierda piaba dos veces...
+YHANA:159|Pero solo a las 12:00 las dos palomas podían salir al mismo tiempo y piar juntas.
+YHANA:381|¿Alguien te la dio?
+YHANA:611|Todos los que van adelante de mí se están divirtiendo...
+YHANA:1|Los cuatro nos separamos de Izumi-san y Kurumi en Lunabeach y decidimos volver al albergue.
+YKAKE_2:150|No teníamos suficiente fuerza para jugar otro partido, pero era muy temprano para volver al albergue.
+YKAKE_2:191|Parece que estaban a punto de volver al albergue.
+YKAKE_2:132|¡Muy bien, me apunto!
+YPOOL:21|¡Perra, deja de hacher esho!
+HTURI:5|Sin darse la vuelta, empieza a correr hacia su casa de veraneo.
+HPOOL:163|Anteayer... El día que llegamos al albergue, Yuka preparó... yakisoba... Estaba bastante salado.
+HPOOL:168|Si hubiera llegado al albergue más temprano ese día, quizás lo hubiera visto yo también... Me decepciona un poco.
+HL1D6:211|... Odio decirles esto, pero...
+HL1D6:253|... ¿Por qué... por qué... Haruka...?
+HL1D6:267|El segundero del reloj colgado en la sala... marca en vano el paso del tiempo.
+HL1D6:277|Aprieto la mano de Haruka.%K%NLa aprieto con fuerza, más que nunca, esperando que note mi presencia...
+HL2D3:223|Izumi-san continúa su historia, sin notar mi falta de atención.
+HL2D4:49|Recojo el sedal en silencio y agarro la punta, pero no queda siquiera cebo.
+HL2D5_2:16|... ¿Q-Qué estabas haciendo, Haruka?
+HL2D5_4:68|Parque Mirador.
+HL2D6_1:172|Mis piernas no dejan de temblar.%K No puedo mover mis miembros entumecidos.
+HL2D6_2:29|¡Eshtoy penshando en sherio! ¡No me hablesh ashí!
+HL2D6_2:32|Mmm, muy bien. Te doy... emm, un ‘10’.
+HL2D6_2:44|¿Eh? ¿Atropellada por Kurumi? ... ¿A Haruka la atropelló Kurumi-tan?
+HL2D6_2:47|Una vez más me arrojo a la lluvia torrencial...
+HL2D6_2:106|¡Por supuesto! ¡¡Cuanto más rápido, mejor!! Sálvala... ¡Salva a Haruka!
+HL2D6_2:228|¡¡KURUMIIII!! ¡¡RESPONDEMEEEE!!
+HL2D6_2:310|Encomendándolo todo a mi última esperanza, pedaleo hacia el albergue...
+HL2D6_2:315|¡¡¡OYE!!! ¡¡¡ISHIHARAAA!!! ¡¡¡LA ENCONTRE, POR AQUI!!!
+HL2D6_2:327|¿Podría ser... que salió para intentar dármelo a mí?
+HL2D6_2:354|Incapaz de contenerme, lágrimas calientes se desbordan y caen de mis ojos.
+HL2D6_2:419|Me voy a dormir ahora, ¿sí...? Buenas... noches...
+HL2D7:49|Igual. ¡En ese entonces, Onii-chan no dijo nada y se fue volando con Kurumi en la bici! Kurumi pensó que la estaban secuestrando. ¡¡Tuvo mucho miedo!!
+HUMI:70|Quizá en realidad no le gusten las cucarachas de mar,
+HUMI:72|Quizá pretenda escribir una tesis sobre la ecología de las cucarachas de mar en el futuro...
+HUMI:83|¿Eh? ¿Por qué cucarachas de mar, de todas las cosas...?
+HUMI:6|No, la veo. Vuelvo a correr. En la esquina del muro de rocas hay una pequeña choza abandonada.
+HUMI:7|Debe haber pertenecido a un pescador en el pasado. Frente a la choza hay un barco podrido varado. Dicho pescador probablemente lo usaba para ir a pescar.
+HPOOL:202|¡¡¡¿Q...?!!!
+IL1D6_1:78|¿Oye? ¿Y si hacemos un concurso de tragos entre todos? A Kurumi le basta con jugo♪
+IL2D1A_1:59|¡AAH...! ¡Mmph!
+IL2D1A_2:9|No importa, es solo la universidad... ¡Saltémosla!
+IL2D1B_3:100|Ejejeh♪ En otras palabras, ¡esto es lo que haremos! Haremos que Okkun olvide este ‘2 de abril’♪
+IL2D3_1:37|S... Sí... ¿Q-Q-Qué demonios estoy diciendo...?
+IL2D3_2:48|Saki está un poco lejos del albergue, sosteniendo raquetas y su cesta, y me lanza una mirada de reproche...
+IL2D4_2:94|En el Parque Mirador...
+IL2D4_2:123|... ¿Por qué... por qué... justo ahora la están limpiando...?
+IL2D4_3:38|¡¡Mmmph〜〜〜!! ¡¡¡Maldishión, eshtoy enojadísima!!!
+IL2D4_3:50|Yuka-chan, Saki-chan. P-Por favor... cálmense, ¿sí?
+IL2D4_5:30|¿De acuerdo? Primero, Makoto, ve a llamar a Izumi-san. Luego, después de eso, ve a buscar al puerto, al barrio comercial y al lado este de la isla, ¿sí?
+IL2D4_6:8|¡Oye, Okuhiko! ¡Ven acá y mira lo que te tenemosh preparado!
+ILUNA:235|Me armo de valor y decido preguntarle.
+ILUNA:58|‘Molestia’... ¿cómo va a ser molestia decir: “Onii-chan, ¿quieres ir a ver el sumo de cangrejos conmigo?”?
+IPOOL:301|¿Qué pasa? Tienes una cara que da miedo.
+IPOOL:313|... ¿Qué perdón, maldita pu...? Espera un momento.
+KJINJYA:77|I-Idiota... ¡Estoy bromeando!
+KJINJYA:109|¡Está bien! ¡Kurumi irá sola!
+KL1D6_2:80|Empieza a lloviznar... Para evitarlo, me meto bajo el alero de Lunabeach.
+KL2D1_2:130|Decido no volver al albergue todavía.
+KL2D1_2:228|Cuando llego al albergue, ya me he calmado por completo...
+KL2D1_2:252|Así que te estás quedando en este albergue...
+KL2D1_2:282|Te digo que no es eso lo que quise decir. Creo que debías entregar esto en esa casa de veraneo de antes.
+KL2D1_2:283|¿La casa de veraneo de antes...?
+KL2D1_2:286|Cierto... La casa de veraneo de antes...
+KL2D1_2:287|Puede que no la hayas visto, pero hay una casa de veraneo cerca por la que deberías haber pasado antes...
+KL2D1_2:375|Ah. Está bien.
+KL2D1_2:454|Les cuenta sobre nuestra universidad... sobre el Seminario... sobre el albergue... y justo después de decirles el nombre de Haruka...
+KL2D1_2:488|Ese es el Hotel Tsukiya. Es la principal competencia de esta tienda.
+KL2D1_2:498|¡Ay, ya, vamos, intenten atrapar a Kurumi!
+KL2D1_2:613|Al empezar a buscar, me tambaleo y serpenteo por la arena...
+KL2D2_2:6|Kurumi-tan... ¿Cómo te shientesh?
+KL2D2_2:35|¡Eshtá bien! ¡Quiero toro! ¡¡¡Sholo quiero comer TOROOOOOOOO!!!
+KL2D2_3:28|¡Claro!♪ ¿Tal vez la próxima?
+KL2D2_3:94|¿Sabes qué? ¡Kurumi recordó que hay algo que tenía que decirte!
+KL2D4_3:222|¿Podría haber sido...?%K%N―¡¿Viaje en el tiempo?!
+KL2D5_1:89|¡¿Q-Qué〜?! ¡No puede ser〜!
+KL2D6_1:68|... ¿Eso... no fue más que una broma?
+KL2D6_3:110|Mientras nos empapa la lluvia, Kurumi y yo nos hacemos uno.
+KL2D7:24|Es como la sonrisa de un niño que está planeando una travesura malvada.
+L1D1AA_1:51|Es casi como aquella vez en el supermercado, cuando una niña que no conocía se aferró a mi pierna diciendo “¡Papá〜!♪”...%K%NSí, esta situación se siente igual.
+L1D1AA_2:96|En su lugar, la chica, ensimismada, se limitaba a mirar las gotas que caían del grifo.
+L1D1AA_3:15|Lo hizo con tanta naturalidad que debe ser como una segunda naturaleza para él, un proceso grabado y almacenado en su cerebro, igual que conducir un auto o una bici sin pensarlo.
+L1D1AB_1:26|Bueno, ¡adelante, sírvanse〜!♪
+L1D1AB_1:33|P-Perdón... no me siento muy bien del estómago...
+L1D1AB_2:25|Bien, yo me encargo.
+L1D1AB_3:67|Bien. Sabes que originalmente, en las universidades más liberales, había un programa de “seminario” al que los estudiantes de cuarto podían unirse para investigar un tema de su elección, ¿verdad?
+L1D1AB_3:107|¡Muy bien, entonces, a jugar!
+L1D1AB_3:128|Vamos, piénsalo. Por fin estamos junto al mar, ¿no? ¡Es natural que lo primero que queramos sea verlo!
+L1D1E_2:93|Esta es Kurumi. Es mi hermana menor y a veces me ayuda en la tienda. Vamos, Kurumi, saluda como se debe.
+L1D1E_2:150|Yuka-chan y Makoto-kun, ¿eh...? Bien, lo recordaré.
+L1D1E_2:303|No te veía desde que entré a la preparatoria de la Universidad K... 5 años.
+L1D1E_2:355|¡Bien, entonces está decidido!♪
+L1D1E_2:479|¡Muy bien, te acompaño!
+L1D1N_1:28|Esas palabras nos hielan a todos.
+L1D1N_1:85|Pero aunque entienda que quiera compensar a Saki, no creo que nosotros merezcamos tanta hospitalidad...
+L1D1N_1:114|Ese es el Hotel Tsukiya. La competencia directa de esta tienda.
+L1D1N_2:66|¡Vaya, vamos, intenta atrapar a Kurumi!
+L1D1N_2:91|Me toma desprevenido su frase repentina.
+L1D1N_3:34|¡¿Qué?!
+L1D1N_5:50|Entonces mañana nos vemos aquí...
+L1D1N_5:52|Bien. Entonces, tengan cuidado en el camino, ¿sí?
+L1D2A_1:29|La verdad es que quizá tenga que pasar...
+L1D2A_1:32|Vamos, ¡entren, entren!
+L1D2A_1:80|Lo más rápido para llegar al Hotel Tsukiya es cruzando Moon Beach.
+L1D2A_2:154|Sí.
+L1D2A_3:37|Mientras se peina el largo pelo, Okuhiko le lanza a Yuka una mirada seductora.
+L1D2A_3:76|... ¡Muy bien! Con espíritu infantil, ¡me lanzo al tobogán!
+L1D2A_4:28|¡¡Shalom!!
+L1D2A_4:100|Yuka, Izumi-san, Saki y Okuhiko, como niños, jugaban alegremente en el agua.
+L1D2A_4:126|H〜〜〜mm............ Esh verdá.
+L1D2A_4:137|¡Bueno!♪ ¡Volvamosh todosh a casha!♪
+L1D2A_5:37|“To... To... To...”... ¡¿No me digas que es... “tocador”?!
+L1D2A_6:67|Pero finjo no oírla y acelero el paso.
+L1D2A_6:69|¿Por qué salieron de mi boca las palabras “¿no tenía la batería muerta?”?
+L1D2A_6:76|Con solo ver el estado de este auto, es natural pensar que “no se va a mover en la vida”.
+L1D2A_6:78|Sin ofender, Izumi-san, pero este auto no parece haber tenido mantenimiento en mucho tiempo.
+L1D2A_7:149|¡Aaah―, no es justo! Aunque no fue culpa de Kurumi...
+L1D2A_7:151|... ¿Y por qué lo tienes que decir así...? Está bien, ya lo sé, ¡bah!
+L1D2N_1:81|Bueno, Izumi-san, ¿sigues?
+L1D2N_3:39|Si se molesta en invitarme a mí, un hombre, es que trama algo.
+L1D2N_3:79|¿Entonces de qué hablaban?
+L1D2N_3:88|Váyanse. Es de lo más bajo atormentar a una mujer herida.
+L1D2N_3:95|¡¿Qué?! ¡¿Qué es eso?!
+L1D2N_3:108|Váyanse. Saki-chan está molesta.
+L1D2N_4:59|Cuando llegue mañana, no olvides esta promesa. Cúmplela pase lo que pase. ¿De acuerdo?
+L1D3A_1:13|Pues claro. Vamos, comamos y nos vamos.
+L1D3A_1:32|Esperen. El plan de hoy es tenis.
+L1D3E_1:6|Cuando dijiste que hablaban de pesca, eso... era mentira, ¿verdad?
+L1D3E_1:21|Yo sí.
+L1D3E_1:24|Yo... sí.
+L1D3E_1:58|Está bien, entendido. Entonces cierra los ojos.
+L1D3E_2:25|Como sea. Haruka, ¿vamos?
+L1D3E_2:103|Vamos, a lo mejor todo esto es un enorme malentendido. Si lo hablamos entre todos, a lo mejor luego lo arreglamos y decimos “¡ah, era solo eso!”.
+L1D3E_2:167|Así es. Saki-chan, mejor no digas cosas tan anticuadas. Para nuestra generación eso es normal, no algo de lo que avergonzarse.
+L1D3E_2:242|¿En el pasado...? ¿Te refieres a cuando tú y Saki dibujaban juntas?
+L1D3E_3:9|Sí, eso ya no importa... Solo nos tomó un poco por sorpresa oír la verdad sobre Haruka... No, yo creo que Haruka es Haruka.
+L1D3N_1:9|No hay remedio. Tendré que dejar a Saki e ir con los demás a la Prueba de Valor.
+L1D3N_1:48|Maldita sea, si hubiera sabido que acabaría así, mejor habría ido a la Prueba de Valor...
+L1D3N_1:67|(¡Muy bien! ¡Será difícil, pero lo intentaré!)
+L1D3N_1:90|Está bien. Ya que Kurumi valora tu intención, ella misma lo arreglará.
+L1D3N_2:322|Haruka me mira y forma con los labios un “gracias” silencioso.
+L1D3N_2:334|Yuka parece aliviada, como si dijera “me alegro tanto de no estar sola”. Respira hondo y suspira...
+L1D3N_2:407|¡Maldecirá al tipo que más odio-♪ Intentaré matarlo con esa maldición-♪
+L1D3N_2:496|“O ‘criminales’ inocentes a los que arrojaron al fondo de un agujero profundo mientras aún estaban vivos.”
+L1D3N_2:559|Kurumi... ¿te has estado escondiendo aquí desde que empezó la Prueba de Valor?
+L1D3N_2:690|El silencio me está matando. Vaya, no deberíamos haber hecho esta Prueba de Valor.
+L1D3N_3:16|Ah, cierto. Cerca hay unas termas al aire libre.
+L1D3N_3:56|Ahora que lo mencionas, esas termas tienen una cerca, pero está totalmente hecha trizas...
+L1D3N_3:6|¿Se debe a la tenue luz de luna que se derrama desde el cielo,
+L1D3N_3:92|Pero es verdad. Kurumi-chan, ¿qué te parece si te lavo la espalda?♪
+L1D3N_3:139|Son unas termas naturales y apartadas, rodeadas de rocas, en medio del bosque.
+L1D3N_3:148|Alrededor de las termas construyeron una cerca, pero está tan podrida que se llenó de huecos...
+L1D3N_3:167|Al poco rato, todos se quitan la ropa uno por uno y se meten a las termas.
+L1D3N_3:360|Parece que me sacaron de las termas después de que me desmayé.
+L1D3N_3:366|Paa〜tético〜 ... ¡¿No que erash hombre?!
+L1D3N_4:32|Kurumi toma el control remoto, apaga la televisión y se levanta de un salto.
+L1D3N_4:42|Bueno, ya basta. ¿No puedes decirme a dónde vamos?
+SCYARI:43|¡Misión cumplida! Por un rato, pedaleo a un ritmo constante.%K Luego empiezo a tomar velocidad.%K La agradable brisa de la tarde recorre todo mi cuerpo.
+SCYARI:82|Dónde están los frenos... ah, aquí. ... ¿Eh?
+SCYARI:85|¡¡Los frenos!! ¡Apúrate! ¡¡Frénanos!!
+SCYARI:129|Intenta lanzarle una pequeña sonrisa.
+SL1D6:61|Onee-chan, ¿buscaste bien?
+SL2D1_2:28|(... Está bien. Intentaré confirmar si hoy es realmente el primero...)
+SL2D1_2:105|Entonces, esta noche te invito a cenar. ¡Será una celebración por su reencuentro!
+SL2D1_2:115|Muy bien... ¡Lo daré todo!
+SL2D2_2:83|Un clon...
+SL2D2_2:84|Esa chica era un clon. En ese momento aún no se había aprobado la Ley de Clones, así que vivían escondidos.
+SL2D2_3:0|Después de eso, me reúno con los demás en Lunabeach.
+SL2D3:86|¿Qué pasa? ¡Aléjate de mí! ¡No tengo nada que ver contigo, maldito clon!
+SL2D3:90|... ¿Clon?
+SL2D4_2:6|Muy bien... Entonces, zanjemos esto de una vez por todas...
+SL2D4_2:8|Saki, le quitaste de vuelta una campana a una chica de una choza de carbón, una que tú misma le habías dado.
+SL2D4_2:9|La chica clon te persiguió, así que le lanzaste piedras y le heriste la frente.
+SL2D4_2:20|¿Recuerdas... qué edad tenías cuando jugabas con la chica de la choza de carbón?
+SL2D2_2:71|Cuando era niña, había una choza de carbón detrás de mi casa de veraneo donde vivía una chica de mi edad. Los únicos que vivían allí eran ella y su padre.
+SL2D2_2:78|‘Si no haces caso a lo que te dice tu mamá, entonces no eres mi hija.’ Que mejor me fuera a vivir con la chica de la choza de carbón.
+SL2D4_4:3|Ah, por cierto. En realidad hay unas termas al aire libre cerca.
+SL2D4_4:5|Llevo once días en esta isla, y ni siquiera sabía que hubiera termas por aquí...
+SL2D4_4:7|... Y así, nos dirigimos a las termas al aire libre.
+SL2D4_4:8|Las termas realmente están cerca del albergue.
+SL2D4_4:9|Son unas termas naturales y aisladas, rodeadas de rocas, situadas en medio del bosque...
+SL2D4_4:64|Mientras pienso cosas como “tuve un poco de suerte”, decidimos salir de las termas y volver al albergue.
+SL2D6:175|Saki... Incluso... ¡incluso yo quiero confiar en ti! Pero...
+SL2D6:235|La punta de la nariz de Saki toca mi pecho, haciéndome cosquillas.
+USER20A:543|¿No? Entonces, ¿qué fue lo que...?%N%T030%T030¡Espera! ¡¿No me digas que...?!
+C_IL2D3_2:341|―¡*Pam*!
+C_YUKA3:297|¿Eh? ¿Es esta? Es esta, ¿verdad, Yuka-san?
+C_YUKA3:802|Hay una que parece un “?” al revés.
+C_YUKA7_1:142|¡Pero el primero era un gatito pequeño y el segundo un gatito gordo, así que no se parecen en nada, ¿verdad?!
+L1D2A_6:97|¿Por qué salieron de mi boca las palabras “¿no tenía la batería muerta?”?
+YL1D6_2:5|¿Por qué... por qué, Yuka...?
+KL2D2_3:98|¡Y ha decidido llamarle ‘Onii-chan’ a Makoto-kun!♪
+C_IL1D6_2:161|Y recuerdas cuando preguntaste “¿Hoy no comemos curry?”...
+C_IL1D6_2:162|Y recuerdas cuando preguntaste “¿Hoy no comemos estofado?”...
+C_IL1D6_2:163|Y recuerdas cuando preguntaste “¿Hoy no comemos carne con papas?”...
+IL1D6_1:107|Y recuerdas cuando preguntaste “¿Hoy no comemos curry?”...
+IL1D6_1:108|Y recuerdas cuando preguntaste “¿Hoy no comemos estofado?”...
+IL1D6_1:109|Y recuerdas cuando preguntaste “¿Hoy no comemos carne con papas?”...
+HL1D6:100|Pero... si es así, ¿entonces por qué...?
+YHANA:127|Es solo que... ¿cómo lo digo...? Mientras todos los demás estaban eufóricos, yo estaba melancólica sin ninguna razón real, supongo.
+KL2D2_1:39|¿Precogni... qué? ¿Qué es eso?
+C_IL2D1B_2:50|... ¿Qué demonios estás diciendo... Okuhiko?
+C_IL2D1B_2:53|Qué demonios... ¿qué es este experimento...?
+C_YUKA1:793|¿‘Yo... la encontré’? ¿Encontraste la campana?
+C_YUKA5:114|¿Equivocado? ¡¿EQUIVOCADO?! Entonces, ¡¿por qué no me dices en qué demonios me equivoco?!
+IL2D4_6:9|¡¿Pero ustedes están preocupados o no?! ¡¿Qué pasa con Haruka-chan?!
+IL2D7_1:10|Tienes razón... ¿supongo que se puede decir que tuvo su merecido?
+C_IL2D1B_1:59|¡Guau〜!♪ Miren, la vista es increíble...
+C_IL2D3_2:45|Jugaré la próxima vez... ¿sí?
+C_IL2D3_2:170|¿Listo? Solo voy a explicar esto una vez, así que escucha con atención♪
+C_IL2D3_3:87|O-Oye, ¿Kurumi?
+C_IL2D3_3:162|¡Ah! ¡Oye, espera, Cangrejo Sumo!
+C_IL2D3_4:70|No olvides esta calidez, ¿sí?
+C_IL2D3_4:71|No olvides... mi existencia, ¿sí?
+C_IL2D3_4:77|... ¿Sí? ... ¿Me lo prometes?
+C_IL2D3_4:132|¿Listo, Makoto-kun? Escucha con atención.
+C_IL2D3_5:103|¿Está claro? Nunca dije antes que ‘Makoto-kun volvió al pasado’, ¿verdad?
+C_IL2D3_6:155|“No olvides esta calidez, ¿sí?”
+C_IL2D3_6:156|“No olvides... mi existencia, ¿sí?”
+C_IL2D4_3:79|Hoooli♪
+C_IL2D4_3:88|Oye♪ Mako-tan♪
+C_IL2D5_1:24|¡Oye! ¡Espera!
+HL2D2:18|(¡M-Maldición...! ¡No se me ocurre qué decir...!)
+HL2D2:45|(Maldición...)
+HL2D3:61|No. Pero pescaste más que suficiente para compensarlo, así que está bien, ¿no?
+HL2D3:101|(D-Diablos... ¡¡esto es realmente malo...!!)
+HL2D3:113|Maldición... ¿Por qué te fuiste con este desgraciado en primer lugar, Haruka-chan?
+HL2D3:127|¡¿Cómo pudiste hacerle eso a Haruka-chan?! ¡Ella no te pertenece, maldita sea!
+HL2D7:70|¡Sip!
+IL2D1A_3:33|O-Oye, Ishihara... ¿Qué... fecha es hoy?
+IL2D1A_3:45|... O-Oye...
+IL2D1A_3:217|¡O-Oye, Ishihara〜!
+IL2D1A_3:228|O-Oye...
+IL2D1B_3:65|... O-Oye. ¿No es mañana cuando...?
+IL2D4_3:4|Oye〜, Makoto〜. ¿Los robaste tú?
+KL2D1_2:0|¡Oye!
+YL2D1B_3:242|¡Y-Y-Ya, para!
+YL2D2_2:104|No. ¡Es la primera vez que Kurumi oye hablar de eso!
+YL2D3_1:37|Sip♪
+YL2D4_2:119|O-Oye, Saki-san...
+YL2D2_2:49|¡Ah! ¡Si miras de cerca, los ojos de Haruka son como los de un conejo! Boing, boing♪
+YL2D3_3:129|... Espera un momento, ¡¿eso es lo que asustó a Yuka...?!
+C_IL2D5_1:46|‘―¡Buena suerte! ―¡Okkuman!’
+C_IL2D5_1:47|‘―¡No pierdas! ―¡Nuestro Héroe, Okkuman!’
+SCYARI:14|Bueno, entonces, ¿Saki... san?
+KJINJYA:15|¿Eh? ... No me digas que tú también crees esa historia del ‘Demonio de la Muerte’...
+C_IL2D6_3:185|(... No es posible que de verdad... haya desaparecido, ¿verdad...?)
+C_YUKA1:679|¿La razón por la que no... tiré la campana?
+HL2D1_2:65|¿Huuu? Hasta tú dices eso... Vaya, ¡¿y qué hago yo sola?!

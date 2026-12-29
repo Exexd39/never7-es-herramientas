@@ -1,0 +1,110 @@
+# KKANI_1: 109 bloques sin traduccion global (de 154)
+0|... Found her.
+1|Kurumi is leaning on the fence on the terrace, gazing out at the ocean.
+2|... Kurumi?
+4|It seems Kurumi's still mad.
+5|I give a small sigh, and walk over to her side.
+6|Kurumi... I'm sorry about what happened earlier.
+7|Kurumi spares me a quick glance, but immediately goes back to staring at the ocean.
+8|... This is more troublesome than I thought.
+9|She's acting just like Haruka.
+10|My shoulders sag as I sigh again, but I soon pull myself together and address her.
+11|Nice weather today, huh, Kurumi?
+13|Kurumi, you're going to Princess Beach, right?
+15|What're you going to do there?
+16|Catch crabs...
+17|I see, catching crabs, huh?
+18|And once you catch the crabs, what do you plan to do?
+19|Make them sumo wrestle each other...
+20|I see. Well today has the best weather for crabs, after all.
+21|“The best weather for crabs”? What the hell?
+22|I decide to ignore whatever I just said, and continue talking.
+23|And while you're making the crabs sumo wrestle, what are you going to do?
+24|Act as the crab sumo referee...
+25|I see. And what will you do with the winning crab?
+26|Stroke it... and say ‘You're strong, you're strong’.
+27|That winning crab sure will be happy.
+28|But that's not all. Kurumi will stroke the losing crab too... and tell it to ‘hang in there’.
+29|Yes, yes... You're kind, Kurumi.
+31|But there'll be no audience for the crab sumo.
+33|There'll be no other crabs competing either, right? The only one watching will be the referee.
+35|I'll be the audience.
+37|Yeah! Leave it to me!
+38|It seems Kurumi's good mood has completely returned.
+39|Hmm? What is it, Onii-chan?
+42|To have the crabs sumo wrestle, right?
+43|That's right♪ And Kurumi will be the crab sumo referee...
+44|Yeah, I've already heard it from you, you don't need to tell me twice...
+45|I cut off Kurumi, and continue to speak.
+46|I'll go with you.
+48|Doesn't a sumo need an audience?
+50|There'll be no other crabs competing, right? The only one watching will be the referee.
+55|When Kurumi hears that, she shows me her usual bright smile.
+56|—Princess Beach.
+57|It's a hidden beach, surrounded by tall cliffs that serves as a barrier to isolate it from its surroundings.
+58|It took us a little more than ten minutes to walk here.
+59|All right! Let's catch some crabs♪
+60|Ma'am, yes Ma'am!
+61|We head towards a rocky area likely to have crabs.
+64|That was fast...
+65|It hasn't even been five minutes, and yet Kurumi's already caught a crab under some rocks.
+66|Kurumi grabs the edge of a rock, and peeks down at a ditch that's been eroded by sea water.
+67|Hey, don't trip.
+69|Huh? ... Whoa!
+70|For some reason, a large group of crabs have gathered in the shadow of the rocky area.
+71|Ugh... the sight of them in swarms is unsettling.
+72|Hey, hey, you think this is a school for crabs?
+73|... Dunno.
+75|Kurumi boldly reaches her hand into the group of crabs.
+76|Kurumi, don't put your hands there.
+78|Kurumi lifts up the second crab with all her strength.
+79|It seems there was no need to worry.
+84|It seems she wanted to see a crab lose at Rock-Paper-Scissors.
+85|... So carefree.
+86|Deciding to leave the crab capturing to Kurumi, I decide to sneak off for a little while.
+94|Show me.
+95|All right... if you beat Kurumi in Rock-Paper-Scissors♪
+96|Huh〜?
+105|Haah... Enough is enough...
+115|Wait, is that the crab that beat me in Rock-Paper-Scissors earlier?%K%NI guess giving it a name was a good way to distinguish them.
+116|Kurumi takes the winning crab and the losing crab, and strokes them equally.
+119|Kurumi, you're always having fun, aren't you?
+120|Eheh♪ Kurumi wonders about that〜♪
+121|It may look that way, but Kurumi's got tons of worries!
+122|Kurumi's in the 12th grade... it's a stressful age...
+124|It's true.
+125|Then what kinds of worries are you talking about?
+126|Umm... umm...
+127|For example... getting to the final level of Treasure Strike, only to find she can't beat it no matter what.
+130|And so, the final day of the April Crab Sumo Wrestling Tournament has concluded safely...
+131|... It's over.
+133|Kurumi and I stare the empty arena, wrapped up in a stillness like the kind you feel at the end of a party.
+134|Well then... what should we do from now on?
+135|Let's see... for now, why don't we grab a bite to...
+136|At that time!
+138|The ground... is shaking?
+139|KYAAAAAA!!!
+141|This might be the strongest earthquake I've felt in my few days here.
+142|We support each other, and wait for the tremors to subside.
+143|... Before long, the tremors die down, as if they're being pulled away by the waves.
+144|... It's calmed down.
+145|That sure came out of nowhere...
+146|We take a breath, and walk over to the basket with our lunches in it.
+148|We stuff ourselves with the sandwiches that it seems Izumi-san made for us.
+149|... I'm really grateful to you and Izumi-san.
+150|Having calmed down after having a sip of black tea, I say this.
+152|With a sandwich crammed in her mouth, Kurumi gives me a puzzled expression.
+153|Even though we're unrelated to you, you've done so much for us...
+154|Especially Izumi-san; if she weren't here, then we'd probably be starving to death right about now...
+155|... Mmm... It's fine, it's fine〜♪ Don't worry about it so much.
+156|Kurumi swallows the sandwich in one gulp.
+157|Besides, it's not like Onee-chan is unrelated to you.
+159|Because at Onii-chan's college, Onee-chan...
+161|Kurumi stops talking and places a hand over her mouth as if to say “oh, crap.” She's wearing the guilty face of a child who's been caught with their hand in a cookie jar.
+162|My college...? ... What do you mean by that?
+163|W-Who knows...? Now that Kurumi really thinks about it, they're completely unrelated.
+164|H-Hey! Don't play dumb...
+165|Ah! Kurumi just remembered she has an important errand to take care of! ... See you, Onii-chan♪
+166|Ah! Kurumi!? Hold on!!
+168|... Kurumi takes the basket with sandwiches.
+169|I'm still hungry...

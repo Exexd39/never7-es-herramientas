@@ -1,0 +1,487 @@
+[1]
+EN: Haruka and I begin to walk, enjoying the gentle breeze.
+JP: 緩やかな風を受けながら、オレと遙は歩いていく。%K%P
+
+[2]
+EN: I make an effort to talk about as many cheerful topics as possible.
+JP: オレは努めて明るい話題をふった。%K%N
+
+[3]
+EN: She doesn't respond often. I can't tell if she's uninterested or just doesn't want to talk.
+JP: ほとんど無反応だ。興味がないと言うより、わからないのではないか、とオレには思えた。%K%P
+
+[4]
+EN: Suddenly, Haruka grabs my arm.
+JP: 突然、遙がオレの腕をつかんだ。%K%N
+
+[5]
+EN: Turning my head around, I see her looking at me with a serious expression.
+JP: 振り返ると、真剣な目でオレを見据えている。%K%P
+
+[6]
+EN: Her normally expressionless face is getting increasingly intense, and it feels like her whole body is tensing up.
+JP: もともと表情の乏しい顔を、ますます固くして、全身にもギュッと力がこもっている感じだ。%K%P
+
+[7]
+EN: I kept my promise, didn't I?
+JP: 遙「私、約束守った。守ったよね？」%K
+
+[8]
+EN: “Yeah, you did.”
+JP: 『ああ、遙は約束を守った』
+
+[9]
+EN: “... W-Well, yeah.”
+JP: 『……ま、まあね』
+
+[10]
+EN: Yeah, you did.
+JP: 誠「ああ、遙は約束を守ったよ」%K%P
+
+[11]
+EN: I give Haruka the kindest smile I can muster.
+JP: オレは出来る限りの優しい笑顔で遙の問いに答えてやった。%K%P
+
+[12]
+EN: Yes.
+JP: 遙「うん」%K%P
+
+[13]
+EN: Haruka nods.
+JP: 遙は頷く。%K%N
+
+[14]
+EN: Her intense expression loosens up a bit.
+JP: 固さを帯びていた表情が少しだけ解かれる。%K%N
+
+[15]
+EN: She seems a little happy.
+JP: なんだか嬉しそうに見える。%K%P
+
+[16]
+EN: Seemingly pleased by my satisfactory response, the tension in Haruka's body relaxes.
+JP: 満足のいく返答が得られたためだろうか、遙の肩の力が抜ける。%K%P
+
+[17]
+EN: Just then, Haruka is taken aback by noticing she is holding my arm, so she lets go as she hangs her head down.
+JP: すると、遙はハッと気がついたように%Nオレの腕を放し、うつむいた。%K%P
+
+[18]
+EN: ... W-Well, yeah.
+JP: 誠「……ま、まあね」%K%P
+
+[19]
+EN: Huh? Was that strange? Did I do something strange?
+JP: 遙「え？　おかしい？　何かおかしいことしてた？」%K%P
+
+[20]
+EN: That's not it, but...
+JP: 誠「そうじゃないけど……」%K%P
+
+[21]
+EN: ‘But’... what?
+JP: 遙「けど……何？」%K%P
+
+[22]
+EN: Nothing... Anyway, yeah, you've kept your promise.
+JP: 誠「いや……遙は、ちゃんと約束守ったよ、うん」%K%P
+
+[23]
+EN: I give her a smile, and the tension in her body lowers. She is taken aback as she notices she's holding my arm, and so she lets go, hanging her head downwards.
+JP: オレが笑みかけると、遙は肩の力を抜いた。ハッと気がついたようにオレの腕を放し、うつむいた。%K%P
+
+[24]
+EN: I see...
+JP: そうか……。%K%N
+
+[25]
+EN: Haruka's like a child. She walks with the tottering steps of one who knows nothing. I think it looks rather cute.
+JP: 遙は子供なんだな。何も知らないよちよち歩きの。何となくそう思うと可愛く見えてきた。%K%P
+
+[26]
+EN: At that time, our eyes meet.
+JP: そのとき、遙と目が合った。%K%N
+
+[27]
+EN: There's something strikingly beautiful about her intensity, startling me.
+JP: 固い表情の美しさにドキリとしてしまう。%K%N
+
+[28]
+EN: It's a strange feeling that makes me feel kind of unbalanced.
+JP: そんな自分が、なんだかアンバランスな感じがして、妙な気分だった。%K%P
+
+[29]
+EN: Once we arrive at the pier, I prepare all the fishing gear.
+JP: 防波堤に着くと、オレは釣り具の準備にかかった。%K%P
+
+[30]
+EN: I absentmindedly eat the bread Haruka bought for us on our way here.
+JP: 遙は途中の店で買ったパンをぼんやりと食べている。%K%P
+
+[31]
+EN: It seems boring.
+JP: 退屈そうだ。%K%N
+
+[32]
+EN: But keeping my promise to Haruka is the only important thing to me at the moment, so I don't mind.
+JP: どうも遙にとって、約束を守ることだけが大切だったようで、釣りのことはもうどうでもよくなっているらしい。%K%P
+
+[33]
+EN: When I finish preparing the fishing gear, I hand one of the rods to Haruka. She then casts her fishing line into the sea.
+JP: オレは２人分の釣り具を用意すると、１本を遙に持たせた。そして海中に釣り糸を投げ込ませる。%K%N
+
+[34]
+EN: I also cast mine, which settles down next to hers.
+JP: オレも釣り糸をたらし、遙の横に落ち着いた。%K%P
+
+[35]
+EN: What do I do from now on?
+JP: 遙「これからどうするの？」%K%P
+
+[36]
+EN: Wait for Mr. Enemy to take a nibble.
+JP: 誠「敵さんが食いつくのを待つんだ」%K%P
+
+[37]
+EN: Mr. Enemy?
+JP: 遙「テキサン？」%K%P
+
+[38]
+EN: I mean the fish.
+JP: 誠「魚のことだヨ」%K%P
+
+[39]
+EN: I see... so I wait...
+JP: 遙「そう……待つの……」%K%P
+
+[40]
+EN: When your float sinks, the match begins.
+JP: 誠「あの『ウキ』が沈んだら勝負の始まりだ」%K%P
+
+[41]
+EN: Match?
+JP: 遙「勝負？」%K%P
+
+[42]
+EN: Right. That's why the fish is ‘Mr. Enemy’.
+JP: 誠「そう。だから魚は敵さんなんだ」%K%P
+
+[43]
+EN: I... don't understand...
+JP: 遙「私……わからない……」%K%P
+
+[44]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[45]
+EN: I wonder if it's because I have no heart... that I don't understand...
+JP: 遙「心がないから……わからないのかな……」%K%P
+
+[46]
+EN: Those things aren't even remotely related. You kept your promise with me, right? Then it's clear you have a hea... A-Ah, Haruka!
+JP: 誠「何でもそこに結びつけることないよ。%N遙はオレとの約束を守っただろ。それって心がなかったら……あ、あ、遙！」%K%P
+
+[47]
+EN: Haruka's float sinks into the ocean!
+JP: 遙のウキが海中に沈んだ！%K%N
+
+[48]
+EN: The line is dragged down with intense strength, and Haruka instinctively pulls the rod with all her might. Mr. Enemy here seems to be a lightweight fish, so it's easily caught.
+JP: 強烈な力で糸が引かれる。遙が反射的に思いっきり竿を引いた。敵さんはライト級だったようで、あっさり釣り上がった。%K%P
+
+[49]
+EN: I take the agitated fish off the hook and show it to Haruka.
+JP: オレは興奮して獲物を針から外して遙に見せた。%K%P
+
+[50]
+EN: She takes it into her arms before she suddenly releases it back into the ocean.
+JP: 遙は抱きかかえるように魚を受け取ると、すっとリリースしてしまった。%K%P
+
+[51]
+EN: Huh? Hey, what was that about?
+JP: 誠「え？　おい、何だよ？」%K%P
+
+[52]
+EN: It's... because I have no heart...
+JP: 遙「私には……心がないから……」%K%P
+
+[53]
+EN: What are you saying? Did you let it go because you wanted to save it?
+JP: 誠「何言ってんだよ。逃がしてやるってのは、%N助けたいってことだろう？」%K%P
+
+[54]
+EN: No... Because I have no heart, I let it escape.
+JP: 遙「ううん……心がないから逃がしてしまうの」%K%P
+
+[55]
+EN: Just what does that...
+JP: 誠「だからそれは……」%K%P
+
+[56]
+EN: Humans struggle against each other because they have hearts, right?
+JP: 遙「人は、心を持ってるから、奪い合うんでしょう？」%K%P
+
+[57]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[58]
+EN: They kill each other because they have hearts, right?
+JP: 遙「心を持ってるから、殺し合うんでしょう？」%K%P
+
+[59]
+EN: ...
+JP: 誠「……」%K%P
+
+[60]
+EN: The whole world is full of massacre... because people have hearts, right?
+JP: 遙「世界中に殺戮が満ちているのは……心があるからでしょう？」%K%P
+
+[61]
+EN: ...
+JP: 誠「…………」%K
+
+[62]
+EN: I have no response.
+JP: オレは返す言葉がなかった
+
+[63]
+EN: “That's wrong.”
+JP: 『それは違うよ。遙』
+
+[64]
+EN: I have no response.
+JP: オレは返す言葉がなかった。%K%P
+
+[65]
+EN: That's because I thought she was right on mark. Haruka places the fishing rod down, and gazes far off into the distance. She's starting to return to her cold, expressionless state...
+JP: それは確かに的を射ている、と思えたからだ。遙は、釣竿を置き、遠くを見つめた。冷たい無表情に戻っていく……。%K%P
+
+[66]
+EN: “I've got to do something”, “I've got to say something.” These thoughts rush through my head.
+JP: オレは何とかしなくちゃ、と思った。%N何か言わなくちゃ、と焦った。%K%P
+
+[67]
+EN: —But nothing will come out of my mouth. Trying to pass my silence off as boredom, I pick up Haruka's fishing rod.
+JP: ──何も出てこない。オレは手持ち無沙汰を誤魔化すように、遙の釣竿を取った。%K%P
+
+[68]
+EN: I place the bait on the end, and cast the line out to sea. Then, I pass it to Haruka, who firmly stares at me.
+JP: 餌をつけて、海に放ってやる。そして遙に渡す。%N遙は、じっとオレを見つめたままだ。%K%P
+
+[69]
+EN: That's wrong.
+JP: 誠「それは違うよ。遙」%K%P
+
+[70]
+EN: I object, though I don't have any clear answer.
+JP: オレは反論した。別に明確な答えがあったわけではない。%K%P
+
+[71]
+EN: If she asks me “why?”, I won't know how to respond.
+JP: 『じゃあ、どうしてなの？』そう訊ねられたら、オレには答えられない。%K%P
+
+[72]
+EN: Haruka's words were right on the mark.
+JP: 遙の言葉は確かに的を射ているからだ。%K%P
+
+[73]
+EN: Still, I hope she doesn't believe that.
+JP: でも、遙にはそう思いこんでほしくなかった。%K%P
+
+[74]
+EN: I hope Haruka's whole interpretation of humans isn't solely based on that one awful aspect.
+JP: オレには遙が人間の汚い一面性だけが全てだと解釈されてほしくなかった。%K%P
+
+[75]
+EN: My hope is like a parent wishing that their child grows up to be honest.
+JP: 親が子供にまっすぐに育って欲しいと願うように。%K%P
+
+[76]
+EN: True, Haruka's thoughts aren't wrong.
+JP: そう、遙の考えは間違ってはいない。%K%N
+
+[77]
+EN: But humans are much more complex than just that.
+JP: でもそれは、あくまで人の一面性だけに過ぎない。%K%P
+
+[78]
+EN: Why...?
+JP: 遙「どうして……？」%K%P
+
+[79]
+EN: The question I've dreaded has finally come. I seek a compelling answer for Haruka.
+JP: 望まざる問いかけがやってきた。オレは遙が納得できる解答を求めた。%K%P
+
+[80]
+EN: —But nothing is coming out.
+JP: ──が、何も出てこない。%K%P
+
+[81]
+EN: Haruka is firmly staring at me, waiting for me to speak.
+JP: 遙は、じっとオレを見つめたまま、オレの言葉を待っている。%K%P
+
+[82]
+EN: F-From the start, people don't think about trying to kill each other, but rather to try loving each other.
+JP: 誠「さ、最初から人間は殺し合おうなんて%N思ってないよ。愛し合おうとしてたんだ」%K%P
+
+[83]
+EN: What the hell am I saying?
+JP: 何だ、何だ、オレは何を言い出してるんだ。%K%P
+
+[84]
+EN: I'm sure that in the olden days, people thought about loving each other and living in peace.
+JP: 誠「きっとずっと昔は、穏やかに愛し合って暮らしていたと思うんだ」%K%P
+
+[85]
+EN: Loving each other...
+JP: 遙「愛し、合う……」%K%P
+
+[86]
+EN: That's right. It was a world full of peace...
+JP: 誠「そうだよ。お互いに夢のように愛し合って……」%K%P
+
+[87]
+EN: Haah... Why am I talking so high and mighty about this?
+JP: はあ……。何という気取ったことを%N言ってしまったんだ、オレは。%K%P
+
+[88]
+EN: Why is it that I take the role of teacher who loves preaching in this style whenever I'm with Haruka?
+JP: 何故か遙を前にすると、こんなふうに説教好きな先生みたいになってしまう。%K%P
+
+[89]
+EN: How long ago do you think those olden days were?
+JP: 遙「どのくらい昔かな？」%K%P
+
+[90]
+EN: That's... um...
+JP: 誠「それは……%W%Wその……」%K%P
+
+[91]
+EN: Have you ever read, ‘The Tale of the Bamboo Cutter’?
+JP: 遙「『竹取物語』、読んだことある？」%K%P
+
+[92]
+EN: W-Well... a little...
+JP: 誠「ま、まあ……%W%Wひと通りは……」%K%P
+
+[93]
+EN: I'm lying.
+JP: 嘘だ。%K%N
+
+[94]
+EN: I've never read it, but it's the story of Princess Kaguya, right?
+JP: 読んだことはなかったが、かぐや姫だろう？%K%N
+
+[95]
+EN: For the time being, I'll pretend I know it.
+JP: とりあえず話ぐらいは知っている。%K%P
+
+[96]
+EN: Princess Kaguya had her suitors compete against each other by forcing unreasonable demands upon them, right?
+JP: 遙「かぐや姫がね、並み居る求婚者に無理難題を押しつけて争わせるでしょう？」%K%P
+
+[97]
+EN: Yeah, that's right. They were to obtain certain treasures from the ends of the earth to the peaks of mountains.
+JP: 誠「ああ、そうだった。%N何だっけ、地の果てとか山のてっぺんとかにある宝物を持ってこいってやつだろ」%K%P
+
+[98]
+EN: One of them had to retrieve a burning cloth, and another had to get the eye of a dragon. ... What about it?
+JP: 誠「燃やしても燃えない生地とか、龍の目に刺さってる%W%W%W……何だっけ？」%K%P
+
+[99]
+EN: That doesn't really matter...
+JP: 遙「それは、どうでもいいんだけど……」%K%P
+
+[100]
+EN: Oh, I see...
+JP: 誠「あ、%W%Wそう……」%K%P
+
+[101]
+EN: I'm crushed. Even though I did my best to remember all of that...
+JP: がっくりだ。必死で思い出したのに。%K%P
+
+[102]
+EN: All I'm saying is that people in the olden days did compete against each other...
+JP: 遙「ただ、ああやって人間は昔から争ってる……」%K%P
+
+[103]
+EN: ...
+JP: 誠「……」%K%P
+
+[104]
+EN: The past you spoke of was probably a long, long time ago from now. A past as far away as a dream... far away...
+JP: 遙「誠が言った昔って、これより%Nずっとずっと昔でしょう？%N本当に夢のように遠い……遠いね……」%K%P
+
+[105]
+EN: N-No, that's... You see, the suitors' competition against each other was the result of their love for Princess Kaguya...
+JP: 誠「い、いや、それは、ほら、求婚者達だって%Nかぐや姫のこと、愛してたから結果的に争っちゃったんだし……」%K%P
+
+[106]
+EN: That's right, there's a chance that even Princess Kaguya loved her suitors, and because of that, she did that kind of stuff to test their love...
+JP: 誠「そうだ、かぐや姫だってひょっとしたら求婚者達のこと愛してて、それで試すようなことを……」%K%P
+
+[107]
+EN: ...
+JP: 遙「……」%K%P
+
+[108]
+EN: And they did. Because the suitors and Princess Kaguya loved each other, they competed and tested. They did this probably to try to ascertain their feelings for each other.
+JP: 誠「あるんだよ、そういうこと。%N愛し合ってるから争ったり、試したり。そうやって、たぶん、相手の気持ちを確かめようとするんだ」%K%P
+
+[109]
+EN: Try to ascertain...?
+JP: 遙「確かめようとする……？」%K%P
+
+[110]
+EN: Haruka ponders over this.
+JP: 遙は考え込んだ。%K%N
+
+[111]
+EN: Whether it's a good or bad thing, I don't think Haruka understands this way of thinking.
+JP: おそらく、いい意味でも悪い意味でも、遙にはそういう心の動きは理解できないのだ。%K%P
+
+[112]
+EN: I feel a little happy and lonely, like the feeling a father gets when his daughter grows up and leaves the nest.
+JP: オレはなんだか嬉しいような寂しいような、例えれば、年頃の娘を持つ父親のような気分と言ったらいいか……そんな感じだった。%K%P
+
+[113]
+EN: And then...
+JP: その時だ。%K%N
+
+[114]
+EN: Once again, Haruka's fishing line quickly drags towards the sea.
+JP: ツツーッと、また遙の釣り糸が沖へ流れた。%K%P
+
+[115]
+EN: Look, Haruka! You got another bite! Don't let it go!
+JP: 誠「ほら、遙。また引いてる、引いてる！　ぽけっとしてちゃダメだ！」%K%P
+
+[116]
+EN: Haruka quickly grasps the fishing rod tightly.
+JP: 遙が慌てて釣竿をギュッと握り締める。%K%N
+
+[117]
+EN: As Haruka jerks the fishing rod backwards, the fish in the water swims from left to right.
+JP: ぐいっと引く遙に抵抗して、海中の敵は右に左に逃げ回った。%K%P
+
+[118]
+EN: I go behind Haruka, and we pull on the fishing rod together. Our hands are on top of each other. It happened so naturally... Haruka is wrapped up in pulling the fishing rod.
+JP: オレは遙の後ろに回り込み、一緒に引っ張ってやる。重なり合う手と手。流れるように自然だった。遙は釣竿を引くのに熱中している。%K%P
+
+[119]
+EN: Like a father...
+JP: 父親か……。%K%N
+
+[120]
+EN: That's probably how I'm feeling right now. The feeling of hoping a child grows up quickly while hoping that they forever remain ignorant of the idea of love between a man and woman.
+JP: たぶん、そうなんだろうと思う。%Kすくすく育ってほしいと思いながら、男関係とか恋愛ごととかには、いつまでも無知なままでいてほしい。%K%P
+
+[121]
+EN: Just like the current Haruka...
+JP: 今の遙のように……。%K%P
+
+[122]
+EN: Haruka's serious face, which seems to be shining to me, is something that I feel the want to protect.
+JP: 遙の真剣な表情は、オレには輝いて見え、守ってあげたいと思えていた。%K%P

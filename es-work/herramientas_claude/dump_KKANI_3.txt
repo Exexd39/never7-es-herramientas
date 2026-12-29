@@ -1,0 +1,126 @@
+0||And so, in order to prepare for the barbecue, it's been decided that I'll go to the shopping district to go buy some things.
+1||The things I must buy are a large quantity of: beef, green peppers, onions, oil, and beer.
+2||Carrying all of that on the way back while walking would not be an easy task.
+3||That's why Izumi-san decided to let me borrow her bicycle.
+4||I sit in the saddle, put my feet on the pedals, and go on my way...
+5||... Or so I plan to, but suddenly, I remember something.
+6||(Now that I think about it, don't we have some leftover onions from yesterday at the lodge?)
+7||Kurumi asked for no onions in the food, so we didn't use them for dinner.
+8||Well then, what should I do?
+9||Return to the lodge.
+10||Head for the shopping district.
+11||(Buying more would just be a waste...)
+12||(... I guess I'll just go to the lodge to pick them up.)
+13||I turn the bike's front wheel to the west, and start heading towards the lodge.
+14||I breathlessly ascend the long hill road.
+15||I put the kickstand up, climb the short staircase, and open the lodge's door.
+16|億彦|I... Ishihara!
+17||Okuhiko suddenly shouts this.
+18||Okuhiko, who was lying down on the living room sofa, jumps to his feet like he's panicking.
+19|誠|Huh? Okuhiko... what are you doing here?
+20|億彦|‘What’? ... I'm allowed to do whatever I want, right?
+21||As Okuhiko says this, he hides something he was holding behind his back.
+22|誠|Well, that's true...
+23|億彦|Anyway, Ishihara, why did you come here?
+24|誠|Oh, right, I almost forgot.
+25|誠|I came here for some onions...
+26|億彦|Huh? ... Onions?
+27|誠|Yeah. Izumi-san wanted them for the barbecue tonight.
+28||As I answer, I head into the kitchen.
+29||(Oh, here they are...)
+30||There's a plastic bag besides the refrigerator with a large number of onions in it.
+31||I take the plastic bag and return to the living room.
+32|誠|See you later, Okuhiko...
+33||And as I'm talking!
+34||—Rip!
+35||—Roll, roll, roll, roll...!
+36||Unable to bear the weight of the onions any longer, the handle of the plastic bag tears off.
+37||The onions inside scatter and roll over the floor.
+38|億彦|Oh... for God's sake...
+39|億彦|Of course that would happen if there were so many in there.
+40||While grumbling to himself, Okuhiko slowly bends over to help.
+41||Just then...
+42||—Wham.
+43||Something falls to the floor.
+44||At Okuhiko's feet... is a thick file.
+45||It seems that when Okuhiko bent over, it fell from his back.
+46|億彦|Ah...
+47||Okuhiko frantically picks up the file and hides it behind his back.
+48|誠|Huh? Why are you panicking, Okuhiko?
+49|億彦|I'm not... panicking...
+50|誠|...
+51 =dup50|億彦|...
+52|誠|Ah ha... I see...
+53|誠|It's something you don't want to show me... Is it a scrapbook full of indecent photos?
+54|億彦|Y-You're wrong... that's not-
+55|誠|Bulls-eye, huh?
+56|億彦|Didn't I say you were wrong!? Mind your own business!
+57|誠|If I'm wrong, then when why can't you show me?
+58||As I say this, I reach out behind Okuhiko's back.
+59|億彦|I-Idiot! What're you doing!? Stop it, Ishihara!
+60||Our arms become entangled as we struggle for the file.
+61||Before long...
+62||Bam!
+63||... At the end of the fight, I've successfully taken the file from Okuhiko's hands.
+64|誠|Let's have a look...
+65||I glance at the first page of the file.
+66||“Curé Syndrome Inquiry”
+67||It's written in a large, black Gothic font.
+68|誠|Curé Syndrome? What the hell's that?
+69||This time, I flip open to a random page and try reading it.
+70||“2: Paramnesia... (1) False Memory Syndrome.”
+71||“Actual experiences are recalled, but in a fictional, exaggerated, dramatized way.”
+72||“This is especially the case with those with hysterical personalities who crave attention, impostors, or possibly liars—the pattern is that they all deceive others...”
+73||“While they deliberately mix personal experiences with imaginary, exaggerated stories as they talk...”
+74||“... they become unable to tell if their story was real or fake, and accidentally end up completely turning into the main character of that story.”
+75||“This is called Mythomania (Pseudologia Fantastica).”
+76|誠|... Huh???
+77|誠|What the hell is this? Isn't this a psychiatry report?
+78|億彦|That's right. Is there something wrong with a Psychology student reading a psychiatry report?
+79|誠|No, nothing at all, but... this was just a bit surprising...
+80|億彦|Surprising? ... Hey, hey, don't put me in the same category as you.
+81|億彦|I'm a hard worker, despite my looks.
+82|億彦|I just don't want everyone to see me working so hard.
+83||Okuhiko says that as he quickly snatches the file from my hands.
+84|誠|Hmm... a hard worker, huh...
+85||As I mutter this, I pick up the plastic bag with the torn handle, and start to gather all of the onions.
+86||Before long, I clean all the onions, stuff them in the bag, and while holding it against my chest...
+87|誠|Well then, I'll see you later. Don't miss the meeting time.
+88||... With that, I leave the lodge...
+89||For now, I'll drop off the onions at Lunabeach, and head for the shopping district.
+90||I turn my elbows while steering the handles as I blithely ride the bike while thinking about what happened earlier.
+91||(Even so, Okuhiko, of all people...)
+92||(... To think he'd still be studying even while at the camp.)
+93||(...)
+94||(Huh? Hold on.)
+95||(Now that I think about it, this is a “Seminar” Camp, isn't it?)
+96||(Then isn't it really strange that we're not doing any kind of studying at all?)
+97||(Hmm...)
+98||(Studying, huh...)
+99||(Even though I'm a Psychology student, I didn't understand any of that stuff about False Memory Syndrome or Mythomania.)
+100||(Of course, to me, that “Curé Syndrome” stuff may as well have been gibberish.)
+101||(Curé Syndrome...)
+102||(Just what is that supposed to mean?)
+103||(I guess it's about time I got my shit together and study seriously as well, or I'll be in real trouble...)
+104||...%N...%N...
+105||I arrive at the shopping district, and enter a small supermarket near the start of the road, where I find what I need rather quickly.
+106|誠|Beef, green peppers, oil, and beer...
+107||(It'll just be a pain in the ass to go all the way back to the lodge...)
+108||(... I'll guess I'll just try to buy the onions at the shopping district.)
+109||With that decided, I immediately turn north and start pedaling the bike.
+110 =dup105||I arrive at the shopping district, and enter a small supermarket near the start of the road, where I find what I need rather quickly.
+111|誠|Beef, green peppers, onions, oil, and beer...
+112|誠|... All right, I'm all set.
+113||I mutter this, and straddle over to the bike.
+114||I put the food in the cage by the front wheel, and load the case of beer cans on the luggage carrier on the back wheel.
+115||—Why do I have to buy so much beer?
+116||Before I went shopping, I asked Izumi-san this.
+117||Her answer was...
+118|いづみ|Because Yuka-chan requested it.
+119||(Oh brother...)
+120||(We're finally having a barbecue, so do we really have to let Yuka spoil it...?)
+121||I shake off these uneasy thoughts, and begin to energetically pedal the bike.
+122 =dup104||...%N...%N...
+123||Before long, the sun is setting, and the promised time arrives.
+124||We meet at Lunabeach, where we all pitch in carrying the tools needed for the barbecue to Princess Beach.
+125||And then...

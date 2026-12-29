@@ -2,384 +2,461 @@
 “This time, I'll definitely save Saki.”—I promise myself this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Esta vez voy a salvar a Saki, pase lo que pase.” Me lo prometo a mí mismo.
 
 （けれど、いったい何から手をつければいいのだろう？）%K%P
 (But just where should I start from?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Pero ¿por dónde empiezo?)
 
 オレは迷っていた。%K%P
 I'm lost.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No tengo ni idea.
 
 沙紀を助けるためには、彼女の人間に対する不信感をなくさなければならない。%K%P
 In order to save Saki, I have to get rid of her distrust of humans...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para salvar a Saki, tengo que quitarle la desconfianza que siente hacia los demás...
 
 問題は優夏と争ったという中学時代の絵のことだけではない。%K%P
 The problem isn't just her opposition towards Yuka about the Magician's Portrait incident from their middle school days.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El problema no es solo el resentimiento que le tiene a Yuka por lo del Retrato del Mago, en la secundaria.
 
 もっと生理的な何かがあるのではないか？%K%P
 Perhaps she also has a more psychological problem.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Quizá haya algo más profundo, algo psicológico.
 
 とにかく、オレは沙紀と早く心を通わせる必要がある。%K%P
 Anyway, I need to quickly establish an emotional bond with Saki.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En fin, tengo que crear pronto un vínculo con Saki.
 
 そう思いながらも、今日は何ひとつ有意義なことはしていなかった。%K%P
 Though I think that, not one thing worthwhile has happened today.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso pienso, pero hoy no he conseguido nada que valga la pena.
 
 合宿中でもあり、沙紀に急接近するのに自然な状況が見つからなかったのだ。%K%P
 I haven't found a single opportunity to naturally bond with her at this Camp.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En el Campamento no he encontrado ni una oportunidad de acercarme a ella de manera natural.
 
 結局ズルズルと、みんなに流されるまま、この防波堤までやって来てしまった。%K%P
 In the end, I just dragged myself along as I went with the flow, and now we've all finally arrived at the pier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al final me dejé llevar, y ya estamos todos en el muelle.
 
 いや、待てよ！　ってことは、まさかあの事件が……！？%K%P
 No, wait! Doesn't this mean that incident will...!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Un momento! ¡¿Eso no quiere decir que va a pasar lo de...?!
 
 ──始まってしまった。%K%N
 —It's starting.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Ya empieza.
 
 沙紀と遙の言い争う声……。%K%N
 Saki and Haruka's quarrel, that is...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La pelea de Saki y Haruka...
 
 オレはすぐに駆け出した。%K%P
 I immediately start running.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Echo a correr de inmediato.
 
 沙紀が遙を振り切る。%K%P
 Saki shakes off Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki se suelta de Haruka.
 
 そして防波堤の先へと走って行く。%K%P
 She then runs to the tip of the pier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y corre hasta la punta del muelle.
 
 沙紀「キャアーーーッ！」%K%P
 AAAAAH!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡AAAAAH!
 
 悲鳴とともに、すさまじい波音が響いた。%K%P
 Saki screams at the same time as the booming roar of a wave breaks out.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki grita, y al mismo tiempo ruge una ola.
 
 高波だった！%K%P
 What a monstrous wave!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es una ola monstruosa!
 
 あの日と同じ高波が、飛沫をあげて防波堤を襲った！%K%P
 The same unbelievably large wave from that day strikes the pier with a large sheet of water!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡La misma ola increíble de aquel día cae sobre el muelle como una gran cortina de agua!
 
 叩き付けるように沙紀の体を包み込み、あっと言う間に呑み込んだ！%K%P
 As it strikes, the wave devours Saki and drags her into the ocean!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Se traga a Saki y se la lleva al mar!
 
 （なんでこんな大事なことを忘れてたんだ！！）%K
 (How the hell did I forget about something so important!!?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡¿Cómo diablos se me pudo olvidar algo tan importante?!)
 
 海に飛び込む
 Dive into the sea.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lanzarme al mar.
 
 少し様子を見る
 Watch for a bit.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esperar un poco.
 
 今度は迷わなかった。%K%P
 This time, I don't hesitate.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esta vez no lo dudo.
 
 走り続けてそのまま、防波堤の先から海に飛び込んだ！%K%P
 I continue to run, then jump off the tip of the pier into the ocean!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sigo corriendo y salto al mar desde la punta del muelle!
 
 渦に巻き込まれて沈んでいく沙紀の体を、オレは必死で抱きかかえた。%K%N
 I desperately grab Saki's body as she starts to sink towards the maelstrom.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Desesperado, agarro a Saki, que empieza a hundirse en el remolino.
 
 ズンと腕に重みが加わる。%K%N
 Her weight is straining my arm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Su peso me tira del brazo.
 
 海水が喉に入ってくる。%K%N%N
 Ocean water floods into my throat.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El agua del mar me inunda la garganta.
 
 ──ここで死んでたまるか！%K%P
 —I'll be damned if I die here!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡No me pienso morir aquí!
 
 波の合間にようやく頭を出せたとき、優夏達の声が聞こえた。%K%P
 When I finally raise our heads out in an interval between the waves, I hear the group's voices.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando por fin logramos sacar la cabeza entre ola y ola, oigo las voces de los demás.
 
 くるみ「お兄ちゃーーーん！」%K%P
 ONII-CHAAAAAAAN!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡ONII-CHAAAAAAAN!
 
 優夏「沙紀ーーーっ！」%K%P
 SAKIII!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡SAKIII!
 
 オレは沙紀を抱えながら、堤防を目指した。%K%P
 While holding Saki, I aim for the banks.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con Saki agarrada, nado hacia la orilla.
 
 やっとのことで辿り着き、防波堤の上に沙紀の体を持ち上げた。%K%P
 I finally barely manage to make it to shore, and I lift Saki's body up onto the top of the pier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al final logro llegar a duras penas, y subo a Saki al muelle.
 
 その時……沙紀の手の中に何かが光った。%K%P
 At that time... I see a light in Saki's hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En ese momento... veo un destello en su mano.
 
 あの鈴じゃないか……。%K%P
 It's that bell, isn't it...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es esa campana...
 
 オレは素早く鈴をつかむと、ポケットに押し込んだ。%K%P
 I quickly grab the bell and stick it in my pocket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tomo enseguida la campana y me la guardo en el bolsillo.
 
 オレもすぐに上にあがると、沙紀の体を腕に抱いた。%K%P
 When I also quickly get up on the pier, I hold Saki in my arms.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Subo yo también al muelle y tomo a Saki en brazos.
 
 沙紀は完全に気を失って、顔はすっかり青ざめている。%K%P
 Saki's face is pale, and she's completely lost consciousness.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está pálida, completamente inconsciente.
 
 その表情は、何故かゾクッとさせる美しさがあった。%K%P
 For some reason, her expression is strikingly beautiful.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé por qué, pero la expresión de su cara me parece hermosísima.
 
 誠「沙紀！　沙紀！」%K%P
 Saki! Saki!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Saki! ¡Saki!
 
 パンパンと沙紀の頬をたたく。%K%P
 I slap Saki's cheeks.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le doy unas palmaditas en las mejillas.
 
 かすかに沙紀のまぶたが動いた。%K%P
 Saki's eyelids faintly move.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los párpados de Saki se mueven un poco.
 
 誠「気がついたか？　オレがわかるか？」%K%P
 Have you come to your senses? Do you know who I am?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ya despertaste? ¿Sabes quién soy?
 
 薄っすらと目を開けた沙紀が、オレをぼんやりと見た。%K%P
 Saki's eyes flutter open, and she blankly stares at me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki abre los ojos y me mira, aturdida.
 
 振り返ると、そこにはみんなの姿が……。%K%P
 I turn around, and see everyone approaching...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me doy vuelta y veo que se acercan todos...
 
 いづみ「気がついた、沙紀ちゃん？」%K%P
 Has Saki-chan come to her senses?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Saki-chan ya despertó?
 
 オレはいづみさんにうなずいて見せ、沙紀に目を戻した。%K%P
 I give Izumi-san a nod, then turn my attention back to Saki.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le digo que sí a Izumi-san con la cabeza, y vuelvo a mirar a Saki.
 
 まだオレをじっと見つめていた……。%K%P
 She's still firmly staring at me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sigue mirándome fijamente...
 
 ここでオレは初めて気づいた。%K%N
 It's here that I first realize it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En ese momento me doy cuenta por primera vez.
 
 歴史は簡単に変えられるということを……。%K%P
 History is easy to change...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cambiar la historia es fácil...
 
 少し様子を見ることにした。%K%P
 I decide to watch for a bit.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Decido esperar un poco.
 
 その直後……走り出したいづみさんが、防波堤の先から海に飛び込んだ！%K%P
 Immediately afterwards... Izumi-san runs and dives into the ocean off of the tip of the pier!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo después... ¡Izumi-san sale corriendo y se tira al mar desde la punta del muelle!
 
 （しまった！　……これじゃあ前回と同じじゃないか！）%K%P
 (Damn it! ... This is all the same as last time, isn't it!?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡Maldición! ...¡Es exactamente igual que la vez pasada!)
 
 いづみさんが、沙紀を捕まえた。%K%N
 Izumi-san grabs Saki.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san agarra a Saki.
 
 片腕で抱きかかえながら、必死で泳いでいる。%K%P
 While holding her with one arm, she desperately swims back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La sujeta con un brazo y nada de vuelta, desesperada.
 
 そしてようやく防波堤の縁に辿り着いた。%K%P
 And then, she finally arrives at the edge of the pier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y por fin llega al borde del muelle.
 
 オレはまず、ぐったりとした沙紀を引き上げた。%K%N
 I immediately lift up the limp Saki.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Enseguida ayudo a subir a Saki, que está inerte.
 
 いづみさんは、自力で堤防の上に這い上がる。%K%P
 Izumi-san crawls up to the top of the banks with her own strength.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san sube a gatas al muelle por sus propias fuerzas.
 
 オレの腕に抱かれた沙紀の顔は、すっかり青ざめていた。%K%P
 Saki's face is pale, and she's completely lost consciousness.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está pálida, completamente inconsciente.
 
 その表情は、何故かゾクッとさせる美しさがあった。%K%P
 For some reason, her expression is strikingly beautiful.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé por qué, pero la expresión de su cara me parece hermosísima.
 
 いづみ「ちょ、ちょっと見てて！　人、呼んでくるから！」%K%P
 L-Look after her for a while. I'm going to go get some help!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡C-Cuídenla un rato! ¡Voy a buscar ayuda!
 
 くるみ「く、くるみも！」%K%P
 K-Kurumi will too!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡K-Kurumi también!
 
 弾かれたように、くるみがいづみさんの後を追った。%K%P
 Kurumi tails Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi va detrás de Izumi-san.
 
 誠「沙紀！　沙紀！」%K%P
 Saki! Saki!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Saki! ¡Saki!
 
 オレは沙紀の体を揺すった。%K%P
 I shake Saki's body.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sacudo a Saki.
 
 その時……沙紀の手の中に何かが光った。%K%P
 At that time... I see a light in Saki's hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En ese momento... veo un destello en su mano.
 
 あの鈴じゃないか……。%K%P
 It's that bell, isn't it...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es esa campana...
 
 オレは素早く鈴をつかむと、ポケットに押し込んだ。%K%P
 I quickly grab the bell and stick it in my pocket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tomo enseguida la campana y me la guardo en el bolsillo.
 
 誠「だいじょうぶか？　オレがわかるか？」%K%P
 Are you all right? Do you know who I am?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Estás bien? ¿Sabes quién soy?
 
 パンパンと沙紀の頬をたたく。%K%N
 I slap Saki's cheeks.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le doy unas palmaditas en las mejillas.
 
 かすかに沙紀のまぶたが動いた。%K%P
 Saki's eyelids faintly move.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los párpados de Saki se mueven un poco.
 
 薄っすらと目を開けた沙紀が、オレをぼんやりと見た。%K%P
 Saki's eyes flutter open, and she blankly stares at me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki abre los ojos y me mira, aturdida.
 
 オレも、その瞳を見つめ返す。%K%P
 I gaze back at her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo también la miro.
 
 うっとりとあでやかな眼差し……。%K%N
 Her gaze is bewitching...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Su mirada es cautivadora...
 
 吸い込まれるような瞳の色だった……。%K%P
 I can't quite look away...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No puedo apartar los ojos...
 

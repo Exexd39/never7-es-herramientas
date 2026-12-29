@@ -1,0 +1,1908 @@
+text area offset and size:
+0x2F90
+0x9349
+0x64
+Me despierto m„@s tarde que de costumbre.%K%P
+
+0x70
+Salgo a la sala de estar y me quedo mirando el mar%Npor la ventana.%K%P
+
+0x7C
+El incre„Bble cielo estrellado de anoche fue%Nreemplazado por una gruesa capa de nubes.%K%P
+
+0x88
+Las nubes son de un gris oscuro... pero no parecen%Nnubes de lluvia.%K%P
+
+0x94
+YukagBuenos d„Basôh%K%P
+
+0xC4
+Me doy vuelta y veo a Yuka parada detr„@s de m„B.%K%P
+
+0xD0
+Recuerdo esa sensaci„Cn fr„Ba en la punta de mi dedo.%K%P
+
+0xDC
+MakotogB-Buenos d„Bas...h%K%P
+
+0xE8
+La saludo con torpeza.%K%P
+
+0xFC
+Yukag„GY esa cara? „GSigues medio dormido?h%K%P
+
+0x108
+MakotogEstoy despierto.h%K%P
+
+0x114
+YukagEsos ojos no parecen nada despiertos.h%K%P
+
+0x120
+Makotog„GOjos?h%K%P
+
+0x134
+YukagS„B. M„Brate en un espejo. Pareces un boxeador%Ndespu„As de pelear un round completo...h%K%P
+
+0x140
+Me toco los ojos para comprobar lo que dice.%K%P
+
+0x14C
+La verdad, los siento calientes. No necesito un%Nespejo para saber que est„@n hinchados.%K%P
+
+0x158
+„GSer„@ que no dorm„B lo suficiente... o que dorm„B de%Nm„@s?%K%P
+
+0x164
+YukagOye, „Gpor qu„A no salimos a caminar para que%Ndespiertes?h%K%P
+
+0x170
+MakotogUna caminata...h%K%P
+
+0x17C
+MakotogBueno, hoy el clima est„@ medio feo, pero es%Nmejor que quedarse tirado aqu„B.h%K%P
+
+0x188
+Adem„@s, todav„Ba no le he hecho esa pregunta que%Nnecesito que me responda...%K%P
+
+0x194
+„HHoy le saco esa informaci„Cn como sea!%K%P
+
+0x1A0
+MakotogBueno, „Gy si les avisamos a Haruka y a%NOkuhiko por si acaso?h%K%P
+
+0x1AC
+Yukag„GEh? „GAvisarles de qu„A?h%K%P
+
+0x1B8
+MakotogDe la caminata. „GTe acuerdas de lo que pas„C%Ncon Kurumi ayer? No queremos que se preocupen%Nas„B otra vez.h%K%P
+
+0x1C4
+YukagAh, ya veo...h%K%P
+
+0x1D0
+YukagPero creo que no hace falta.h%K%P
+
+0x1DC
+Makotog„GPor qu„A?h%K%P
+
+0x1E8
+YukagHaruka sali„C temprano esta ma„Eana.h%K%P
+
+0x1F4
+YukagSe fue a pescar otra vez.h%K%P
+
+0x200
+MakotogMm... „GY Okuhiko?h%K%P
+
+0x20C
+YukagParece que Okuhiko-kun fue a la casa de Saki.h%K%P
+
+0x218
+Makotog„GEh? „GA la casa de Saki? ... „GPor qu„A?h%K%P
+
+0x224
+YukagCreo que... seguramente se siente culpable.h%K%P
+
+0x230
+YukagPorque el que encendi„C el problema entre Saki y%NHaruka en un principio fue Okuhiko.h%K%P
+
+0x23C
+YukagParece que Okuhiko siente que, a su manera, es%Nsu responsabilidad... as„B que va a intentar arreglar%Ntambi„An lo de Saki...h%K%P
+
+0x248
+Makotog„GOkuhiko dijo eso?h%K%P
+
+0x254
+YukagBueno, no lo dijo directamente... pero fue algo%Nas„B...h%K%P
+
+0x260
+MakotogVaya... Qui„An lo dir„Ba. „GAs„B que Okuhiko tambi„An%Ntiene su lado sincero...?h%K%P
+
+0x26C
+YukagEsos dos se parecen bastante, „Gno?h%K%P
+
+0x278
+Makotog„G?h%K%P
+
+0x284
+YukagLos dos son de esos que en el fondo son%Nbuena gente, pero les da verg„Fenza demostrarlo,%N„Gno crees?h%K%P
+
+0x290
+Siento que m„@s o menos entiendo lo que dice Yuka.%K%P
+
+0x2A4
+YukagBueno, „Gnos preparamos y vamos?h%K%P
+
+0x2B8
+Nos cambiamos de ropa y salimos del albergue...%K%P
+
+0x334
+El viento est„@ extra„Eamente quieto.%K%P
+
+0x340
+Los „@rboles no se mecen y los p„@jaros no cantan.%NEs como si el tiempo se hubiera congelado.%K%P
+
+0x34C
+El sol est„@ tapado por nubes gruesas, as„B que ni%Nsiquiera hacemos sombra.%K%P
+
+0x360
+YukagOye, „Gad„Cnde vamos?h%K%P
+
+0x36C
+Yuka me pregunta eso mientras caminamos.%K%P
+
+0x378
+MakotoggAd„Cndeh... Lo dejo en tus manos.h%K%P
+
+0x384
+YukagEntonces, „Gqu„A tal si vamos a Lunabeach a%Ndesayunar?h%K%P
+
+0x390
+MakotogS„B.h%K%P
+
+0x3A4
+YukagAh, aunque a esta hora ser„Ba almuerzo m„@s que%Ndesayuno... Ya es tarde, „Gno?h%K%P
+
+0x3B8
+Al contrario del clima deprimente, Yuka est„@ tan alegre%Ncomo siempre.%K%P
+
+0x3C4
+Aunque tengo que hablarle de algo muy serio, me%Ncuesta romper el ambiente tan alegre que cre„C.%K%P
+
+0x3D0
+Pero es fundamental que le haga mi pregunta.%K%P
+
+0x3DC
+Junto valor antes de hablarle.%K%P
+
+0x3E8
+MakotogOye... „GYuka?h%K%P
+
+0x3FC
+Yukag„GMm? „GQu„A pasa?h%K%P
+
+0x408
+MakotogSobre la campana de ayer...h%K%P
+
+0x41C
+Cuando digo eso, la cara de Yuka se apaga de%Ngolpe.%K%P
+
+0x438
+YukagA-Ah... „GEso?h%K%P
+
+0x444
+YukagAy, qu„A grosera era... Esa ni„Eita me dijo grarah.h%K%P
+
+0x450
+MakotogS„A lo que hiciste...h%K%P
+
+0x45C
+Yukag........h%K%P
+
+0x468
+MakotogAyer te juntaste con esa ni„Ea despu„As de lo%Nque pas„C...h%K%P
+
+0x474
+Yukag........h%K%P
+
+0x49C
+MakotogLa campana... Todav„Ba la tienes, „Gverdad?h%K%P
+
+0x4A8
+YukagEso... no es asunto tuyo, „Gno?h%K%P
+
+0x4B4
+Makotog„HClaro que lo es!h%K%P
+
+0x4C0
+Lo grito de golpe.%K%P
+
+0x4CC
+MakotogVamos, „Gno me lo vas a decir? Todav„Ba...%Ntienes esa campana, „Gcierto?h%K%P
+
+0x4D8
+YukagMakoto... „GPor qu„A tienes tanta curiosidad?h%K%P
+
+0x4E4
+Yukag„GAcaso sabes... algo de esa campana?h%K%P
+
+0x4F0
+Makotog„HEso mismo te pregunto yo! „H„GPor qu„A TU%Nsabes de esa campana?!h%K%P
+
+0x4FC
+Makotog„H„GQu„A raz„Cn ten„Bas para llegar al punto de%Ncambiar ese llavero que tanto te gustaba con tal de%Nrecuperarla?!h%K%P
+
+0x508
+Yukag........h%K%P
+
+0x514
+Yukag... Lo siento. Eso no te lo puedo decir... de%Nninguna manera...h%K%P
+
+0x520
+MakotogHaah...h%K%P
+
+0x52C
+MakotogYa entiendo... Entonces, si te digo por qu„A s„A%Nde la campana, „Gme dir„@s tu raz„Cn?h%K%P
+
+0x538
+YukagEso... no lo s„A...h%K%P
+
+0x544
+MakotogT-T„D...h%K%P
+
+0x550
+Yukag........h%K%P
+
+0x55C
+Makotog........h%K%P
+
+0x580
+Los dos nos quedamos callados y seguimos%Ncaminando por el sendero del bosque.%K%P
+
+0x5D0
+Al poco rato, llegamos a la costa.%K%P
+
+0x5DC
+Si caminamos 15 minutos m„@s, seguro llegamos a%NLunabeach.%K%P
+
+0x5E8
+Tengo que lograr que me diga lo que sabe antes de%Nllegar, cueste lo que cueste.%K%P
+
+0x5F4
+No es momento de competir con ella.%K%P
+
+0x600
+Me decido y resuelvo cont„@rselo todo.%K%P
+
+0x628
+MakotogMe... me rindo. Te voy a contar todo.h%K%P
+
+0x634
+Dejo de caminar.%K%P
+
+0x648
+Al escuchar esas palabras, Yuka se da vuelta.%K%P
+
+0x654
+MakotogLo m„Bo seguramente no tiene nada que ver%Ncon lo que sea que pas„C entre t„D y la campana.h%K%P
+
+0x660
+MakotogPero... quiero que escuches en serio todo lo%Nque te voy a decir ahora.h%K%P
+
+0x66C
+MakotogPuede que no me creas. No, estoy casi%Nseguro de que no me vas a creer.h%K%P
+
+0x678
+MakotogPero todo es verdad. No me estoy%Ninventando nada. Eso es lo „Dnico... que quiero que%Nsepas...h%K%P
+
+0x684
+Yukag........h%K%P
+
+0x690
+MakotogBien. Empecemos por la ma„Eana del d„Ba 1. S„B, la%Nma„Eana en que entraste medio dormida a mi%Nhabitaci„Cn.h%K%P
+
+0x69C
+MakotogJusto antes de eso, tuve un sue„Eo.h%K%P
+
+0x6A8
+MakotogEra un sue„Eo... sin ninguna esperanza...h%K%P
+
+0x6B4
+Yukag„GUn sue„Eo... sin esperanza...?h%K%P
+
+0x6C0
+MakotogS„B... En ese sue„Eo...h%K%P
+
+0x6CC
+MakotogAlguien... mor„Ba.h%K%P
+
+0x6E0
+Yukag„H„G?!h%K%P
+
+0x6EC
+MakotogEra el s„@bado 6 de abril...h%K%P
+
+0x6F8
+MakotogNo recuerdo la hora ni el lugar exactos. Y%Ntampoco s„A qui„An era ese galguienh...h%K%P
+
+0x704
+MakotogPero... en la palma de ese cad„@ver...h%K%P
+
+0x710
+Yukag„HEspera!h%K%P
+
+0x724
+YukagEspera... un poco...h%K%P
+
+0x730
+Yuka sacude la cabeza con fuerza, como si%Nestuviera muy perturbada...%K%P
+
+0x73C
+YukagNo puede ser...h%K%P
+
+0x748
+YukagNo me digas que en la palma de esa persona%Nhab„Ba... „Guna gcampanah?h%K%P
+
+0x754
+Makotog„H„G?!h%K%P
+
+0x760
+(„H„GP-Por qu„A Yuka lo sabe...?!)%K%P
+
+0x76C
+En un instante, un escalofr„Bo me recorre la espalda.%K%P
+
+0x780
+Yukag„H„GEs as„B?! „H„GEs as„B, cierto?!h%K%P
+
+0x78C
+Sin siquiera disimular lo alterado que estoy, asiento%Ntorpemente.%K%P
+
+0x7A0
+Yukag„GPor qu„A... por qu„A ahora...?h%K%P
+
+0x7AC
+Makotog„GA-Ahora? „GA qu„A te refieres con... gahorah?%N„H„GQu„A significa eso?!h%K%P
+
+0x7B8
+Yukag........h%K%P
+
+0x7C4
+Makotog„H„GOye, Yuka?!h%K%P
+
+0x7D0
+Yukag........h%K%P
+
+0x7E4
+Yuka est„@ en silencio.%K%P
+
+0x7F0
+Pero no creo que me est„A ignorando.%K%P
+
+0x7FC
+M„@s bien, parece estar pensando en algo. Est„@%Nbuscando una respuesta desesperadamente... se le%Nnota en toda la cara.%K%P
+
+0x808
+Lo „Dnico que puedo hacer es esperar.%K%P
+
+0x814
+YukagMakoto...h%K%P
+
+0x820
+Yuka murmura eso de repente.%K%P
+
+0x834
+Yukag„GEst„@ bien, Makoto?h%K%P
+
+0x840
+Yukag„GMe vas a escuchar con calma?h%K%P
+
+0x84C
+Trago saliva.%K%P
+
+0x858
+YukagEl sue„Eo que tuviste... la verdad es que yo...%Ntambi„An tuve el mismo sue„Eo...h%K%P
+
+0x864
+Makotog...„H„G?!h%K%P
+
+0x870
+YukagFue el mismo d„Ba que t„D... la ma„Eana del d„Ba 1...h%K%P
+
+0x87C
+YukagPero, para ser exacta, eso no fue un sue„Eo...h%K%P
+
+0x888
+Makotog„HE-Espera!h%K%P
+
+0x894
+Yukag„HMakoto! ... Por favor... esc„Dchame hasta el final...h%K%P
+
+0x8A0
+Le hago caso y me muerdo la lengua para no hablar.%K%P
+
+0x8AC
+YukaggNo me acuerdo bien de los detalles del sue„Eo%Nque tuve esa ma„Eanah... Dije algo as„B, „Gno?h%K%P
+
+0x8B8
+YukagPero era mentira. La verdad es que lo%Nrecordaba todo...h%K%P
+
+0x8C4
+YukagClaro que, igual que t„D, no recuerdo ni los%Ndetalles m„@s peque„Eos, como d„Cnde y cu„@ndo fue...h%K%P
+
+0x8D8
+(E-Eso... Eso es...)%K%P
+
+0x8EC
+Ni siquiera se me hab„Ba ocurrido... hasta ahora...%K%P
+
+0x8F8
+„HEl gsue„Eo sin esperanzah que Yuka dijo haber tenido%Nera el mismo que el m„Bo!%K%P
+
+0x904
+gSorprendidoh no alcanza a describir lo que siento.%NMe quedo con la mente en blanco.%K%P
+
+0x910
+Makotog... „GPor qu„A... no me lo dijiste?h%K%P
+
+0x91C
+Estas palabras que murmuro d„Abilmente suenan como%Nsi no fueran m„Bas.%K%P
+
+0x938
+Yukag„GC„Cmo iba a decirlo? Algo tan l„Dgubre como%Ngso„E„A que alguien mor„Bah...h%K%P
+
+0x944
+YukagPor eso t„D tampoco se lo contaste a nadie,%N„Gverdad?h%K%P
+
+0x950
+Makotog........h%K%P
+
+0x964
+YukagY esa ma„Eana, cuando entr„A a tu habitaci„Cn... no%Nparec„Bas saber nada de eso...h%K%P
+
+0x970
+Makotog„G...?h%K%P
+
+0x97C
+YukagPor eso, en ese momento de verdad pens„A que%Nera gsolo un sue„Eoh. Cuando dije que era un gsue„Eo%Nsin esperanzah, no estaba mintiendo.h%K%P
+
+0x988
+(Lo entiendo... pero a la vez no termino de%Ncomprenderlo...)%K%P
+
+0x994
+Sacudo la cabeza para ordenar mis ideas.%K%P
+
+0x9A0
+Ahora es importante que preste atenci„Cn a cada%Npalabra de Yuka.%K%P
+
+0x9AC
+No es momento de distraerse.%K%P
+
+0x9C0
+YukagPero „Gsabes? Unos d„Bas despu„As, volv„B a%Npensar: gal final, eso no fue solo un sue„Eo,%N„Gverdad?h.h%K%P
+
+0x9CC
+YukagFue seguro... como a las 4:00 del d„Ba 3.h%K%P
+
+0x9D8
+YukagDespu„As de ir con Kurumi-chan a la zona%Ncomercial, decidimos volver al albergue caminando%Npor Moon Beach.h%K%P
+
+0x9E4
+YukagEn el camino, yo...h%K%P
+
+0x9F0
+YukagEncontr„A esa campana... tirada en el suelo...h%K%P
+
+0x9FC
+Makotog„H„GEncontraste la campana en Moon Beach?!h%K%P
+
+0xA08
+Makotog„GEntonces recogiste esa campana en Moon%NBeach antes que esa ni„Ea?h%K%P
+
+0xA14
+Yuka asiente con una expresi„Cn seria.%K%P
+
+0xA20
+YukagMe asust„A... Porque no solo era parecida... era la%Nmisma campana...h%K%P
+
+0xA2C
+YukagJusto en ese momento, Kurumi-chan, que ven„Ba%Ndetr„@s de m„B, se detuvo a amarrarse los cordones...h%K%P
+
+0xA38
+YukagAs„B que antes de que Kurumi-chan se diera%Ncuenta... la tir„A enseguida... La lanc„A al mar con todas%Nmis fuerzas...h%K%P
+
+0xA44
+MakotogY fue ah„B cuando empezaste a pensar que%Nga lo mejor no fue solo un sue„Eoh...h%K%P
+
+0xA50
+YukagClaro, pero aun as„B segu„Ba teniendo dudas...h%K%P
+
+0xA5C
+(Rayos... Esto est„@ muy mal...)%K%P
+
+0xA68
+„HTodo es exactamente igual que lo que me pas„C a m„B!%K%P
+
+0xA74
+La campana que tir„A la noche del d„Ba 1 apareci„C en la%Nplaya.%K%P
+
+0xA80
+Y la tarde del d„Ba 3, Yuka la recogi„C y la volvi„C a tirar%Nal mar.%K%P
+
+0xA8C
+Y entonces...%K%P
+
+0xA98
+YukagPero „Gsabes? Esa campana volvi„C a aparecer%Nen la orilla...h%K%P
+
+0xAA4
+YukagEsa ni„Ea... dijo gla encontr„A en esa playa de%Narena con forma de luna crecienteh, „Gno?h%K%P
+
+0xAB0
+MakotogS„B...h%K%P
+
+0xABC
+YukagYo estaba totalmente confundida y no entend„Ba%Nnada...h%K%P
+
+0xAC8
+YukagPero que gesa ni„Ea tiene la campana de mi%Nsue„Eoh... eso por s„B solo era un hecho innegable...h%K%P
+
+0xAD4
+YukagPor eso ayer te dej„A en el Parque Mirador y%Nsal„B enseguida detr„@s de esa ni„Ea.h%K%P
+
+0xAE0
+MakotogY entonces le cambiaste tu llavero de gato%Npor la campana...h%K%P
+
+0xAEC
+YukagS„B...h%K%P
+
+0xAF8
+YukagNo pod„Ba dejarlo as„B, de ninguna manera.h%K%P
+
+0xB04
+YukagNo es que me creyera del todo ese sue„Eo.%NIncluso ahora no quiero creerlo...h%K%P
+
+0xB10
+YukagPero pens„A que, aunque no tuviera una raz„Cn,%Nten„Ba que recuperar esa campana pasara lo que%Npasara...h%K%P
+
+0xB1C
+Makotog„GTodav„Ba la tienes...?h%K%P
+
+0xB28
+Cuando insisto, Yuka niega suavemente con la%Ncabeza...%K%P
+
+0xB34
+YukagNo.h%K%P
+
+0xB40
+... mientras lo murmura en voz baja.%K%P
+
+0xB4C
+Makotog„GEntonces qu„A hiciste con ella?h%K%P
+
+0xB58
+YukagLa tir„A.h%K%P
+
+0xB64
+Makotog„GLa tiraste...? „GD„Cnde?h%K%P
+
+0xB70
+YukagAl mar.h%K%P
+
+0xB7C
+Makotog„H„GLa volviste a tirar al mar?!h%K%P
+
+0xB88
+YukagPero estoy bastante segura de que esta vez%Nno va a volver a aparecer en la playa ni nada por el%Nestilo.h%K%P
+
+0xB94
+Makotog„GC„Cmo puedes estar tan segura?h%K%P
+
+0xBA0
+YukagPorque la tir„A desde... el Parque Mirador.h%K%P
+
+0xBAC
+YukagDesde ah„B, vengan las olas que vengan, no%Npuede volver a la orilla, „Gno?h%K%P
+
+0xBB8
+Makotog... „GDe verdad la tiraste?h%K%P
+
+0xBC4
+YukagS„B.h%K%P
+
+0xBD0
+Makotog„GY viste el punto exacto del mar donde se%Nhundi„C?h%K%P
+
+0xBDC
+YukagLo vi... Con mis propios ojos... vi c„Cmo se%Nhund„Ba...h%K%P
+
+0xBE8
+MakotogUf... Entonces est„@ bien...h%K%P
+
+0xBFC
+Suelto un suspiro de alivio.%K%P
+
+0xC08
+Por ahora, el asunto de la campana est„@ resuelto.%K%P
+
+0xC14
+Claro que todav„Ba me quedan muchas dudas.%K%P
+
+0xC20
+Los gpresentimientosh, el gsue„Eo prof„Aticoh y... g„Gpor%Nqu„A Yuka y yo tuvimos el mismo sue„Eo al mismo%Ntiempo?h.%K%P
+
+0xC2C
+Pero ahora que lo de la campana est„@ resuelto, esas%Ncosas ya no son tan importantes.%K%P
+
+0xC38
+Si esa maldita campana ya no est„@, es imposible que%Ntodo termine exactamente igual que en el sue„Eo.%K%P
+
+0xC44
+O sea, tal como salieron las cosas, mis%Npresentimientos y el sue„Eo prof„Atico perdieron todo%Nsu sentido.%K%P
+
+0xC50
+........%K%P
+
+0xC5C
+Pero „Gde verdad es as„B?%K%P
+
+0xC68
+„GDe verdad puedo estar tan seguro de que todo se%Nresolvi„C as„B de f„@cil?%K%P
+
+0xC74
+Hay algo que no me cuadra.%K%P
+
+0xC80
+Definitivamente hay algo que me molesta en un rinc„Cn%Ndel coraz„Cn.%K%P
+
+0xC8C
+Ese galgoh quiz„@s es algo que se le escap„C a Yuka%Nsin querer.%K%P
+
+0xC98
+gY esa ma„Eana, cuando entr„A a tu habitaci„Cn... no%Nparec„Bas saber nada de eso...h%K%P
+
+0xCA4
+gPor eso, en ese momento de verdad pens„A que era%Ngsolo un sue„Eoh.h%K%P
+
+0xCB0
+Mm... „GQu„A es lo que me molesta?%K%P
+
+0xCBC
+„GPor qu„A siento una incomodidad tan extra„Ea con%Nesas palabras?%K%P
+
+0xCC8
+Llevado por el impulso, le pregunto.%K%P
+
+0xCD4
+MakotogOye, „GYuka? Todav„Ba me est„@s escondiendo%Nalgo, „Gverdad?h%K%P
+
+0xCE8
+YukagS„B... As„B es.h%K%P
+
+0xCF4
+Responde tal como esperaba.%K%P
+
+0xD00
+Pero no esperaba que lo dijera con tanta%Ntranquilidad.%K%P
+
+0xD14
+YukagPero todav„Ba no te lo puedo decir...h%K%P
+
+0xD20
+Makotog„GP-Por qu„A?h%K%P
+
+0xD2C
+YukagPorque no estoy segura. Porque no s„A si%Npuedo afirmar que no me equivoco...h%K%P
+
+0xD38
+YukagAs„B que, „Gpuedes esperar un poquito m„@s?h%K%P
+
+0xD44
+YukagSolo un poco m„@s, y siento que voy a resolver%Ntodos los misterios.h%K%P
+
+0xD58
+\„GMisterios?%K%P
+
+0xD64
+MakotogPero „Gno crees que ser„Ba m„@s eficiente si%Nnos juntamos y lo pensamos entre los dos? Ser„Ba%Nmucho m„@s r„@pido.h%K%P
+
+0xD70
+Yukag........h%K%P
+
+0xD7C
+Yuka no responde.%K%P
+
+0xD88
+Frunce el ce„Eo mientras se hunde a„Dn m„@s en sus%Npensamientos...%K%P
+
+0xD94
+... Al poco rato, habla de repente.%K%P
+
+0xDB8
+YukagS„@bado 6 de abril...h%K%P
+
+0xDC4
+YukagO sea... ma„Eana.h%K%P
+
+0xE28
+Despu„As de eso, Yuka se niega rotundamente a%Nhablar.%K%P
+
+0xE34
+Aunque ya llegamos a Moon Beach, ni siquiera intenta%Nhablar de nada.%K%P
+
+0xE40
+Seguro que ahora Yuka est„@ tan metida en sus%Npensamientos que no me prestar„Ba atenci„Cn aunque%Nle dijera algo... t„Bpico.%K%P
+
+0xEE4
+IzumigAh, „Hbienvenidos!ôh%K%P
+
+0xEF0
+Izumi-san nos saluda a Yuka y a m„B apenas nos ve.%K%P
+
+0xEFC
+Le hacemos una peque„Ea reverencia.%K%P
+
+0xF08
+IzumigLes agradezco mucho lo de ayer.h%K%P
+
+0xF14
+Izumi-san nos da las gracias. Habla de lo que pas„C%Ncon Kurumi, claro.%K%P
+
+0xF20
+Le respondemos con una sonrisa.%K%P
+
+0xF2C
+La sonrisa de Yuka es muy forzada. Y entonces,%Njusto despu„As...%K%P
+
+0xF38
+Izumig„GLes pasa algo a ustedes dos...?h%K%P
+
+0xF44
+IzumigSe ven tensos...h%K%P
+
+0xF50
+MakotogNo, no es nada...h%K%P
+
+0xF5C
+IzumigAj„@... se pelearon, „Gcierto?h%K%P
+
+0xF68
+Makotog........h%K%P
+
+0xF74
+Yukag........h%K%P
+
+0xF80
+IzumigPero si est„@n peleados, no deber„Ban traer la%Npelea al local...h%K%P
+
+0xF8C
+MakotogIzumi-san...h%K%P
+
+0xF98
+Izumig„G?h%K%P
+
+0xFA4
+MakotogYo quiero...h%K%P
+
+0xFB0
+Izumig„G„G??h%K%P
+
+0xFBC
+MakotogCurry...h%K%P
+
+0xFC8
+Izumig„G„G„GP-Porry???h%K%P
+
+0xFD4
+Izumig... A-Ah, te refieres al curry con arroz.h%K%P
+
+0xFE0
+YukagLo mismo...h%K%P
+
+0xFEC
+Izumig... „HE-Est„@ bien!h%K%P
+
+0xFF8
+IzumigBueno, entonces lo preparo enseguida.%N„GPueden esperar en la terraza, por favor?h%K%P
+
+0x1004
+Izumi-san desaparece en la cocina, bastante%Ndesconcertada...%K%P
+
+0x1080
+Cuando termino mi curry, me tomo tres tazas de caf„A.%K%P
+
+0x108C
+Como no se ve d„Cnde est„@ el sol, tengo una noci„Cn%Nvaga del tiempo.%K%P
+
+0x1098
+Me acuerdo de mi reloj y le echo un vistazo.%K%P
+
+0x10A4
+Ya pasaron varias horas desde que llegamos.%K%P
+
+0x10B0
+En todo ese tiempo, Yuka y yo no hemos cruzado ni%Nuna palabra.%K%P
+
+0x10BC
+Izumi-san capt„C nuestra situaci„Cn al instante y tuvo%Nla amabilidad de dejarnos solos.%K%P
+
+0x10C8
+Y, por all„@...%K%P
+
+0x10D4
+Kurumig„HAh`, aqu„B est„@n!h%K%P
+
+0x10E0
+... aparece Kurumi.%K%P
+
+0x10F4
+Kurumig„GMm? „GQu„A les pasa a ustedes dos...?h%K%P
+
+0x1100
+KurumigUstedes dos se ven tensos...h%K%P
+
+0x1114
+KurumigAj„@... se pelearon, „Gcierto?h%K%P
+
+0x1120
+Makotog........h%K%P
+
+0x112C
+Yukag........h%K%P
+
+0x1140
+KurumigPero si est„@n peleados, no deber„Ban traer la%Npelea al local...h%K%P
+
+0x114C
+Kurumi lleva una taza en la mano.%K%P
+
+0x1158
+Est„@ llena de leche caliente.%K%P
+
+0x1164
+De repente... extra„Eo a la Yuka ruidosa que hace tres%Nd„Bas hizo esa broma tonta sobre Kurumi y la leche.%K%P
+
+0x1178
+KurumigOigan... „Gqu„A les pasa de verdad?h%K%P
+
+0x1184
+Kurumig„GOnii-chan? „GYuka-san?h%K%P
+
+0x1190
+MakotogNo, de verdad no es nada...h%K%P
+
+0x11A4
+KurumigS„B es algo, „Gno? Est„@n tan serios y%Napagados...h%K%P
+
+0x11B8
+KurumigParece que tienen alguna preocupaci„Cn que%Nlos estresa..., „Gcierto?h%K%P
+
+0x11C4
+MakotogNo es nada de eso.h%K%P
+
+0x11D8
+Kurumig„HNo se preocupen! „HKurumi no le dir„@ nada a%Nnadie! „HAs„B que pueden consultarle lo que quieran!ôh%K%P
+
+0x11EC
+Kurumig„GProblemas de amor? „GDe plata? „GO una crisis%Nexistencial? „HPueden contarle cualquier problema%Ngrande!h%K%P
+
+0x11F8
+Kurumi es bien metiche... Al final sigue siendo una ni„Ea.%K%P
+
+0x1204
+MakotogOye, „GKurumi? De verdad no es para tanto.h%K%P
+
+0x1210
+MakotogSolo nos pusimos un poco melanc„Clicos%Nporque el clima est„@ feo...h%K%P
+
+0x1224
+Kurumig„GDe verdad es eso?h%K%P
+
+0x1230
+MakotogS„B.h%K%P
+
+0x1244
+Kurumig„GEn serio?h%K%P
+
+0x1250
+MakotogSip.h%K%P
+
+0x1264
+KurumigMm... entonces est„@ bien.h%K%P
+
+0x1270
+No parece muy convencida, pero por ahora parece%Nque la enga„E„A.%K%P
+
+0x1284
+Kurumig„HAh, es cierto!h%K%P
+
+0x1290
+Kurumi lo dice como si se le hubiera ocurrido algo.%K%P
+
+0x12A4
+Kurumig„GOnii-chan? „GQuieres algo bueno?h%K%P
+
+0x12B0
+Makotog„GAlgo bueno?h%K%P
+
+0x12C4
+KurumigEspera un poquito aqu„B, „Gs„B?h%K%P
+
+0x12D8
+Con esas palabras, Kurumi se levanta de su asiento...%K%P
+
+0x12E4
+Miro c„Cmo Kurumi va hacia la entrada, se da vuelta y%Ndesaparece escaleras arriba, al segundo piso.%K%P
+
+0x12F0
+\„HY en ese momento!%K%P
+
+0x130C
+Yukag„HYa lo tengo!h%K%P
+
+0x1334
+Yuka lo exclama de repente.%K%P
+
+0x1348
+YukagEso es... „Heso es!h%K%P
+
+0x1354
+Yuka est„@ mirando fijamente la taza que dej„C Kurumi.%K%P
+
+0x1360
+Makotog„GQu„A... qu„A es lo que tienes?h%K%P
+
+0x1374
+Yukag„HMakoto, ven conmigo!h%K%P
+
+0x1388
+Al decir eso, Yuka salta de repente la baranda de la%Nterraza.%K%P
+
+0x1394
+Makotog„H„GNo puedes usar la puerta como una%Npersona normal?! „H„GAd„Cnde vas?!h%K%P
+
+0x13A0
+Este giro repentino me deja totalmente a oscuras.%K%P
+
+0x13AC
+Yukag„HNo importa, c„@llate y ven conmigo!h%K%P
+
+0x13B8
+En fin, supongo que deber„Ba seguir a Yuka.%K%P
+
+0x13C4
+Pese a mis protestas, sigo a Yuka y salto de la%Nterraza a la arena...%K%P
+
+0x1414
+Despu„As de comprobar que aterric„A, Yuka se da%Nvuelta y sale corriendo por la playa.%K%P
+
+0x1420
+Yo voy justo detr„@s de ella...%K%P
+
+0x1458
+Subimos por la orilla y llegamos al camino que bordea%Nla costa.%K%P
+
+0x1464
+Yuka sigue corriendo...%K%P
+
+0x1470
+... Y entonces, por fin llegamos a nuestro destino...%K%P
+
+0x14C0
+... El gShiki no Mori Shrineh.%K%P
+
+0x14CC
+(„GPor qu„A Yuka vino a este lugar...?)%K%P
+
+0x14D8
+Espero a que me lo explique.%K%P
+
+0x14E4
+Ahora mismo est„@ apoyada en las rodillas, tratando%Nde recuperar el aliento.%K%P
+
+0x14F0
+Al poco rato, respira hondo, se vuelve hacia m„B y%Nhabla.%K%P
+
+0x1504
+YukagMakoto, „Gte acuerdas de cuando Izumi-san nos%Ncont„C la historia de este santuario?h%K%P
+
+0x1510
+Makotog„GTe refieres a cuando nos habl„C del%NgDemonio de la Muerteh?h%K%P
+
+0x151C
+YukagExacto. En ese momento, „Gno mencion„C Izumi-san%Ncasos de gente graptada de la nadah en este%Nsantuario?h%K%P
+
+0x1528
+MakotogS„B.h%K%P
+
+0x1534
+YukaggRaptado de la nadah... cuando una persona%Ndesaparece de repente...h%K%P
+
+0x1540
+Makotog... Bueno, al final se demostr„C que era solo%Nuna superstici„Cn.h%K%P
+
+0x154C
+Yukag„G?h%K%P
+
+0x1558
+MakotogAyer t„D, yo y Kurumi entramos a este%Nsantuario.h%K%P
+
+0x1564
+MakotogPero como viste... ninguno de nosotros%Ndesapareci„C a ninguna parte...h%K%P
+
+0x1570
+YukagNo creo que eso sea prueba suficiente para%Ndescartarlo como superstici„Cn todav„Ba.h%K%P
+
+0x157C
+YukagIzumi-san nunca dijo que si ven„Bamos aqu„B%Nseguro „Bbamos a ser graptados de la nadah.h%K%P
+
+0x1588
+Makotog........h%K%P
+
+0x1594
+YukagDe hecho, entrar al santuario solo me convenci„C%Nde que esos casos de gente graptada de la nadah%Npodr„Ban ser verdad.h%K%P
+
+0x15A0
+Makotog„GEh? „GPor qu„A?h%K%P
+
+0x15AC
+YukagEse talism„@n... „Gte acuerdas de lo que estaba%Nescrito en el talism„@n pegado atr„@s de la campana?h%K%P
+
+0x1614
+MakotogEh, era... La lluvia de primavera/ en el extremo%Ndel cabo... algo, algo, algo...h%K%P
+
+0x1620
+Yukag„HAy, no te acuerdas de la parte m„@s importante!h%K%P
+
+0x162C
+Makotog„GLa parte importante?h%K%P
+
+0x1638
+YukaggLa lluvia de primavera/ en el extremo del cabo/%Njunto a la campana/ que resuena/ te liberar„@ del%Ntiempo.hh%K%P
+
+0x1644
+Yukag„HEs la parte de gte liberar„@ del tiempoh!h%K%P
+
+0x1650
+Makotog„G„G„G???h%K%P
+
+0x165C
+Yukag„GNo entiendes lo que significa?h%K%P
+
+0x1668
+Makotog... „GEh?h%K%P
+
+0x168C
+YukagSer gliberadoh del flujo del gtiempoh y ser%Narrastrado a otro tiempo...h%K%P
+
+0x1698
+YukagEn otras palabras... „Hsignifica viajar en el tiempo!h%K%P
+
+0x16A4
+Makotog„G„G„GQ-Qu„A???h%K%P
+
+0x16B0
+YukagDesaparecer de repente del flujo del tiempo de%Nesta realidad... eso es lo que de verdad son los%Ngraptos de la nadah de los que hablaba Izumi-san.h%K%P
+
+0x16C4
+Makotog„H„GLo dices en serio?!h%K%P
+
+0x16D8
+YukagS„B.h%K%P
+
+0x16E4
+MakotogOye, „H„Gme trajiste hasta aqu„B solo para%Ncontarme esta historia absurda?!h%K%P
+
+0x16F8
+Yukag„HNo es una historia absurda! „HAy, d„Ajame%Nterminar!h%K%P
+
+0x1704
+Yukag„H„HTodav„Ba no termino!!h%K%P
+
+0x1710
+Abrumado por la autoridad en su voz, me callo.%K%P
+
+0x1724
+YukagBueno, no te culpo por dudar... Yo misma lo%Nsiento as„B a veces.h%K%P
+
+0x1730
+YukagAl final, es solo una prueba. Ni yo me siento%Nsegura.h%K%P
+
+0x173C
+YukagNo... gNo me sent„Bah segura.h%K%P
+
+0x1748
+YukagHasta hace unos minutos, no sab„Ba qu„A m„@s%Nhacer para encontrar ese galgoh que fuera el factor%Ndecisivo.h%K%P
+
+0x1754
+Makotog... O sea... „Gya encontraste ese factor%Ndecisivo?h%K%P
+
+0x1760
+YukagS„B.h%K%P
+
+0x1774
+YukagMakoto... „Gpuedes intentar leerme ese letrero?h%K%P
+
+0x1780
+Yuka apunta con el dedo hacia el alero del santuario.%K%P
+
+0x1794
+Y colgado bajo el techo del santuario hay un gran%Nletrero rectangular.%K%P
+
+0x17A0
+Los caracteres de gShi-Ki-Morih... Eso es lo que tiene%Nescrito.%K%P
+
+0x17AC
+MakotoggShiki no Morih... „GQu„A tiene?h%K%P
+
+0x17B8
+Yukag„GPuedes intentar leer los caracteres de%Nderecha a izquierda esta vez?h%K%P
+
+0x17C4
+Makotog„GEh?h%K%P
+
+0x17D0
+MakotogYuka, esto no ser„@ otro de tus chistes%Ntontos de palabras combinadas como gKurulecheh o%NgIshiitakeharah, „Gcierto?h%K%P
+
+0x17DC
+Yukag„HNo importa, solo l„Aelo!h%K%P
+
+0x17E8
+MakotoggShi-Ki-Morih al rev„As es... gMori-Ki-Shih, „Gno?h%K%P
+
+0x17F4
+Yukag„GY c„Cmo se lee gMorih con su lectura china?h%K%P
+
+0x1800
+Makotog... gToh, creo.h%K%P
+
+0x180C
+Yukag„GY si lees gShih con su lectura japonesa?h%K%P
+
+0x1818
+MakotogEs gTsukasah, „Gno?h%K%P
+
+0x1824
+Yukag„GY si lo lees todo junto as„B?h%K%P
+
+0x1830
+MakotoggTo-Ki-Tsukasah... gGobernar el tiempoh...h%K%P
+
+0x1844
+Makotog\„H„GGobernar el tiempo?!h%K%P
+
+0x1858
+YukagParece que por fin te diste cuenta.h%K%P
+
+0x1864
+YukagAdem„@s, se mire como se mire, este santuario%Nno parece haberse construido hace poco,%N„Gverdad?h%K%P
+
+0x1870
+YukagY suponiendo que se construy„C hace mucho%Ntiempo, ser„Ba de una „Apoca en que el japon„As%Ntodav„Ba se le„Ba de derecha a izquierda.h%K%P
+
+0x187C
+YukagSi es as„B, el nombre verdadero del santuario no%Nes gShiki no Mori Shrineh...h%K%P
+
+0x1890
+MakotogEs el gSantuario Tokitsukasah... El gSantuario%Nque Gobierna el Tiempoh...h%K%P
+
+0x189C
+YukagAs„B es.h%K%P
+
+0x18A8
+YukagEn resumen, en realidad es un santuario hecho%Npara adorar al gDios que Gobierna el Tiempoh...h%K%P
+
+0x18B4
+Makotog........h%K%P
+
+0x18C0
+Yukag„GEst„@s de acuerdo?h%K%P
+
+0x18CC
+Makotog... „GDe acuerdo...? „HNi loco podr„Ba estarlo!h%K%P
+
+0x18E8
+YukagHaah... „GTodav„Ba dudas?h%K%P
+
+0x18F4
+Makotog„H„GNo es obvio?! „HLo que dices es solo una%Nteor„Ba abstracta basada en nada m„@s que pruebas%Ncircunstanciales!h%K%P
+
+0x1900
+Makotog„GQue el verdadero nombre del santuario es%NgSantuario que Gobierna el Tiempoh? Aunque te%Nconcediera ese punto a rega„Eadientes, „H„Gy qu„A?! „HNo%Nsignifica nada!h%K%P
+
+0x190C
+MakotoggTe liberar„@ del tiempoh... „H„GC„Cmo puedes decir%Nque eso es base para viajar en el tiempo solo%Nporque estaba escrito en un talism„@n?!h%K%P
+
+0x1918
+Makotog„HLo de ser graptado de la nadah era solo un%Nrumor!h%K%P
+
+0x1924
+MakotogAl final, no era m„@s que una superstici„Cn.%NComo este lugar da a un acantilado empinado, ser„Ba%Npeligros„Bsimo que unos ni„Eos jugaran aqu„B.h%K%P
+
+0x1930
+Makotog„HPor eso se invent„C la superstici„Cn: para%Nasustar a los ni„Eos y que no se acercaran!h%K%P
+
+0x1944
+Yukag........h%K%P
+
+0x1950
+Makotog„GVes? Todas tus pruebas son insuficientes.%NNo puedo estar de acuerdo si esa es toda la%Ngpruebah que tienes.h%K%P
+
+0x195C
+Yukag........h%K%P
+
+0x1968
+YukagMakoto... „Gpor qu„A... te enojas tanto?h%K%P
+
+0x1974
+Makotog„GEh...?h%K%P
+
+0x1980
+YukagEn realidad t„D mismo ya te diste cuenta, „Gno?h%K%P
+
+0x198C
+„GDarme cuenta...?%K%P
+
+0x1998
+„GDe qu„A... me di cuenta...?%K%P
+
+0x19AC
+YukagBueno, est„@ bien. „GQuieres pruebas? Las%Ntengo.h%K%P
+
+0x19B8
+Yukag... Bueno, m„@s que gpruebash, gtestigosh.h%K%P
+
+0x19C4
+Makotog„GTestigos? „GD„Cnde habr„Ba gente as„B...?h%K%P
+
+0x19D0
+YukagAqu„B mismo.h%K%P
+
+0x19DC
+Makotog„G„G„GEh???h%K%P
+
+0x19E8
+YukagHay dos testigos aqu„B mismo...h%K%P
+
+0x19F4
+Makotog„GQ-Qu„A est„@s...?h%K%P
+
+0x1A00
+Yukag„HNosotros viajamos en el tiempo desde este%Nsantuario!h%K%P
+
+0x1A0C
+Makotog........h%K%P
+
+0x1A18
+YukagPens„@ndolo ahora, es raro que no nos%Ndi„Aramos cuenta en esos momentos...h%K%P
+
+0x1A24
+YukagComo esa vez en Lunabeach, cuando dijiste%Nque no hab„Ba arroz...h%K%P
+
+0x1A30
+YukagO si no, cuando Saki casi se ahoga...h%K%P
+
+0x1A3C
+YukagLo dije, „Gcierto? Antes de llegar al muelle, dije%Nque ten„Ba un gmal presentimientoh...h%K%P
+
+0x1A48
+YukagPero hasta que recog„B la campana, me hab„Ba%Nolvidado por completo del sue„Eo...h%K%P
+
+0x1A54
+MakotogEntonces... esos presentimientos eran...h%K%P
+
+0x1A60
+YukagAs„B es... Para ser exactos, no eran%Npresentimientos...h%K%P
+
+0x1A6C
+Yukag... No son m„@s que recuerdos del pasado que%Nvolvieron a nosotros...h%K%P
+
+0x1A78
+YukagCreo que es porque ya hab„Bamos vivido el%Nfuturo una vez...h%K%P
+
+0x1A84
+YukagPor eso, en un rinc„Cn de la mente,%Nrecord„@bamos que gSaki casi se ahogah y que gno%Nhab„Ba arrozh...h%K%P
+
+0x1ABC
+Lo recuerdo...%K%P
+
+0x1B00
+gLa ca„Bda de Haruka en Moon Beach.h%K%NgLa ca„Bda de Izumi-san a la piscina.h%K%NgEl auto ten„Ba la bater„Ba muerta.h%K%NgLa cena del d„Ba 3 iba a ser curry.h%K%P
+
+0x1B14
+gLa ca„Bda de Haruka en Moon Beach.h%K%NgLa ca„Bda de Izumi-san a la piscina.h%K%NgEl auto ten„Ba la bater„Ba muerta.h%K%NgLa cena del d„Ba 3 iba a ser estofado.h%K%P
+
+0x1B28
+gLa ca„Bda de Haruka en Moon Beach.h%K%NgLa ca„Bda de Izumi-san a la piscina.h%K%NgEl auto ten„Ba la bater„Ba muerta.h%K%NgLa cena del d„Ba 3 iba a ser guiso de carne y%Npapas.h%K%P
+
+0x1B34
+... Lo record„A todo...%K%P
+
+0x1B40
+„GEs eso...?%K%P
+
+0x1B4C
+„GDe verdad... es eso...?%K%P
+
+0x1B58
+Suponiendo que de verdad sea cierto, entonces...%K%P
+
+0x1B64
+Siento un escalofr„Bo que se me extiende de golpe%Ndesde la nuca. Tengo la frente h„Dmeda de un sudor%Ndesagradable.%K%P
+
+0x1B70
+No quiero seguir pensando m„@s all„@ de eso.%K%P
+
+0x1BA8
+YukagEse d„Ba... el s„@bado 6 de abril... fuimos enviados...%Nal mundo de cinco d„Bas antes...h%K%P
+
+0x1BB4
+YukagY si esta hip„Ctesis es correcta, lo que voy a%Ndecir tambi„An podr„Ba ser posible.h%K%P
+
+0x1BC0
+YukagMa„Eana... el s„@bado 6 de abril... vamos a ser%Nenviados... al mundo de cinco d„Bas antes...h%K%P
+
+0x1BCC
+Makotog... Ese sue„Eo.h%K%P
+
+0x1BD8
+MakotogO sea, ese sue„Eo es el pasado que vivimos%Ny, al mismo tiempo, podr„Ba ser el futuro que vamos a%Nvivir...h%K%P
+
+0x1BE4
+Makotog„GEs as„B...?h%K%P
+
+0x1C00
+Yuka asiente despacio.%K%P
+
+0x1C0C
+MakotogEso... no puede ser...h%K%P
+
+0x1C18
+MakotogEs imposible... es totalmente... imposible...h%K%P
+
+0x1C24
+Murmuro esas palabras al instante para protestar,%Naunque no tengan l„Cgica.%K%P
+
+0x1C30
+No quiero aceptarlo. „HEsto no puede ser posible!%K%P
+
+0x1C3C
+YukagS„B... Es cierto... Es lo m„@s natural pensar as„B...h%K%P
+
+0x1C48
+YukagCuando lo pienso con calma, me doy cuenta de%Nque pedirte que creas esta historia absurda es una%Nlocura...h%K%P
+
+0x1C54
+YukagA lo mejor me volv„B loca y todo es solo un%Ndelirio m„Bo...h%K%P
+
+0x1C60
+YukagPero...h%K%P
+
+0x1C6C
+YukagPero... por si esto es... la realidad...h%K%P
+
+0x1C78
+Los dos nos miramos a los ojos en silencio.%K%P
+
+0x1C84
+Los suyos guardan una luz pura e intacta.%K%P
+
+0x1C90
+Esa mirada tan decidida me aprieta el coraz„Cn sin%Npiedad.%K%P
+
+0x1C9C
+Aceptaci„Cn y negaci„Cn: en mi mente se libra una%Nbatalla violenta entre las dos.%K%P
+
+0x1CA8
+YukagAs„B que, por favor... quiero que me jures solo%Nuna cosa...h%K%P
+
+0x1CB4
+YukagDesde ahora, sin excepci„Cn, no te acerques a%Neste santuario...h%K%P
+
+0x1CC0
+YukagClaro que yo tampoco voy a volver nunca%Nm„@s...h%K%P
+
+0x1CCC
+YukagSi ninguno de los dos vuelve a este santuario,%Nestoy segura de que ese sue„Eo no se har„@%Nrealidad.h%K%P
+
+0x1CD8
+Makotog„GDe verdad con eso basta para cambiar la%Nhistoria...?h%K%P
+
+0x1CE4
+YukagNo s„A si lo que digo es cierto o no.h%K%P
+
+0x1CF0
+YukagPero m„@s vale prevenir que lamentar...h%K%P
+
+0x1CFC
+MakotogO sea, mejor no buscarle la quinta pata al%Ngato...h%K%P
+
+0x1D08
+Yukag„GMe lo juras?h%K%P
+
+0x1D14
+Entonces respondo.%K%P
+
+0x1D30
+MakotogEntiendo... Te lo juro.h%K%P
+
+0x1D44
+No es que admita que todo esto sea cierto, pero%Ntampoco puedo descartarlo todo como fantas„Ba.%K%P
+
+0x1D50
+Al final, no podemos estar seguros de si pasar„@ algo%No no hasta ma„Eana.%K%P
+
+0x1D5C
+Por precauci„Cn, decid„B no arriesgarme.%K%P
+
+0x1D68
+No volver„A nunca al santuario: no tengo ninguna%Nraz„Cn para no tomarme esto en serio.%K%P
+
+0x1D7C
+YukagGracias.h%K%P
+
+0x1D90
+Una leve sonrisa se dibuja en la cara de Yuka.%K%P
+
+0x1D9C
+Hac„Ba rato que no sonre„Ba as„B.%K%P
+
+0x1DA8
+Ver esa sonrisa tan valiosa se siente como%Nencontrar un tesoro escondido por cientos de a„Eos.%K%P
+
+0x1DB4
+Es una chica que deber„Ba estar sonriendo siempre...%K%P
+
+0x1E20
+Bajamos la larga escalera sin voltearnos ni una vez...%K%P
+
+0x1E2C
+El viento sigue tan quieto como antes, pero ahora el%Naire est„@ tan h„Dmedo que me enfr„Ba hasta los%Nhuesos.%K%P
+
+0x1E38
+Quiz„@s por el fr„Bo, Yuka de repente se toma de mi%Nbrazo.%K%P
+
+0x1E44
+El calor del cuerpo de Yuka entibia mi coraz„Cn%Ncongelado y lo derrite.%K%P
+
+0x1E50
+No me molestar„Ba que esta larga escalera siguiera%Npor toda la eternidad...%K%P
+
+0x1E5C
+Antes de darme cuenta, ese pensamiento ya me%Npas„C por la cabeza.%K%P
+
+0x1EA4
+Volvemos al albergue, nos juntamos con Okuhiko y%NHaruka, y cenamos r„@pido.%K%P
+
+0x1EB0
+Considerando que no est„@bamos de muy buen „@nimo,%NHaruka decidi„C cocinar por nosotros.%K%P
+
+0x1EBC
+Lamentablemente, no recuerdo a qu„A sab„Ba.%K%P
+
+0x1EC8
+Para m„B, tragar la comida ya era todo lo que pod„Ba%Nhacer.%K%P
+
+0x1ED4
+Con la mente tan r„Bgida, ni siquiera soy capaz de%Nquedarme con los dem„@s en la sala a conversar%Ndespu„As de cenar.%K%P
+
+0x1EE0
+Yuka y yo le damos las gracias a Haruka y nos%Nencerramos enseguida en nuestras habitaciones.%K%P
+
+0x1EEC
+Mientras tanto, me acuesto sobre la cama y miro el%Ntecho...%K%P
+
+0x1F44
+Por capricho, miro mi reloj.%K%P
+
+0x1F50
+En solo una hora, la fecha de mi reloj cambiar„@ del 5%Nal 6.%K%P
+
+0x1F5C
+Una hora... parece tan poco tiempo.%K%P
+
+0x1F68
+Pero a la vez se siente incre„Bblemente lejos.%K%P
+
+0x1F74
+No, quiz„@s ser„Ba m„@s exacto decir que ese glejosh en%Nel que pienso est„@ a 25 horas de ahora...%K%P
+
+0x1F80
+gSi me duermo ahora, a lo mejor cuando despierte ya%Nsea d„Ba 7...h%K%P
+
+0x1F8C
+Espero ese milagro con impaciencia, desde el fondo%Ndel coraz„Cn.%K%P
+
+0x1F98
+Pero el tiempo avanza sin piedad, de a un segundo.%K%P
+
+0x1FA4
+Como si se estuviera burlando de m„B...%K%P
+
+0x1FB0
+Vuelvo a echarle un vistazo al techo.%K%P
+
+0x1FBC
+Mientras miro el techo distra„Bdo, repaso una vez m„@s%Nla historia que me cont„C Yuka...%K%P
+
+0x2024
+\Viajar en el tiempo.%K%N%N
+
+0x2030
+No hace falta usar la Teor„Ba de la Relatividad de%NEinstein para saber que algo as„B nunca podr„Ba pasar%Nen la vida real.%K%N
+
+0x203C
+Pero tambi„An es un hecho que en estos cinco d„Bas%Nhan pasado seguido fen„Cmenos extra„Eos que no se%Npueden descartar como gsimples coincidenciash.%K%P
+
+0x2050
+Los gpresentimientosh, la gcampanah, el gsantuarioh... y%Nese gsue„Eoh.%K%N%N
+
+0x205C
+Si la teor„Ba de Yuka es correcta, todo eso se puede%Nexplicar por completo.%K%N%N
+
+0x2068
+Mm...%K%N
+
+0x2074
+Pero hay algo que me molesta.%K%N
+
+0x2080
+„GSer„@ porque esta historia absurda y surrealista no%Nse siente real?%K%P
+
+0x2094
+No... no es eso.%K%N%N
+
+0x20A0
+M„@s que lo realista de la historia, es la sensaci„Cn%Ninc„Cmoda que me dejaron las palabras de Yuka.%K%N
+
+0x20AC
+En alguna parte de ellas hay algo raro e incoherente...%Nes esa clase de sensaci„Cn.%K%P
+
+0x20C0
+... „G„G„GEh???%K%N
+
+0x20CC
+Ahora que lo pienso, „Gno dijo Yuka algo raro en el%Ncamino de la costa esta ma„Eana...?%K%N%N
+
+0x20D8
+gY esa ma„Eana, cuando entr„A a tu habitaci„Cn... no%Nparec„Bas saber nada de eso...h%K%N%N
+
+0x20E4
+gPor eso, en ese momento de verdad pens„A que era%Ngsolo un sue„Eoh.h%K%P
+
+0x20F8
+„GPor qu„A?%K%N
+
+0x2104
+„GPor qu„A siento incomodidad con esas palabras?%K%N
+
+0x2110
+„GQu„A se esconde en esas palabras?%K%P
+
+0x2170
+\Y en ese momento.%K%P
+
+0x2198
+„HLa puerta se abre de golpe!%K%P
+
+0x21A4
+Me levanto de la cama enseguida.%K%P
+
+0x21EC
+Makotog„GQ-Qu„A pasa... Haruka...?h%K%P
+
+0x21F8
+Lo digo, pero la expresi„Cn de Haruka es tranquila.%K%P
+
+0x221C
+HarukagSe te... olvid„C esto...h%K%P
+
+0x2228
+Haruka abre suavemente la palma de la mano.%K%P
+
+0x2234
+En ella hay una peque„Ea bolsa de papel blanca.%K%P
+
+0x2240
+Makotog„GEh?h%K%P
+
+0x224C
+HarukagEsta tarde... me encontr„A con Kurumi...h%K%P
+
+0x2258
+HarukagMe pidi„C... que te diera esto...h%K%P
+
+0x2264
+MakotogA-Ah... gracias.h%K%P
+
+0x2270
+Mientras lo digo, le recibo la bolsa de papel.%K%P
+
+0x227C
+HarukagBueno, buenas noches...h%K%P
+
+0x2290
+Haruka sale de la habitaci„Cn...%K%P
+
+0x22AC
+... La bolsa de papel est„@ en mis manos.%K%P
+
+0x22B8
+Ahora que lo pienso, en Lunabeach, Kurumi dijo%Ng„GQuieres algo bueno?h justo antes de que nos%Nfu„Aramos.%K%P
+
+0x22C4
+„GEsto es ese galgo buenoh?%K%P
+
+0x22D0
+(... „H„GPero no pod„Ba Haruka al menos tocar la puerta?!)%K%P
+
+0x22DC
+(Entrar aqu„B as„B de repente...)%K%P
+
+0x22E8
+(........)%K%P
+
+0x22F4
+\„H„H„HAH!!!%K%P
+
+0x2300
+En ese instante, recuerdo una escena muy v„Bvida.%K%P
+
+0x2368
+Yukag„H„GQ... Qu„A est„@ pasando?!h%K%P
+
+0x2374
+Yukag„H„GPor qu„A...?!h%K%P
+
+0x23BC
+„HEso es! „HPor eso sent„Ba esa incomodidad!%K%P
+
+0x23C8
+\La ma„Eana del d„Ba 1, Yuka entr„C de golpe a mi%Nhabitaci„Cn.%K%P
+
+0x23D4
+„HEsa es la causa de la incoherencia!%K%P
+
+0x23E0
+Me meto la bolsa de papel al bolsillo y empiezo a dar%Nvueltas por la habitaci„Cn...%K%P
+
+0x2464
+Hasta ahora, Yuka y yo hemos estado en situaciones%Nsorprendentemente parecidas, hemos pensado m„@s%No menos lo mismo y hemos actuado de forma similar.%K%N
+
+0x2470
+Si suponemos que la historia de Yuka es cierta, es%Nporque gvivimos la misma historiah.%K%P
+
+0x2484
+„HPero!%K%N
+
+0x2490
+Hubo una sola vez en que Yuka y yo actuamos de%Nforma totalmente distinta, „H„Gno?!%K%N
+
+0x249C
+La ma„Eana del d„Ba 1... Yuka vino a mi habitaci„Cn... „Hpero%Na m„B nunca se me ocurri„C ir a la habitaci„Cn de Yuka!%K%N
+
+0x24A8
+„HAs„B es! „HEsto es! „HAqu„B hay una contradicci„Cn!%K%N
+
+0x24B4
+Primero, „Gpor qu„A no fui a la habitaci„Cn de Yuka?%NIntento encontrar una respuesta.%K%P
+
+0x24C8
+Cuando despert„A esa ma„Eana, pens„A que ese%Nsue„Eo era gsolo un sue„Eoh.%K%N
+
+0x24D4
+No gla realidadh, sino gsolo un sue„Eoh...%K%N
+
+0x24E0
+Pero, suponiendo que hubiera pensado que era gla%Nrealidadh, igual no se me habr„Ba ocurrido ir a la%Nhabitaci„Cn de Yuka.%K%N
+
+0x24EC
+Porque no sab„Ba qui„An era la persona de mi sue„Eo...%K%N
+
+0x24F8
+Pero Yuka vino a mi habitaci„Cn.%K%P
+
+0x250C
+„GPor qu„A...?%K%N
+
+0x2518
+„HClaro!%K%N%N
+
+0x2524
+\„H„H„HPorque yo estaba en el sue„Eo de Yuka!!!%K%N%N
+
+0x2530
+Cuando despert„C esa ma„Eana, seguramente Yuka%Npens„C que el gsue„Eoh era gla realidadh.%K%N
+
+0x253C
+Como yo aparec„Ba en su sue„Eo, se fue directo a mi%Nhabitaci„Cn.%K%P
+
+0x2550
+Vino directo a verme... pero yo estaba tranquilo, igual%Nque siempre. No ten„Ba nada raro.%K%N
+
+0x255C
+Y ah„B fue cuando Yuka empez„C a pensar que gera%Nsolo un sue„Eoh...%K%P
+
+0x2570
+........%K%N%N
+
+0x257C
+Un momento...%K%N
+
+0x2588
+„G„G„GYo estaba en el sue„Eo de Yuka???%K%N
+
+0x2594
+\„H„H„G„G„GYO???!!%K%N
+
+0x25A0
+Entonces, lo que Yuka vio esa ma„Eana...%K%N
+
+0x25AC
+... „Gera yo... a punto... de morir?%K%P
+
+0x25C0
+„HNo, eso es imposible!%K%N
+
+0x25CC
+„HLo que vi en mi sue„Eo era definitivamente otra%Npersona!%K%N
+
+0x25D8
+No hay forma de que me haya podido ver a m„B mismo...%K%N%N
+
+0x25E4
+O sea... „Gera al rev„As?%K%P
+
+0x25F8
+La que muri„C fue Yuka, y ella me vio mientras estaba%Nal borde de la muerte...%K%N
+
+0x2604
+No, eso tampoco es.%K%P
+
+0x2610
+Yuka tambi„An lo dijo en el camino de la costa.%K%N%N
+
+0x261C
+g„GC„Cmo iba a decirlo? Algo tan l„Dgubre como gso„E„A%Nque alguien mor„Bah...h%K%P
+
+0x2630
+gSo„E„A que alguien mor„Ba.h gAlguienh.%K%N
+
+0x263C
+Si ella misma hubiera muerto, definitivamente no lo%Nhabr„Ba descrito as„B.%K%N
+
+0x2648
+Si es as„B... „Gqu„A significa?%K%N
+
+0x2654
+Para empezar, no puedo pensar algo como que gen%Nrealidad tuvimos sue„Eos distintosh.%K%N
+
+0x2660
+Los dos vimos esa campana... eso lo dice todo.%K%P
+
+0x2674
+„GEntonces qu„A es...?%K%N%N
+
+0x2680
+........%K%N%N
+
+0x268C
+\„HYa veo! „HEso es!%K%N
+
+0x2698
+„HEs tan simple!%K%N
+
+0x26A4
+O sea... „HYuka y yo lo presenciamos juntos! „HEl momento%Nen que ese galguienh muri„C!%K%P
+
+0x26B8
+Supongamos que gprimero yo presenci„A ese momento%Ny despu„As lo presenci„C Yuka, que ven„Ba detr„@s de%Nm„Bh.%K%N
+
+0x26C4
+Yo no me di cuenta de que Yuka estaba detr„@s de%Nm„B.%K%N
+
+0x26D0
+Pero frente a Yuka est„@bamos yo y esa persona%Nmuerta.%K%N%N
+
+0x26DC
+Si lo pienso as„B, se puede explicar todo.%K%P
+
+0x272C
+MakotogHaah...h%K%P
+
+0x2738
+Suspiro hondo.%K%N
+
+0x2744
+Sin darme cuenta, esa sensaci„Cn de tener algo%Natravesado en la mente que me molestaba%Ndesapareci„C sin dejar rastro.%K%P
+
+0x2750
+Pero eso no significa que est„A contento.%K%N
+
+0x275C
+Porque al encontrar la soluci„Cn, elimin„A la%Ncontradicci„Cn...%K%P
+
+0x2768
+Eso significa que la historia de Yuka se volvi„C mucho%Nm„@s cre„Bble.%K%P
+
+0x2774
+\La muerte.%K%N
+
+0x2780
+\„GDe verdad alguien va a morir?%K%N
+
+0x278C
+\Y si es as„B, „Gqui„An ser„@?%K%P
+
+0x27FC
+IzumigSi un hombre y una mujer se declaran bajo ese%Nfaro, se dice que su amor dar„@ fruto.h%K%P
+
+0x2818
+KurumigS„B. Para Kurumi, Onii-chan es la persona con%Nm„@s pinta de hermano mayor de todas. „GEntendido?h%K%P
+
+0x2834
+SakigPero el hecho de que est„A viva tambi„An es%Ncuesti„Cn de pura casualidad.h%K%P
+
+0x2850
+HarukagEntonces... b„Asame.h%K%P
+
+0x28B4
+Golpeo la puerta con furia.%K%P
+
+0x28C0
+(„HNo voy a dejar que eso pase!)%K%P
+
+0x28CC
+(„H„HLo voy a impedir cueste lo que cueste!!)%K%P
+
+0x28D8
+(„H„H„HNo voy a dejar que nadie muera!!!)%K%P
+
+0x28EC
+La gcampanah.%K%P
+
+0x28F8
+Yuka dijo que tir„C esa campana al mar desde el%NParque Mirador.%K%P
+
+0x2904
+Ahora mismo, ese es mi „Dnico consuelo...%K%P
+
+0x297C
+Esa campana est„@ en el fondo del mar.%K%N
+
+0x2988
+Adem„@s, si Yuka y yo no vamos a ese santuario...%K%N
+
+0x2994
+... „HLo del sue„Eo nunca se har„@ realidad!%K%P
+
+0x29A8
+(Todo est„@ bien...)%K%N
+
+0x29B4
+(No hay nada de qu„A preocuparse...)%K%N%N
+
+0x29C0
+Me lo digo a m„B mismo.%K%P
+
+0x2A10
+Me vuelvo a tirar en la cama y me acuesto boca%Narriba.%K%P
+
+0x2A1C
+Miro mi reloj.%K%P
+
+0x2A28
+Es medianoche en punto...%K%P
+
+0x2A34
+Por casualidad, miro hacia la puerta.%K%P
+
+0x2A40
+Qued„C clarita la marca del golpe que le di a la puerta.%K%P
+
+0x2A4C
+Miro una vez m„@s el reloj de mi mu„Eeca izquierda.%K%P
+
+0x2A58
+La fecha es g6 de abrilh...%K%P
+

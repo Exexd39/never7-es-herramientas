@@ -1,0 +1,471 @@
+text area offset and size:
+0xC40
+0x1F73
+0x154
+De repente... me despierto.%K%P
+
+0x160
+No es que haya tenido una pesadilla ni que haya%Nescuchado un ruido fuerte.%K%P
+
+0x16C
+Simplemente me despert„A sin ninguna raz„Cn...%K%P
+
+0x178
+Miro el reloj que dej„A junto a la cama.%K%P
+
+0x184
+g2:50 A.M.h%K%P
+
+0x190
+No ha pasado ni una hora desde que me dorm„B.%K%P
+
+0x19C
+Pero no tengo nada de sue„Eo.%K%P
+
+0x1A8
+Tengo la mente sorprendentemente despejada, as„B%Nque repaso las tablas de multiplicar para ver si me%Nvuelve el sue„Eo.%K%P
+
+0x1B4
+Lo intento un mont„Cn de veces...%K%P
+
+0x1C0
+No sirve de nada: estoy demasiado despierto.%K%P
+
+0x1CC
+Me rindo y me levanto de la cama.%K%P
+
+0x1D8
+Seguro que en el refrigerador quedaron varias latas%Nde cerveza de hoy.%K%P
+
+0x1E4
+Con una lata, de seguro me vuelve el sue„Eo.%K%P
+
+0x1F0
+Pensando en eso, abro despacio la puerta de mi%Nhabitaci„Cn...%K%P
+
+0x26C
+Obviamente, no hay nadie en la sala de estar.%K%P
+
+0x278
+Suelto un suspiro en la sala vac„Ba y silenciosa.%K%P
+
+0x284
+Desde el altillo se escuchan los ronquidos de%NOkuhiko.%K%P
+
+0x290
+Okuhikog„HOye! „HEspera!h%K%P
+
+0x29C
+De repente, Okuhiko grita con una voz atronadora.%K%P
+
+0x2A8
+Cuando levanto la vista, sorprendido...%K%P
+
+0x324
+OkuhikogEsto est„@ mal... No... tengo... suficiente...%Nenerg„Ba... Zzz...h%K%P
+
+0x338
+Okuhikog„HEnerg„Ba Neutrino, encendido! ...%N„HTrans`formaci„Cn! ... „HListo! ... Zzz...h%K%P
+
+0x34C
+OkuhikogPor fin apareciste, Misterioso Hombre%NAspiradora de Alta Tecnolog„Ba... Ugh... Me est„@...%Naspirando... ... Zzz...h%K%P
+
+0x360
+OkuhikogBuen trabajo... Zzz...h%K%P
+
+0x374
+Okuhikog„HOye! ... „HNi„Eo! ... „HB„@jate del escenario! ... „HOye,%Nbasta! ... „HNo... me bajes... el cierre! ... Zzz...h%K%P
+
+0x388
+... Parece que solo est„@ hablando dormido.%K%P
+
+0x394
+(Uf... „GQu„A clase de sue„Eo estar„@ teniendo...?)%K%P
+
+0x3A0
+Suspiro y estiro la mano hacia la manija del%Nrefrigerador.%K%P
+
+0x3AC
+Justo en ese momento...%K%P
+
+0x3D4
+... Escucho un ruido.%K%P
+
+0x3E0
+Vino de la terraza.%K%P
+
+0x3EC
+Suelto el refrigerador y camino directo a la puerta%Nprincipal.%K%P
+
+0x468
+Me pongo unas sandalias, abro la puerta y salgo.%K%P
+
+0x474
+\„G?%K%P
+
+0x480
+Hay una silueta oscura sentada en una esquina de%Nla terraza.%K%P
+
+0x48C
+„GUna silueta oscura?%K%P
+
+0x498
+No, esa es...%K%P
+
+0x4A4
+MakotogYuka...h%K%P
+
+0x4EC
+YukagAh, Makoto...h%K%P
+
+0x4F8
+YukagBuenos d„Basôh%K%P
+
+0x504
+Makotog„GBuenos d„Bas...?h%K%P
+
+0x510
+Makotog„GQu„A haces aqu„B afuera en plena noche?h%K%P
+
+0x51C
+Yukag„GMm? Ah... Solo estaba mirando las estrellas...h%K%P
+
+0x540
+„G„GLas estrellas??%K%P
+
+0x54C
+Al escuchar eso, miro hacia arriba.%K%P
+
+0x560
+Makotog...!!h%K%P
+
+0x56C
+... No... puedo... hablar...%K%P
+
+0x578
+Todo el cielo est„@ cubierto por un mar de estrellas%Nresplandecientes.%K%P
+
+0x584
+No, eso suena muy pobre. „HEsto no se puede%Ndescribir con frases tan gastadas!%K%P
+
+0x590
+Hay una infinidad de estrellas brillantes por todo el%Ninmenso cielo, apretadas unas contra otras.%K%P
+
+0x59C
+Es una tormenta de polvo de estrellas.%K%P
+
+0x5A8
+Siento que si estirara la mano podr„Ba tomarlas... pero,%Naun as„B, su brillo misterioso me hace ver lo lejos que%Nest„@n y que tardar„Ba una eternidad en alcanzarlas.%K%P
+
+0x5B4
+Sin darme cuenta, esta escena milagrosa me dej„C sin%Naliento.%K%P
+
+0x5C0
+Yukag„HOye, por aqu„B!h%K%P
+
+0x5CC
+Al voltear hacia la voz, veo que Yuka ahora est„@%Nsentada a mitad de la peque„Ea escalera que baja al%Nsuelo.%K%P
+
+0x5D8
+Me hace una se„Ea suave con la mano.%K%P
+
+0x610
+Acepto la invitaci„Cn de Yuka, bajo la escalera y me%Nsiento a su lado.%K%P
+
+0x61C
+Vuelvo a mirar el cielo estrellado.%K%P
+
+0x630
+YukagOye, „Gno son lindas las estrellas...?h%K%P
+
+0x63C
+Makotog........h%K%P
+
+0x648
+Estoy tan distra„Bdo con la tormenta de polvo de%Nestrellas que apenas registro la voz de Yuka...%K%P
+
+0x654
+Yukag„GNo crees que mirar algo tan hermoso te glimpia%Nel coraz„Cnh?h%K%P
+
+0x660
+Makotog........h%K%P
+
+0x66C
+Yukag„GNo crees?h%K%P
+
+0x678
+YukagSiento que cualquier tristeza encerrada en el%Ncoraz„Cn se va absorbiendo y desaparece en alg„Dn%Nlugar lejano.h%K%P
+
+0x684
+Makotog........h%K%P
+
+0x690
+YukagAhora que lo pienso, es lo mismo que sent„B%Ncuando vi esos cerezos en flor...h%K%P
+
+0x69C
+\„GCerezos en flor?%K%P
+
+0x6A8
+Esas palabras me devuelven a la realidad.%K%P
+
+0x6B4
+Es cierto... cuando vimos esos cerezos... Tengo que%Npreguntarle sobre gesoh.%K%P
+
+0x6C0
+\„GPor qu„A sab„Ba lo de la gcampanah?%K%P
+
+0x6CC
+\„GPor qu„A tuvo que quitarle la gcampanah a esa%Nni„Ea?%K%P
+
+0x6D8
+\Y... „Gtodav„Ba tiene esa gcampanah?%K%P
+
+0x6E4
+He estado esperando la oportunidad de quedarnos%Nlos dos a solas.%K%P
+
+0x6F0
+„HEsta es mi mejor ocasi„Cn!%K%P
+
+0x704
+MakotogOye, „GYuka?h%K%P
+
+0x720
+Miro la cara de Yuka...%K%P
+
+0x750
+Yukag„GMm?h%K%P
+
+0x75C
+Los ojos de Yuka est„@n llenos de l„@grimas.%K%P
+
+0x768
+„H„GPor qu„A...?!%K%P
+
+0x774
+Siento como si me apretaran el coraz„Cn con fuerza.%K%P
+
+0x780
+Me quedo sin palabras...%K%P
+
+0x78C
+No, me las robaron... esos ojos tan angustiados de%NYuka...%K%P
+
+0x798
+MakotogNo es... nada.h%K%P
+
+0x7A4
+Lo digo a pura fuerza de voluntad.%K%P
+
+0x7B0
+YukagEntonces... „Gpuedo hacerte una pregunta?h%K%P
+
+0x7BC
+Solo asiento en silencio, escondiendo mi inquietud.%K%P
+
+0x7C8
+YukagMakoto... „Gpor qu„A me seguiste hace un rato?h%K%P
+
+0x7D4
+Makotog... „GHace un rato?h%K%P
+
+0x7E0
+YukagCuando est„@bamos en el santuario, buscando a%NKurumi-chan...h%K%P
+
+0x7EC
+YukagAunque te insist„B en que no fueras...h%K%P
+
+0x7F8
+Makotog........h%K%P
+
+0x804
+Yukag„GPor qu„A?h%K%P
+
+0x810
+Makotog... Eso...h%K%P
+
+0x81C
+Makotog... Porque era lo obvio, „Gno?h%K%P
+
+0x828
+Yukag„GPor qu„A?h%K%P
+
+0x834
+Makotog„GC„Cmo que por qu„A?h%K%P
+
+0x840
+Yukag„GNo pensaste que era peligroso?h%K%P
+
+0x84C
+Makotog... S„B.h%K%P
+
+0x858
+MakotogNo es que me haya cre„Bdo toda la historia de%NIzumi-san, pero... igual se sent„Ba como un lugar al que%Nnadie deber„Ba acercarse.h%K%P
+
+0x864
+MakotogEn ese momento, el hombre que hay en m„B no%Npod„Ba quedarse mirando de brazos cruzados%Nmientras entrabas sola, „Gsabes?h%K%P
+
+0x870
+YukagEl hombre que hay en ti, „Geh?...h%K%P
+
+0x87C
+Makotog„GQ-Qu„A es ese tono...?h%K%P
+
+0x888
+Yukag... Nada.h%K%P
+
+0x894
+YukagEs que... me pareci„C que sonaba... medio%Nanticuado...h%K%P
+
+0x8A0
+MakotogP-Puede sonar anticuado, pero de verdad%Ncreo en eso.h%K%P
+
+0x8AC
+Makotog„HLos hombres tienen que hacer todo lo%Nposible por proteger a las mujeres! „HAs„B ha sido%Ndesde siempre!h%K%P
+
+0x8B8
+YukagEntonces, „Gme est„@s diciendo que vas a%Nintentar protegerme?h%K%P
+
+0x8C4
+Makotog... As„B es.h%K%P
+
+0x8D0
+YukagEso es una tonter„Ba...h%K%P
+
+0x8DC
+Makotog„HNo es ninguna tonter„Ba!h%K%P
+
+0x8E8
+Makotog„HDesde ahora, te voy a proteger s„B o s„B!h%K%P
+
+0x8F4
+Yukag... „GLo dices... en serio?h%K%P
+
+0x900
+MakotogSi fuera una broma, ser„Ba bastante mala,%N„Gno?h%K%P
+
+0x90C
+MakotogLo digo en serio. „HLo juro por este cielo%Nestrellado!h%K%P
+
+0x918
+Ni yo entiendo por qu„A estoy diciendo estas cosas.%K%P
+
+0x924
+„G„GSer„@ que estas estrellas tan brillantes me%Nhechizaron sin que me diera cuenta??%K%P
+
+0x930
+Me da un poco de verg„Fenza.%K%P
+
+0x93C
+YukagJi, ji.h%K%P
+
+0x948
+Yuka se r„Be.%K%P
+
+0x954
+Aunque se hace la alegre, el brillo de las estrellas%Nque se refleja en sus ojos deja ver soledad.%K%P
+
+0x960
+YukagEres amable...h%K%P
+
+0x96C
+Makotog... „GAmable?h%K%P
+
+0x978
+YukagEn eso eres id„Antico a „Al.h%K%P
+
+0x984
+Id„Antico...%K%P
+
+0x990
+„GSer„@ que...?%K%P
+
+0x99C
+Makotog„GTu exnovio?h%K%P
+
+0x9A8
+YukagYa te dije que no era mi novio.h%K%P
+
+0x9B4
+YukagTe dije que era un amor no correspondido,%N„Gno?h%K%P
+
+0x9C0
+Fuerza una sonrisa.%K%P
+
+0x9CC
+Es como si pusiera todo de su parte para contener%Nlas emociones que quieren desbordarse...%K%P
+
+0x9D8
+YukagPero, la verdad...h%K%P
+
+0x9E4
+YukagLa verdad... a lo mejor no era as„B...h%K%P
+
+0x9F0
+Makotog„G?h%K%P
+
+0x9FC
+YukaggEs un amor totalmente no correspondidoh...%NSiempre lo cre„B as„B, pero...h%K%P
+
+0xA08
+Makotog„G„G??h%K%P
+
+0xA14
+YukagUna vez... ese chico me dijo...h%K%P
+
+0xA20
+YukagMe dijo que me amaba.h%K%P
+
+0xA2C
+MakotogEntonces eso significa que „Al de verdad...h%K%P
+
+0xA38
+YukagNo...h%K%P
+
+0xA44
+YukagUn amor no correspondido es un amor no%Ncorrespondido...h%K%P
+
+0xA50
+YukagEse amor... es un amor que nunca ser„@%Ncorrespondido...h%K%P
+
+0xA5C
+Mientras murmura eso, Yuka se pone de pie despacio.%K%P
+
+0xA70
+Enseguida intento llamarla...%K%P
+
+0xA7C
+... Pero me rindo.%K%P
+
+0xA88
+„GEsa espalda que me da intenta esconderme algo?%K%P
+
+0xA94
+Pero no se me escapa.%K%P
+
+0xAA0
+No se me escapa la „Dnica l„@grima que cae de los%Nojos de Yuka...%K%P
+
+0xAAC
+YukagBuenas noches, Makoto...h%K%P
+
+0xAB8
+Lo dice sin voltearse, mientras camina hacia la%Nterraza.%K%P
+
+0xAE0
+Al poco rato, escucho c„Cmo se cierra la puerta...%K%P
+
+0xAEC
+Ya solo, toco el tabl„Cn de madera donde se sent„C%NYuka.%K%P
+
+0xAF8
+Lo que qued„C de su l„@grima se siente fr„Bo en mi dedo.%K%P
+
+0xB04
+(Un amor que nunca ser„@ correspondido, „Geh?...)%K%P
+
+0xB10
+La noche avanza.%K%P
+
+0xB1C
+El polvo de estrellas sobre mi cabeza sigue girando%Nen silencio con el tiempo...%K%P
+

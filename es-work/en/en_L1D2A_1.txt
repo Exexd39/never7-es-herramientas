@@ -1,0 +1,583 @@
+[1]
+EN: ...%N...%N...
+JP: ……………………。%N……………。%N……。%K%P
+
+[2]
+EN: Today is pleasantly warm.
+JP: 暖かな朝だった。%K%P
+
+[3]
+EN: There's not a single cloud in the clear spring sky. A wind blows in from the sea, bringing in the sweet fragrance of flowers.
+JP: 雲ひとつない春の青空は高く高く澄み渡り、海に向かって吹く風には、とろけるように甘い花の香りがあった。%K%P
+
+[4]
+EN: A white bird playfully glides across the ocean's surface.
+JP: ２羽の白い鳥がたわむれるようにして海面を渡っていく。%K%N
+
+[5]
+EN: A seagull... Or is it a black-tailed gull?
+JP: カモメ……%Wウミネコというやつかもしれない。%K%P
+
+[6]
+EN: Anyway, there's something that's bothering me.
+JP: ただ、気になることがひとつだけあった。%K%N
+
+[7]
+EN: Unlike yesterday, the waves are incredibly huge.
+JP: 昨日とは打って変わって、波がとても高い。%K%P
+
+[8]
+EN: Even though the weather's good and the wind isn't that strong, the roar of the waves can be heard as they crash against the shore.
+JP: こんなに良い天気なのに、風だってそんなに強くないのに、砕け散る波の音はごう音を唸らせて辺りに響き渡っていた。%K%P
+
+[9]
+EN: The waves...
+JP: 遙「波……」%K%P
+
+[10]
+EN: Haruka mutters just two words.
+JP: ひと言だけ、遙はそうつぶやいた。%K%P
+
+[11]
+EN: Still, those words alone are enough for us to understand what she means.
+JP: それだけで、彼女が何を言いたいのか十分理解することができた。%K%P
+
+[12]
+EN: The smooth, bulky curl of the waves rises up and down, as if it were the tongue of a sea monster.
+JP: なめらかにめくれあがる分厚い波のカールは、まるで巨大な怪物の舌のようにさえ見えた。%K%P
+
+[13]
+EN: The sign on Lunabeach's door says, “CLOSED”.
+JP: ルナビーチのドアには『準備中』の札が%Nかかっていた。%K%P
+
+[14]
+EN: Since Izumi-san had said yesterday that “the shop will be closed tomorrow,” we'd been expecting this.
+JP: 昨日いづみさんが『今日は定休日』と言っていたから、当然といえば当然である。%K%P
+
+[15]
+EN: It was all part of our plan.
+JP: オレ達５人がここに来た理由は、それも言わずと知れたことだろう。%K%P
+
+[16]
+EN: That's because we all agreed last night to go to the pool together.
+JP: 昨晩の約束通り、くるみといづみさんをプールに誘う為だ。%K%P
+
+[17]
+EN: Yuka tries to open the front door.
+JP: 優夏はドアの前に立ち、その取っ手をつかんで開こうとした。%K%P
+
+[18]
+EN: Of course, it's locked.
+JP: しかし案の定、鍵がかかっている。%K%P
+
+[19]
+EN: What should we do?
+JP: 優夏「どうしようっか？」%K%P
+
+[20]
+EN: Yuka turns to me for advice.
+JP: 優夏が尋ねてきた。%K%P
+
+[21]
+EN: We should probably try the back-
+JP: 誠「たぶん、裏口かなんかにっ」%K%P
+
+[22]
+EN: As I'm in the middle of answering...
+JP: とオレが答えている最中に……%K%P
+
+[23]
+EN: I'm sorry! I should have unlocked it!
+JP: いづみ「ごめんなさいっ、鍵あけとけば良かったね！」%K%P
+
+[24]
+EN: Izumi-san cheerfully apologizes.
+JP: いづみさんが陽気なトーンで現れた。%K%P
+
+[25]
+EN: Oh, good morning.
+JP: 誠「あ、おはようございます」%K%P
+
+[26]
+EN: Good morning♪
+JP: いづみ「おはよう♪」%K%P
+
+[27]
+EN: Well then, are you all set, Izumi-san?
+JP: 優夏「で、準備はＯＫですか、いづみさん？」%K%P
+
+[28]
+EN: Well... about that...
+JP: いづみ「うーん……%W%Wそれがね……」%K%P
+
+[29]
+EN: Izumi-san's eyebrows furrow sheepishly.
+JP: なんだか申し訳なさそうにマユを寄せるいづみさん。%K%P
+
+[30]
+EN: The truth is, I might have to decline...
+JP: いづみ「実はちょっと……」%K%P
+
+[31]
+EN: ??
+JP: 誠「？？」%K%P
+
+[32]
+EN: Well, why don't we continue this conversation inside?
+JP: いづみ「ま、%Wそれは中で話しましょう」%K%P
+
+[33]
+EN: Please, come on in!
+JP: いづみ「ささっ、はいってはいって！」%K%P
+
+[34]
+EN: Have you had breakfast?
+JP: いづみ「朝ごはんは？」%K%P
+
+[35]
+EN: No, we didn't get around to it yet.
+JP: 億彦「いや、それがまだなんですよぉ」%K%P
+
+[36]
+EN: Well then, how about I whip something simple up for you all?
+JP: いづみ「じゃあ、簡単なものでも作ろっか？」%K%P
+
+[37]
+EN: It's fine, you already treated us to dinner yesterday...
+JP: 優夏「いいですよー、昨日だって御馳走になったんだし……」%K%P
+
+[38]
+EN: Besides, shouldn't the pool have a stand?
+JP: 優夏「プールにだって、売店ぐらいあるでしょ？」%K%P
+
+[39]
+EN: Okuhiko slouches in disappointment at these words.
+JP: それを聞いて、億彦がしょぼくれた顔をする。%K%N
+
+[40]
+EN: Well, it's not like I can't sympathize with him.
+JP: まあ気持ちは分からないでもない。%K%P
+
+[41]
+EN: I was also hoping for Izumi-san to make us breakfast.
+JP: オレだって、出来ればいづみさんの作った朝食を食べたかった。%K%P
+
+[42]
+EN: More importantly, let's continue the conversation from earlier...
+JP: 優夏「それよりさっきの話の続き……」%K%P
+
+[43]
+EN: You look rather worried about something...
+JP: 優夏「そっちの方が、すごく気になるんですけど……」%K%P
+
+[44]
+EN: Y-Yes... That's... right...
+JP: いづみ「あ、%W%Wああ……%W%Wそれが…%W%Wね……」%K%P
+
+[45]
+EN: Izumi mumbles this.
+JP: 口ごもるいづみさん。%K%N
+
+[46]
+EN: Then, over there...
+JP: と、そこに……%K%P
+
+[47]
+EN: Morning...
+JP: くるみ「おはよ…」%K%P
+
+[48]
+EN: Kurumi comes onto the terrace, sounding like she's forcing herself to recite these words.
+JP: やっとの思いで言葉を吐き出した、%Wといった感じでくるみがテラスにやって来た。%K%P
+
+[49]
+EN: She looks as depressed as a rainy afternoon.
+JP: まるで雨の日の午後のように浮かない顔つきをしている。%K%P
+
+[50]
+EN: Is something wrong, Kurumi-chan?
+JP: 優夏「どうしたの、くるみちゃん？」%K%P
+
+[51]
+EN: Yeah... Kurumi's... got a little headache...
+JP: くるみ「うん…%W%Wちょっと…%W%W頭が痛くってぇ…」%K%P
+
+[52]
+EN: Are you okay?
+JP: 誠「大丈夫？」%K%P
+
+[53]
+EN: Mmm...
+JP: くるみ「うーん……」%K%P
+
+[54]
+EN: Probably not.
+JP: くるみ「たぶん、ダメだと思う」%K%P
+
+[55]
+EN: You shouldn't go to the pool in this state.
+JP: 沙紀「その様子じゃ、プールは無理そうね」%K%P
+
+[56]
+EN: Right... Sorry about this.
+JP: くるみ「うん……%W%Wごめんなさい」%K%P
+
+[57]
+EN: You don't really need to apologize...
+JP: 沙紀「別に謝らなくったっていいけど……」%K%P
+
+[58]
+EN: Anyway, why don't you take a little rest for today?
+JP: 沙紀「とにかく、今日はゆっくりと休みなさい？」%K%P
+
+[59]
+EN: Saki kindly says this.
+JP: 沙紀が優しい言葉をかける。%K%P
+
+[60]
+EN: Kurumi gives a small nod while staring at the table.
+JP: くるみはテーブルを見つめながら、静かに『うん』とうなずいた。%K%P
+
+[61]
+EN: So that's how it is...
+JP: いづみ「と、そういうわけなの……」%K%P
+
+[62]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[63]
+EN: I'm sorry for disappointing you, but would you five be all right going alone?
+JP: いづみ「だから、ちょっと残念だけど、今日は５人だけで行ってきて？」%K%P
+
+[64]
+EN: ‘You five going alone’... Then you're not coming with us, Izumi-san?
+JP: 誠「５人だけって、じゃあいづみさんも%N行かないんだ？」%K%P
+
+[65]
+EN: Right. I have to take care of her.
+JP: いづみ「うん。%Wこの子の面倒見なきゃいけないからね」%K%P
+
+[66]
+EN: Izumi-san says this as she pats Kurumi's head.
+JP: いづみさんはそう言って、隣に立ったくるみの頭に軽く触れた。%K%P
+
+[67]
+EN: It'll be fine! Kurumi will be fine by herself!
+JP: くるみ「大丈夫だよ！　くるみはひとりで大丈夫！」%K%P
+
+[68]
+EN: Go with them, Onee-chan.
+JP: くるみ「行ってきなよ、お姉ちゃん」%K%P
+
+[69]
+EN: But...
+JP: いづみ「だけど……」%K%P
+
+[70]
+EN: Izumi-san looks troubled.
+JP: いづみさんは困り顔だった。%K%P
+
+[71]
+EN: I want to say something, but I don't feel like I have the right to butt in, so I keep my mouth shut.
+JP: オレも何か言ってあげようかと迷ったが、姉妹の話に割り込むべきではないと思ってそのまま口をつぐんでいた。%K%P
+
+[72]
+EN: There is a brief moment of silence as the sisters stare at each other.
+JP: 姉妹は黙り込んだまま、しばらくの間、お互いの瞳を見つめ合っていた。%K%P
+
+[73]
+EN: Are you really all right?
+JP: いづみ「ほんとに大丈夫？」%K%P
+
+[74]
+EN: Kurumi's fine!!
+JP: くるみ「だいじょうぶ！！」%K%P
+
+[75]
+EN: Kurumi says this very firmly, as if she's forgotten that she's in pain.
+JP: その強い口調は、痛みを忘れているかのようにハツラツとしている。%K%P
+
+[76]
+EN: Well, if she says so... As for Izumi-san...
+JP: きっと、そんなくるみの態度に安心したのだろう。いづみさんは……%K%P
+
+[77]
+EN: All right. Well then, I guess I'll go, too.
+JP: いづみ「分かった。じゃあ一緒に行かせてもらっちゃおうかな、私も」%K%P
+
+[78]
+EN: ... Her face breaks out into a kind smile.
+JP: ……柔らかな微笑みを浮かべながらそう言った。%K%P
+
+[79]
+EN: But you have to rest, all right!?
+JP: いづみ「でも、ちゃんと安静にしてなきゃダメだよ！？」%K%P
+
+[80]
+EN: Of course, Izumi-san gives Kurumi one last warning before she leaves.
+JP: もちろん、最後に釘を刺すことも忘れなかった。%K%P
+
+[81]
+EN: The fastest way to get to the Tsukiya Hotel is by crossing Moon Beach.
+JP: 月屋ホテルへは、月浜を横断して行くのが一番早い。%K%P
+
+[82]
+EN: Like nomads in a desert, we walk alongside the coast in a straight line.
+JP: オレ達は、まるで砂漠の行商人のように、縦長の列になって浜辺を歩いた。%K%P
+
+[83]
+EN: Okuhiko walks at the head of the line, frolicking like a kid for some reason.
+JP: 先頭には、なぜか子供のようにハシャギまくっている億彦の姿が。%K%P
+
+[84]
+EN: Tailing him from behind is the ever cheerful Yuka, who's just as excited as Okuhiko.
+JP: その背中を追いかけるようにして、これまた億彦と同じぐらいに張り切った様子の優夏が続いている。%K%P
+
+[85]
+EN: Behind her are Saki and Izumi-san, who are having a pleasant conversation about something.
+JP: 沙紀といづみさんは、何やら楽しげな会話を交わしながら、優夏の後ろを並んで歩いていた。%K%P
+
+[86]
+EN: The girls are a little far ahead of me...
+JP: で、彼女達から少し離れた所にオレ……。%K%P
+
+[87]
+EN: At the back of the line is Haruka, who is trudging along slowly with heavy steps.
+JP: そして最後尾には、とぼとぼと重そうに足を運ぶ遙の姿があった。%K%P
+
+[88]
+EN: (Haruka... what's wrong?)
+JP: （どうしたんだろう……%W%W遙？）%K%P
+
+[89]
+EN: I think this as I take a glance at her over my shoulder.
+JP: ちらっと後ろを振り向き、オレは思った。%K%P
+
+[90]
+EN: Even though Haruka isn't exactly the cheerful type, she looks seriously depressed right now.
+JP: 普段でも、決して陽気な素振りを見せることのない遙だが、今は何だか、それに輪をかけたように沈うつな顔つきをしている。%K%P
+
+[91]
+EN: (Could it be that she didn't want to go to the pool after all?)
+JP: （ひょっとして、ほんとはプールに行きたくない、%Nとか？）%K%P
+
+[92]
+EN: I casually slow down and wait for Haruka to catch up.
+JP: オレは、さり気なくスピードをゆるめ、遙が追い着くのを待つことにした。%K%P
+
+[93]
+EN: And then...
+JP: すると……
+
+[94]
+EN: ... Something a little unexpected happens.
+JP: ……ちょっと思いがけないようなことが起こった。%K%P
+
+[95]
+EN: When Haruka passes by me, she grabs my wrist.
+JP: 遙がオレの隣に並んだとき、なんと遙は、オレの手を握ってきたのだ。%K%P
+
+[96]
+EN: No, not out of a romantic gesture...
+JP: いや、そう言うと誤解を招くかもしれない。%K%P
+
+[97]
+EN: She did so urgently, like she had something to say.
+JP: 正確に表現すると、彼女はオレの『手首』を握ってきたのだった。%K%P
+
+[98]
+EN: Shocked, I turn to face Haruka.
+JP: オレはドキッとして、遙の方へと振り向いた。%K%P
+
+[99]
+EN: What's...
+JP: 誠「ど……」%K%P
+
+[100]
+EN: I'm trying to ask, “What's wrong?”, but for some reason, I can't continue.
+JP: 『どうしたの？』と聞こうとしたが、何故だか言葉が続かない。%K%N
+
+[101]
+EN: Is it because of her strikingly lonely eyes?
+JP: その淋し気な瞳の輝きのせいだろうか？%K%P
+
+[102]
+EN: They shine like a star that's beginning to fade in the morning glow.
+JP: まるで朝焼けの中に消えていく星の瞬きのような光だった。%K%P
+
+[103]
+EN: ... Kurumi.
+JP: 遙「……くるみ」%K%P
+
+[104]
+EN: She quietly says this.
+JP: 唐突に発せられた小さな声。%K%P
+
+[105]
+EN: Huh?
+JP: 誠「えっ？」%K%P
+
+[106]
+EN: Though I heard her just fine, I instinctively ask her to repeat herself.
+JP: きちんと聞こえていたにもかかわらず、オレは思わず問い返していた。%K%P
+
+[107]
+EN: I wonder... if Kurumi's okay?
+JP: 遙「大丈夫かな……%W%Wくるみ……？」%K%P
+
+[108]
+EN: She mutters this sorrowfully as her grip around my wrist tightens.
+JP: オレの手首をきゅっと握りしめながら、哀しく訴えかけるような視線でそうつぶやく。%K%P
+
+[109]
+EN: She's that worried about Kurumi...?
+JP: くるみのことを心配してるのだろうか……？%N%W%W
+
+[110]
+EN: Since she said she had a headache...?
+JP: くるみが『頭が痛い』って言ったから……？%K
+
+[111]
+EN: Reassure Haruka.
+JP: 『心配しなくても平気』と遙を安心させる
+
+[112]
+EN: Honestly, I'm worried about Kurumi too.
+JP: 実はオレもくるみのことが心配
+
+[113]
+EN: Don't worry, she'll be fine!
+JP: 誠「そんなに心配しなくても平気だよ！」%K%P
+
+[114]
+EN: I say this as cheerfully as I can.
+JP: オレは出来るだけ明るい調子でそう言った。%K%P
+
+[115]
+EN: After all, when she was arguing with Izumi-san, she seemed quite energetic, didn't she?
+JP: 誠「だって、いづみさんと言い合いしてる時なんか、けっこう元気そうに見えたぞ？」%K%P
+
+[116]
+EN: You think so...?
+JP: 遙「そうかなぁ……」%K%P
+
+[117]
+EN: Of course.
+JP: 誠「そうだよ」%K%P
+
+[118]
+EN: A headache isn't anything particularly serious to worry about...
+JP: 誠「それに頭痛なんて、特に心配するほど重大な症状じゃないし……」%K%P
+
+[119]
+EN: Besides, you've had headaches before, haven't you?
+JP: 誠「遙だって、頭痛くなるときぐらいあるだろ？」%K%P
+
+[120]
+EN: ...
+JP: 遙「…………」%K%P
+
+[121]
+EN: Like, for example, due to being ‘forced to spend a whole week with good-for-nothing shady strangers’, perhaps?
+JP: 誠「例えば『どこの馬の骨とも分からないろくでもない連中と、強制的に７泊８日の旅行をしなければならなくなったとき』とかな？」%K%P
+
+[122]
+EN: Upon hearing that, Haruka gives a slight grin.
+JP: オレの言葉を聞いて、遙の口元が少しだけゆるんだ。%K%P
+
+[123]
+EN: And one of those guys, with that mullet-like hairdo, looks like some sort of reject punk rocker...
+JP: 誠「そのメンバーのうちの１人が、インチキパンクロッカーみたいに後ろ髪をビロ〜ンと伸ばしてた日にはもう……」%K%P
+
+[124]
+EN: As I continue to add my joke, Haruka finally giggles.
+JP: 追い討ちをかけるように冗談を重ねると、遙は遂にクスッと笑ってくれた。%K%P
+
+[125]
+EN: The sight of her laughing encourages me, and I try to come up with an even wittier punch line...
+JP: それを見て勢いづいたオレは、更に決め手となるオチで最後を締めくくろうと思い……%K%P
+
+[126]
+EN: No, rather than a reject punk rocker, it's more like-
+JP: 誠「いや、インチキパンクロッカーと言うよりもっ」%K%P
+
+[127]
+EN: A mop.
+JP: 遙「モップ」%K%P
+
+[128]
+EN: Haruka suddenly speaks.
+JP: ふいに遙が口をはさんだ。%K%P
+
+[129]
+EN: Huh...? You mean like the mop you wipe the floor with?
+JP: 誠「えっ？　%W%W……モップって、あの床を掃除するモップのこと？」%K%P
+
+[130]
+EN: Right.
+JP: 遙「そう」%K%P
+
+[131]
+EN: So Okuhiko's hairdo resembles a mop?
+JP: 億彦の後ろ髪が、モップに似ている？%K%P
+
+[132]
+EN: Hmm, I see... That might be the best way to describe it.
+JP: うむ、なるほど……%W確かに言い得て妙かもしれない。%K%P
+
+[133]
+EN: I see. So anyway, you don't have to worry at all!
+JP: 誠「そう。%Wだからそういうことなんだよ、きっと！」%K%P
+
+[134]
+EN: You wouldn't want Kurumi to look at that drenched, shiny, filthy mop and get sick, would you?
+JP: 誠「くるみだって、プールの水に濡れてギトギトと艶めく小汚いモップなんか、気持ち悪くて見たくなくなったんだ」%K%P
+
+[135]
+EN: Just thinking about it is giving me a headache... So imagine what it'd be like seeing it in real life.
+JP: 誠「その光景を想像しただけで、%N思わず頭が痛くなってしまった……%W%W%Nたぶんその程度のことだと思うけどな？」%K%P
+
+[136]
+EN: Haruka, who up until now has been quite reserved, gives a completely natural smile.
+JP: 遙は、今や隠す素振りも見せずに、自然に笑みを浮かべていた。%K%P
+
+[137]
+EN: So you don't need to worry!
+JP: 誠「だから、心配することなんかないんだって！」%K%P
+
+[138]
+EN: Despite this being completely nonsense...
+JP: こんな支離滅裂な論理にもかかわらず……%K%P
+
+[139]
+EN: Yes, I understand.
+JP: 遙「うん。わかった」%K%P
+
+[140]
+EN: ... Haruka mutters this, and quietly lets go of my wrist.
+JP: ……遙はそうつぶやいて、オレの手首から静かにその手の平を離した。%K%P
+
+[141]
+EN: And so, I begin to walk towards the pool again.
+JP: そして、再びプールに向かって歩き始める。%K%P
+
+[142]
+EN: Haruka is now several paces behind me.
+JP: 遙も、オレの斜め後方に適当な距離をあけてついて来ていた。%K%P
+
+[143]
+EN: (Nevertheless...)
+JP: （それにしても……）%K%P
+
+[144]
+EN: As I walk, I reflect on what just happened.
+JP: オレは歩を進めながら、こんなことを思った。%K%P
+
+[145]
+EN: (Nevertheless, to get this worried over a something as simple as a headache...)
+JP: （それにしても、たかが頭痛ぐらいでこんなに心配するなんて……）%K%P
+
+[146]
+EN: (Haruka seems cold at first glance, but maybe deep down, she's a kind, compassionate girl...)
+JP: （一見冷たそうにみえるけど、実は根は優しい子なのかもしれないな、遙って……）%K%P

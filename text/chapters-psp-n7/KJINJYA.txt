@@ -2,889 +2,1067 @@
 ... We arrive in front of an incredibly long flight of moss-covered stone steps.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Llegamos al pie de una larguísima escalinata de piedra cubierta de musgo.
 
 誠「ここって……？」%K%P
 This is it...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Es aquí...?
 
 くるみ「さっ、早く行こっ♪」%K%P
 C'mon, hurry up♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Vamos, rápido!♪
 
 オレの手をぐいぐいと引っぱって、階段に向かおうとするくるみ。%K%P
 Kurumi grabs my hand, and tries to drag me up the stairs.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi me agarra de la mano e intenta llevarme escaleras arriba.
 
 誠「ちょ、ちょ、ちょ、ちょっと待てよ、くるみ！」%K%P
 H-H-H-Hold on, Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡E-E-E-Espera, Kurumi!
 
 誠「ここってひょっとして、あの……」%K%P
 Could it be that this place is...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me digas que esto es...
 
 くるみ「そっ！　お姉ちゃんが昨日月浜で話してた『司紀の杜神社』だよ？」%K%P
 Right! This is the ‘Shiki no Mori’ Onee-chan mentioned in her story yesterday!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sí! ¡El ‘Santuario Shiki no Mori’, el que nombró Onee-chan ayer en su historia!
 
 くるみは臆面もなく、あっさりと言い放った。%K%P
 Kurumi boldly declares this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...dice, tan tranquila.
 
 くるみ「ね？　おもしろそうな場所でしょ？」%K%P
 Well? This an interesting place, isn't it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Verdad que es un lugar interesante?
 
 誠「ま、まあ、確かに興味がないと言ったら嘘になるけど……」%K%P
 W-Well, I'd be lying if I said I wasn't interested in it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+B-Bueno, si te dijera que no me interesa, te estaría mintiendo...
 
 くるみ「でしょ？　だから早く、行こっ？」%K%P
 Right? So hurry up and let's go.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ves? Entonces, vamos, rápido.
 
 誠「だけど、昨日いづみさん、あれほど『行くな！』って言ってたじゃないか……」%K%P
 But yesterday, Izumi-san said specifically not to go here, didn't she...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero Izumi-san nos dijo ayer que no viniéramos aquí de ninguna manera...
 
 くるみ「大丈夫だってぇ！　お姉ちゃんは、ただ怖がりなだけだから！」%K%P
 It's fine! Onee-chan's just a scaredy cat, that's all!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No pasa nada! ¡Lo que pasa es que Onee-chan es una miedosa!
 
 くるみ「昔の言い伝えなんて、信じる方が%Nオカシイよぉ……。迷信は迷信に過ぎないんだから」%K%P
 It's stupid to believe in an old legend... A superstition is nothing more than superstition, after all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es una tontería creer en leyendas viejas... Una superstición es una superstición y nada más.
 
 誠「うーん……」%K%P
 Hmm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mm...
 
 くるみ「ん？　……まさか、お兄ちゃんまで信じてるわけじゃないよねぇ？　あの『死鬼の神』とかいう伝説の話……」%K%P
 Huh? ... Don't tell Kurumi that even you believe that story about the ‘Demon of Death’...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ...No me digas que tú también te crees esa historia del ‘Demonio de la Muerte’...
 
 誠「別に信じてるわけじゃないって。ただ……」%K%P
 It's not like I really believe it. It's just...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es que me la crea. Es que...
 
 くるみ「だったら、行こうよぉ」%K%P
 Then let's go!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Entonces, vamos!
 
 再び、ぐいぐいとくるみがオレの腕を引っぱる。%K%P
 Kurumi tugs at my arm again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi me vuelve a jalar del brazo.
 
 誠「ま、まあ待てって！　そんなあせることないだろ？」%K%P
 W-Wait! We shouldn't be so rash!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡E-Espera! ¡No hay tanta prisa!
 
 くるみ「……じゃあ、１分だけね？　１分だけ待ってあげる」%K%P
 ... Then we'll wait, but only for a minute.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Bueno, pues esperamos. Pero solo un minuto.
 
 １分という時間の単位が、いかにも子供っぽい発想だが……。%K%P
 One minute... that sounds like something a child would say...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un minuto... Parece una niña chiquita...
 
 でもとりあえず、猶予はもらったわけだ。%K%P
 But for now, I'll humor her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, por ahora, le sigo la corriente.
 
 この短い時間の中で、オレはどうするべきか考えてみた。%K%P
 In that short period of time, I try to make my decision.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En ese minuto tengo que decidirme.
 
 ──行くべきか？　──行かざるべきか？%K%P
 —Should I go? —Or should I not?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¿Voy? ―¿O no voy?
 
 いづみさんの話なんてこれっぽちも信じちゃ%Nいないけど、でもこれは、そういう次元の話では%Nないと思った。%K%P
 It's not like I completely believe Izumi-san's story, but that's not the real part that bothers me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es que me crea del todo la historia de Izumi-san. Lo que me preocupa es otra cosa.
 
 昨晩のいづみさんのものすごい剣幕。%K%P
 It's that Izumi-san was incredibly threatening last night.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo furiosa que se puso anoche.
 
 『この神社に決して行かせてなるものか！』と、まるで威嚇するような激しい口調だった。%K%P
 She had a furious tone, as if she were intimidating us by saying “You must never go to that shrine!”...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Era como si nos amenazara: “¡No vayan nunca a ese santuario!”...
 
 今思い起こしてみると、あれはオレ達みんなに向けられた言葉ではなく、くるみただひとりに対して訴えていたもののように思える。%K%P
 Now that I remember it, it feels like those words weren't aimed towards me and the rest of the Seminar members, but rather just Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y ahora que lo pienso, me parece que no nos lo decía a nosotros, los del Seminario, sino solo a Kurumi.
 
 つまりいづみさんは、どうしてもこの神社にくるみを行かせたくなかった……。%K%P
 In other words, Izumi-san doesn't want Kurumi to go to the shrine, no matter what...
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea que Izumi-san no quiere que Kurumi vaya al santuario por nada del mundo...
 
 危険だから、か？　……最愛の妹を、危険にさらしたくないから？%K%P
 Is it because it's dangerous? Was it because Izumi-san doesn't want to put her beloved little sister in danger?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Será porque es peligroso? ¿Porque no quiere poner en peligro a su querida hermanita?
 
 ……明確な理由はわからない。%K%P
 ... I can't figure out a clear reason.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...No sé cuál es la razón.
 
 けれどとにかく、今ここでくるみを神社に行かせてしまうと、オレはいづみさんのことを裏切ることになるのかもしれない。%K%P
 But at any rate, if Kurumi goes up to the shrine now, it might feel like I'm betraying Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, si ahora dejo que Kurumi vaya al santuario, quizás esté traicionando a Izumi-san.
 
 さて、どうするか……？%K
 What should I do...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué hago...?
 
 行く
 Go.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ir
 
 行かない
 Don't go.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No ir
 
 誠「……わかった。しょうがないから%N付き合ってやるよ」%K%P
 ... All right. Since you're so set on this, let's go together.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Está bien. Ya que insistes tanto, te acompaño.
 
 オレは答えた。%K%P
 I give her this answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...le contesto.
 
 くるみ「やったぁー♪　そうこなくっちゃね？」%K%P
 Yay!♪ That's the spirit!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Yupi!♪ ¡Así me gusta!
 
 誠「だけど、ひとつだけ条件がある」%K%P
 But on one condition.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero con una condición.
 
 くるみ「条件？」%K%P
 What's that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cuál?
 
 誠「このこと……神社に行ったことは、絶対にいづみさんには言わないこと！」%K%P
 You must absolutely... not tell Izumi-san that we went to the shrine!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Que de ninguna manera... le digas a Izumi-san que fuimos al santuario!
 
 くるみ「きゃははっ。なぁ〜んだ、そんなことかぁ……」%K%P
 Kyahaha! What, that's all it was...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ja ja ja! ¿Solo eso...?
 
 くるみ「そんなの、お兄ちゃんに言われなくたって、そうするつもりだったよぉ」%K%P
 You didn't have to say anything! Kurumi wasn't gonna tell her in the first place!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No hacía falta que lo dijeras! ¡Kurumi no pensaba decírselo!
 
 くるみ「だって、昨日の夜ね？　お兄ちゃん達が帰った後、くるみ、もう１度お姉ちゃんに神社の話を詳しく聞こうと思ったんだけど……」%K%P
 It's because of last night. After you and the others left, Kurumi thought she'd try asking Onee-chan to tell the story of the shrine once more in detail...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que anoche, cuando ustedes se fueron, Kurumi le pidió a Onee-chan que le contara otra vez, con más detalle, la historia del santuario...
 
 くるみ「そしたらお姉ちゃん、月浜の時なんかとは比べものにならないくらいカンカンに怒っちゃって……」%K%P
 But when Kurumi did that, Onee-chan got angry, though not as much as she was back on Moon Beach...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y Onee-chan se enojó, aunque no tanto como en Moon Beach...
 
 くるみ「なのに、言えるわけないでしょ？　口が裂けても言えないよぉ……」%K%P
 Even so, Kurumi won't say anything. Not even if she's being held at gunpoint...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cómo se lo va a decir? Kurumi no va a abrir la boca aunque la maten...
 
 誠「いや、ならいいんだけど……」%K%P
 No, it's fine, I trust you won't...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, está bien, confío en ti...
 
 くるみ「さっ、そんなこと、どうでもいいから早く行こっ？」%K%P
 Well then, those things don't matter, so let's hurry up and go, okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, eso ya da igual. ¡Vamos, rápido!
 
 くるみの言葉に促されて、オレ達は神社へと続く長い階段を登り始めたのだった。%K%P
 Kurumi urges me on, and we begin to climb up the long staircase.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi me mete prisa, y empezamos a subir la larga escalinata.
 
 ……しばらくの間、オレ達は階段の頂上に立って、噂の神社を眺めていた。%K%P
 ... Shortly afterwards, the two of us are standing at the top of the staircase, staring at the infamous shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Al poco rato, los dos estamos en lo alto, delante del dichoso santuario.
 
 永年潮風にさらされたせいだろうか、外壁から柱からその大きな屋根まで、ありとあらゆる部分が激しく劣化し朽ち果てていた。%K%P
 Every part of the shrine, from the outer walls, pillars, and even the large roof, have rotted away extensively, probably due to many years of being subjected to the sea breeze.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los muros, las columnas, hasta el gran tejado... Todo está podrido, seguramente después de tantos años expuesto a la brisa del mar.
 
 今この瞬間に倒壊しても不思議ではない。%K%P
 I wouldn't be surprised if it collapsed this very second...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me sorprendería que se derrumbara ahora mismo...
 
 とは言え、その年老いた風貌にもかかわらず、月明かりに照らされた建物は威風堂々とした印象を与える。%K%P
 Nevertheless, despite its decrepit appearance, the building being bathed with moonlight still gives off the impression of being surrounded by an imposing air.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, aunque está en ruinas, a la luz de la luna impresiona. Tiene un aire majestuoso.
 
 まるで何人をも立ち入らせまいとするような拒絶的な威圧感さえ、そこにはあった。%K%P
 It's an intimidating atmosphere that feels like it could scare off anyone who tried to trespass on this ground.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es intimidante, como si no quisiera dejar entrar a nadie.
 
 くるみ「ねぇ？　中入ってみようよ？」%K%P
 Hey, wanna try going in?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, ¿entramos?
 
 誠「あ、ああ……」%K%P
 S-Sure...
 CN PLACEHOLDER
 RU PLACEHOLDER
+S-Sí...
 
 ここまで来てしまった以上、後戻りはできなかった。%K%P
 We've already come this far, so we can't turn back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya que hemos llegado hasta aquí, no podemos echarnos atrás.
 
 オレとくるみは石畳の上を神社に向かって%N歩いて行く。%K%P
 Kurumi and I walk across the stone paving towards the shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi y yo vamos hacia el santuario por el camino empedrado.
 
 手は、いまだつながれたままだった。%K%P
 We're still holding each other's hands.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Seguimos tomados de la mano.
 
 くるみ「お兄ちゃん？」%K%P
 Onii-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Onii-chan?
 
 誠「うん？」%K%P
 Yeah?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué?
 
 くるみ「もしも……もしも万が一、くるみに何かがあったら……」%K%P
 If... If by any chance, something happens to Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si... si a Kurumi le pasara algo...
 
 くるみ「……お兄ちゃん、助けてくれる？」%K%P
 ... Onii-chan, will you save her?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Onii-chan la salvaría?
 
 誠「何か、って……？」%K%P
 From what...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿De qué...?
 
 くるみ「うーん……例えば、そうだなぁ……」%K%P
 Hmm... for example, ah, got it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Por ejemplo... Ah, ya sé...
 
 くるみ「例えば、あの死鬼の神が神社の中からぬら〜んと現れて、くるみのことを捕まえようとしたら？」%K
 For example, what if that Demon of Death appears in the shrine and tries to grab Kurumi?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por ejemplo, si apareciera el Demonio de la Muerte en el santuario e intentara atrapar a Kurumi.
 
 助ける
 I'd save you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te salvaría
 
 助けない
 I wouldn't save you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No te salvaría
 
 誠「そんなの助けるに決まってるだろ？」%K%P
 Of course I'd save you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro que te salvaría.
 
 誠「当たり前のこと聞くなよ……」%K%P
 Don't ask me something so obvious...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me preguntes algo tan obvio...
 
 くるみ「えへっ♪」%K%P
 Eheh♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ji ji♪
 
 くるみは嬉しそうに笑った。%K%P
 Kurumi smiles happily.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi sonríe, feliz.
 
 誠「そんなの助けるわけないだろ？」%K%P
 If that happened, then there's no way I could save you, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cómo te voy a salvar de algo así?
 
 誠「まずは自分の身を守るのが優先だ……」%K%P
 My first priority would be protecting myself...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Primero tendría que salvarme yo...
 
 くるみ「……え？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 くるみの瞳は悲しみの色に染まった。%K%P
 A sad look appears in Kurumi's eyes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A Kurumi se le ponen los ojos tristes.
 
 誠「バ、バカ……冗談だよ、冗談！」%K%P
 I-Idiot... I'm kidding!
 CN PLACEHOLDER
 RU PLACEHOLDER
+T-Tonta... ¡Es broma!
 
 誠「真に受けんなよな！」%K%P
 Don't take it seriously!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No te lo tomes en serio!
 
 くるみ「……ほんとに……冗談？」%K%P
 ... Were you really... kidding?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿De verdad... es broma?
 
 誠「当たり前だろ？　何が起ころうと、オレはくるみのことを命懸けで守り抜くよ！」%K%P
 Isn't that obvious? If anything happened, I would risk my life to save you, Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pues claro! ¡Si te pasara algo, Kurumi, arriesgaría la vida para salvarte!
 
 くるみ「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみの視線は完全にしらけ切ってしまっていた。%K%P
 The troubled look in Kurumi's eyes has cleared away.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La tristeza se le borra de los ojos.
 
 ……やがて、オレ達は神社の真っ正面へと%N辿り着いた。%K%P
 ... Before long, we arrive at the front of the shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Al poco rato llegamos frente al santuario.
 
 生あたたかい風が、何故か神社の中から吹き出している。%K%P
 For some reason, I can feel a lukewarm breeze coming from the shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé por qué, pero de ahí viene un viento tibio.
 
 それはあたかも、オレ達を誘い込もうと企む何者かの吐息のようであった。%K%P
 It's as if it's the sigh of someone trying to tempt us to go in.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece el aliento de alguien que nos quiere atraer hacia dentro.
 
 くるみ「じゃ、入ろ……っか？」%K%P
 Well then, shall we... go in?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, ¿entramos...?
 
 くるみがポツリとつぶやいた、その瞬間だった！%K%P
 And then, in the instant Kurumi mutters this!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...murmura Kurumi. ¡Y en ese mismo instante...!
 
 ？？「コラーッ！！！」%K%P
 HEY!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡OIGAN!!!
 
 ──闇夜をつんざくような怒鳴り声がとどろく！%K%P
 —A shout that could pierce the darkness breaks out like a roar!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Un grito atronador desgarra la oscuridad!
 
 ？？「どこのガキじゃ、お前らぁ！！！」%K%P
 Who the hell are you damn kids!!!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡¿Quién anda ahí?!!! ¡¡¡Mocosos del diablo!!!
 
 あたりをキョロキョロ見回すが、まわりの森に%N反響して、声の主がどこにいるのかわからない。%K%P
 Startled, we look around us, but we can't find the owner of the voice which has caused even the surrounding trees to shake.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sobresaltados, miramos a todas partes, pero no vemos a nadie. Hasta los árboles temblaron con ese grito.
 
 けれど……とりあえず早く逃げなければ！%K%P
 Forget it... we've got to get out of here now!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya da igual... ¡Hay que salir de aquí ahora mismo!
 
 オレはくるみの手を思いっ切り引きながら、境内を走り抜け……%K%P
 I run through the grounds while clasping Kurumi's hand with all my might...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cruzo corriendo el recinto del santuario, apretando con todas mis fuerzas la mano de Kurumi...
 
 ……そのまま転がるようにして長い階段を駆け降りて行った……。%K%P
 ... We descend the stone staircase, going so fast that it's like we're rolling down it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Y bajamos la escalinata tan rápido que parece que vamos rodando...
 
 誠「やっぱやめよう、くるみ……」%K%P
 I don't think we should do this after all, Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mejor no vamos, Kurumi...
 
 くるみ「え、ええっ！？　なんでぇぇぇ！？」%K%P
 W-What!? Whyyyy!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Q-Qué?! ¡¿Por quéee?!
 
 誠「いづみさん……あれだけ強く言ってたんだ。きっとこの神社には、何かあるんだよ」%K%P
 Izumi-san... she sounded pretty serious. There really must be something at that shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san... lo decía muy en serio. Seguro que en ese santuario hay algo.
 
 くるみ「だから平気だってばぁ！」%K%P
 Kurumi said it's fine!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Que no pasa nada!
 
 くるみ「もう、どうしちゃったの？　怖じ気づいちゃったりしてぇ……。お兄ちゃんらしくないよぉ……」%K%P
 Geez, what's wrong? Maybe you're getting cold feet... That's not like you at all, Onii-chan...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay, ¿qué te pasa? No me digas que te dio miedo... No pareces tú, Onii-chan...
 
 誠「いや、怖じ気づいてるわけじゃないよ」%K%P
 No, it's not that I'm getting cold feet.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, no es que tenga miedo.
 
 誠「死鬼の神だの何だのって話も、今は関係無い」%K%P
 It has nothing to do with the story of the Demon of Death either.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y tampoco es por la historia del Demonio de la Muerte.
 
 誠「そういうんじゃなくて、ただ……何て言えばいいのかな？」%K%P
 It's just... how should I put this?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que... ¿cómo te lo digo?
 
 誠「……たぶん、ここには何かがあるんだ。何かオレ達が行ってはイケナイ理由が……」%K%P
 ... There's probably something here. That's my reason for why we can't go...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Seguramente aquí hay algo. Alguna razón por la que no debemos ir...
 
 くるみ「説明になってないよぉ」%K%P
 That's not an explanation.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso no explica nada.
 
 誠「いいんだよ。説明なんかどうでもいい。とにかく、今日は帰ろう……」%K%P
 That's fine, the reason doesn't matter. Anyway, let's try going back for today...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, da igual la razón. Hoy mejor volvemos...
 
 くるみ「ええぇぇぇぇ……」%K%P
 Whaaaaat...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eeeeeeeh...?
 
 オレはくるみの手を逆に引っぱって、今出て来た茂みの中へと戻って行く。%K%P
 I pull Kurumi's hand in the opposite direction, trying to go back through the thicket we just came out of.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora soy yo quien jala a Kurumi de la mano, para volver a los matorrales de donde acabamos de salir.
 
 だが……%K%P
 However...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin embargo...
 
 くるみ「それならいいよ！　くるみ、ひとりで行くもん！」%K%P
 Fine then! Kurumi will go by herself!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Bueno, pues no vengas! ¡Kurumi va sola!
 
 ……ガッとオレの手を強引に振りほどいたくるみ。%K%P
 ... Kurumi violently shakes off my hand and turns around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Kurumi se suelta de un tirón y se da la vuelta.
 
 そのまま石段めがけて全力で駆け出して行った。%K%P
 She runs up the stone stairs at top speed.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sube la escalinata corriendo a toda velocidad.
 
 誠「おいっ！　待てよ、くるみ！」%K%P
 Hey! Wait, Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Eh! ¡Espera, Kurumi!
 
 後を追って、階段を駆け登る……。%K%P
 I follow after her, ascending the stairs...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Subo corriendo tras ella...
 
 登り切った所で、ようやくくるみに追い着き、オレはガシッとその腕を捕まえた。%K%P
 When I finally reach the top, I catch up with Kurumi, and firmly grab her arm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando por fin llego arriba, la alcanzo y la agarro bien del brazo.
 
 くるみ「ふふ〜ん……作戦成功♪」%K%P
 Hee hee hee... just as planned♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Je je je... Todo según el plan.♪
 
 くるみはしたり顔だった。%K%P
 Kurumi has a triumphant expression.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi pone cara de triunfo.
 
 『ひとりで行くもん』というのはハッタリだったということか？%K%P
 So when Kurumi said that she'd go by herself, that was a bluff?
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea que lo de irse sola era un farol.
 
 必ずオレが追いかけてくると、最初から踏んでいたと？%K%P
 She predicted from the beginning that I'd follow her?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Desde el principio sabía que la iba a seguir?
 
 まったく……やれやれだ。%K%P
 Geez... cut me a break.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Uf... Dame un respiro.
 
 ……しばらくの間、オレ達は階段の頂上に立って、噂の神社を眺めていた。%K%P
 ... Shortly afterwards, the two of us are standing at the top of the staircase, staring at the infamous shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Al poco rato, los dos estamos en lo alto, delante del dichoso santuario.
 
 永年潮風にさらされたせいだろうか、外壁から柱からその大きな屋根まで、ありとあらゆる部分が激しく劣化し朽ち果てていた。%K%P
 Every part of the shrine, from the outer walls, pillars, and even the large roof, have rotted away extensively, probably due to many years of being subjected to the sea breeze.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los muros, las columnas, hasta el gran tejado... Todo está podrido, seguramente después de tantos años expuesto a la brisa del mar.
 
 今この瞬間に倒壊しても不思議ではない。%K%P
 I wouldn't be surprised if it collapsed this very second...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me sorprendería que se derrumbara ahora mismo...
 
 とは言え、その年老いた風貌にもかかわらず、月明かりに照らされた建物は威風堂々とした印象を与える。%K%P
 Nevertheless, despite its decrepit appearance, the building being bathed with moonlight still gives off the impression of being surrounded by an imposing air.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, aunque está en ruinas, a la luz de la luna impresiona. Tiene un aire majestuoso.
 
 まるで何人をも立ち入らせまいとするような拒絶的な威圧感さえ、そこにはあった。%K%P
 It's an intimidating atmosphere that feels like it could scare off anyone who tried to trespass on this ground.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es intimidante, como si no quisiera dejar entrar a nadie.
 
 くるみ「ねぇ？　中入ってみようよ？」%K%P
 Hey, wanna try going in?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, ¿entramos?
 
 誠「だからダメだって言ってるだろ？」%K%P
 Didn't I tell you that we shouldn't?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No te dije que no?
 
 くるみ「ならいいよ！　くるみ、ひとりで行っちゃうもん！」%K%P
 Fine then! Kurumi will go by herself!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Bueno, pues no vengas! ¡Kurumi va sola!
 
 ガッとオレの手を振りほどこうとくるみは必死にもがいたが、同じ手は２度と食わない。%K%P
 Kurumi desperately tries to violently shake off my hand, but I'm not falling for the same trick again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi intenta soltarse de un tirón, pero no voy a caer otra vez en el mismo truco.
 
 オレはしっかりとくるみの腕をつかんで%N放さなかった。%K%P
 I firmly grab Kurumi by the arm and don't let go.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La tengo bien agarrada del brazo y no la suelto.
 
 誠「くっくっく。残念だったな……」%K%P
 Heh heh heh. Too bad...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Je je je. Qué lástima...
 
 くるみ「い、痛い……」%K%P
 O-Oww...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-Ay...
 
 誠「えっ？」%K%P
 Huh?!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Eh?!
 
 くるみ「……痛いよ……お兄ちゃん……」%K%P
 ... That hurts... Onii-chan...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Me duele... Onii-chan...
 
 まずい、力を入れ過ぎたか……。%K%P
 This is bad. Did I use too much strength...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay, no. ¿Le apreté demasiado...?
 
 誠「あっ、ごめん……」%K%P
 Ah, sorry...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, perdón...
 
 とっさにオレは手を放した。%K%P
 I instantly let go of her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La suelto enseguida.
 
 くるみ「へへ〜んだ♪　またまた作戦大成功♪」%K%P
 Heh heh♪ Just as planned yet again♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Je je!♪ ¡Otra vez, todo según el plan!♪
 
 誠「なっ……」%K%P
 Wha...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qu―?!
 
 再び手を伸ばしたときには、もう遅かった。%K%P
 I reach out for her again, but it's too late.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Intento agarrarla de nuevo, pero ya es tarde.
 
 くるみは神社の入り口に向かって走って行く……。%K%P
 Kurumi is running towards the entrance of the shrine...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi corre hacia la entrada del santuario...
 
 誠「こんにゃろ……。くるみぃ！」%K%P
 Damn you... Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Maldita sea... ¡Kurumi!
 
 と、オレが叫んだその瞬間！%K%P
 And then, in the instant I yell this!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Y justo cuando grito eso...!
 
 ？？「コラーッ！！！」%K%P
 HEY!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡OIGAN!!!
 
 ──闇夜をつんざくような怒鳴り声がとどろいた！%K%P
 —A shout that could pierce the darkness breaks out like a roar!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Un grito atronador desgarra la oscuridad!
 
 ？？「どこのガキじゃ、お前らぁ！！！」%K%P
 Who the hell are you damn kids!!!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡¿Quién anda ahí?!!! ¡¡¡Mocosos del diablo!!!
 
 あたりをキョロキョロ見回すが、まわりの森に%N反響して、声の主がどこにいるのかわからない。%K%P
 Startled, we look around us, but we can't find the owner of the voice which has caused even the surrounding trees to shake.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sobresaltados, miramos a todas partes, pero no vemos a nadie. Hasta los árboles temblaron con ese grito.
 
 けれど……とりあえず早く逃げなければ！%K%P
 Forget it... we've got to get out of here now!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya da igual... ¡Hay que salir de aquí ahora mismo!
 
 前を走っていたくるみも、くるっとこちらに%N振り向いて、一目散に駆けて来る。%K%P
 Kurumi has also turned around, and runs my way at full speed.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi también se da la vuelta y viene hacia mí a toda velocidad.
 
 まゆをふにゅうっと曲げて、完全にビビリ顔だった。%K%P
 Her face is twisted in fear, looking like a kid who's prank has gone horribly wrong.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiene la cara desencajada de miedo, como una niña a la que le salió muy mal una travesura.
 
 オレの元へと駆け寄って来たくるみ……。%K%P
 Kurumi rushes straight towards me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Viene derecho hacia mí...
 
 その手をつかんで、オレ達は転がるように階段を駆け降りて行った……。%K%P
 I take her hand, and we descend the stone staircase, going so fast that it's like we're rolling down it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La tomo de la mano, y bajamos la escalinata tan rápido que parece que vamos rodando...
 
 ……何とか逃げ延びて、海岸線をロッジに向かって歩いて行くオレ達。%K%P
 ... Having made our getaway somehow, we walk towards the lodge from the coastline.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Conseguimos escapar, y volvemos al albergue caminando por la costa.
 
 くるみ「だから言ったでしょ？%N『おもしろいとこ』だって……」%K%P
 Kurumi told you, right? That it was an ‘interesting place’...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi te lo dijo, ¿no? Que era un ‘lugar interesante’...
 
 ある種の達成感に満たされたくるみの笑顔は、いつにも増して健やかに輝いて見えた……。%K%P
 Kurumi flashes me a satisfied grin filled with triumph, which seems to shine and grow bigger by the second...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi está de lo más satisfecha, y su sonrisa brilla más que nunca...
 
 優夏「もうっ、どこ行ってたのよぉ！　心配するじゃなぁい！」%K%P
 Geez, where did you go!? Don't worry us!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ay! ¡¿Dónde se habían metido?! ¡Estábamos preocupados!
 
 玄関をくぐると同時に、優夏に叱られてしまった。%K%P
 As soon as we go through the front door, Yuka begins to scold us.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En cuanto entramos por la puerta, Yuka empieza a regañarnos.
 
 温泉からは、もうだいぶ前に帰って来ていたようだ。%K%P
 It's seems they got back from the hot springs quite some time ago.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que volvieron de las termas hace rato.
 
 みんなの髪の毛は、すっかりと乾ききっている。%K%P
 Everyone's hair is already completely dry.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya tienen todos el pelo completamente seco.
 
 誠「ごめん。ちょっと散歩にな……」%K%P
 Sorry. We went for a little walk...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdón. Fuimos a dar un paseo...
 
 さも反省しているかのように装った。%K%P
 I pretend to be contemplating my actions.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hago como que estoy arrepentido.
 
 くるみ「だってお兄ちゃん、どうしても夜の海が%N見たいんだ、って言ってきかないんだも〜ん！」%K%P
 You see, Onii-chan wanted to see the ocean at night no matter what, but didn't listen to Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es que Onii-chan dijo que quería ver el mar de noche, y no le hizo caso a Kurumi!
 
 誠「……へ？？？」%K%P
 ... Huh???
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿¿¿Eh???
 
 くるみ「くるみは『みんなが心配するからやめよう』って、何回も何回も言ったのにぃ〜！」%K%P
 Even though Kurumi said ‘Don't do this, you'll make everyone worried sick’ over and over again!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Y eso que Kurumi se lo dijo mil veces: ‘No vayamos, que todos se van a preocupar’!
 
 優夏「ちょっと誠、どういうつもり！？」%K%P
 Hold on Makoto, what's the meaning of this!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Un momento, Makoto! ¡¿Qué significa esto?!
 
 まんまとやられてしまったようだ……。%K%P
 It seems she completely bought it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me ganó por completo...
 
 かと言って、いづみさんの前では、本当のことを言うわけにもいかず……。%K%P
 Having said that, there's no way I can say what we really did in front of Izumi-san...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y, claro, no puedo contar delante de Izumi-san lo que hicimos de verdad...
 
 （ったく、くるみのやつ……）%K%P
 (Geez, Kurumi, you didn't have to make me look bad...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Ay, Kurumi, no hacía falta que me echaras la culpa...)
 
 …………………………………………。%K%N
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 ……やがて、くるみといづみさんはルナビーチへと帰って行った。%K%P
 ... Before long, Kurumi and Izumi-san leave to return to Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Al poco rato, Kurumi e Izumi-san se vuelven a Lunabeach.
 
 最後にくるみは……%K%P
 At the end, Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando se va, Kurumi...
 
 くるみ「バ〜イバ〜イ♪」%K%P
 Bye bye♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Adiós!♪
 
 ……大きく手を振りながら、オレの方を見てにやにやとしていた。%K%P
 ... Looks at me with a grin as she waves goodbye.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...me mira con una gran sonrisa y me dice adiós con la mano.
 
 誠「さぁてと、そろそろ寝ようかなぁ……」%K%P
 Well then, time to go to bed...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, a dormir...
 
 寝室に向かって歩き出すオレ。%K%P
 I walk towards my bedroom.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me voy hacia mi cuarto.
 
 しかし、３歩あるいた所で、えり首を何者かにつかまれた。%K%P
 But three steps later, someone forcefully grabs me by my collar.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero a los tres pasos alguien me agarra del cuello de la camisa.
 
 優夏「誠くん……？　話があるんですけど……？」%K%P
 Makoto-kun...? We have a lot to talk about...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Makoto-kun...? Tenemos que hablar...
 
 ……その後、約２時間に渡って、オレは未成年略取の容疑で取り調べを受けるハメになったのだった……。%K%P
 ... For two hours afterwards, I become stuck with Yuka, who interrogates me under suspect of abducting a minor...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Y durante dos horas, Yuka me interroga como sospechoso de secuestrar a una menor...
 

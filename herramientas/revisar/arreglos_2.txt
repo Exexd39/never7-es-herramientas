@@ -1,0 +1,55 @@
+# Mayusculas con tilde y nombres que el script no puede decidir solo
+# formato CAP:bloque|texto
+C_IL2D5_1:28|‘¡Y así llega su compañera, Lady Jenny!’
+C_YUKA0:15|¡Saque Beso de Fuego del Calor del Sol!
+YKAKE_1:31|¡Saque Beso de Fuego del Calor del Sol!
+HL2D6_2:318|¡¡OKUHIKO!! ¡¿DÓNDE ESTÁS?!
+L1D3N_2:684|¡¡Aaaaaay, Onii-chan... ERES UN IDIOOOOOOOOTA!!
+SL1D5A_1:159|... Bueno, ¿y TÚ tienes algo que hacer después de esto, Saki?
+SL1D5A_1:281|NUNCA. MÁS. TE. VOY. A. ENSUCIAR. CON. BARRO. SAKI.
+SL2D6:47|¡¿QUÉÉÉÉÉÉÉÉÉÉ?!
+USER08:145|¡Vamos! ¡Te demostraré que el corazón de Haruka-chan me pertenece a MÍ! ¡JAJAJA!
+USER20A:61|...TÚ    LA    MATASTE.
+USER20A:69|...YO  LA  MATÉ.
+USER20A:695|Y segundo, ¿CÓMO podría Haruka ser un clon? No es que se lo haya preguntado yo mismo, pero, por lo que sé, sus padres parecen una típica familia de clase media.
+USER20B:204|¿Qué quieres TÚ?
+USER20B:528|...TÚ    LA    MATASTE.
+USER20B:536|...YO  LA  MATÉ.
+USER20B:798|(ABRIL 2019)
+YL1D5_2:75|¡Eso mismo te pregunto yo! ¡¿Por qué TÚ sabes de esa campana?!
+# pantallas que se pasaban de 4 lineas
+C_IL2D3_2:271|Hasta que abres la tapa y miras adentro, hay un 50％ de probabilidad de que el gato esté muerto o vivo.%K Solo puedes estar 100％ seguro al abrir la tapa y comprobarlo tú mismo... ¡¿Qué demonios es eso?!
+HL1D5_4:145|Las nubes oscuras tapan la luna y las estrellas.
+HL2D1_2:12|Está caliente y respira―%N¡Haruka, que debería estar muerta, está a mi lado!
+HL2D1_2:186|Lo declaro con toda energía.
+HL2D1_2:187|Lo que siento ahora por Haruka es tan superior a lo que sentía en nuestro último beso que no hay comparación posible.
+HL2D1_3:101|Lo declaro con toda energía.
+HL2D1_3:102|Lo que siento ahora por Haruka es tan superior a lo que sentía en nuestro último beso que no hay comparación posible.
+HL2D6_2:337|En el camino, el viento se lleva el paraguas de Kurumi, pero no puedo preocuparme por eso.
+HL2D6_2:338|Parece que Kurumi también se ha dado cuenta de que no soy el de siempre, y se queda callada.
+IL2D3_2:47|Cuando levanto la vista, veo a Saki.
+IL2D3_2:48|Está un poco lejos del albergue, con las raquetas y su cesta en la mano, y me lanza una mirada de reproche...
+KL1D6_3:1|El amanecer ha vencido por completo a la noche.
+KL1D6_3:2|No veo a nadie en los terrenos del santuario, borrosos por la lluvia.
+KL1D6_3:43|Es como estar en el vientre de un monstruo que se retuerce...
+KL1D6_3:45|Los gruesos pilares crujen y rechinan.
+KL2D1_2:149|Puedo decirlo por ese sueño sin esperanza que tuve la mañana del último día 1...
+KL2D4_3:279|Bueno, supongo que ya es hora de que me vaya a dormir...
+L1D1AA_1:51|Es casi como aquella vez en el supermercado, cuando una niña desconocida se aferró a mi pierna y dijo “¡Papá〜!♪”...%K%NSí, esta situación se siente igual.
+L1D1AA_1:53|Pregúntale con calma: “¿Pasó algo?”
+L1D1AA_3:21|En todo caso, los Iida son tan ricos que llevan una vida con la que nosotros, la clase trabajadora, solo podemos soñar. Como Okuhiko es el heredero, ya está decidido que algún día será el jefe de la familia.
+L1D1N_2:140|Así no llego a ninguna parte.%K%NTengo que ser más claro. Entonces, yo...
+L1D1N_2:143|Así no llego a ninguna parte.%K%NTengo que ser más claro. Entonces, yo...
+L1D2A_2:69|Es una grata sorpresa, pero no es momento de ver cerezos.
+L1D3N_2:83|Según el Reglamento Oficial del Club de Promoción de la Prueba de Valor de Japón, primera edición... ‘Una Prueba de Valor es una competencia en un lugar aterrador para poner a prueba el coraje de uno’.
+YKAKE_2:16|Técnicamente gana Yuka, porque ganó un set completo más que yo. Seguimos jugando una hora más, pero, en realidad, hasta que la última pelota voló sobre la cerca, yo había perdido un set más que ella.
+YL1D6_1:90|Noto que hay mucho espacio entre el muro del santuario y la parte trasera del edificio.
+YL1D6_1:91|Detrás del edificio hay un pequeño agujero en el muro que no había notado antes.
+YL1D6_2:166|Siento en mis brazos la piel de Yuka, mojada de sangre...
+# signos sueltos
+C_YUKA1:924|(...¿¿¿Q-Qué???)
+C_YUKA3:34|“Me llamo...”
+C_YUKA4:164|¿“Qué pasa”? ¿Qué te pasa a ti, Yuka-san? ¿Qué haces aquí?
+ILUNA:58|“Molestia”... ¿Cómo va a ser molestia decir: “Onii-chan, ¿quieres ir a ver el sumo de cangrejos conmigo?”?
+L1D2A_6:69|¿Por qué salieron de mi boca las palabras “¿no tenía la batería muerta?”?
+L1D2A_6:97|¿Por qué salieron de mi boca las palabras “¿no tenía la batería muerta?”?

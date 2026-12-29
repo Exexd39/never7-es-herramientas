@@ -2,529 +2,635 @@
 I reach Saki's house, but as expected, she doesn't come out when I ring the doorbell.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llego a casa de Saki y toco el timbre, pero, como era de esperar, no sale.
 
 ここは大声で呼んでみることにした。%K%P
 I decide to try shouting.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Decido llamarla a gritos.
 
 誠「おーい、沙紀ぃ」%K%P
 Heeey, Sakiii.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oyeee, Sakiii!
 
 誠「沙紀──ぃ」%K%P
 Sakiiiiii.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sakiiiii!
 
 誠「沙紀や──い」%K%P
 Sakiiiii.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sakiiii!
 
 誠「沙紀ちゃ──ん」%K%P
 Saki-chaaaan.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Saki-chaaaan!
 
 返事はない。こうなったら意地でも……。%K
 No response. Damn, what should I do...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+No contesta. Rayos, ¿qué hago...?
 
 やっぱりあきらめる
 I'll just give up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dejarlo
 
 忍び込む
 Break in.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Colarme en la casa
 
 しょうがない、沙紀のことはあきらめてみんなと肝だめしにいこう。%K%P
 It can't be helped. I'll give up on Saki and just go to the Test of Courage with the others.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué se le va a hacer. Me olvido de Saki y me voy con los demás a la Prueba de Valor.
 
 そう決心して建物の周りをぐるっと観察し始めた。%K%N
 My mind made up, I begin to survey the building's perimeter by circling it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Decidido, empiezo a dar la vuelta a la casa, observándola bien.
 
 入り口を探してうろうろしていると……。%K%P
 I wander aimlessly, looking for an entrance...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y mientras busco una entrada...
 
 誠「！！」%K%P
 !!
 CN PLACEHOLDER
 RU PLACEHOLDER
+!!
 
 沙紀「何してるのよ！　警察呼ぶわよ！」%K%P
 What the hell are you doing? I'll call the cops on you!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Pero qué diablos haces?! ¡Voy a llamar a la policía!
 
 沙紀が裏口から顔を出していた。%K%P
 Saki appears out of the back door.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Saki se asoma por la puerta trasera.
 
 誠「ちょっと待ってくれ！　話があるんだ！」%K%P
 Wait a minute! I want to talk to you!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Espera! ¡Quiero hablar contigo!
 
 沙紀「私はないわよ！」%K%P
 Well, I don't!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pues yo no!
 
 ツンと顔を背けた沙紀が、裏口を閉めようとした。%K%N
 Saki gives me a “hmph”, and tries to slam the door shut.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con un “hmpf”, Saki me da la espalda e intenta cerrar la puerta.
 
 扉が閉まる寸前、オレは沙紀の腕をつかみ、強引に引き寄せた。%K%P
 Just before the door closes, I grab Saki's arm, and forcibly pull her towards me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo antes de que se cierre, la agarro del brazo y tiro de ella a la fuerza.
 
 沙紀「触らないで！」%K%P
 Don't touch me!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No me toques!
 
 誠「なあ？　……どうして遙がクローンだって知ってたんだ？」%K%P
 Hey... how did you know that Haruka was a clone?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye... ¿Cómo sabías que Haruka es un clon?
 
 沙紀「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「昨日のことが何か関係してるんじゃないか？」%K%P
 It has something to do with what happened yesterday, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiene que ver con lo de ayer, ¿no?
 
 沙紀「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「海でのことだよ。そうなんだろう？」%K%P
 I'm talking about what happened by the ocean. You remember, don't you?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hablo de lo que pasó en el mar. Es por eso, ¿verdad?
 
 沙紀「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「どうなんだ？」%K%P
 What happened?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué pasó?
 
 沙紀「あんなもの、まだ持ってるなんて……だから……」%K%P
 She still had that thing... that's why...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Que todavía tenga esa cosa... Por eso...
 
 誠「あんなもの？」%K%P
 That thing?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Esa cosa?
 
 沙紀「だから私、取り上げてやったのよ！」%K%P
 That's why I took it from her!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Por eso se la quité!
 
 誠「あんなものって何だ？」%K%P
 What's ‘that thing’?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué es ‘esa cosa’?
 
 沙紀「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「なあ、沙紀！」%K%P
 Hey, Saki!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, Saki!
 
 オレは沙紀に詰め寄り、その肩を揺すった。%K%P
 I try to press further as I shake her shoulders.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me acerco más a ella y la sacudo por los hombros.
 
 すると……%K%P
 But then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero entonces...
 
 沙紀「イヤッ！」%K%P
 No!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡No!!
 
 ……沙紀はオレの腕を振り払いのけ、別荘の中へと駆け込んでしまった。%K%P
 ... Saki shakes my arm off and retreats into her summer house.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Saki se suelta de mi brazo y se mete corriendo en la casa de veraneo.
 
 すぐにその後を追うべく、裏口の扉に手をかけたのだが……。%K%P
 I think to immediately go after her and try to open the back door, but then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pongo la mano en la puerta trasera para ir tras ella, pero...
 
 小さな唸り声とともに、突如ふくらはぎに鋭い痛みを感じた。%K%P
 I hear a small growl when a sharp pain spreads throughout my leg.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oigo un pequeño gruñido, y de repente siento un dolor agudo en la pantorrilla.
 
 誠「イテッ！」%K%P
 Ow!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Ay!!
 
 見ると、犯人は犬だった。薄汚れた野良犬だ。まだ生まれて間もないのか、やたらと小さい。%K%P
 I look and see the perpetrator is a slightly dirty dog. It's an extremely small puppy, clearly only a few months old at most.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro, y el culpable es un perro. Un perrito callejero y sucio. Es pequeñísimo, seguro que nació hace muy poco.
 
 誠「やめろ、コラッ、離れろ！」%K%P
 Damn it, get off of me!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, ya! ¡Suéltame!
 
 オレは必死でその子犬を足から引き剥がした。%K%P
 I desperately tear the puppy off of my leg.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con mucho esfuerzo, logro quitarme al cachorrito de la pierna.
 
 こうして正体がわかってしまうと、妙にかわいらしい程度の唸り声だ。%K%P
 When it realizes what I'm doing, it lets out a strangely sweet growl.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora que sé lo que es, su gruñido hasta me parece tierno.
 
 それでも１歩も引かないという感じであり、オレはその場を動けなくなった。%K%P
 I get the sense that the dog isn't going to budge even a step, so I can't advance into the house.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero no piensa retroceder ni un paso, así que no puedo avanzar.
 
 誠「こんにゃろぉ〜！」%K%P
 You bastard!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Serás...!
 
 オレは子犬とにらみ合いを続けたが%W%W%W……結局、オレが負けてやった。%K%P
 The puppy and I continue to glare at each other ... but in the end, I lose.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El cachorrito y yo seguimos mirándonos, desafiantes... pero al final lo dejo ganar.
 
 こんな小さな子犬相手にムキになっても%Nしかたがない。%K%P
 It's pointless to get pissed off at such a small dog.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No tiene sentido enojarse con un perrito tan pequeño.
 
 誠「まったく、こんなことだったらやっぱり肝だめしに行くんだったな……」%K%P
 Damn it, if I'd known it would end up like this, then I would have gone to the Test of Courage after all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Caray, si hubiera sabido que iba a terminar así, me habría ido a la Prueba de Valor...
 
 ぼやきつつ、オレは犬をなだめながら、ぬき足さし足で裏庭を後にした。%K%P
 I grumble to myself, then calm down the dog and leave through the backyard.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Refunfuñando, calmo al perro y salgo de puntillas por el patio trasero.
 
 ロッジに戻ると、オレはひとり物思いにふけっていた。%K%P
 When return to the lodge, I contemplate the situation in solitude.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De vuelta en el albergue, me quedo pensando, solo.
 
 （沙紀と遙……昨日あの防波堤で、何を話していたんだろう……？）%K%P
 (Saki and Haruka... what did they fight about on the pier yesterday...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Saki y Haruka... ¿De qué estarían hablando ayer en el muelle...?)
 
 （『あんなもの』って、いったい何なんだ？）%K%P
 (Just what is “that thing”?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Qué diablos será “esa cosa”?)
 
 ふと、リビングのテーブルの上に置かれたバスケットが目に入った。%K%P
 Suddenly, the ruined basket on the table catches my eyes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De pronto me fijo en la cesta, que está sobre la mesa de la sala.
 
 グシャグシャになった沙紀のバスケット。%K%P
 Saki's now smashed basket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La cesta de Saki, hecha pedazos.
 
 オレは、沙紀が怒りにまかせてバスケットを踏み潰していた姿を思い出した。%K%P
 I remember the image of Saki stomping on the basket in her anger.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Recuerdo a Saki pisoteándola, furiosa.
 
 誠「バスケット、か……」%K%P
 The basket, huh...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La cesta...
 
 （……）%K%P
 (...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...)
 
 （……）%K%P
 (...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...)
 
 （……）%K%P
 (...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...)
 
 どのくらい時間が経っただろうか……？%K%P
 How much time has passed...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Cuánto tiempo habrá pasado?
 
 気がついたら、オレはバスケットを持ったまま、自分の部屋で眠っていた。%K%P
 When I come to, I'm holding the basket while lying down in my room.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando me doy cuenta, estoy acostado en mi cuarto, con la cesta en las manos.
 
 誠「こんなになっちまって……」%K%P
 It's completely busted, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cómo quedó...
 
 誠「これ……直せるかなぁ……？」%K%P
 I wonder... can I fix this...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Esto... se podrá arreglar...?
 
 バスケットを直して沙紀に返してあげようかと考えるが……。%K
 Maybe I should fix the basket and return it to Saki...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Quizás podría arreglarla y devolvérsela a Saki...
 
 修理して沙紀の元へ届ける
 Repair it and return it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Arreglarla y llevársela a Saki
 
 修理なんて無理だ
 I can't repair it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No puedo arreglarla
 
 （よしっ！　しょうがない、直してやろう！）%K%P
 (All right! It won't be easy, but I'll try fixing this!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡Muy bien! ¡No va a ser fácil, pero la voy a arreglar!)
 
 オレは沙紀がボロボロにしたバスケットの修理を開始した。%K%P
 I begin to repair Saki's broken basket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Empiezo a arreglar la cesta rota de Saki.
 
 オレとしては、先手を打って沙紀を納得させてしまおうと考えたのだ。%K%P
 To me, this is a step towards trying to sway Saki.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mi idea es ganármela por adelantado.
 
 オレが直したバスケットを見れば、きっと沙紀は……%K%P
 When she sees the fixed basket, Saki will be like...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando vea la cesta arreglada, seguro que Saki...
 
 沙紀「まあ、ありがとう。これ、気に入ってて、%N実はどうしようかと思ってたの。嬉しい。%N誠くんって器用なのね」%K%P
 Wow, thank you. This is my favorite basket; I'm glad you fixed it. Honestly, I was worried about what I was going to do with it, but you're quite the handy one.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ay, gracias! Me gusta mucho esta cesta, y no sabía qué hacer con ella. Qué alegría. Eres muy habilidoso, Makoto-kun.
 
 誠「いやあ、それほどでもないけどね」%K%P
 No, it wasn't that big of a deal.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, no es para tanto.
 
 沙紀「ううん、こういうことってお金に代えられないもの」%K%P
 No, This kind of thing can't be replaced with money.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, esto no se paga con dinero.
 
 誠「そうだろう？　モノってのはこれくらい大切にすべきなんだ」%K%P
 Is that so? Things like this should be treated with care.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Verdad que sí? Las cosas hay que cuidarlas.
 
 沙紀「よくわかったわ……私、昨日はあんなこと言って……ごめんなさい」%K%P
 I know that quite well... And to think I said all those the things to you yesterday... I'm very sorry.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya lo entendí... Y yo, que ayer te dije todo aquello... Perdóname.
 
 誠「わかりゃいいんだよ、わかりゃあ……」%K%P
 I understand. It's all right...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No pasa nada. Mientras lo entiendas...
 
 ……てな感じになる筈だ。%K%N
 ... Something like that should happen.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Algo así tendría que pasar.
 
 先に謝らせてしまえばこっちのもんだ。後から細かい難癖をつけようなどと思わないに違いない。%Nオレって、あったまいいッ……ウン、ウン。%K%P
 I guess I'll apologize first, though. After that, I don't think it'll be any different from receiving a gentle scolding. I'm so smart... yep, yep.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si consigo que me pida perdón ella primero, ya la tengo. Después no se va a quejar por tonterías. Qué listo soy... Sí, sí.
 
 ところがこれが浅知恵だったと言うべきか、やればやるほどドツボにはまるといった感じで、直すどころかかえってバラしているだけのようになってしまった。%K%P
 However, perhaps this wasn't such a good idea. Instead of fixing the basket, I think I'm only making the damage worse.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero parece que no fue tan buena idea. Cuanto más lo intento, peor queda. En vez de arreglarla, la estoy desarmando.
 
 やめた……。イライラしたオレがバスケットを片づけようとしたとき、くるみがふらっと部屋に入って来た。%K%P
 Screw it... As I'm about to put away the basket, Kurumi suddenly comes into the room.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me rindo... Cuando voy a guardar la cesta, irritado, Kurumi entra de repente en el cuarto.
 
 オレは慌ててバスケットを隠そうとしたが……遅かった。%K%P
 I frantically try to hide the basket... but it's too late.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Intento esconderla a toda prisa... pero es tarde.
 
 興味津々で、くるみが近寄って来る。仕方ない。オレは事情を話してやった。%K%P
 Her interest piqued, Kurumi comes closer. Oh well... I'll explain the situation.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi se acerca, muerta de curiosidad. Qué remedio... Le cuento lo que pasa.
 
 誠「……と言う訳で、ちょっとカッコいいとこ見せようと思ったら……」%K%P
 ... Guess I might seem a little full of myself, though...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Y bueno, quería quedar bien, y ya ves...
 
 くるみ「お兄ちゃん、えらい！」%K%P
 Onii-chan, you're great!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Onii-chan, eres genial!
 
 誠「はあ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 くるみ「くるみ、感激しちゃった！」%K%P
 Kurumi is deeply moved!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kurumi está muy emocionada!
 
 誠「そ、そうか？」%K%P
 R-Really?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿D-De verdad?
 
 くるみ「これ、絶対沙紀さん、大事にしてると思うよ。%Nくるみにはわかるもん。けどお兄ちゃん、%Nこんなやり方じゃ、もっと壊してるのと一緒だよ」%K%P
 This is definitely important to Saki-san. Kurumi understands that. But Onii-chan, you're only breaking it more this way.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esto tiene que ser muy importante para Saki-san. Kurumi lo sabe. Pero, Onii-chan, así solo la estás rompiendo más.
 
 誠「……確かに」%K%P
 ... True.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Es verdad.
 
 くるみ「しょーがない。その気持ちに免じてくるみがやったげる」%K%P
 Okay then. Since Kurumi appreciates your sentiment, she'll fix it for you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, qué remedio. Como le gustó tu gesto, Kurumi la va a arreglar.
 
 誠「いいよ、くるみ、そんなこと……」%K%P
 It's fine, Kurumi. You don't have to...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Deja, Kurumi. No hace falta que tú...
 
 くるみ「やるの。やらせて。やりたいの」%K%P
 She'll do it. Let her do it. She wants to do it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi lo va a hacer. Deja que lo haga. Kurumi quiere hacerlo.
 
 誠「何で？」%K%P
 Why?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué?
 
 くるみ「だって……沙紀さん、可哀想なんだもん」%K%P
 Because... Kurumi feels sorry for Saki-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque... a Kurumi le da pena Saki-san.
 
 誠「可哀想って……くるみ、あの時沙紀は、お前のこと突き飛ばしてっ」%K%P
 You feel sorry for her..? But Kurumi, Saki was the one who pushed you earlier, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Te da pena...? Pero, Kurumi, si fue Saki la que te empujó.
 
 くるみ「だから可哀想なの。わかってないなあ。あれはくるみのことなんかじゃないの」%K%P
 That's why Kurumi feels sorry for her. You don't understand. She didn't mean to do it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso mismo. No entiendes nada. Aquello no iba contra Kurumi.
 
 誠「えっ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 くるみ「ああ、もう！　とにかく、これ、くるみが預かるからね！？」%K%P
 Ah, geez! Anyway, Kurumi will take care of this!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ay, ya! En fin, ¡Kurumi se lleva esto!
 
 唖然となっているオレを尻目に、くるみはバスケットを持って帰ってしまった。%K%P
 Kurumi throws me a glance as I dumbfoundedly watch her leave with the basket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me deja con la boca abierta y se va con la cesta.
 
 くるみにどれだけできるものやら心配だったが、オレがあのまま続けるよりマシだろう。%K%P
 I'm worried about whether Kurumi can fix it or not, but then again, I doubt I could do a better job than she can.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé si podrá arreglarla, pero seguro que lo hace mejor que yo.
 
 バスケットの事はくるみに任せ、オレは眠りに就くことにした……。%K%P
 I decide to leave the basket to Kurumi, and drift off to sleep...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dejo la cesta en manos de Kurumi y me duermo...
 
 誠「やっぱ、ちょっと無理っぽいよなぁ……」%K%P
 I don't think I can do it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, creo que no voy a poder...
 
 オレはバスケットを直すのをあきらめた。%K%P
 I give up on repairing the basket.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Renuncio a arreglar la cesta.
 
 （しかし、みんな帰りが遅いなぁ）%K%P
 (But everyone sure is late in coming back.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Pero cuánto tardan todos en volver...)
 
 そんなことを考えているうちに、オレは再び眠ってしまっていた……。%K%P
 I drift off to sleep with this thought lingering in my mind...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y pensando en eso, me vuelvo a quedar dormido...
 

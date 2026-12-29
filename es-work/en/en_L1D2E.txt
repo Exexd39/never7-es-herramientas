@@ -1,0 +1,75 @@
+[1]
+EN: Everyone seems to be at ease on the way back.
+JP: 帰り道、みんなの表情はとても穏やかだった。%K%P
+
+[2]
+EN: I guess you could say that the tension in the atmosphere somehow unwinded.
+JP: 緊張の糸がほぐれた、とでも言うのだろうか？%K%N
+
+[3]
+EN: Everybody seems to be relieved that everything turned out all right.
+JP: 『とにかく無事で良かった』という安堵感に、%Nそれぞれが浸っているように見えた。%K%P
+
+[4]
+EN: The fiery, red sunset is also probably contributing to the calm, feel good mood.
+JP: 燃え上がるような夕陽の赤が、より一層みんなの心を和ませてくれたのかもしれない。%K%P
+
+[5]
+EN: However...
+JP: ただ……。%K%P
+
+[6]
+EN: However, I'm probably the only one still anxious.
+JP: ただオレだけは、たぶんみんなとは別のことを%N考えている。%K%N
+
+[7]
+EN: It's because of Yuka's words from before we arrived at the harbor...
+JP: 港に着く前に、優夏が口にした言葉……。%K%P
+
+[8]
+EN: —I have a bad feeling about this.
+JP: ──嫌な予感。%K%P
+
+[9]
+EN: She was right...
+JP: 優夏の言ったことは、当たったのだ……。%K%N
+
+[10]
+EN: Looking back on it, I regret that I didn't listen to what Yuka said at that time.
+JP: 思えば、どうしてあのとき優夏の言葉を聞き入れて%Nやらなかったのかと、悔やまれてならない。%K%P
+
+[11]
+EN: As I walk down the road, I look over my shoulder.
+JP: オレは歩きながら、ふと、後ろを振り返ってみた。%K%N
+
+[12]
+EN: Right now, Yuka is happily smiling while engrossed in a conversation with Izumi-san, who is walking by her side.
+JP: 今、優夏は幸せそうな笑みを浮かべながら、%N隣のいづみさんと楽しそうにお喋りをしている。%K%P
+
+[13]
+EN: (A bad feeling, huh...)
+JP: （嫌な予感、か……）%K%P
+
+[14]
+EN: My mind becomes foggy, as if enveloped in a thick mist...
+JP: オレの頭の中は、深い霧がかかっているかのように%Nぼやけていた……。%K%P
+
+[15]
+EN: When we all return to Lunabeach, we casually relax on the open terrace and continue to chat.
+JP: ルナビーチに帰ったみんなは、オープンテラスで%Nのんびりとくつろぎながら、取りとめのない会話に%N華を咲かせた。%K%P
+
+[16]
+EN: We mainly talk about what we were all thinking and doing when Saki was swallowed by that monstrous wave and praising Izumi-san for her heroic act of diving into the ocean and saving her.
+JP: 内容は主に、沙紀が高波に呑まれたときの自分の%N心境や行動、それから勇猛果敢に海へと飛び込んで%Nいったいづみさんに対する賞賛や畏敬の念、%Nといったものだった。%K%P
+
+[17]
+EN: Izumi-san is unaware of all the compliments she's receiving since she's alone in the kitchen, using whatever food she has to prepare us dinner.
+JP: そんなみんなからの賛辞を知ってか知らずか、%Nいづみさんはひとりキッチンに立ち、ありあわせの%N材料で、ありきたりでない夕食を作ってくれた。%K%P
+
+[18]
+EN: We're all ecstatic to eat her wonderful cooking again.
+JP: これがまた、うっとりとしてしまいそうな程の%Nとびきりの美味さであった。%K%P
+
+[19]
+EN: In ten years, it wouldn't surprise me if Izumi-san becomes a world renowned chef.
+JP: 実はいづみさんの正体は、１０年に１人と言われて%Nいる幻の天才料理人なのかもしれない。%K%P

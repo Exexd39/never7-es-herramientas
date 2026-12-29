@@ -1,0 +1,199 @@
+0|優夏|Ah, I can't find it〜
+1||I hear Yuka complaining in the thicket.
+2||In one arm, I'm carrying a plastic container with 39 tennis balls inside.
+3||There's only one left... but we can't find that last one anywhere.
+4||Roughly half an hour has passed since we started searching.
+5|優夏|Geez, why'd you have to hit it so far...
+6|誠|What the hell are you saying!? Weren't you the one who hit all the balls that went over the fence?
+7||It's true.
+8||Occasionally, Yuka would lose focus and hit the balls in ridiculous directions.
+9||Whether it was serving or volleying, her skill was mostly the same as a beginner's, but when she hit it powerfully, it was like she was trying to score a home run.
+10||Geez... I can't decide whether she's really good or really bad.
+11|優夏|You can't say that!
+12|誠|Why not!?
+13|優夏|Only the winner has the privilege to say that!
+14|誠|Ugh...
+15||She's right.
+16||Yuka's technically the winner, since she won one more complete set than I did. We continued the match for an hour afterwards, but in reality, until the last ball had flown over the fence, I had lost one more set than Yuka.
+17|誠|Idiot, if we'd finished the game-
+18|優夏|You could've made a comeback?
+19|誠|Hell yeah!
+20|優夏|You really think so?
+21|誠|Of course!
+22|優夏|Hmm...
+23||She ponders it.
+24|優夏|Well, whatever.
+25|優夏|Let's hurry up and find the ball. We're wasting time.
+26|誠|...
+27||In the end, to her, “a loss is a loss.”
+28||Since Yuka is the winner, she only hears my bluffs as excuses.
+29|誠|Damn!
+30||I click my tongue.
+31|優夏|C'mon, Makoto! Don't just space out; hurry up and look for the ball!
+32||Yuka urges me on as she continues to search through the bushes.
+33|誠|Haaah...
+34||As I begin to trudge through the thicket, I let out a weary sigh.
+35||(Anyway...)
+36||(Why does she just call me “Makoto” without any honorifics...?)
+37||When I thought of this question earlier today, I just jumped to conclusions and thought I understood it, but when I really stop to think about it, it doesn't make sense.
+38||After all, we only just met yesterday...
+39||I stop walking, and look at her.
+40||The sunlight pours in through the trees, allowing the green grass to soak in its beams.
+41||I can see Yuka beyond the trees, grasping her racket in her left hand as she looks around for the ball.
+42||She looks a little bored.
+43||How can she urge me on if she's not even serious about this?
+44||Her exposed legs are covered in dew.
+45||Her curves are so soft and round... Her alluring, smooth skin is dazzling with pure gloss.
+46||Suddenly, a southern wind blows through the trees, and her scent reaches my nose.
+47||It's a sweet and pleasant scent, like ripened fruit.
+48||(Yuka, huh...)
+49||—Hmm???
+50||Yuka???
+51||All of a sudden, I realize something.
+52||(Come to think of it, I've just been calling her “Yuka” without any honorifics either!)
+53||I'm the same as she is.
+54||And now that I think about it, it hasn't been just Yuka.
+55||I've been addressing Haruka and Okuhiko without any honorifics either, haven't I?
+56||(... Why's that?)
+57||My mind's a little joggled right now from that sweet scent.
+58||(Anyways, isn't it weirder that I didn't notice how unnatural this was until now?)
+59||At that moment...
+60|優夏|Ah!
+61||... Yuka lets out a shout.
+62|優夏|Found it!
+63 =dup26|誠|...
+64||In the end, she thinks that “a loss is a loss.”
+65 =dup28||Since Yuka is the winner, she only hears my bluffs as excuses.
+66|優夏|See, you don't even have a comeback.
+67||Because I don't say anything back, Yuka becomes smug.
+68||... I am a little sore after all.
+69|優夏|Hmm? What? If you've got something to say, then say it. Though it's probably an excuse...
+70||Shit! I really ought to think up a comeback!
+71|優夏|C'mon, Makoto. Don't just stand around there, hurry up and look for it!
+72||In the end, I just kept my mouth shut.
+73 =dup32||Yuka urges me on as she continues to search through the bushes.
+74 =dup33|誠|Haaah...
+75||As I begin to trudge through the ticket, I let out a weary sigh.
+76 =dup35||(Anyway...)
+77 =dup36||(Why does she just call me “Makoto” without any honorifics...?)
+78 =dup37||When I thought of this question earlier today, I just jumped to conclusions and thought I understood it, but when I really stop to think about it, it doesn't make sense.
+79 =dup38||After all, we only just met yesterday...
+80 =dup39||I stop walking, and look at her.
+81 =dup26||...
+82 =dup40||The sunlight pours in through the trees, allowing the green grass to soak in its beams.
+83 =dup41||I can see Yuka beyond the trees, grasping her racket in her left hand as she looks around for the ball.
+84 =dup43||How can she urge me on if she's not even serious about this?
+85 =dup46||Suddenly, a southern wind blows through the trees, and her scent reaches my nose.
+86 =dup47||It's a sweet and pleasant scent, like ripened fruit.
+87 =dup48||(Yuka, huh...)
+88 =dup49||—Hmm???
+89 =dup50||Yuka???
+90 =dup51||All of a sudden, I realize something.
+91 =dup52||(Come to think of it, I've just been calling her “Yuka” without any honorifics either!)
+92 =dup53||I'm the same as she is.
+93 =dup54||And now that I think about it, it hasn't been just Yuka.
+94 =dup55||I've been addressing Haruka and Okuhiko without any honorifics either, haven't I?
+95 =dup56||(... Why's that?)
+96 =dup57||My mind's a little joggled right now from that sweet scent.
+97 =dup58||(Anyways, isn't it weirder that I didn't notice how unnatural this was until now?)
+98 =dup59||At that moment...
+99 =dup60|優夏|Ah!
+100 =dup61||... Yuka lets out a shout.
+101 =dup62|優夏|Found it!
+102||Yuka holds the tennis ball high over her head, triumphantly.
+103||Her innocent smile completely blows away all my irritation.
+104|優夏|Here!
+105||Yuka gently throws the ball.
+106||I catch it with my right hand, and place it in the plastic container.
+107||40 balls... this is all of them.
+108|優夏|Hold on. I don't get a thank you or anything?
+109|誠|Thanks.
+110|優夏|Ah! That tone... You're not grateful at all, aren't you?
+111||This was your fault to begin with.
+112||I'm grateful.
+113|誠|Grateful?! You're the one who hit that home run ball in the first place!
+114|誠|Even so, I helped you clean up your mess. You're the one who should be thanking me.
+115|優夏|Uwaa, you're still saying that?
+116|誠|I'm grateful...
+117|優夏|Ah, that sounded rather half-hearted...
+118|誠|Well then, what do you want!?
+119|優夏|You should thank me... with more feeling in your voice.
+120||(I DID say it just now with feeling, or at least I intended to...)
+121|優夏|It's because you said it like that that you...
+122||After that, she let out a string of insults. Well, she's partially right, but...
+123||No, I'm annoyed because she's right.
+124||I'm getting angrier and angrier...
+125|優夏|Like I said before, if your serves hadn't been so pathetic, we wouldn't be in this mess!
+126|誠|Pathetic!?
+127|誠|If they were so bad, then why didn't you try returning them?
+128|優夏|Because they were way too pathetic...
+129|優夏|Maybe I should have gone easier on you?
+130|誠|You're such a bitch! You think you're so high and mighty just because you won one match!
+131|誠|I know! Let's have a rematch!
+132|優夏|All right, I'm up for it!
+133|優夏|In return, if I win...
+134|誠|If you win... what?
+135|優夏|If I win, then you have to do something I want, no matter what it is!
+136|誠|... And if I win?
+137|優夏|Of course, you'll get the same prize if you win!
+138||Anything, huh? Let's do this!
+139|誠|Interesting. I'll take on that bet!
+140||And so, we return to the net and face off again.
+141||Yuka's insults, instead of hurting my feelings, have gotten me all fired up instead.
+142||It's easy to see why...
+143||There's something refreshing about Yuka's blunt and carefree personality.
+144||She's the type of girl who I'd say has a “candid” attitude.
+145|優夏|Hey, pathetic boy. Hurry up and serve!
+146||The girl that's brighter than a summer day seems to fit in well with the spring sunlight.
+147||I start to think that this Seminar Camp isn't so bad after all...
+148||...%N...%N...
+149||After the match ended, Yuka and I talked about what to do next.
+150||We didn't have enough strength to play another match, but it was too early to return to the lodge.
+151||So in the end, we decided to go to the ocean to meet up with Haruka and Okuhiko.
+152||When we finished chatting, we took showers in the management office.
+153||The shower felt so wonderful and refreshing after being in the sun for so long.
+154||We're now heading towards the ocean while descending the long hill road.
+155||By the way, the result of the match...
+156|優夏|Well then, I wonder what I should have you do?
+157||... is obvious just by looking at Yuka's expression.
+158||“Can we just forget about it?”
+159||“Stop lording it over me and say it.”
+160|誠|Um... so, can we just forget about it?
+161||I try to wuss out...
+162|優夏|Huh!!? What's with that!? Taking back your words is very unmanly, you know!
+163|誠|... Ugh!!
+164|優夏|If you're going to be like that, you shouldn't have asked for a rematch!
+165||... But I thought Yuka was the one who suggested the bet... Well, it's true that I did accept it...
+166|優夏|You can't take back your promise!
+167|誠|Yeah, yeah...
+168|優夏|I'll make you do the craziest thing I can think of.
+169|誠|Stop lording it over me and just say it.
+170|優夏|I wasn't really lording it over you. I'm seriously thinking about it.
+171|優夏|Since I can only make you do one thing, I need to make it the craziest thing I can think of.
+172||The craziest thing she can think of... I have a bad feeling about this.
+173 =dup22|優夏|Hmm...
+174|優夏|Mmm...
+175|優夏|... Well, I'll think about it.
+176|誠|Huh? You can't do that. Tell me now!
+177|優夏|But I can't think of anything good. Besides, I never said how long this promise was valid for, did I?
+178|誠|Well, that's true...
+179|優夏|It might be tomorrow, or the day after... Maybe even in ten years.
+180|優夏|Be sure to remember it ten years from now.
+181|誠|That's impossible!
+182||Yuka just smiles.
+183||We come out of the forest road, and arrive at the coastline.
+184||A bit to the west is a small cove surrounded by a rock wall.
+185||To the east is a long, wide beach with white sand.
+186||The small cove is called “Princess Beach”, while the wide beach is called “Moon Beach”.
+187||We first try going to Princess Beach. It made the most sense to check there first, since it was closer.
+188||Just then...
+189|億彦|What are you doing in a place like this...?
+190||... We suddenly cross paths with them.
+191||It seems they were just on their way back to the lodge.
+192||Yuka explains that “We've already come down this far,” so in the end, the four of us decide to leave for the shopping district.
+193||Well, considering how deserted that shopping district is, “leave for” might not be the best way to put it...
+194||As we talk, Haruka averts her eyes, looking rather bored.
+195||She told us she wanted to see the ocean, yet she doesn't seem very satisfied.
+196||(What did she do there?)
+197||I listen to Yuka and Okuhiko's conversation while captivated by Haruka's actions.
+198||Her soft hair sways in the sea breeze.

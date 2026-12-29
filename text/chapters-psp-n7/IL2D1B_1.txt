@@ -2,499 +2,599 @@
 Yuka and I have a light tennis match, and after we finish, we decide to talk about what we're going to do next.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka y yo jugamos un partido de tenis tranquilo y, al terminar, nos ponemos a hablar de lo que toca hacer ahora.
 
 優夏「確かこの頃、私達、ボールを探していたんだよね？」%K%P
 This is around the time when we went searching for the tennis balls, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+A esta hora más o menos fuimos a buscar las pelotas, ¿verdad?
 
 誠「ああ、そうだったな……って、オレ達だけの時はいいんだよ。%K億彦と合流してからのことについて話し合わなきゃ」%K%P
 Yeah, that's right... but we don't have time for that.%K We need to talk about what we're going to do after we meet up with Haruka and Okuhiko soon.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, eso es... Pero no tenemos tiempo para eso.%K Hay que hablar de lo que vamos a hacer cuando nos juntemos con Haruka y Okuhiko.
 
 優夏「……それで、確か誠とテニスの勝負をすることになってぇ〜……」%K%P
 ... And then you challenged me to a rematch...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Y luego me pediste la revancha...
 
 しかし、優夏はテニスの話に執着する。%Kコイツ……人の話聞いてるのか？%K%P
 However, Yuka keeps the talk strictly on tennis. Dammit... do you even listen to others?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero Yuka solo quiere hablar de tenis. Diablos... ¿Alguna vez escuchas a los demás?
 
 誠「だから、その話はもういいんだって……」%K%P
 Look, we don't have time for this now...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mira, ahora no tenemos tiempo para eso...
 
 優夏「あっ！　あの時の賭けの約束〜！」%K%P
 Oh! And then we made our bet!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah! ¡Y luego hicimos la apuesta!
 
 うわっちゃ〜……。%K思い出さなくてもいい事を……。%K%P
 Ugh...%K I'd have preferred if she didn't remember that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Uf...%K Ojalá no se hubiera acordado de eso...
 
 誠「あ〜あ……余計なこと思い出すし……」%K%P
 Ah... You remember the most trivial of things...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay... Mira que te acuerdas de tonterías...
 
 優夏「余計なこととは何よぉ！」%K%P
 What's trivial!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Cómo que tonterías?!
 
 優夏「誠は勝負に負けたんだからねっ！」%K%P
 You're just saying that because you lost that match, remember?!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Eso lo dices porque perdiste el partido!
 
 誠「ハイハイ……。それじゃ、何をすればよろしいんでしょうか？」%K%P
 Yeah, yeah... Then, as promised, I'll do whatever you say, so spit it out...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, sí... Voy a hacer lo que me digas, tal como prometí. Así que suéltalo ya...
 
 優夏「ああ〜！　なんか投げやりぃ〜！」%K%P
 Hey! What's with that irresponsible tone of yours!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye! ¡¿Y ese tono tan irresponsable?!
 
 優夏「こうなったら、本気で突拍子もないことをしてもらおっと！」%K%P
 I'll really make you do the craziest thing I can think of!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Mira que te voy a obligar a hacer la mayor locura que se me ocurra!
 
 うっ……。%Kなんか、嫌な予感……。%K%P
 Oh crap... I have a bad feeling about this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Diablos... Tengo un mal presentimiento...
 
 優夏「う〜んと、う〜んっと……」%K%P
 Let's see, let's see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A ver, a ver...
 
 優夏は本気で悩んでいる……。%K%N
 Yuka is seriously thinking hard...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka lo está pensando muy en serio...
 
 う、うわぁ……。%Kますます、嫌な予感……！%K%P
 D-Double crap...%K Now I have a REALLY bad feeling about this...!
 CN PLACEHOLDER
 RU PLACEHOLDER
+M-Más que diablos...%K ¡Ahora tengo un MUY mal presentimiento...!
 
 優夏「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「へ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 突然、優夏がオレの顔を見つめる。%K%P
 Suddenly, Yuka looks at my face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De repente, Yuka me mira a la cara.
 
 心なしか、目が潤んできたような……？%K%P
 Is it just me, or are her eyes somewhat blurred...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Son cosas mías o tiene los ojos un poco húmedos...?
 
 優夏「誠……」%K%P
 Makoto...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto...
 
 誠「は、はい……」%K%P
 Y-Yes...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿S-Sí...?
 
 オレは、その雰囲気に呑まれてしまった。%K%P
 I am swallowed up by the atmosphere.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El ambiente me envuelve por completo.
 
 優夏「もし……。%W%Wもし、だよ……」%K%P
 If... If...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si... Si yo...
 
 優夏の頬が、何だか紅潮してきたように見える。%K%P
 Yuka seems to have a slight blush on her face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que Yuka está un poco sonrojada.
 
 優夏「私が『キスして……』って言ったらどうする？」%K%P
 If I were to say ‘Kiss me...’, what would you do?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si yo te dijera ‘bésame’... ¿qué harías?
 
 ………………………………………………。%N………………………………………………。%N………………………………………………。%N……%W%W%Wはい？%K%P
 ...%N...%N...%N... What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...%N...%N...%N...¿Qué?
 
 優夏「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 ちょ、%W%Wちょっと待て……。%K%P
 H-Hold on...
 CN PLACEHOLDER
 RU PLACEHOLDER
+E-Espera...
 
 ちょっと待てぇぇぇ〜〜〜っ！！！！%K%P
 HOLD ON!!!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡¡¡ESPERA!!!!!
 
 何でそういう事になるんだよっ！%K%P
 How did things come to this?!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Cómo hemos llegado a esto?!
 
 誠「ゆ、優夏……？」%K%P
 Y-Yuka...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y-Yuka...?
 
 オレの声は裏返っていた。%K%P
 My voice has been turned inside out.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me sale un gallo.
 
 何故なら、オレは冗談だと思っていたから。%K%P
 I don't know why, but I'm thinking that this is a joke.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pienso que seguramente es una broma.
 
 いや、冗談だと言ってくれるって信じていたから。%K%P
 No, I want to believe she'll tell me that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, quiero creer que me va a decir que lo es.
 
 優夏「ばっかね〜っ！%Nそんなこと言うわけないでしょっ！！」%K%P
 Idiot! There's no way that I'd say that!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Idiota! ¡¡Cómo voy a decirte algo así!!
 
 笑ってそう言ってくれるって%K%N……そんなもんだとばかり考えていた。%K%P
 She'd laugh as she said it.%K%N... But that's merely what I'd hoped she say, not what she's actually doing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso me diría, riéndose.%K%N...Pero no es más que lo que yo quisiera. No lo está diciendo.
 
 だって、オレにはいづみさんっていう人が%K%N……オレのこと好きだって言ってくれた人が%N……いるんだから！%K%P
 After all, there's Izumi-san.%K%N... I already have someone... who told me they love me!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Además, está Izumi-san.%K%N...¡Yo ya tengo a alguien... que me dijo que me ama!
 
 しかし……。%K%P
 But...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero...
 
 優夏「……」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏の目は本気だった……。%K%P
 Yuka's eyes are serious...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los ojos de Yuka van en serio...
 
 は……？　マジですか？%K%N
 Huh...? Is she serious?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh...? ¿Lo dice en serio?
 
 オレは泣きそうになった。%K%P
 I feel like I could cry.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me dan ganas de llorar.
 
 優夏「……誠ぉ……」%K%P
 ... Makoto...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Makoto...
 
 ……マジらしい。%K%P
 ... It seems she's serious.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Parece que sí, que va en serio.
 
 何で……何でこんな時になって優夏は……。%K%N
 Why... Why is Yuka doing this now...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué...? ¿Por qué ahora, Yuka...?
 
 オレは本当に泣きたくなった。%K%P
 Now I really want to cry.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora sí que tengo ganas de llorar.
 
 激しく高鳴る胸の鼓動。%K%P
 My heart is beating very fast.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El corazón me late a toda velocidad.
 
 優夏の唇……。%K%N
 Yuka's lips...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los labios de Yuka...
 
 優夏の小さな唇……。%K%N
 Yuka's small lips...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los pequeños labios de Yuka...
 
 優夏の震える艶やかな唇……。%K%P
 Yuka's soft, trembling lips...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los labios suaves y temblorosos de Yuka...
 
 いづみさんの顔と優夏の顔が交差する。%K%P
 Izumi-san's face and Yuka's face overlap.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La cara de Izumi-san y la de Yuka se superponen.
 
 オレは……オレは……。%K
 I... I...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo... yo...
 
 据え膳食わぬは男の恥よ
 When petticoats woo, breeks may come speed.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Despreciar la mesa servida es una vergüenza para un hombre.
 
 オレにはいづみさんっていう大切な人が！
 I have Izumi-san!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Yo tengo a Izumi-san!
 
 だんだんと……頭が真っ白になっていった。%K%P
 I gradually... blank out.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Poco a poco... se me nubla la mente.
 
 優夏……優夏……。%K%N
 Yuka... Yuka...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka... Yuka...
 
 やがて……オレの影と優夏の影はひとつになり……。%K%P
 Before long... my shadow becomes one with Yuka's shadow...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y por fin... mi sombra se hace una con la de Yuka...
 
 ………………………………………………。%K%N
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 ……オレは……やっちまった……%W%W%Wのか？%K%P
 ... Did I... do... it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Lo... hice?
 
 （いづみさん……！！）%K%P
 (Izumi-san...!!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡¡Izumi-san...!!)
 
 オレはぎゅっと拳を握りしめると、しぼり出すような声で言ってやった。%K%P
 I clench my hands into fists, and barely manage to squeeze my voice out.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aprieto los puños y a duras penas me sale la voz.
 
 誠「ゴメン……。オレには……できない」%K%P
 I'm sorry... I... can't.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdón... Yo... no puedo.
 
 優夏が悲しそうな顔をする。%K%P
 Yuka's face is sad.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka pone cara triste.
 
 誠「優夏のこと……その……嫌いっていうわけじゃないんだ」%K%P
 Um... it's not like... I hate you or anything, Yuka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eh... No es que... te odie ni nada de eso, Yuka.
 
 誠「ただ……その……オレ達、そういうことしていい関係じゃないと思うんだよ……」%K%P
 It's just... well... I don't think we have that kind of relationship...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que... bueno... no creo que lo nuestro sea ese tipo de relación...
 
 あせるオレ。まるで必死に悪戯の言い訳をするかのように。%K%P
 I'm talking frantically, as if I'm desperately making an excuse to justify myself.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hablo a toda prisa, como si buscara desesperadamente una excusa para justificarme.
 
 きっと……どこかで、胸の高鳴りを罪悪感として感じていたのかもしれない。%K%P
 Yes, that's probably it... My heart's throbbing so much because I feel guilty.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, seguro que es eso... El corazón me late tan fuerte porque me siento culpable.
 
 優夏「そっか……」%K%P
 I see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya veo...
 
 残念そうにつぶやく優夏。%K%P
 Yuka mutters this regretfully.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Murmura Yuka, con pena.
 
 誠「ゴメン……。どうしても……それだけは……」%K%P
 I'm sorry... but that's... my final word on it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdón... pero... no puedo decirte otra cosa...
 
 再びオレは謝った。%K%P
 I apologize once more.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me disculpo una vez más.
 
 優夏「それじゃ、どうしよっかな〜……」%K%P
 Well then, what shall I have you do〜...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, entonces, ¿qué te pido〜...?
 
 優夏は何ごともなかったかのように、普段の調子を取り戻した。%K%P
 Yuka returns to her normal self as if nothing ever happened.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka vuelve a ser la de siempre, como si no hubiera pasado nada.
 
 逆に、何だかそれは、無理をしているように思えて……。%K%P
 No, on the contrary, it kinda feels like she's forcing herself...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, más bien parece que se está esforzando por parecerlo...
 
 オレは優夏の傍にいることが、とても辛かった。%K%P
 It's very painful being with Yuka right now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora mismo me duele mucho estar con ella.
 
 優夏「じゃあ、こうしよう！」%K%P
 Then let's do this!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ya sé! ¡Vas a hacer esto!
 
 誠「は？」%K%P
 What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué?
 
 ……優夏の提示した命令。%K%P
 ... Yuka presents me with this order.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Y Yuka me da su orden.
 
 それは『優夏の作った料理をもう１度食べること』だった。%K%P
 “You must try my cooking one more time.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Vas a probar otra vez mi comida.”
 
 オレは気を失わんばかりのめまいを覚えた。%K%P
 Oh God, help me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dios mío, ayúdame...
 
 それからの事はよく覚えていない。%K%P
 I don't remember what happened after that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No recuerdo qué pasó después.
 
 気がついたときには、遙達と合流していた。%K%P
 Before I know it, I've met up with Haruka and Okuhiko.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando me doy cuenta, ya estoy con Haruka y Okuhiko.
 
 何故かオレは、月浜の堤防のところで寝そべっていた。%K%P
 For some reason, I was lying sprawled on the banks of Moon Beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé por qué, pero estaba tirado en el terraplén de Moon Beach.
 
 気づかないうちにオレは夢遊病にかかっていたのだろうか……。%K%N
 Did I start sleepwalking when I wasn't paying attention...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Será que me puse a caminar dormido sin darme cuenta...?
 
 いや、それとも……。%K%P
 No, I was probably just distracted with something else...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, seguro que solo estaba distraído pensando en otra cosa...
 
 ……もう１つ気になっていることがあった。%K……優夏の様子がいつも通りに戻っていたのだ。%K%P
 ... Another strange thing happened too. ... Yuka's completely back to normal.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Y pasó otra cosa rara... Yuka ya es completamente la de siempre.
 
 さっきまでのことは、まるで無かったかのような……%Kそんな素振りだった。%K%P
 She's acting as if what happened earlier never occurred.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se porta como si lo de antes nunca hubiera pasado.
 
 その後……。%K%N
 After that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y después...
 
 オレ達はルナビーチへとおもむいた。%K%P
 We arrive at Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Llegamos a Lunabeach.
 
 くるみ、いづみさん、沙紀が次々と登場し、彼女達は迫真の演技で、前と同じ言動を繰り返した。%K%P
 Kurumi, Izumi-san, and Saki show up one by one. They're all putting on a remarkable spectacle, reenacting their exchanges from last time.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi, Izumi-san y Saki van apareciendo una por una. Todas actúan de maravilla y repiten lo que dijeron la vez pasada.
 
 店内に、米はあり余るほど残っていたのだが、当然オレはそれを買いに行くはめになった。%K%P
 The shop has a lot of rice this time, but I go out to buy some to keep up the act.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esta vez el local tiene arroz de sobra, pero yo salgo igual a comprar, para no romper la función.
 
 いづみさんの作ったパエリアは、前回を上回る美味さで、オレは再び失神しそうになった。%K%P
 Izumi-san's paella is even better than last time, and I almost faint again.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La paella de Izumi-san está todavía más rica que la vez pasada, y casi me vuelvo a desmayar.
 
 ここまで、何もかもが順調に進んでいる。%K%N
 So far, everything's been going well.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por ahora todo va bien.
 
 億彦は今日が４月１日だと完全に信じ込んでいて、もはや疑う素振りも見せなかった。%K%P
 Okuhiko seems to completely be under the impression that today is April 1st, to the point where he no longer shows any signs of doubting it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko está tan convencido de que hoy es 1 de abril que ya no da ninguna señal de dudarlo.
 
 （ちょっとは疑ってくれないと、面白さが半減するんだけどなぁ……）%K%P
 (If he'd doubted it even the slightest, then this wouldn't even be half as fun...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Si dudara, aunque fuera un poco, esto no sería ni la mitad de divertido...)
 
 そんなことさえ、オレは思い始めていた。%K%N
 Even I begin to think this way.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hasta yo empiezo a pensar así.
 
 そうこうしているうちに……。%K%P
 And while all of this goes on...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y mientras tanto...
 

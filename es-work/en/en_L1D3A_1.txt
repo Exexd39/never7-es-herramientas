@@ -1,0 +1,435 @@
+[1]
+EN: The clear morning light shines in.
+JP: さわやかな朝の光が差し込んでいる。%K%P
+
+[2]
+EN: For once, I wake up in eager anticipation.
+JP: いつも起き抜けに感じる気怠さが、今朝のオレには全くなかった。%K%P
+
+[3]
+EN: I can't help feeling anxious about what Haruka will do.
+JP: 遙の行動が気になって仕方がなかった。%K%N
+
+[4]
+EN: Will she keep her promise with me or not?
+JP: 明日のことはわからない、と言っていた遙が、オレとの約束を守ろうとするだろうか？%K%P
+
+[5]
+EN: When I enter the living room, Yuka and Kurumi are already there. There's toast sitting on the table.
+JP: リビングに行くと、優夏とくるみがいた。テーブルにトーストを並べている。%K%P
+
+[6]
+EN: Good morning.
+JP: 誠「おはよう」%K%P
+
+[7]
+EN: Oh, Makoto. Good morning.
+JP: 優夏「あ、誠。おはよう」%K%P
+
+[8]
+EN: Hi there, Onii-chan.
+JP: くるみ「おーすっ、お兄ちゃん」%K%P
+
+[9]
+EN: Wow, so we actually have something edible for once.
+JP: 誠「へえ、今朝はまともなもの食えそうだな」%K%P
+
+[10]
+EN: What's that supposed to mean?
+JP: 優夏「どういう意味よ」%K%P
+
+[11]
+EN: N-Nothing... anyway, where did this come from?
+JP: 誠「い、いや……それよか、これどうしたの？」%K%P
+
+[12]
+EN: Onee-chan made it. See, you can count on us for all your needs!
+JP: くるみ「お姉ちゃんが作ってくれたの。やっぱ持つべきものは姉妹だよねー」%K%P
+
+[13]
+EN: You sound like you're in a good mood.
+JP: 誠「調子のいいこと言って」%K%P
+
+[14]
+EN: Right you are. C'mon, let's eat and get going.
+JP: くるみ「いいじゃん。さ、早く食べて行こうよ？」%K%P
+
+[15]
+EN: Huh? Wh-Where to?
+JP: 誠「え？　ど、どこに？」%K%P
+
+[16]
+EN: We're gonna play tennis.
+JP: くるみ「テニスに決まってまーす」%K%P
+
+[17]
+EN: Ah, I didn't tell you, but that's what's on today's schedule.
+JP: 優夏「あ、言ってなかったけど、今日はそういう予定だから」%K%P
+
+[18]
+EN: Well, you see, I can't...
+JP: 誠「いや、それはちょっと、オレ……」%K%P
+
+[19]
+EN: What? These are your group leader's orders, you know.
+JP: 優夏「何？　班長命令だゾ」%K%P
+
+[20]
+EN: I take it you didn't tell Haruka either?
+JP: 誠「遙も行くって言ってるのか？」%K%P
+
+[21]
+EN: Wh-What's with the scary face all of a sudden?
+JP: 優夏「な、何？　いきなり怖い顔して」%K%P
+
+[22]
+EN: Haruka-san hasn't woken up yet. Same with Okkun.
+JP: くるみ「遙さんはまだ起きてないよ。おっくんもだけど」%K%P
+
+[23]
+EN: I-I see...
+JP: 誠「そ、そうか……」%K%P
+
+[24]
+EN: Kurumi's starving. Can we eat now?
+JP: くるみ「もうお腹すいた。くるみ達、先食べちゃお？」%K%P
+
+[25]
+EN: You're right. Let's eat〜!
+JP: 優夏「そうね。いただきま〜す」%K%P
+
+[26]
+EN: Ah, let's... eat...
+JP: 誠「あ、%Wいただき、%Wます……」%K%P
+
+[27]
+EN: We all begin eating the toast. However, because I'm worried about Haruka, it has no flavor to me.
+JP: オレ達は、トーストを噛り始めた。オレは全く味がわからなかった。遙のことが気になっていたのだ。%K%P
+
+[28]
+EN: Just as I'm about to finish eating, Haruka comes running into the living room.
+JP: おおかた食べ終えた頃、遙が走るようにリビングに入ってきた。%K%P
+
+[29]
+EN: Okuhiko rushes in after her.
+JP: その後から億彦が駆け込んでくる。%K%P
+
+[30]
+EN: Promise? What promise?
+JP: 億彦「約束って？　何約束したの？」%K%P
+
+[31]
+EN: ... I'm going fishing today.
+JP: 遙「……今日は、釣りに行くの」%K%P
+
+[32]
+EN: Fishing? That's fine. I'll teach you how to do it. So let's go together, okay?
+JP: 億彦「釣り？　いいじゃない？　僕が教えてあげる。一緒に行こう。ね？」%K%P
+
+[33]
+EN: Hold on. We're scheduled to play tennis today.
+JP: 優夏「ちょっと。今日の予定はテニスなんだけど」%K%P
+
+[34]
+EN: Huh? ... Tennis?
+JP: 遙「え……テニス？」%K%P
+
+[35]
+EN: Haruka, you can't just say ‘I'll pass’ today. That'd be going against the group leader's orders.
+JP: 優夏「遙。今日は『私、いい』なんて言わせないからね。班長命令なんだから」%K%P
+
+[36]
+EN: Haruka looks at me with a troubled expression.
+JP: 遙が困ったような表情を浮かべ、オレを見た。%K%P
+
+[37]
+EN: That's right, Haruka-chan. As planned, we're playing tennis. Fishing is just for old geezers anyway.
+JP: 億彦「そうだよ、遙ちゃん。やっぱテニスでしょう。釣りなんてジジくさい」%K%P
+
+[38]
+EN: I made a promise...
+JP: 遙「約束、したの……」%K%P
+
+[39]
+EN: It's fine, just cancel that promise.
+JP: 億彦「いいじゃない、その約束はキャンセルで」%K%P
+
+[40]
+EN: I have to keep my promise no matter what...!
+JP: 遙「約束は守らなきゃいけないの……！」%K%P
+
+[41]
+EN: ...!
+JP: 億彦「……！」%K%P
+
+[42]
+EN: It's something that shows we trust each other.
+JP: 遙「それが、信じあうってことだから」%K%P
+
+[43]
+EN: Haruka...
+JP: 優夏「遙……」%K%P
+
+[44]
+EN: I have to keep my promise no matter what...
+JP: 遙「約束は、守らなきゃいけないの……」%K%P
+
+[45]
+EN: Haruka-san, who did you make that promise with?
+JP: くるみ「遙さん、約束って誰としたんですかぁ？」%K%P
+
+[46]
+EN: It was...
+JP: 遙「それは……」%K
+
+[47]
+EN: “... With me.”
+JP: 『……オレだよ』
+
+[48]
+EN: “...”
+JP: 『………………』
+
+[49]
+EN: ... With me.
+JP: 誠「……オレだよ」%K%P
+
+[50]
+EN: Huh?
+JP: くるみ「え？」%K%P
+
+[51]
+EN: ...
+JP: 遙「……」%K%P
+
+[52]
+EN: Haruka and I are going fishing today. We're not going to play tennis.
+JP: 誠「オレ、今日、遙と釣りに行く。%Nテニスには行かない」%K%P
+
+[53]
+EN: Wh-Why is Ishihara saying that? Is this true, Haruka-chan?
+JP: 億彦「な、どうして石原が？　本当なの、遙ちゃん？」%K%P
+
+[54]
+EN: Yes.
+JP: 遙「うん」%K%P
+
+[55]
+EN: ...
+JP: 誠「………………」%K%P
+
+[56]
+EN: I remain silent. Haruka is looking at me. I avert my eyes.
+JP: オレは無言だった。遙がオレを見ている。オレは目をそらしてしまった。%K%P
+
+[57]
+EN: “With me”. Even though those words should easily come out of my mouth... they don't.
+JP: オレだよ。そう一言、言ってあげればいいのに……言い出せない。%K%P
+
+[58]
+EN: My own words, “And you trust me too,” are piercing my heart.
+JP: 『遙もオレを信じるんだ』自分の言った言葉が胸に刺さる。%K%P
+
+[59]
+EN: It can't be... with... Onii-chan?
+JP: くるみ「まさか……お兄ちゃん……なの？」%K%P
+
+[60]
+EN: Kurumi realizes that Haruka is looking at me.
+JP: くるみが遙の視線がオレに向けられているのを察知する。%K%P
+
+[61]
+EN: I resolve myself.
+JP: オレは覚悟を決めた。%K%P
+
+[62]
+EN: Yeah... it's with me.
+JP: 誠「ああ……オレだよ」%K%P
+
+[63]
+EN: Haruka and I are going fishing today. We're not going to play tennis.
+JP: 誠「オレ、今日、遙と釣りに行く。%Nテニスには行かない」%K%P
+
+[64]
+EN: Wh-Why is Ishihara saying that? Is this true, Haruka-chan?
+JP: 億彦「な、どうして石原が？　本当なの、遙ちゃん？」%K%P
+
+[65]
+EN: ... Yes.
+JP: 遙「……うん」%K%P
+
+[66]
+EN: So we'll be going now. Sorry Yuka, but we're going to have to ignore your orders.
+JP: 誠「そういうことだからよろしく。悪いけど優夏、オレ達、命令無視するから」%K%P
+
+[67]
+EN: Well, that's fine. The leader's not a dictator, after all.
+JP: 優夏「ま、いいけど。班長ったって別に権力者じゃないんだし」%K%P
+
+[68]
+EN: Just hold on, Yuka-chan. You can't just let them off this easy. Ishihara, you still don't understand? The basis of this seminar is group activities, isn't it?
+JP: 億彦「ちょっと待って、優夏ちゃん。そんな簡単に許しちゃダメだよ。%N石原ぁ、君はまだわかってないのか？　ゼミってのは集団行動が基本じゃないか」%K%P
+
+[69]
+EN: You have no right to say that.
+JP: 誠「億彦にそんなこと言われる筋合いないな」%K%P
+
+[70]
+EN: What was that...!?
+JP: 億彦「何だって……！」%K%P
+
+[71]
+EN: I leave the living room.
+JP: オレはリビングから出ていこうとした。%K%P
+
+[72]
+EN: Haruka quickly follows me.
+JP: 遙がすっと寄ってきた。%K%P
+
+[73]
+EN: However, Okuhiko is hot on Haruka's heels.
+JP: 億彦が遙に追いすがる。%K%P
+
+[74]
+EN: Wait, Haruka-chan. What happened between you and Ishihara?
+JP: 億彦「待ってよ、遙ちゃん。石原と何かあったの？」%K%P
+
+[75]
+EN: ... We made a promise.
+JP: 遙「……約束だから」%K%P
+
+[76]
+EN: That's not an explanation. What happened between you and Ishihara yesterday?
+JP: 億彦「そんなの理由になってないよ。石原と昨日何かあったんだね？」%K%P
+
+[77]
+EN: I'm not going to tell you.
+JP: 遙「億彦に話すことじゃない」%K%P
+
+[78]
+EN: Why not?
+JP: 億彦「どうして？」%K%P
+
+[79]
+EN: This is something between me and Makoto... It doesn't concern you, Okuhiko.
+JP: 遙「私と、誠とのことだから……億彦には関係ない」%K%P
+
+[80]
+EN: Haruka-chan...!
+JP: 億彦「遙ちゃん……！」%K%P
+
+[81]
+EN: At that moment, Saki comes in carrying a basket.
+JP: そのとき。バスケットをぶら下げた沙紀が入ってきた。%K%P
+
+[82]
+EN: She glances at Okuhiko as she places it on the table. She's kinda cheerful this morning.
+JP: 沙紀は億彦をちらっと見ると、バスケットをテーブルに置いた。何となくうきうきしてる感じだ。%K%P
+
+[83]
+EN: Good morning, everyone! Thank you for your concern yesterday!
+JP: 沙紀「お早よう、みなさん！　昨日はご心配をおかけしました！」%K%P
+
+[84]
+EN: Saki's optimistic voice ends our argument anticlimatically.
+JP: 沙紀のどこかノーテンキな声に、オレ達は拍子抜けしてしまっていた。%K%P
+
+[85]
+EN: What's wrong? Why are you all silent? Oh, is it me? I was discharged from the clinic. They said I only had to stay one night, remember?
+JP: 沙紀「どうしたの？　黙りこくって。%Nえ？　私？　退院したのよ。１泊だけってことだったでしょう？」%K%P
+
+[86]
+EN: Ah, Saki, that's not it...
+JP: 優夏「あ、沙紀、そのことじゃ、ないんだけどね……」%K%P
+
+[87]
+EN: Huh? Then what? Is it something else about me?
+JP: 沙紀「え？　何？　私の何？」%K%P
+
+[88]
+EN: No... It's not about you, Saki...
+JP: 優夏「だから……沙紀のことじゃなくて……」%K%P
+
+[89]
+EN: Hey, what's that, Saki-san?
+JP: くるみ「ねぇ、それ何ですか、沙紀さん？」%K%P
+
+[90]
+EN: She points to the basket, and Saki throws Okuhiko a coy glance.
+JP: バスケットを指さされた沙紀は、少し慌て気味に億彦を見た。%K%P
+
+[91]
+EN: Um, Okuhiko-kun. I tried making these, what do you think?
+JP: 沙紀「あの、億彦くん。ちょっとね、作ってみたんだけど、どうかしら？」%K%P
+
+[92]
+EN: She opens the basket, which contains small sandwiches that are neatly lined up.
+JP: バスケットを開けると、小さなサンドウィッチがきれいに並んでいた。%K%P
+
+[93]
+EN: Wow, it's cute〜. Saki-san, did you make these for Okkun?
+JP: くるみ「うわぁ、可愛いー。沙紀さん、これ、おっくんのために？」%K%P
+
+[94]
+EN: Huh? No, I just made these on a whim, that's all...
+JP: 沙紀「え？　だから、どうかなって、%Nそれだけだけど……」%K%P
+
+[95]
+EN: Take a look, Okkun. You're quite the lucky guy, huh?
+JP: くるみ「見てよ、おっくん。よかったねー。この、幸せ者ぉ」%K%P
+
+[96]
+EN: Impressive, Saki-chan. You knew exactly what I liked.
+JP: 億彦「さすがだね、沙紀ちゃん。僕が好きなもの、わかるんだ」%K%P
+
+[97]
+EN: Ah, er, uh... what should I...
+JP: 沙紀「あ、ええ、そう……どうしよう……」%K%P
+
+[98]
+EN: I'm happy.
+JP: 億彦「僕、嬉しいよ」%K%P
+
+[99]
+EN: I wordlessly stare in shock.
+JP: オレは呆れて何も言えなかった。%K%P
+
+[100]
+EN: Suddenly, Haruka grabs my hand and starts to drag me along as I look at her in surprise.
+JP: 突然、遙がオレの手をつかんだ。驚いてオレが見ると、遙はグイッと引っ張った。%K%P
+
+[101]
+EN: She takes me outside, avoiding eye contact with Saki. Okuhiko frantically tries to go after us.
+JP: 遙は沙紀と目も合わせず、オレを連れ出していく。億彦が慌てたように追いかけようとした。%K%P
+
+[102]
+EN: At that moment, Saki grabs Okuhiko's arm with her hands.
+JP: すると、沙紀の手が億彦の腕に絡みついた。%K%P
+
+[103]
+EN: Okuhiko-kun, you don't feel like playing tennis? I was hoping we could play at the court.
+JP: 沙紀「億彦くん、テニスに行く気ないかな？　コート取ってあるんだけど」%K%P
+
+[104]
+EN: ... S-Sounds good. Fishing is just for old geezers anyway, I don't want to do that.
+JP: 億彦「……い、いいね、釣りなんてジジくさいことやってられないよね」%K%P
+
+[105]
+EN: Huh, fishing?
+JP: 沙紀「え、釣り？」%K%P
+
+[106]
+EN: Ah, it's nothing. I'm impressed, Saki-chan. You knew I liked tennis?
+JP: 億彦「あ、何でもない。さすがだね、沙紀ちゃん。僕がテニス好きだってわかるの？」%K%P
+
+[107]
+EN: I smirk as I listen to Okuhiko's spiteful voice.
+JP: 悔し紛れとしか思えない億彦の声を背中に聞き、オレはニヤリと笑った。%K%P
+
+[108]
+EN: Serves you right!
+JP: ザマアミロ。%K%N
+
+[109]
+EN: Damn, this feels good. Looks like karma does exist after all...
+JP: メチャメチャ気分がいい。こういうときもないとやってられねえぜ。%K%P

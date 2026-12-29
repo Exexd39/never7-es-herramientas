@@ -1,0 +1,762 @@
+text area offset and size:
+0x1300
+0x32B8
+0x64
+Cuando terminan de re„Brse, Kurumi repite su primera%Npregunta.%K%P
+
+0x78
+KurumigEntonces, „Gqu„A est„@s haciendo, Onii-chan?h%K%P
+
+0x84
+MakotogNo, no estamos ghaciendoh nada, solo%Npens„@bamos por d„Cnde empezar.h%K%P
+
+0x90
+Kurumig„GEmpezar qu„A?h%K%P
+
+0x9C
+MakotogA jugar a las cartas.h%K%P
+
+0xB0
+Kurumig„GEh, cartas? „HEntonces Kurumi tambi„An%Njuega`!ôh%K%P
+
+0xBC
+MakotogBueno, entonces somos tres.h%K%P
+
+0xC8
+Kurumig„HS„B!ôh%K%P
+
+0xE4
+Izumig„HMuy bien, entonces empecemos!ôh%K%P
+
+0xF0
+MakotogBueno, „Ga qu„A jugamos?h%K%P
+
+0x104
+KurumigA ver... a ver...h%K%P
+
+0x118
+Kurumig... „HAh, ya s„A!h%K%P
+
+0x124
+Kurumig„H„GQu„A tal Agallas Mentales?!h%K%P
+
+0x138
+Izumig... „GEh?h%K%P
+
+0x144
+Makotog... „GQu„A?h%K%P
+
+0x158
+Kurumig„H„GQu„A?! „H„GNo conocen Agallas Mentales?!h%K%P
+
+0x16C
+Izumig„HNunca lo hab„Ba o„Bdo!h%K%P
+
+0x180
+Kurumig„GY t„D, Onii-chan?h%K%P
+
+0x18C
+MakotogNop... nunca lo hab„Ba o„Bdo.h%K%P
+
+0x1A0
+Kurumig„H„GEs broma, cierto?!h%K%P
+
+0x1B4
+IzumigEntonces, „Gqu„A tal si probamos un cl„@sico?h%K%P
+
+0x1C0
+Makotog„GUn cl„@sico? ... Espera, „Gte refieres a...?h%K%P
+
+0x1D4
+Izumig„HExacto! „HS„Dper Memoria!h%K%P
+
+0x1E8
+Kurumig... „GEh?h%K%P
+
+0x1F4
+Makotog... „GP-perd„Cn?h%K%P
+
+0x200
+Izumig„GY? „GJugamos? „GJugamos?h%K%P
+
+0x20C
+Kurumig........h%K%P
+
+0x218
+Makotog........h%K%P
+
+0x22C
+Izumig„GEh? „GQu„A pasa?h%K%P
+
+0x238
+Kurumi y yo nos miramos.%K%P
+
+0x24C
+Izumig„HAh! „GSon malos para la S„Dper Memoria?h%K%P
+
+0x258
+MakotogN-No... si somos buenos o malos no es el%Nproblema...h%K%P
+
+0x264
+KurumigKurumi nunca lo hab„Ba o„Bdo. Nunca lo ha jugado,%Nas„B que no lo conoce.h%K%P
+
+0x278
+Izumig„H„GQu„A?! „H„GEs broma?!h%K%P
+
+0x284
+MakotogPerd„Cn, Izumi-san. La verdad es que yo%Ntampoco lo hab„Ba o„Bdo.h%K%P
+
+0x298
+Izumig„H„GEn serio?!h%K%P
+
+0x2A4
+Le asiento a Izumi-san, que tiene los ojos como%Nplatos.%K%P
+
+0x2B0
+IzumigQu„A raro... Pens„A que seguro lo conoc„Ban...h%K%P
+
+0x2BC
+Izumig... Bueno, no importa.h%K%P
+
+0x2C8
+IzumigLas reglas son simples, as„B que se las explico.h%K%P
+
+0x2DC
+Izumi-san dice eso, toma las cartas y empieza a%Nbarajarlas con mucha habilidad.%K%P
+
+0x2E8
+Izumig„GListos? Primero hay que barajar muy bien las%Ncartas...h%K%P
+
+0x2F4
+Izumig... Despu„As se esparcen las cartas sobre la%Nmesa as„B.h%K%P
+
+0x300
+Entonces Izumi-san reparte las cartas al azar, como%Ncuando se juega a la gConcentraci„Cnh.%K%P
+
+0x30C
+IzumigDespu„As jugamos piedra, papel o tijera, y%Nempieza a dar vuelta cartas el que pierde.h%K%P
+
+0x318
+IzumigAs„B... Das vuelta una carta y luego otra m„@s...h%K%P
+
+0x324
+IzumigY si las cartas tienen el mismo n„Dmero, se las%Nqueda el que las dio vuelta.h%K%P
+
+0x338
+Izumig„GY? Es f„@cil, „Gno?h%K%P
+
+0x354
+Makotog........h%K%P
+
+0x360
+Kurumig........h%K%P
+
+0x36C
+Izumig........h%K%P
+
+0x378
+Makotog„H„HEso es la gConcentraci„Cnh!!h%K%P
+
+0x38C
+Izumig„G„G„GConcentraci„Cn???h%K%P
+
+0x3C4
+Kurumig„HTe equivocas! „HSe llama Agallas Mentales!h%K%P
+
+0x3D0
+Makotog„GEh?h%K%P
+
+0x3E4
+IzumigAy, Makoto-kun, Kurumi, no le pongan nombres%Ntan feos.h%K%P
+
+0x3F0
+IzumigEsto definitivamente se llama S„Dper Memoria.h%K%P
+
+0x404
+Kurumig„H„GQu„A?! „HEse nombre es raro, Onee-chan!h%K%P
+
+0x418
+Izumig„GNo es m„@s raro el tuyo, Kurumi?h%K%P
+
+0x424
+Kurumig„HNo, es el tuyo, Onee-chan!h%K%P
+
+0x430
+Izumig„HEs el tuyo!h%K%P
+
+0x43C
+Kurumig„HEs el tuyo!h%K%P
+
+0x448
+Izumig„HEl tuyo!h%K%P
+
+0x454
+Kurumig„HEl tuyo!h%K%P
+
+0x460
+Izumig„HEl tuyo!h%K%P
+
+0x46C
+Kurumig„H„HEl tuyo!!h%K%P
+
+0x478
+Izumig„H„HEl tuyo!!h%K%P
+
+0x494
+Makotog„H„H„HYA BAAAAAAAAAAASTAAAAA!!!h%K%P
+
+0x4A8
+Kurumig........h%K%P
+
+0x4B4
+Izumig........h%K%P
+
+0x4C0
+Makotog„GPor qu„A no lo llamamos...?h%K%P
+
+0x4CC
+Makotog... „GConcemoria Mental...?h%K%P
+
+0x4E0
+KurumigConcemoria...h%K%P
+
+0x4F4
+Izumig... „G„G„GMental???h%K%P
+
+0x560
+Y as„B, Izumi-san, Kurumi y yo empezamos a jugar%NgConcemoria Mentalh.%K%P
+
+0x574
+Kurumig„HBueno, vamos!h%K%P
+
+0x580
+KurumigVuelta...h%K%P
+
+0x58C
+KurumigVuelta, vueltita...h%K%P
+
+0x598
+Kurumi da vuelta el g3 de diamantesh y el grey de%Npicash.%K%P
+
+0x5AC
+Kurumig„HAh, casi!h%K%P
+
+0x5C0
+„GEn qu„A sentido fue casi...?%K%P
+
+0x5D4
+IzumigBueno, me toca.h%K%P
+
+0x5E0
+IzumigMemo...h%K%P
+
+0x5EC
+IzumigMemo, memoria...h%K%P
+
+0x5F8
+Con voz dudosa, da vuelta sus cartas: el gas de%Ncorazonesh y el grey de corazonesh.%K%P
+
+0x604
+Makotog„HOh, parece que tuve suerte!h%K%P
+
+0x618
+IzumigAh`, fall„A...h%K%P
+
+0x62C
+Mirando de reojo a Izumi-san, desilusionada, me quedo%Ncon el grey de corazonesh que ella dio vuelta y con%Nel grey de picash que hab„Ba dado vuelta Kurumi.%K%P
+
+0x638
+MakotogBueno...h%K%P
+
+0x644
+Estiro la mano hacia la siguiente carta.%K%P
+
+0x650
+\Vuelta.%K%P
+
+0x65C
+Esta vez es el gas de picash.%K%P
+
+0x668
+Makotog„HOtra vez tuve suerte!h%K%P
+
+0x674
+Despu„As doy vuelta y me quedo con el gas de%Ncorazonesh que Izumi-san hab„Ba dado vuelta en su%Nturno. Con eso llevo dos pares.%K%P
+
+0x680
+IzumigNada mal, Makoto-kun.h%K%P
+
+0x68C
+Con una sonrisa avergonzada, estiro la mano hacia la%Nsiguiente carta...%K%P
+
+0x698
+\Vuelta.%K%N
+
+0x6A4
+Es el g10 de tr„Abolesh.%K%P
+
+0x6B0
+No creo que nadie haya dado vuelta otro g10h antes,%Nas„B que...%K%P
+
+0x6BC
+\Vuelta.%K%P
+
+0x6C8
+Kurumig„HAh! „HIncre„Bble, Onii-chan!h%K%P
+
+0x6D4
+Por suerte, la carta que di vuelta es el g10 de picash.%K%P
+
+0x6E0
+Makotog„HBien!h%K%P
+
+0x6EC
+Levanto el pu„Eo y estiro la mano hacia otra carta.%K%P
+
+0x6F8
+\Vuelta.%K%N
+
+0x704
+g6 de corazonesh.%K%N
+
+0x710
+g6 de diamantesh.%K%P
+
+0x71C
+MakotogGuau, „Gen serio...?h%K%P
+
+0x728
+g2 de diamantesh.%K%N
+
+0x734
+g2 de corazonesh.%K%P
+
+0x740
+Makotog... R-Rayos, „Gotra vez?h%K%P
+
+0x74C
+g4 de tr„Abolesh.%K%N
+
+0x758
+g4 de corazonesh.%K%P
+
+0x764
+Makotog... Ja, ja, ja...h%K%P
+
+0x770
+gRey de diamantesh.%K%N
+
+0x77C
+gRey de tr„Abolesh.%K%P
+
+0x798
+Makotog... „GQu„A?h%K%P
+
+0x7A4
+g9 de picash.%K%N
+
+0x7B0
+g9 de corazonesh.%K%P
+
+0x7BC
+Makotog........h%K%P
+
+0x7C8
+gJota de picash.%K%N
+
+0x7D4
+gJota de diamantesh.%K%P
+
+0x7E0
+Makotog........h%K%P
+
+0x7EC
+Kurumig........h%K%P
+
+0x7F8
+Izumig........h%K%P
+
+0x804
+\Vuelta.%K%P
+
+0x810
+En este silencio, el „Dnico sonido es el de las cartas%Nde pl„@stico que doy vuelta.%K%P
+
+0x81C
+La carta es el g7 de corazonesh.%K%P
+
+0x828
+Estiro la mano despacio hacia la siguiente carta.%K%P
+
+0x834
+Sin darme cuenta, me tiemblan much„Bsimo las puntas%Nde los dedos.%K%P
+
+0x840
+\Vuelta.%K%N
+
+0x84C
+Es el...%K%N
+
+0x858
+... g7 de tr„Abolesh.%K%P
+
+0x880
+Izumig„GC... C„Cmo...?h%K%P
+
+0x88C
+MakotogN-No... tiene que... ser una coincidencia...h%K%P
+
+0x898
+IzumigUna coincidencia...h%K%P
+
+0x8A4
+Como intentando demostrarlo, doy vuelta dos cartas%Nal azar.%K%P
+
+0x8B0
+El g8 de tr„Abolesh y el g8 de diamantesh.%K%P
+
+0x8BC
+MakotogNo puede ser...h%K%P
+
+0x8C8
+Un escalofr„Bo me recorre la espalda.%K%P
+
+0x8D4
+La realidad que tengo enfrente y que no quiero%Naceptar solo me inquieta.%K%P
+
+0x8E0
+MakotogEsto... no puede ser...h%K%P
+
+0x8EC
+Mientras lo murmuro, doy vuelta m„@s cartas.%K%P
+
+0x8F8
+La greina de picash y la greina de tr„Abolesh.%K%N
+
+0x904
+El g4 de diamantesh y el g4 de picash.%K%N
+
+0x910
+El g5 de diamantesh y el g5 de tr„Abolesh.%K%P
+
+0x91C
+Como si algo me empujara, sigo dando vuelta carta%Ntras carta...%K%P
+
+0x964
+...%N...%N...%K%P
+
+0x9A0
+MakotogTiene que ser... una coincidencia...h%K%P
+
+0x9AC
+Los tres miramos la mesa sin expresi„Cn.%K%P
+
+0x9B8
+Ah„B est„@n las 52 cartas, desparramadas... y dadas%Nvuelta.%K%P
+
+0x9CC
+Izumig„GUna... coincidencia, dices?h%K%P
+
+0x9D8
+Kurumig„HAs„B es! „HEsto es algo que pasa solo una o%Ndos veces en la vida!h%K%P
+
+0x9E4
+IzumigEs imposible...h%K%P
+
+0x9F0
+IzumigEs absolutamente imposible que esto sea una%Ncoincidencia...h%K%P
+
+0x9FC
+No queda ni rastro de sonrisa en la cara de%NIzumi-san.%K%P
+
+0xA08
+Un ambiente inquieto... la tensi„Cn ahora es tanta que%Nsiento que me podr„Ba aplastar.%K%P
+
+0xA38
+Izumig„GEst„@ bien?h%K%P
+
+0xA44
+IzumigSupongamos, por ejemplo, que las primeras%Ncartas que sacamos Kurumi y yo no fueran un gash,%Nun g3h y un greyh...h%K%P
+
+0xA50
+IzumigAun as„B quedar„Ban 46 cartas.h%K%P
+
+0xA5C
+IzumigY es absolutamente imposible que Makoto-kun%Nsupiera d„Cnde estaban esas 46 cartas, „Gcierto?h%K%P
+
+0xA68
+gAbsolutamente imposible...h%K%P
+
+0xA74
+Esas palabras me pesan en el coraz„Cn.%K%P
+
+0xA80
+IzumigSi es as„B, la probabilidad de que pase algo%Ncomo lo que acaba de pasar...h%K%P
+
+0xA8C
+IzumigSer„Ba de aproximadamente 2.327165 x 10^-24...h%K%P
+
+0xAA0
+Kurumig„GDiez a la... menos veinticuatro?h%K%P
+
+0xAAC
+IzumigEn resumen, si lo digo de forma m„@s clara...h%K%P
+
+0xAB8
+IzumigPor ejemplo, aunque cien millones de personas%Njugaran este juego diez mil veces al d„Ba...h%K%P
+
+0xAC4
+IzumigLo que acaba de pasar ocurrir„Ba una vez cada%N1.370.000.000 a„Eos... Eso significa.h%K%P
+
+0xAD0
+Kurumig........h%K%P
+
+0xADC
+Makotog........h%K%P
+
+0xAE8
+IzumigAun as„B... „Glo llamas coincidencia?h%K%P
+
+0xAF4
+No logro responder nada.%K%P
+
+0xB00
+„GQu„A fue lo que acabo de hacer...?%K%P
+
+0xB0C
+„GQu„A significa la realidad que apareci„C frente a mis%Nojos...?%K%P
+
+0xB18
+Sin poder procesarlo, mi cerebro cae en una%Nconfusi„Cn enorme.%K%P
+
+0xB3C
+KurumigMm...h%K%P
+
+0xB48
+KurumigBueno, s„B, es una coincidencia.h%K%P
+
+0xB5C
+Izumig„GQu„A?h%K%P
+
+0xB8C
+KurumigKurumi no cree que esto sea algo en lo que%Nhaya que pensar tanto...h%K%P
+
+0xB98
+KurumigPorque lo que pas„C, pas„C, „Gno?h%K%P
+
+0xBA4
+KurumigNo hay nada m„@s que decir.h%K%P
+
+0xBB8
+Izumig„GKurumi? „GNo estabas escuchando lo que dije?h%K%P
+
+0xBCC
+KurumigSip, Kurumi lo escuch„C todo.h%K%P
+
+0xBE0
+IzumigEntonces...h%K%P
+
+0xBF4
+KurumigPero „Gsabes qu„A?h%K%P
+
+0xC00
+KurumigT„D misma lo dijiste, „Gno? ... Dijiste que pasar„Ba%Nuna vez cada 1.370.000.000 a„Eos.h%K%P
+
+0xC0C
+Kurumig„HO sea que lo de reci„An pudo haber sido esa%Nguna vezh!h%K%P
+
+0xC20
+IzumigTe equivocas, no me refer„Ba a eso, Kurumi...h%K%P
+
+0xC2C
+IzumigEso fue solo una explicaci„Cn simplificada.h%K%P
+
+0xC38
+IzumigYa lo dije, pero la probabilidad real es casi%Ncero.h%K%P
+
+0xC44
+KurumigPero no es cero, „Gcierto?h%K%P
+
+0xC50
+KurumiggCasi ceroh no es cero de verdad, „Go s„B?h%K%P
+
+0xC5C
+IzumigEso es cierto, pero...h%K%P
+
+0xC68
+KurumigSi es cierto, entonces aunque pase algo como%Nlo de reci„An, no ser„Ba raro.h%K%P
+
+0xC74
+KurumigNo es m„@s que una coincidencia muy, muy%Ninesperada...h%K%P
+
+0xC80
+Izumig........h%K%P
+
+0xC94
+Kurumig„GEh? ... Esa cara... Parece que todav„Ba no te%Nconvence.h%K%P
+
+0xCA8
+IzumigClaro que no... Si lo piensas con sentido com„Dn,%Nes natural tener dudas.h%K%P
+
+0xCBC
+Kurumig„GDudas? „GDudas de qu„A?h%K%P
+
+0xCD0
+IzumigE-Eso...h%K%P
+
+0xCDC
+Al decir eso, se interrumpe.%K%P
+
+0xCE8
+Sus ojos van de un lado a otro, inquietos.%K%P
+
+0xCFC
+KurumigBueno, eso no es tan importante...h%K%P
+
+0xD08
+KurumigEn fin, como dijo Kurumi, lo que pas„C, pas„C, „Has„B%Nque no hay nada que hacer!h%K%P
+
+0xD1C
+Izumig........h%K%P
+
+0xD30
+KurumigAdem„@s, la gprobabilidadh que mencionaste%Nsolo importaba antes de empezar el juego.h%K%P
+
+0xD3C
+Izumig„G?h%K%P
+
+0xD48
+KurumigSi antes de empezar el juego preguntaras%Ng„GCu„@l es la probabilidad de que pase algo como lo%Nde reci„An?h...h%K%P
+
+0xD54
+KurumigEntonces, obviamente, la respuesta ser„Ba 2.32...%Neh, „Gcu„@nto era?h%K%P
+
+0xD60
+Izumig2.327165 x 10^-24.h%K%P
+
+0xD6C
+Kurumig... Entonces podr„Ba ser esa probabilidad.h%K%P
+
+0xD78
+KurumigPero en realidad no es as„B.h%K%P
+
+0xD84
+Izumig„H„GEh...?!h%K%P
+
+0xD90
+KurumigAhora la pregunta es g„GCu„@l es la probabilidad%Nde que lo de reci„An haya pasado de verdad?h.h%K%P
+
+0xD9C
+KurumigLo hicimos una vez y como resultado pas„C%Nuna vez, as„B que... eso significa que es un hecho que%Ngpas„C el 100“ de las vecesh, „Gno?h%K%P
+
+0xDA8
+Izumig„G„G„G???h%K%P
+
+0xDBC
+KurumigAy`, „Gno lo entiendes?h%K%P
+
+0xDC8
+KurumigEn resumen, lo que Kurumi quiere decir es...h%K%P
+
+0xDD4
+Kurumig„HEsto es lo mismo que el ggato de%NSchr‡Jdingerh!h%K%P
+
+0xDE0
+„G„G„GEl gato... de Schr‡Jdinger???%K%P
+
+0xDF4
+KurumigKurumi no sabe tanto de eso...h%K%P
+
+0xE00
+KurumigPero sal„Ba en ese manga, gIsla Vanah.h%K%P
+
+0xE0C
+KurumigKurumi solo ley„C un poquito...h%K%P
+
+0xE18
+„G„G„GIsla... Vana???%K%P
+
+0xE24
+KurumigPero claro, t„D ya lo conoces, „Gverdad,%NOnee-chan?h%K%P
+
+0xE30
+IzumigEso... claro que lo conozco...h%K%P
+
+0xE3C
+KurumigEs algo as„B como...h%K%P
+
+0xE48
+KurumiggHay un gato metido en una caja y, hasta que%Nse abre la tapa de esa caja, no se sabe si el gato%Nest„@ vivo o muerto.hh%K%P
+
+0xE54
+IzumigNo es exactamente as„B, pero... Bueno, dicho de%Nforma simple, es as„B...h%K%P
+
+0xE60
+KurumigO sea... eso...h%K%P
+
+0xE6C
+KurumigPor ejemplo, si suponemos que la probabilidad%Nde que funcione un generador de gas venenoso%Ndentro de la caja es de 50“...h%K%P
+
+0xE78
+KurumigEntonces, antes de abrir la tapa, hay un 50“%Nde probabilidad de que el gatito de la caja est„A%Nmuerto y un 50“ de que est„A vivo.h%K%P
+
+0xE84
+KurumigPero cuando abres la tapa, es seguro que%Nadentro hay un gatito 100“ vivo o un gatito 100“%Nmuerto...h%K%P
+
+0xE90
+KurumigEs absolutamente imposible que el gatito est„A%Nen el otro estado.h%K%P
+
+0xE9C
+KurumigO sea, desde antes de abrir la tapa, se puede%Ndecir con seguridad que la probabilidad de que el%Ngatito est„A vivo es de 100“ o de 0“...h%K%P
+
+0xEA8
+KurumigBueno, entonces, si hay que explicar qu„A%Nsignifica el 50“... Era el valor de la gpredicci„Cnh, „Gno?h%K%P
+
+0xEB4
+KurumigAs„B que lo que Kurumi piensa es...h%K%P
+
+0xEC0
+Kurumig„GNo es cierto que no se deber„Ba considerar%Nigual la gpredicci„Cnh y la grealidadh?h%K%P
+
+0xECC
+KurumigAl final, la probabilidad es algo que solo aplica%Nantes de que algo pase, „Gno?h%K%P
+
+0xED8
+KurumigDespu„As de que pasa, lo „Dnico que queda es%Nuna grealidadh, „Gcierto?h%K%P
+
+0xEE4
+KurumigAunque esa probabilidad sea muy, muy baja...h%K%P
+
+0xEF0
+KurumiggCuando se abri„C la tapa, el gatito estaba%Nvivo.hh%K%P
+
+0xEFC
+KurumiggCuando jugamos, Onii-chan acert„C todas las%Ncartas.hh%K%P
+
+0xF08
+KurumigEsa es la „Dnica realidad, „Gno?h%K%P
+
+0xF14
+KurumigMm... Kurumi no supo decirlo muy bien... „Hpero en%Nresumen es as„B!h%K%P
+
+0xF28
+Kurumig„GLo entiendes?h%K%P
+
+0xF34
+Izumi-san no responde la pregunta de Kurumi y%Nparece estar pensando en algo.%K%P
+
+0xF40
+Ni siquiera puedo adivinar qu„A ser„@.%K%P
+
+0xF54
+Lo que acaba de decir Kurumi... Para ser sincero, no lo%Nentiendo muy bien.%K%P
+
+0xF60
+Para empezar, „Gqu„A demonios es el ggato de%NSchr‡Jdingerh?%K%P
+
+0xF6C
+Pensar en eso no me sirve de nada, y el tiempo pasa%Ndespacio, muy despacio...%K%P
+
+0xFB4
+...%N...%N...%K%P
+

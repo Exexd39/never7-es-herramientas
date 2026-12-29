@@ -1,0 +1,258 @@
+0|優夏|All right, here I go♪
+1||When Yuka returns from changing her clothes, she stands on the opposite side of the net, wearing a daring grin.
+2|優夏|Hee hee hee...
+3|優夏|I have been secretly developing this serve for this day!
+4|優夏|Lightning Rumble Alexander Thunder Serve!
+5|誠|Stop boasting and serve already!
+6||Yuka throws the ball high in the air a few times.
+7||She bends back as far as she can. Just what kind of serve is she...
+8|優夏|O Lighting! O Lightning! Please, don't strike me down!!
+9|優夏|ROARING ELECTRIC STRIKE!
+10|誠|—!?
+11||—*SLAM!*...
+12||...
+13||Not even a second has passed...
+14||The ball creates a graceful arc in the air before slamming down into the court as fast as lightning.
+15||(A-Are you serious...?)
+16||I break into a sweat.
+17|優夏|With this, it's 15-All♪
+18|優夏|Huuh? Where's all that energy you had just now, I wonder?
+19|誠|Haha... Y-You're not half bad...
+20|優夏|Careful, your smile's slipping.
+21|誠|Don't be ridiculous! I was just caught a little unprepared, that's all!
+22||No, seriously. I really was.
+23||That wasn't Yuka's first hit.
+24||Her prior serve was a double fault, so this is her third one.
+25||Her first two hits went all the way over the fence behind me and disappeared into the forest.
+26||Of course I was caught unprepared; her first two serves were terrible.
+27||It's clear now that I've got to stop taking her lightly.
+28|優夏|What's wrong? Out of bluffs?
+29||Yuka runs along the baseline, and slowly moves her left hand.
+30|優夏|Well then, here's the next one♪
+31|優夏|Sun's Warmth Kiss of Fire Serve!
+32||I take a deep breath as I tightly grasp my racket.
+33||Yuka lightly throws the ball into the air, waits for the ball to reach its peak, and then...!
+34|優夏|O Sun! O Sun! Grant me blessings with your bright rays!
+35|優夏|BLAZING SCORCHING FIRE BOMB!
+36||She hits the ball with a serve as powerful as a fireball!
+37||It's just as fierce as the one earlier...
+38||It's heading straight towards me.
+39||(All right, I'll return it with this!)
+40||Return crosscourt.
+41||Return down the line.
+42||Lob her.
+43||Just like that, I hit a crosscourt return.
+44||But...
+45||Yuka furiously dashes towards the net!
+46||(Crap! A serve and volley!)
+47||By the time I realize it, Yuka's splendid volley is settled in the right corner of the court.
+48 =dup12||...
+49|優夏|It'll take more than that to beat me, Mr. Echizen.
+50||(D-Damn it〜)
+51||(Now it's “30-15”...)
+52||(... And who the hell is “Mr. Echizen”!?)
+53||I'm so mortified that I'm struck speechless.
+54|優夏|Well then...
+55|優夏|At this rate, I'll settle it in one blow〜♪
+56||I return the ball down the line.
+57 =dup44||But...
+58 =dup45||Yuka furiously dashes towards the net!
+59 =dup46||(Crap! A serve and volley!)
+60 =dup47||By the time I realize it, Yuka's splendid volley is settled in the right corner of the court.
+61 =dup12||...
+62 =dup49|優夏|It'll take more than that to beat me, Mr. Echizen.
+63 =dup50||(D-Damn it〜)
+64 =dup51||(Now it's “30-15”...)
+65 =dup52||(... And who the hell is “Mr. Echizen”!?)
+66 =dup53||I'm so mortified that I'm struck speechless.
+67 =dup54|優夏|Well then...
+68 =dup55|優夏|At this rate, I'll settle it in one blow〜♪
+69||I just barely make it to the baseline, and lob the ball.
+70||Just as I expected, Yuka furiously dashes up to the net as she attempts a serve and a volley.
+71||She quickly turns around, and chases after the ball...
+72||But it's already too late.
+73||The ball flies over her head and falls inside the baseline.
+74 =dup12||...
+75|誠|Heh heh heh, I've completely figured out your strategy!
+76|優夏|There you go, acting all cocky again...
+77|優夏|That was out of bounds, wasn't it?
+78|誠|Don't be such a baby. You know it wasn't!
+79|優夏|Well, either way, you've still got a ways to go.
+80||(Damn, she's so full of herself...)
+81|優夏|With this, it's ‘15-30’...
+82|優夏|Here's where it really begins.
+83||Yuka enters her next serving pose without skipping a beat.
+84|優夏|Next is the Northern Wind Whirling Kamikaze Serve!
+85|優夏|O Wind! O Wind! Take me far away!
+86||(Sheesh, just shut up and serve...)
+87|優夏|WHIRLING WHIRLING TORNADO SMASH!
+88||The ball, spinning as fast as a tornado, lands right near the edge of the service line and bounces back up.
+89||My body moves towards the descending ball.
+90||My next return will be a...
+91||Crosscourt.
+92||Straight.
+93 =dup43||Just like that, I hit a crosscourt return.
+94||—Oh crap!
+95||I completely screwed up the shot...
+96||The ball slowly flies right straight towards Yuka.
+97|優夏|I've been waiting for this!
+98|優夏|There!
+99||With all her strength, Yuka smashes the ball.
+100||The ball slams into the court, then bounces up over the fence and into the forest.
+101||(Damn, she got me...)
+102 =dup56||I return the ball down the line.
+103||Moving quickly, Yuka quickly catches up with my return serve.
+104|優夏|Yaah!
+105||She flawlessly returns the ball.
+106||The ball dives towards the court as if it's being sucked in.
+107||Gotta return it.
+108||Lob it.
+109|誠|Hyaa!
+110||I somehow manage to return the ball, but at this rate, I won't be able to make any headway.
+111||(I'll just...)
+112||Try running to the net.
+113||Wait for my chance.
+114||(All right! I'll run up front and volley it!)
+115||I immediately charge for the net.
+116||—But!
+117||(Shit! This is bad!)
+118||Yuka mimics my moves, and hits the ball high into the air with a lob.
+119||It flies over my head...
+120||... over the baseline...
+121||... over the fence behind me...
+122||... and disappears into the forest...
+123|優夏|Ugh, I missed〜
+124||I let out a sigh of relief.
+125||No, I can't be impatient.
+126||Until my opponent slips, I have to wait for my chance.
+127|優夏|Take this!
+128||As if it was second nature, Yuka quickly hits a return...
+129||The ball arcs in the air and falls right above the sideline.
+130|誠|Shit!
+131||I follow the rapidly moving ball.
+132||I reach out and swing my racket with all my strength.
+133||The ball weakly curves up into the air as it flies straight towards Yuka.
+134 =dup97|優夏|I've been waiting for this!
+135 =dup98|優夏|There!
+136 =dup99||With all her strength, Yuka smashes the ball.
+137 =dup100||The ball slams into the court, then bounces up over the fence and into the forest.
+138 =dup101||(Damn, she got me...)
+139||(All right! I'll lob it...)
+140 =dup94||—Oh crap!
+141 =dup95||I completely screwed up the shot...
+142 =dup96||The ball slowly flies right straight towards Yuka.
+143 =dup97|優夏|I've been waiting for this!
+144 =dup98|優夏|There!
+145 =dup99||With all her strength, Yuka smashes the ball.
+146 =dup100||The ball slams into the court, then bounces up over the fence and into the forest.
+147 =dup101||(Damn, she got me...)
+148||(With this, it's “15-40”, huh...)
+149||(This isn't as hard as I thought...)
+150||(That amazing first serve of hers must have been a fluke.)
+151||Despite Yuka's almost inevitable loss, she's still beaming with confidence.
+152||She mischievously smiles, as if she's plotting something...
+153||(With this, it's “40-15”, huh...)
+154||(Yuka only needs one more point to win.)
+155||(She's owning me, isn't she...?)
+156||Yuka gets ready to serve, triumphant in the face of my almost inevitable loss.
+157||(With this, it's “30-30”, huh...)
+158||(It's all right, there's still a chance to win...)
+159|優夏|Well then, warm up time's over...
+160|優夏|Maybe I should get serious.
+161||Her eyes are sparkling with excitement.
+162||(Hmph, don't take me lightly...)
+163|優夏|South Pole Eight Below Emerald Cooler Serve!
+164|優夏|Jack! Dewey!
+165|優夏|HAWOOOOOOOOO!
+166||Yuka fires a powerfully sharp serve that could smash through ice.
+167||However, her serves have lost their ability to daunt me. I can do this.
+168||(How should I try returning?)
+169||Hit a volley.
+170||Do a drop shot.
+171||(After my return, I'll move up to the net and prepare for a volley!)
+172||Or so I thought...
+173||My arm is frozen with impatience.
+174||I hit the return with great force, knocking it into orbit...
+175||... But the ball lands outside the sideline...
+176 =dup12||...
+177|誠|Damn...
+178||I suck my teeth.
+179||I try to avoid Yuka's gaze as I grip my racket tightly.
+180|優夏|Ah, don't tell me you're going to blame your racket?
+181|誠|Dammit, shut the hell up!
+182|誠|Just shut up and serve.
+183||Yuka gives a broad grin...
+184|優夏|Suuuure♪
+185||... and replies.
+186||(The score is “40-30”...)
+187||(Yuka needs just one more point to win the game.)
+188||I hit a drop shot close to the net with a scooping motion.
+189||The ball shoots up in the air, and loses speed as it unsteadily heads for the ground.
+190||Yuka wildly charges towards where it'll fall.
+191||(—No way! —Will she make it!?)
+192||And then...
+193||The ball brushes past the top of the net, then falls onto the opposite side of the court.
+194 =dup12||...
+195||(Whew... that was close...)
+196||I sigh in relief.
+197|優夏|Aww, this sucks! I was so close...
+198||Yuka pouts in frustration.
+199||(The score is “30-40” now...)
+200||(I just need one more point to win.)
+201||Yuka hops back to the base line, and prepares another ball.
+202|優夏|Here I go〜♪
+203|優夏|From all ages and all countries...
+204|優夏|... We must name different kinds of liquor♪
+205|誠|What???
+206|優夏|Johnnie Walker!
+207||Yuka pays no attention to me as she suddenly launches an ultra-fast serve.
+208|誠|Hey! You can't just change the rules!
+209||Even so...
+210|誠|B-B-B-Brandy!
+211||...I still play along.
+212|優夏|Sake!
+213||(Um, um, what other kinds of liquor are there...?)
+214||Vodka!
+215||Beer!
+216||Gin!
+217||Shaoxing wine!
+218 =dup214|誠|Vodka!
+219|優夏|Okinawa sake!
+220 =dup215|誠|Beer!
+221|優夏|Wine!
+222 =dup216|誠|Gin!
+223|優夏|Tequila!
+224 =dup217|誠|Shaoxing wine!
+225|優夏|Rum!
+226 =dup214|誠|Vodka!
+227 =dup215|誠|Beer!
+228 =dup216|誠|Gin!
+229 =dup217|誠|Shaoxing wine!
+230|誠|Um, um, um...
+231||(No good! I can't think of anything!)
+232 =dup11||—*SLAM!*...
+233||The ball flies straight past the court, and crashes in the fence behind me.
+234||Yuka, who had hit that superb smash, straightens her posture and...
+235|優夏|Maybe we should have played tee ball instead?
+236|優夏|Ohohohohohohoho♪
+237||... laughs like a stereotypical haughty English noblewoman.
+238||However, I don't feel insulted.
+239||Rather, it's kind of heartwarming.
+240||Her silly laugh makes me smile.
+241||Before I know it, any frustrations I had were gone.
+242||In the end, the first set in the first match unfortunately ended with Yuka's victory...
+243 =dup230|優夏|Um, um, um...
+244|優夏|Waah! I can't think of anything!
+245||I smirk.
+246||But immediately afterwards...!
+247|優夏|Ah, forget it!
+248||Yuka raises her arm overhead with all her strength.
+249|優夏|Time to get...
+250|優夏|SMASHED!!!
+251||Yuka's splendid smash disappears into the forest behind me.
+252 =dup12||...
+253|誠|Hey! Where were you aiming, Yuka!?
+254||She sticks out her tongue at me.
+255||Seeing Yuka act like that makes me smile.
+256||In the end, the first set in the first match ended with my splendid victory...
+257||...%N...%N...

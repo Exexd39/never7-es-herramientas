@@ -2,1029 +2,1235 @@
 She bolts open the door and runs outside.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Abro la puerta de golpe y salgo corriendo.
 
 首を左右に振り、くるみの姿を探した。%K%P
 I look for Kurumi, looking left and right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro a izquierda y derecha, buscando a Kurumi.
 
 ザッザッザッザ……。%K%N
 Step, step, step, step...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tap, tap, tap, tap...
 
 砂を踏む音が聞こえる。%K%N
 I can hear footsteps on the sand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oigo pasos en la arena.
 
 ──月浜か！%K%P
 —She's at Moon Beach!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Está en Moon Beach!
 
 堤防を乗り越え、砂浜へと着地した。%K%N
 I jump over the banks, and land on the sandy beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Salto el terraplén y caigo en la playa.
 
 浜を南に向かって駆けて行くくるみの後ろ姿……。%K%P
 I see Kurumi's back as she runs south down the beach...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La veo de espaldas, corriendo por la orilla hacia el sur...
 
 砂を蹴り上げ、オレは走り出した。%K%P
 I start running, kicking off the sand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Echo a correr, levantando la arena.
 
 渾身の力を込めて走る……。%K%N
 I fill my body with strength as I run...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Corro con todas mis fuerzas...
 
 砂をまき散らして駆け抜ける……。%K%N
 The sand flies up behind me as I run across it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La arena va saltando a mi paso...
 
 ぐんぐんと近づくくるみの姿……。%K%P
 Kurumi's getting closer and closer...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cada vez la tengo más cerca...
 
 誠「くるみぃ！」%K%P
 Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kurumi!
 
 ……ガシッと、その細い腕をつかんだ。%K%N
 ... I firmly grab her slim arm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...La agarro con fuerza del brazo delgado.
 
 よろめくようにつんのめるオレとくるみ。%K%N
 The two of us stagger and pitch forward.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los dos perdemos el equilibrio y nos vamos hacia delante.
 
 体勢を立て直し、くるみを振り向かせた……。%K%P
 I regain my balance, and turn Kurumi around...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Recupero el equilibrio y le doy la vuelta...
 
 誠「くるみ……」%K%P
 Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi...
 
 くるみは泣いていた。%K%N
 Kurumi is crying.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi está llorando.
 
 その瞳から、ぽろぽろぽろぽろと大粒の涙がこぼれ落ちていく……。%K%P
 Large teardrops begin to pour out of her eyes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+De los ojos le brotan lágrimas enormes...
 
 手の平で、拭っても拭っても、なお涙はあふれた。%K%P
 She keeps wiping them away with her palms, but more tears just keep on coming.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se las seca una y otra vez con las manos, pero no paran de salir.
 
 くるみ「お……%W%W%Wお兄ちゃん……」%K%P
 O... Onii-chan...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡O-Onii-chan!!
 
 くるみ「お兄ちゃん……」%K%P
 Onii-chan...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Onii-chan...
 
 肩を小刻みに揺らし、込み上げる鳴咽を懸命にこらえながら……%K%N
 Her shoulders repeatedly tremble as she tries as hard as she can to hold back her weeping...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le tiemblan los hombros una y otra vez. Intenta contener el llanto con todas sus fuerzas...
 
 ……くるみは必死に……%W%W%W何かを訴えようと……。%K%P
 ... Kurumi's desperately... trying to say something...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Está desesperada... por decir algo...
 
 くるみ「おんなじ……%W%W%Wおんなじだった……%W%W%Wおんなじだったん……%W%W%Wだね……」%K%P
 You're... You're the... You're the same... as...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eres... Tú eres... Tú eres... igual que...
 
 くるみ「お兄ちゃんも……%W%W%Wおんなじだった……」%K%P
 Onii-chan... you're the same as him...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Onii-chan... eres igual que él...
 
 くるみ「あの……%W%W%Wあの先輩と……%W%W%Wお兄……%W%W%Wちゃんも……」%K%P
 You're the same... as... that... senpai...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eres igual... que... aquel... senpai...
 
 先輩……？%K%P
 Senpai...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Senpai...?
 
 先輩って……%W%W%Wくるみが中学生だった頃の……。%K%P
 By “senpai”... she must be referring to that guy from her middle school days...
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Senpai”... Será aquel chico de cuando iba a la secundaria...
 
 くるみ「嘘ついて……%W%W%Wみんな……%W%W%Wみんな……」%K%P
 Everyone's... Everyone's... lying...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todos... Todos... le mienten...
 
 くるみ「お兄ちゃんの……%W%W%Wこと……」%K%P
 Even... Onii-chan...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hasta... Onii-chan...
 
 くるみ「信じて……%W%W%Wたのに……」%K%P
 Even though... Kurumi trusted you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con lo que Kurumi... confiaba en ti...
 
 誠「くるみ……%W%W%W何言ってんだよ！　オレはっ」%K%P
 Kurumi... what are you talking about!? I-
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi... ¡¿de qué hablas?! Yo―
 
 くるみ「さっき……%W%W%W聞いたんだもん！」%K%P
 Kurumi... heard you just now!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kurumi... te oyó hace un momento!
 
 誠「聞いた……？」%K%P
 ‘Heard’...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Me ‘oyó’...?
 
 くるみ「『想像してたのより…………%W%W%W酷かった……』」%K%P
 ‘It was much more horrifying... than I ever could have imagined...’
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘La verdad... era mucho más terrible... de lo que me imaginaba...’
 
 くるみ「酷かったって…………%W%W%Wそう言ってたじゃない！」%K%P
 Horrifying... you said that, didn't you!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Terrible...! Eso dijiste, ¡¿no?!
 
 心に鋭く突き刺さった……。%K%P
 I feel like a dagger has been thrust into my heart...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento como si me clavaran un puñal en el corazón...
 
 確かにオレは……%W%W%Wそう言った。%K%N
 I definitely... said that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es verdad... Lo dije.
 
 酷かった、と……。%K%N
 “Horrifying”...
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Terrible”...
 
 酷かった、と……%W%W%W言ってしまった。%K%P
 “Horrifying”... I said that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Terrible”... Lo dije.
 
 くるみ「みんな……%W%W%Wみんな……%W%W%Wくるみの大好きな人……%W%W%Wばっかりが……」%K%P
 Everyone... everyone... everyone Kurumi loves... just does nothing but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todos... todos... todos los que Kurumi quiere... no hacen más que...
 
 くるみ「くるみをいつも……%W%W%W騙して……」%K%P
 Always... deceive Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...mentirle... siempre... a Kurumi...
 
 誠「騙してなんかっ」%K%P
 We're not decei-
 CN PLACEHOLDER
 RU PLACEHOLDER
+No te estamos minti―
 
 くるみ「もう嘘つかないで！」%K%P
 Stop lying already!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Deja ya de mentir!
 
 くるみ「パパも……%W%W%Wママも……%W%W%Wお姉ちゃんも……%W%W%W%Nお兄ちゃんも……」%K%P
 Papa... Mama... Onee-chan... and Onii-chan...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Papá... Mamá... Onee-chan... y Onii-chan...
 
 くるみ「嫌い……」%K%P
 ... Kurumi hates them...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Kurumi los odia...
 
 くるみ「大嫌い……」%K%P
 ... Kurumi hates...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Kurumi los odia...
 
 誠「くるみ……%W%W%W違うよ。みんな、くるみのことを%N思って……」%K%P
 Kurumi... you're wrong. We were just thinking of y—
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi... no es eso. Solo pensábamos en t―
 
 くるみ「だいっきらい！」%K%P
 I hate you!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Te odio!
 
 くるみ「みんな、だいっきらい！！」%K%P
 I HATE EVERYONE!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡LOS ODIO A TODOS!!!
 
 誠「くるみっ」%K%P
 Kurumi—
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi―
 
 くるみ「ほっといて！　%Nもうくるみのことは、ほっといてよぉ！！」%K%P
 Leave me alone! JUST LEAVE ME ALONE ALREADY!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Déjame en paz! ¡¡DEJA A KURUMI EN PAZ DE UNA VEZ!!
 
 駆け出して行くくるみ。%K%N
 Kurumi breaks off into a run.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi echa a correr.
 
 しずくが宙を舞った……。%K%P
 Rain begins to fall from the sky...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Del cielo empieza a caer la lluvia...
 
 （追いかけなければ！）%K%P
 (I have to go after her!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡Tengo que ir detrás de ella!)
 
 （このまま行かせてしまったら……）%K%P
 (If I let her go now, then...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Si la dejo irse ahora...)
 
 （……取り返しのつかないことに！）%K%P
 (... She'll never recover!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...¡nunca se va a recuperar!)
 
 ──弾かれたように、再び走り出した。%K%P
 —I pick up the pursuit.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Corro tras ella.
 
 誠「くるみぃ！！」%K%P
 Kurumi!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kurumi!
 
 呼び止めるが振り向きもしない。%K%N
 I call out to her to stop, but she doesn't turn around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La llamo, pero no se da la vuelta.
 
 くるみは堤防をよじ登った……。%K%N
 Kurumi climbs up the bank...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi sube el terraplén...
 
 向こう側へと飛び降り、姿を消す。%K%N
 She jumps down to the other side, and vanishes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...salta al otro lado y desaparece.
 
 すかさず後へと続くオレ。%K%P
 I race to the top of the bank.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Subo corriendo yo también.
 
 堤防の上に立ち、くるみの行方を探った。%K%P
 Once I'm there, my eyes scan the beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Desde arriba recorro la playa con la mirada.
 
 …………………………。%K%N
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いない……！%K%N
 She's gone...!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No está...!
 
 くるみの姿が見当たらない！%K%N
 She's nowhere to be found!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No está por ninguna parte!
 
 右にも、左にも、人影はない！%K%P
 I look everywhere, but there's no sign of her!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Miro por todos lados, pero no hay ni rastro de ella!
 
 堤防を降りた。%K%N
 I descend the bank.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bajo del terraplén.
 
 海岸線沿いの道路を西へと走る……。%K%N
 I run to the west, down the road alongside the coastline...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Corro hacia el oeste, por la carretera de la costa...
 
 ……しばらく走り続けたが、西にはいなかった。%K%P
 ... I continue to run for a while, but there's still no trace of her in this direction.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Corro un buen rato, pero por aquí tampoco hay ni rastro de ella.
 
 来た道を戻る。%K%P
 I go back the way I came.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vuelvo por donde vine.
 
 誠「くるみぃぃぃ！！」%K%P
 KURUMIIII!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡KURUMIIII!!
 
 叫んでみても、答える筈はなく……。%K%P
 I scream, even though I know there's no way she'll answer...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Grito, aunque sé que no me va a contestar...
 
 …………………………。%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 結局、ルナビーチの前まで戻ってしまった……。%K%P
 In the end, I'm back in front of Lunabeach...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y al final acabo otra vez frente a Lunabeach...
 
 （くるみ……）%K%P
 (Kurumi...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Kurumi...)
 
 （どこ行ったんだよ……%W%W%Wくるみ……）%K%P
 (Where did you go... Kurumi...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Dónde te metiste... Kurumi...?)
 
 ポツリポツリと額を打つ冷たい感触……。%K%P
 Something cold and wet hits me on the forehead over and over again...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Algo frío y mojado me golpea la frente una y otra vez...
 
 （雨、か……？）%K%P
 (Rain, huh...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Lluvia...?)
 
 ポツポツと天から舞い下りるしずく……%W%W%Wそれを避けるように、オレはルナビーチの軒下に入った。%K%P
 It's beginning to drizzle... In order to avoid it, I go under the overhang of Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Empieza a lloviznar... Me refugio bajo el alero de Lunabeach.
 
 しばらく、雨を見つめる……。%K%P
 I look at the rain for a while...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me quedo un rato mirando la lluvia...
 
 （くるみが行く場所……%W%W%Wくるみが行く場所……%Nくるみが行く場所……）%K%P
 (A place Kurumi would go... a place Kurumi would go... a place Kurumi would go...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Un sitio al que iría Kurumi... Un sitio al que iría Kurumi... Un sitio al que iría Kurumi...)
 
 （くるみが行く場所と言えば……）%K%P
 (A place Kurumi would go... Come to think of it...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Un sitio al que iría Kurumi... Ahora que lo pienso...)
 
 くるみ「くるみ……%W%W%Wここ覚えてる」%K%P
 Kurumi... remembers this place.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi... se acuerda de este lugar.
 
 くるみ「ここ……%W%W%W来たことあるんだ……」%K%P
 Kurumi's... been here before...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi... ya estuvo aquí...
 
 くるみ「あの神社……%W%W%Wすごく懐かしい匂いがしたの」%K%P
 That shrine... had a very nostalgic scent to it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ese santuario... tenía un olor muy nostálgico...
 
 くるみ「ちっちゃい頃、お姉ちゃんにもらったお下がりの……%W%W%W洋服の匂い……」%K%P
 It was the smell of the traditional clothes... that Kurumi got as hand-me-downs from Onee-chan when she was younger...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Era el olor de la ropa tradicional... que Onee-chan le heredó a Kurumi cuando era más chica...
 
 オレは再び走り出した……。%K%P
 I start running once more...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Echo a correr otra vez...
 
 長い階段の前に辿り着いたときには、雨は本降りになっていた。%K%P
 By the time I arrive in front of the long staircase, the drizzle has become a constant rain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando llego al pie de la larga escalinata, la llovizna ya es lluvia de verdad.
 
 額を伝い流れ落ちる無数の雨滴を、手の甲で拭う。%K%P
 I wipe off the raindrops from my soaked forehead with the back of my hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con el dorso de la mano me seco la frente empapada.
 
 （くるみはきっと、この先に……）%K%P
 (Kurumi is definitely up ahead...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Kurumi está ahí arriba, seguro...)
 
 足を振り上げて、階段を駆け登って行く……。%K%P
 I begin to run up the stairs...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Subo la escalinata corriendo...
 
 神社は深い闇の中にぼうっと白く浮かび上がっていた。%K%N
 In the deep darkness, the shrine stands out like something faintly white against a dark background.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la profunda oscuridad, el santuario se recorta como algo blanquecino.
 
 屋根に当たって砕けたしずくが、細かい霧となって神社を覆っている。%K%P
 The raindrops pelting the roof become a thin mist that envelops the shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las gotas que golpean el techo se convierten en una niebla fina que lo envuelve.
 
 そのぼんやりとかすんだ白い外観は、まるで実体の無い虚像のように見えた。%K%P
 Its faint and grey appearance makes it look like a mirage.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Gris y borroso, parece un espejismo.
 
 オレは雨に濡れた石畳に足を滑らせながら、幻のような建物の中へと転がり込んだ。%K%P
 I tumble into the illusion-like shrine while slipping across the stone paving, wet from the rain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Resbalando por las losas mojadas, me meto en ese santuario que parece un espejismo.
 
 ──いない。%K%N
 —She's not here.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―No está.
 
 いなかった……。%K%N
 She's not here...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No está aquí...
 
 ここにもくるみはいなかった……。%K%P
 Kurumi isn't here either...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi tampoco está aquí...
 
 血がドクドクと暴れるように全身を駆け巡っている。%K%N
 Frustrated, I can feel my blood rush through my body.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento la frustración correrme por las venas.
 
 それは何もここまで走って来たからと言うわけではない。%K%P
 I'm enraged for running all this way for nothing and being unable to voice my frustrations.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tanto correr para nada... Me hierve la sangre, y no sé cómo sacarme esta rabia.
 
 オレの中の焦燥感は、今や抑え切れぬほどに膨らみ、弾け飛んでしまいそうだった。%K%P
 My restlessness reaches nearly unrestrainable levels, and just seems to burst open.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya no puedo con esta angustia. Siento que voy a estallar.
 
 苛立たしさに、神社の柱を思い切り蹴飛ばした。%K%N
 I vent my irritation by kicking one of the shrine's pillars as hard as I can.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le doy una patada a uno de los pilares del santuario, con todas mis fuerzas.
 
 それでも、熱はなお冷めやらない……。%K%P
 Even so, I'm still mad...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ni así se me pasa...
 
 あてもなく神社の中をウロウロと歩く。%K%P
 I wander aimlessly around the shrine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Doy vueltas sin rumbo por el santuario.
 
 ふと、腕時計を見た。%K%P
 Suddenly, I look at my watch.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro el reloj.
 
 『６日　ＳＡＴ　００：５４』%K%P
 “6 SAT 12:54 A.M.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“6 SÁB 12:54 A.M.”
 
 鈴の……%W%W%W音……？%K%P
 The sound... of that bell...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿El sonido... de aquella campana...?
 
 （いや……%W%W%W違う！）%K%P
 (No... that's wrong!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(No... ¡No es esa!)
 
 それは、あの夢で見た鈴とは別の音色だった。%K%P
 That's a different sound than the bell in my dream.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No suena igual que la de mi sueño.
 
 祭壇の鈴──小さな社をかたどった建物にぶらさがった鈴だ。%K%P
 It's an altar bell—a bell dangling from a small building modeled after a small Shinto shrine that rests on the altar.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es la campana del altar... la que cuelga del altar con forma de pequeño santuario.
 
 どこからか隙間風が吹き、その鈴を揺らしたのだろう……。%K%P
 There's probably a draft blowing from somewhere that's causing the bell to swing...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Debe de entrar una corriente de aire por alguna parte, y por eso se mueve...
 
 『鈴』……%K%N
 “Bell”...
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Campana”...
 
 『鈴』……%K%N
 “Bell”...
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Campana”...
 
 『鈴』…………。%K%N
 “Bell”...
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Campana”...
 
 まさか……。%K%P
 It can't be...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No puede ser...
 
 もし仮に、くるみが今、あの鈴を持ってるとしたら……？%K%N
 What if, by any chance, Kurumi has that bell right now...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y si, por casualidad, Kurumi tuviera ahora mismo aquella campana...?
 
 たちまち、背筋に冷たい戦慄が走った。%K%P
 At that moment, cold shivers run up my spine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un escalofrío me recorre la espalda.
 
 いや、そんな筈はない！%K%N
 No, that's impossible!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No, es imposible!
 
 オレは確かに１日の夜、あの鈴を海に放ったのだ！%K%P
 I definitely threw that bell into the ocean on the night of the 1st!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡La noche del 1 la tiré al mar, estoy seguro!
 
 だけど……%W%W%Wもしも波に打ち寄せられて、あの鈴が浜にあがっていたとしたら……？%K%P
 But... what if that bell were washed ashore to the beach by waves...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero... ¿y si las olas la devolvieron a la playa...?
 
 今日の日付は４月６日土曜日。%K%N
 Today is Saturday, April 6th.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hoy es sábado, 6 de abril.
 
 あの夢が予知夢だったならば……。%K%P
 If that dream was a prophetic dream, then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si aquel sueño era profético...
 
 オレは激しく頭を振って、妄想を振り払った。%K%P
 I violently shake my head to shake off that delusion.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sacudo la cabeza con fuerza para quitarme esa idea.
 
 （そんなわけない……）%K%P
 (There's no way...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Es imposible...)
 
 （いくらなんでもそんなこと……あり得ない！）%K%P
 (No matter what... that's absolutely impossible!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Es imposible... ¡Completamente imposible!)
 
 ぎゅっとくちびるを噛みしめた。%K%P
 I bite down on my lip hard.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me muerdo el labio con fuerza.
 
 神社の外……%W%W屋根の端から滝のように流れ落ちる水の束を、オレはじっと見つめていた。%K%P
 The shrine's exterior... I stare at the edge of the rooftop, where rain is flowing down like a waterfall.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Miro hacia afuera, al borde del tejado, de donde el agua cae como una cascada.
 
 心の中は、逆巻く大波のように荒れ狂っている。%K%P
 Rage surges in my heart like billows.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La rabia me sube por dentro como una marejada.
 
 絶望的な妄想は、拭っても拭っても、決して消えることはなかった。%K%P
 I try to wash away that hopeless dream, but it just won't disappear.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Intento borrar aquel sueño sin esperanza, pero no se va.
 
 濃い染みのように、あとからあとから次々とにじみ出しては頭の中に広がって行く……。%K%P
 Like a deep stain, whenever I try to wipe it away, it just spreads even more throughout my mind...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es como una mancha: cuanto más la froto, más se extiende por mi mente...
 
 （とにかく……%W%W%W探さなくちゃ……）%K%P
 (Anyway... I need to keep looking...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Bueno... Tengo que seguir buscándola...)
 
 （このままひとりにさせておくわけにはいかない……）%K%P
 (There's no way I can leave her alone as she is right now...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(No puedo dejarla sola tal como está ahora...)
 
 冷たい雨……%W%W%Wごうごうと唸るどしゃ降りの雨の中に、オレは再び飛び込んで行った……。%K%P
 The cold rain... I run once again in the rumbling, roaring downpour...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La lluvia es helada... Echo a correr otra vez, en medio del estruendo del aguacero...
 
 殴りつけるような雨に打たれながら、オレは懸命に走り続けた。%K%N
 I keep running as fast as I can as the rain beats on me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Corro tan rápido como puedo, mientras la lluvia me golpea.
 
 くるみの姿を、探し求めて……。%K%P
 I keep looking for Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sigo buscando a Kurumi...
 
 姫ヶ浜……%W%W%W渚の砂は水を含んで重く引き締まっていた。%K%P
 Princess Beach... the sand on the shore has become hardened from all the water.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Princess Beach... La arena de la orilla está dura de tanta agua.
 
 くるみ「ねぇ、カニさん。くるみとジャンケンしようか？」%K%P
 Hey, Mr. Crab. Wanna play Rock-Paper-Scissors with Kurumi?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oiga, señor Cangrejo, ¿jugamos a piedra, papel o tijera?
 
 ふいに、くるみの声を耳にする。%K%N
 Suddenly, I hear Kurumi's voice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De pronto oigo la voz de Kurumi.
 
 振り向いてあたりを見回した。%K%P
 I turn around and survey my surroundings.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me doy la vuelta y miro a mi alrededor.
 
 しかし……%W%W%W誰もいない……。%K%N
 However... no one's there...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero... no hay nadie...
 
 どこにも、くるみの姿はない……。%K%P
 Kurumi's nowhere to be found...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi no está por ninguna parte...
 
 冷たい雨が、容赦なくオレの体温を奪っていく。%K%N
 The cold rain is stealing away more and more of my body heat.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La lluvia helada me va robando el calor del cuerpo.
 
 視界はぼやけ、焦点がさだまらなかった。%K%N
 My field of vision becomes hazy, and I'm unable to focus on anything.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se me nubla la vista. No consigo enfocar nada.
 
 頭の中はくらくらとして、意識が朦朧としてくる。%K%P
 My consciousness becomes dim due to the dizziness in my head.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me da vueltas la cabeza, y siento que se me va la conciencia.
 
 （くるみ……………………）%K%P
 (Kurumi...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Kurumi...)
 
 くるみ「あれぇ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 くるみ「ううん……%W%W%Wなんでもな〜いっ！」%K%P
 No... it's nothing!
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... ¡Nada!
 
 くるみ「ちょっと、おもしろいものを拾っただけぇ〜！」%K%P
 Kurumi just picked up something a little interesting!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es que Kurumi encontró algo interesante!
 
 おもしろい……%W%W%Wもの……。%K%P
 Something... interesting...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Algo... interesante...
 
 まさかあのとき……%K%N
 It couldn't be that the thing...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me digas que lo que...
 
 ……あのとき拾ったのは……%K%N
 ... That she picked up back then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...encontró entonces...
 
 ……『鈴』……？%K%P
 was the “bell”...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...era la “campana”...
 
 そうなのか……？%K%N
 Is that it...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Es eso...?
 
 ほんとにそうなのか……？%W%W%W%K%P
 Is that really it...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿De verdad es eso...?
 
 オレはブルブルと震えていた。%K%N
 I shiver in fear.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiemblo de miedo.
 
 体中から力が抜けていく……。%K%P
 The strength throughout my body begins to disappear...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se me van las fuerzas de todo el cuerpo...
 
 足を、無理矢理持ち上げるようにして、１歩、踏み出した。%K%P
 Against my will, I struggle to take a step forward.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me obligo a dar un paso adelante.
 
 そのままふらふらとよろめきながら、姫ヶ浜を後にする……。%K%P
 Just like that, I stagger as I leave Princess Beach...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y así, tambaleándome, me voy de Princess Beach...
 
 くるみ「あっ、%W%Wお兄ちゃ〜ん♪」%K%P
 Ah, Onii-chan♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah, Onii-chan!♪
 
 くるみ「くるみは、お兄ちゃんに会いに来たの！」%K%P
 Kurumi came here to meet Onii-chan!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kurumi venía a ver a Onii-chan!
 
 くるみ「だから、行こっ？　%W%Wカニ相撲やりに♪」%K%P
 So let's go watch some crab sumo♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Así que vamos a ver sumo de cangrejos!♪
 
 くるみ「お兄ちゃん？」%K%P
 Onii-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Onii-chan?
 
 くるみ「おもしろいとこ、%W%W行こっか？」%K%P
 Wanna go see an interesting place?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Quieres ir a un lugar interesante?
 
 くるみ「いいからいいから♪　%W%Wくるみについて来て♪」%K%P
 You'll see♪ Come with Kurumi♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ya verás!♪ ¡Ven con Kurumi!♪
 
 オレの寝室……。%K%N
 My bedroom...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mi cuarto...
 
 誰もいない寝室……。%K%N
 An empty bedroom...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El cuarto vacío...
 
 やはりロッジにも来てないか……。%K%P
 So she didn't come to the lodge after all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tampoco vino al albergue...
 
 くるみ「お兄ちゃん！」%K%P
 Onii-chan!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Onii-chan!
 
 くるみ「お兄ちゃんってばぁ！」%K%P
 Hey, Onii-chan!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, Onii-chan!
 
 くるみ「もうっ、早く起きないと遅刻しちゃうよ！？」%K%P
 Geez, if you don't wake up soon, aren't you going to be late!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ay, si no te levantas ya, vas a llegar tarde!
 
 ……幻聴は、いまだ鳴り止まない。%K%N
 ... These auditory hallucinations still won't stop.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Las voces no paran.
 
 鼓膜の奥にくるみの声が響き続ける。%K%N
 Kurumi's voice continues to echo in my eardrums.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La de Kurumi me sigue resonando en los oídos.
 
 まるでオレのことを、とがめるように……。%K%P
 It's like they're rebuking me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es como si me regañara...
 
 月浜……。%K%P
 Moon Beach...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Moon Beach...
 
 商店街……。%K%P
 The shopping district...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En el barrio comercial...
 
 港……。%K%P
 The harbor...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El puerto...
 
 どこにもいなかった……。%K%N
 She's nowhere to be found...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No está por ninguna parte...
 
 オレはくるみの姿を追い求め、島中をさまよい歩いた……。%K%P
 I've wandered all around the island, searching for Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+He recorrido la isla entera buscando a Kurumi...
 
 感覚を失った両足を、ひきずるようにして……。%K%P
 I drag along my numb feet...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Arrastro los pies, que ya ni siento...
 
 最後に辿り着いた展望公園でも、遂にくるみを見つけることはできなかった。%K%P
 I finally arrive at Viewpoint Park, but in the end, I'm unable to find Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por fin llego al Parque Mirador, pero tampoco está aquí.
 
 岬に打ちつける波が、闇の中にごう音をとどろかせている。%K%P
 In the darkness, I hear the sound of the waves crashing against the cape.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la oscuridad se oyen las olas, que rompen contra el cabo.
 
 世界を覆い尽くしたこの『闇』自体が、憎しみの咆哮をあげているかのようだった。%K%P
 It seems like the “darkness” itself that's enveloped the world is letting out a furious roar.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es como si la propia “oscuridad” que envuelve el mundo rugiera, furiosa.
 
 展望公園……。%K%N
 Viewpoint Park...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El Parque Mirador...
 
 この展望公園で、オレは初めて……%K%P
 This is where I first...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aquí fue donde, por primera vez...
 
 ……悲しみに暮れたくるみの瞳を見たのだ。%K%P
 ... saw Kurumi's eyes clouded by sadness.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...vi los ojos de Kurumi nublados por la tristeza.
 
 くるみ「くるみね？　%W%W%W水の上にプカプカと浮かんでるのが大好きなの……。%Nくらげみたいに……」%K%P
 Did you know? Kurumi loves floating in the water... Like a jellyfish...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Sabes? A Kurumi le encanta flotar en el agua... Como una medusa...
 
 くるみ「そうしてると、何だか懐かしい気がして……」%K%P
 When she does that, it feels kinda nostalgic...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando lo hace, siente algo así como nostalgia...
 
 くるみ「ほんとは……%W%W%Wみんなと一緒に……%W%W%W行きたかったんだぁ……」%K%P
 The truth is... Kurumi... really wanted to go with everyone...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La verdad es que... Kurumi... tenía muchas ganas de ir con todos...
 
 くるみ「プールも……%W%W%W温泉も……」%K%P
 To the pool... and the hot springs...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A la piscina... y a las termas...
 
 オレは、くるみの傷のことを『酷い』と言った。その痛みをしっかりと受け止めたつもりで……だけど本当は、避けていたのだ。%K%P
 I called Kurumi's scar “horrifying.” I'd intended to take that pain away... but the truth is, I was avoiding it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dije que su cicatriz era “terrible”. Quería quitarle ese dolor... pero, en realidad, lo que hacía era evitarlo.
 
 あの傷を、オレは忌み嫌っていた。触れることさえできなかった。くるみの傷を、癒すことはできなかったのだ。%K%P
 I loathe that scar. I can't even touch it. I can't heal Kurumi's scar.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me da miedo esa cicatriz. Ni siquiera soy capaz de tocarla. No puedo curar la herida de Kurumi.
 
 その本当の傷──心の奥底に深々と刻まれた傷%Nを……。%K%P
 Her true scar—is the one that's been very deeply engraved into the innermost depths of her heart...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La verdadera herida... es la que lleva marcada en lo más hondo del corazón...
 
 （くるみは今……%W%W%W何を想っているのだろう？）%K%P
 (I wonder what she's... thinking about right now.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿En qué... estará pensando ahora?)
 
 （傷のこと……%W%W%W血の繋がり……%W%W%W２つの衝撃に打ちひしがれて……）%K%P
 (The scar... her relation by blood... both of those were huge shocks to her...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(La cicatriz... Lo de la sangre... Las dos cosas fueron un golpe terrible para ella...)
 
 ……………………………………。%K%N
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いや……だとすれば……。%K%N
 No... if that's the case...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... Si es así...
 
 だとすれば、くるみはやっぱり神社に……！？%K%P
 If that's the case, then is Kurumi really at the shrine...!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si es así, ¡¿no estará en el santuario...?!
 
 傷と血の繋がり……%W%W%Wそれにあの神社が関係しているのは間違いない。%K%N
 The scar and her blood relationship... and the fact that there's no doubt that the shrine's connected to her somehow.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La cicatriz, lo de la sangre... y el santuario, que está claro que tiene algo que ver con ella.
 
 そしてくるみも、そのことは既に知っている筈だ。%K%P
 Kurumi probably already knows that... I said something similar in my talk with Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi ya debe de saberlo... Yo mismo se lo dije a Izumi-san mientras hablábamos.
 
 オレがいづみさんに問いただしたとき、くるみはオレのその言葉を聞いていたのだから……。%K%P
 When I was making those enquiries to Izumi-san, Kurumi heard me say those things, and thought to herself...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi me oyó hacerle todas aquellas preguntas, y entonces pensó...
 
 （もう１度神社に行ってみよう……）%K%P
 (I'll try going to the shrine one more time...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Voy a ir al santuario otra vez...)
 
 そう思い立ったときには、東の空は明るくなり始めていた。%K%N
 The instant I think that, the eastern sky starts to become bright.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo cuando lo pienso, el cielo del este empieza a clarear.
 
 夜が白々と明けていく。%K%P
 The morning sun slowly creeps overhead.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El sol de la mañana va subiendo despacio.
 
 ただ太陽は、分厚い雨雲の陰に隠れて見つけることはできなかったけれど……。%K%P
 However, its light is completely shrouded by heavy rain clouds...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero las densas nubes de lluvia tapan toda su luz...
 

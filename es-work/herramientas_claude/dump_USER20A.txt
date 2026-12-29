@@ -1,0 +1,752 @@
+0||How many loops had it been? I was starting to lose track.
+1||I had memories.
+2||She had memories too.
+3||For the past several loops, the both of us remembered everything clearly.
+4||That's how we figured it out.
+5||How the time travel worked, that is.
+6||...It was something too ridiculous to be explained, really.
+7||Was it some supernatural phenomenon modern science couldn't explain?
+8||A relic of some ancient civilization?
+9||Some technology created by a society at the far reaches of space?%K%P
+10||...Not that we cared about any of that.
+11||All that mattered was at the end of the day, we could time travel.
+12||Using the arcane power of the Shiki no Mori shrine—or as I should say, the “Time Ruling Shrine”—we'd gained the ability to return to the past.
+13||And having now experienced several loops with our memories intact, we devoted all our efforts not to uncovering the “why?” of this power, but the “how?”
+14||Humans can't understand why most things happen anyway.
+15||Why can humans think?
+16||What is the mind?
+17||What are feelings?
+18||...These are all questions that no amount of pondering will ever answer.
+19||But even if we can't explain the “why?”, the “how?” practically answers itself; whether we understand them or not, we serve as living proof that they exist anyway.
+20||It's the same thing here.
+21||This arcane, “time-ruling” power...
+22||We could brood on “why” it was happening for the rest of time, but we'd never find an answer.
+23||So we just took it as it came.%K%P
+24||The shrine's power allowed us to travel through time—that was simply a fact, as undeniable as humans having minds and feelings.%K%N
+25||What mattered was “how” we could use it.
+26||And eventually, we figured it out.
+27||Through several loops with our memories intact, she and I finally figured out how to use this power to rule time.%K%P
+28||We could time travel at will.
+29||We could break out of this loop whenever we wanted.
+30||The principles didn't matter.
+31||Just the fact that we could time travel. That was all.
+32|女の声|Hey, let's end this, okay?
+33|男の声|Huh?
+34|女の声|Let's put an end to all of this. I'm getting sick of it.
+35|男の声|Wh-What are you talking about!?
+36|女の声|...Promise me this loop will be the last one. Whatever happens, we'll live with it. Even if one of us dies, we won't go back to the past anymore.
+37|男の声|H-Hey...
+38|女の声|We won't live our lives looking back, longing for what was. No matter what pain comes our way, we'll face the future head-on... That's what it means to be human.
+39|男の声|...
+40|女の声|Swear to me—even if I die, you won't go back to the past.
+41|男の声|...All right, but that goes for the both of us.
+42||.........
+43||......
+44 =dup39||...
+45|男の声|Graaaaaaaaaahhhhh!
+46|男の声|Why!? Why is this happening!?
+47||...My heart is torn to shreds.
+48|男の声|Damn it! Why did it have to turn out like this!?
+49|男の声|Come on, tell me! Someone answer me!
+50||...It feels like a dagger's piercing my chest.
+51|男の声|Aaaaaaaaaahhh!
+52|男の声|Graaaaaaaaaahhhhh!!!
+53||...Won't someone please tell me?
+54||...Why did things end up like this?
+55|男の声|Ghk, ugh, guh...
+56|男の声|U-Ugh, hic, urgh...
+57||...I'll tell you.
+58||...It was you.
+59||...You killed her.
+60||...You  killed  her.
+61||...YOU    KILLED    HER.
+62||Who did this?
+63||...You did.
+64||...I did.
+65||Who did this, goddammit!?
+66 =dup64||...I did.
+67 =dup63||...You did.
+68 =dup59||...You killed her.
+69||...I  KILLED  HER.
+70||...I    killed    her.
+71||I... I killed her!
+72 =dup42||.........
+73 =dup43||......
+74 =dup39||...
+75|誠|Huh. So you skipped a grade, Higuchi-san.
+76|遙|Yes, I'm a year younger than the rest of you. See how my student ID number is different?
+77|誠|Let's have a look... Oh, you're right. You started the year after us.
+78|遙|I know it must be a pain to have someone younger than you on this camp with you, but I hope we can get along.
+79|誠|Oh, no, not at all. The pleasure's all mine.
+80||Basking in the spring sunshine, we sit back on the pier, fishing lines abob.
+81||My name's Makoto Ishihara, college sophomore—soon to be junior.
+82||Around this time of year, my department holds what they call a “seminar camp”—a short (and compulsory) trip to help students bond with the others in their assigned seminar group.
+83||Having just barely managed to squeak by into junior year myself, I found myself forced to go along with the very peers I'd likely be spending the next couple years with.
+84||Our group is called Kawashima Party.
+85||And said “party” consists of...
+86|優夏|I'm Yuka Kawashima. I really don't know why, but I've been put in charge as the ‘leader’ of this group. Pleased to meet you all!
+87|億彦|The name's Okuhiko Iida. I'm sure most of you will have heard of me before, but for those who haven't, I'm the heir to THE Iida... (etc., etc.)
+88|遙|U-Um, I'm Haruka Higuchi. P-Pleasure to meet you.
+89|誠|And I'm Makoto Ishihara. Well met, you guys.
+90||...the four of us.
+91||We arrived on the island where the lodge is located last night; March 31st.
+92||Come April 1st, after sitting through a quick orientation from Kawashima-san in the morning, we decided to explore the island after lunch.
+93||I did think it was a little strange to go exploring right off the bat on the first day of camp, but...
+94|優夏|Oh, don't worry about it. The whole goal of this Seminar Camp is to bond with your peers, and since we'll be here a whole week, it can't hurt to get a sense of the lay of the land.
+95||...My concerns were shot down.
+96|億彦|Sooo, hanging out as a group's nice and all, but how about we split up into pairs?
+97|億彦|This island's pretty darn big. If we take it slow, it'll be dark before we know it.
+98|億彦|So why don't we pair up, explore half the island each, and report back at the lodge this evening.
+99||Okuhiko throws out a proposal as we explore the island together.
+100|優夏|Oh, good idea.
+101||It's met with positivity from the leader.
+102|優夏|What do you think, Haruka?
+103|遙|Me? W-Well, umm...
+104||Higuchi-san seems caught off guard.
+105|遙|U-Um, what will these pairs be...?
+106|優夏|You can go with me.
+107|億彦|Wh-Wha—?!
+108||I catch Okuhiko's small gasp of surprise.
+109|優夏|And then Ishihara-kun and Okuhiko-kun can go together. That sound good?
+110|億彦|W-Wait a second, Yuka-chan...
+111||Panic is clearly written all over Okuhiko's face. Dude, your ulterior motives are showing.
+112||...Though this little scheme of his doesn't exactly come as a surprise to me.
+113||Not after this morning...
+114|億彦|Yo, Makoto!
+115|誠|Oh, morning, Iida-kun.
+116|億彦|C'mon dude, no need for the formal stuff. Just call me Okuhiko, yeah?
+117|誠|Okay, you can call me Makoto, then—%T030 or, I guess you're already doing that.
+118|億彦|Sure am. Buddies, Makopii?
+119|誠|...Not if you keep calling me ‘Makopii’, we aren't.
+120|億彦|Yeah, yeah. Anyway, we're set to go off exploring the island this afternoon, yeah? I'm gonna suggest we split into two pairs.
+121|誠|You with me, and Kawashima-san with Higuchi-san?
+122|億彦|Uh, no? I mean me with Yuka-chan and you with Haruka-chan, duh.
+123|誠|Wait, what?
+124|億彦|Yuka-chan's just great, right? Cheerful, caring girls like her are totally my type... They say girls that take care of folks day-to-day'll take great care of you in ‘other ways’ too, if y'know what I'm sayin'.
+125|誠|...Your point being?
+126|億彦|How's about we both experience some ROMANCE on this camp!? Me and Yuka-chan; you and Haruka-chan!
+127|億彦|And it all kicks off later today! While we're walking, I'll suggest splitting into pairs. All you have to do is make sure you go with Haruka-chan so I can have Yuka-chan all to myself!
+128|誠|Wh-Why would I do that!?
+129|億彦|C'mon, man! You're obviously a total romance newbie. Don't you think this is a golden opportunity to get some experience under your belt?
+130|億彦|From the looks of things, Haruka-chan's just as much of a newbie as you are, so it works out just perfect! This camp's for bonding with your peers, right? Who says we can't have a little romance thrown into the mix!?
+131 =dup39|誠|...
+132|億彦|Oh, I know! We can go on a double date over Golden Week. The four of us getting all tangled up, hearts and bodies intertwined... Oh, man! I've a PhD in perviness, and even I can't take it!
+133|誠|...Dude, you're drooling.
+134||That said, it would seem life doesn't always go according to plan...
+135|優夏|Okey-dokey, then. You're with me, Haruka.
+136||Dr. Pervert here's master plan collapsed before it could even start.
+137|億彦|G-Gwait!
+138||He spits out tongue-tied gibberish.
+139|優夏|All right, we'll see you guys back here at 5 PM tonight, 'kay?
+140|遙|U-Umm...
+141||A most unexpected someone speaks up.
+142|遙|I-I have a suggestion...
+143|優夏|And what might that be?
+144|遙|W-Well, um... this is our first time on this island, and, well... I think it might be dangerous for two girls to go exploring alone. So I thought it would be better if we paired up differently...
+145|億彦|Ooh!
+146||Okuhiko's face flushes pink.
+147|優夏|So what do you want to do?
+148|遙|S-So, you can go with Iida-san...
+149|優夏|And you with Ishihara-kun?
+150|遙|Y-Yes...
+151|誠|Wait, with me!?
+152|遙|Y-Yeah, i-if we go by height order, th-that's how it works out...
+153|誠|Height... order?
+154 =dup39|億彦|...
+155 =dup39|優夏|...
+156|遙|Y-Yes, height order...
+157|優夏|...All righty, then! Height order it is.
+158|優夏|The pairs are Haruka and Ishihara-kun, and me and Okuhiko-kun. Everyone okay with that?
+159|遙|Y-Yes!
+160|誠|...Hey, uh—
+161|優夏|Now, now! No complaining about what we all decided together!
+162||Kawashima-san slides her way over and lightly elbows me with a smug grin on her face.
+163|優夏|No objections on your end, right, Okuhiko-kun?
+164||Tears stream down Okuhiko's face as he offers prayers of gratitude to God.
+165|遙|Mmm, the breeze feels great.
+166||Higuchi-san stretches at the edge of the pier.
+167|誠|Y-Yeah, sure does.
+168||I'm not sure why... but the sight of Higuchi-san's profile gazing into the distance sets my heart aflutter.
+169||A romance newbie, huh? W-Well, guess I can't exactly deny that.
+170|遙|Come on, Ishihara-san. Let's catch a bunch of fish and surprise Yuka-san and Iida-san.
+171|誠|Fishing's a lot harder than that, you know.
+172|遙|We'll catch some for sure! The man in the shop even said today's perfect weather for it!
+173||...Well, yeah. I can't imagine telling people “the weather's so bad, you might as well give up” does much good for business.
+174|遙|♪ Hm, hm, hm ♪
+175 =dup39|誠|...
+176||Ah well, whatever.
+177||After exploring the shopping district, Higuchi-san and I came across a tackle shop and discovered that the harbor pier was a prime fishing spot, so we quickly rented some gear and came straight here.
+178||...However, prime spot or not, there don't seem to be any fish dumb enough to be caught by amateur anglers like us. It only took a few minutes for our fishing trip to turn into sunbathing.
+179|誠|Now that I think about it, I don't think I've ever seen you in class before.
+180||I murmur idly as the spring breeze blows by.
+181|遙|Hm? Isn't that because you hardly go to any yourself? That's what everyone says.
+182|誠|Gah! Wh-Why you!
+183|遙|Hehehe! Just kidding.
+184 =dup33|誠|Huh?
+185||Higuchi-san sticks out her tongue and smiles playfully.
+186|遙|I skipped a grade. I'm supposed to be starting my sophomore year next semester, but I had enough credits, and the professor for this seminar recommended it.
+187 =dup75|誠|Huh. So you skipped a grade, Higuchi-san.
+188 =dup76|遙|Yes, I'm a year younger than the rest of you. See how my student ID number is different?
+189 =dup77|誠|Let's have a look... Oh, you're right. You started the year after us.
+190 =dup78|遙|I know it must be a pain to have someone younger than you on this camp with you, but I hope we can get along.
+191|誠|Oh, no, not at all. The pleasure's all mine... But anyway, that explains why we haven't run into each other in lectures.
+192|遙|So this really is my first time meeting all of you...
+193|誠|Hey now, don't worry about it. Kawashima-san, Okuhiko, and I might as well be total strangers too. University's different from middle or high school—there's less of that mentality that you should know everyone in your grade.
+194|誠|It's not until junior seminars that you really develop that sense of ‘camaraderie’.
+195|遙|That's relieving to hear.
+196||Higuchi-san sits on the edge of the pier, swinging her legs as she watches her float.
+197 =dup39||...
+198||You know, she's kind of cute...
+199|遙|Hm? What's wrong, Ishihara-san? Is there something on my face?
+200|誠|Oh, no... i-it's nothing.
+201||I quickly shift my gaze to my own float.
+202|遙|You were right about this being hard. We haven't caught anything.
+203|誠|It's only natural, really. Look at the time.
+204||Morning might've been one thing, but at this time in the afternoon, we're not going to catch what we're not going to catch.
+205|遙|What's your first name, Ishihara-san?
+206||Perhaps getting bored, Higuchi-san strikes up a conversation.
+207|誠|Makoto. It means ‘sincerity’, if that helps you remember. 
+208|遙|I see...
+209||Her smile shines dazzling amid the sparkling sunlight on the water.
+210|遙|Makopii!
+211|誠|...Call me that again, and you're going in the water.
+212|遙|Mako-chan, then.
+213|誠|That's no better!
+214|遙|Th-Then...
+215||She lowers her gaze just a little.
+216|遙|Makoto%T030-san...
+217|誠|Well, that's... %T030%T030not bad, I guess.
+218|遙|Makoto-san...
+219||She lifts her face, eyes sparkling as she repeats the words.
+220|遙|Makoto-san, Makoto-san!
+221|誠|Wh-Whoa there...
+222|遙|Makoto-san, Makoto-san, Makoto-san!
+223 =dup39|誠|...
+224|遙|Makoto-saaan! ♪
+225||Gotta say, I'm kinda dumbfounded hearing that cheery tone come from her mouth. ...Well, my friends normally just call me “Makoto” anyway, so I guess it's fine.
+226|遙|My first name's Haruka.
+227|誠|O-Ooh...
+228|遙|So please, feel free to call me that.
+229|誠|O-Okay then, Haruka-san...
+230|遙|Haruka.
+231|誠|Haruka-chan...
+232 =dup230|遙|Haruka.
+233|誠|H-H-%T030Haruka.
+234|遙|There we go!
+235||Her voice grows even cheerier than before. Still, there's something that feels wrong about calling someone I've just met by their first name...
+236|遙|Makoto-san, Haruka, Makoto-san, Haruka...
+237||...Someone's happy.
+238|遙|Eep!
+239 =dup33|誠|Huh?
+240|遙|I got a bite! I got a bite!
+241|誠|Ah!
+242||Higuchi—%T030 I mean, Haruka's fishing rod suddenly bends sharp as a horseshoe.
+243||The float sinks with terrible force, far too much for her slender arms to handle.
+244|誠|It's a big one!
+245||Unable to help myself, I jump behind Haruka and firmly grip the fishing rod.
+246|遙|Nngh...!
+247|誠|Grrah!
+248||It's a whopper.
+249||This is one of the biggest catches in my entire illustrious fishing career (of approximately one hour).
+250 =dup246|遙|Nngh...!
+251|誠|Here it comes! Pull!
+252||*Snap*!
+253|遙|Eek!
+254|誠|Whoa!
+255|誠|Wh-What the—?! Where's the fish?
+256||In my left hand is the fishing rod, returned to its normal state as if nothing happened. Apparently, at the moment we put in that final bit of force, the line snapped clean.
+257||Having suddenly lost the counterbalancing force, we fell backward in a heap.
+258|誠|Damn! And we almost had it, too! That was a sea bream; there's no mistaking that pull! Damn it, what a waste!
+259||Nothing but angry words of regret spill from my open mouth.
+260|誠|...Huh? Where's Haruka?
+261||The moment I come to my senses, I realize—
+262|誠|...!
+263|遙|Ah...
+264||—She's right in front of me.
+265||Or I should say... atop me, using my body as a cushion.
+266|遙|U-Um, s-sorry...
+267|誠|A-Are you okay? No scrapes?
+268|遙|Y-Yes, I'm fine...
+269|誠|Good.
+270 =dup39|遙|...
+271 =dup39|誠|...
+272 =dup39|遙|...
+273 =dup39|誠|...
+274|遙|I can feel it...
+275|誠|Huh...?
+276|遙|Your heartbeat...
+277||It's only then that I realize Haruka's hand is right in the middle of my chest.
+278 =dup39|遙|...
+279 =dup39|誠|...
+280||...Wh-What am I getting embarrassed for?
+281||This is bringing back memories of that time a strangely seductive female doctor pressed a stethoscope to my chest when I was a kid.
+282||Thump, thump, thump, thump...
+283 =dup39|遙|...
+284||Haruka looks almost spellbound. I'm starting to feel weird too.
+285 =dup282||Thump, thump, thump, thump...
+286||Hm?
+287||I notice something odd.
+288||My heartbeat comes from my heart, obviously, so I should feel it from inside my chest.
+289||However...
+290||I can feel two heartbeats: one from my chest, and one from my right hand.
+291||More precisely, from my palm. What the—do I have a heart here too...?
+292 =dup262|誠|...!
+293||...Mystery solved.
+294|誠|S-Sorry!
+295 =dup39|遙|...
+296||Haruka's cheeks flush bright red, and I hurriedly jump away.
+297|誠|Sorry...
+298 =dup39|遙|...
+299|誠|I-I swear, I wasn't trying to touch anywhere weird...
+300 =dup39|遙|...
+301|誠|L-Look, I'm sorry...
+302|遙|N-No,%T030 don't apologize...%T030 I-I...
+303|遙|Th-They're small, so it's fine...
+304 =dup39|誠|...
+305 =dup39|遙|...
+306||Th-This is WAY too awkward...
+307||Someone, help me out here...
+308|遙|...Ah!
+309||Haruka's voice suddenly rings out.
+310|遙|You got a bite!
+311||Looking where Haruka is pointing, this time my fishing rod is the one bending sharply.
+312|誠|All right! You're not getting away this time!
+313||I promptly rush over to the fishing rod and grasp the handle tight.
+314|遙|Heave!
+315||Not to be outdone, Haruka grabs the rod too.
+316|誠|Here we go—one, two, three!
+317|遙|Pull!
+318||...Water droplets scatter.
+319||A gentle breeze carrying the scent of the sea.
+320||Soft spring sunlight.
+321||And...
+322|遙|We did it!
+323||Her radiant smile.
+324 =dup42||.........
+325 =dup43||......
+326 =dup39||...
+327|誠|Huh? What do you mean you knew about me?
+328|遙|I'd often see you around campus.
+329|誠|‘See me around’? Was I really that noticeable?
+330|遙|Yes, I thought so. You were pretty famous, actually.
+331|誠|Hmm...
+332||No matter how much I rack my brain, I can't think of any reason why I'd be famous.
+333||Haruka just smiles cheerfully beside me.
+334||Should I ask? But I don't want to take the risk of figuring out I'm the subject of some weird rumor, either.
+335|億彦|Hey, guys!
+336|優夏|Harukaaa! Ishihara-kuuuuun!
+337||My trifling contemplation is cut short by the shouts of the two we parted ways with earlier.
+338|遙|Yuka-san, Iida-san.
+339|誠|You're late. Where the heck did you guys go?
+340|億彦|Sorry about that. The tennis match got pretty intense.
+341|優夏|Heh, heh. Wish you guys could've seen my gallant victory. Hahaha!
+342|億彦|I bow to you, Madame Butterfly.
+343||Kawashima-san stands proud with her hands on her hips, while Okuhiko bows repeatedly. Looks like they had a good time too.
+344|優夏|Oh, speaking of which, I found this lovely cafe while walking along the beach. Why don't we have dinner there?
+345|誠|A cafe, huh? No objections here—it sure beats cooking. What about you, Haruka?
+346|遙|I'm okay with whatever you want, Makoto-san.
+347 =dup33|億彦|Huh?
+348|優夏|Wha—?
+349||At that moment, equally inquisitive and flabbergasted gasps come from Okuhiko and Kawashima-san.
+350 =dup263|誠|Ah...
+351||...Crap. She let it slip.
+352 =dup263|遙|Ah...
+353||...She's going red.
+354|億彦|Ooh? Got something to tell us, Makopiiiii?
+355||Okuhiko casually throws his arm around my shoulder.
+356|億彦|Man, you two sure are moving fast. Ahh, sweet youth...
+357|優夏|Tee hee hee. How wonderful it is to be young...
+358||Even Kawashima-san jumps in...
+359||As for Haruka...
+360 =dup39|遙|...
+361||She just keeps getting redder, twiddling her fingers in front of her chest shyly.
+362|優夏|Are us old folks getting in the way of this budding love?
+363|億彦|Now that I think about it, there WERE only three rooms at the lodge... This works out just great!
+364|億彦|One for me, one for Yuka-chan, and the other for the newlyweds!
+365|優夏|Oh, we might have trouble sleeping tonight with all the sweet sighs and creaking coming from the other room, though.
+366|誠|Get your minds out the gutter, assholes!
+367||I turn on my heel and start walking along the beachside path.
+368|億彦|Hey, wait up! No need to be shy when it comes to love!
+369|優夏|Yeah! We can all drink to your happiness together!
+370||Just ignore them... Just ignore them...
+371 =dup42||.........
+372 =dup43||......
+373 =dup39||...
+374|億彦|So, spill the beans. How'd it go, really.
+375||Okuhiko slides up next to me and asks in a whisper. Kawashima-san and Haruka are walking a ways ahead of us.
+376|誠|None of your business.
+377|億彦|Of course it's my business. I'm basically your wingman.
+378||I don't think I could ask for a more terrible wingman, in that case.
+379|誠|If you wanna know so badly, what about you and Kawashima-san?
+380|億彦|Oh, uh...
+381||His face does a complete 180.
+382|誠|...Got it, say no more.
+383||That's what friendship is.
+384|億彦|I don't think there's a person alive who can keep up with that girl's energy...
+385||After that, we went to the aforementioned cafe Kawashima-san had found—“Lunabeach”.
+386||We met three girls there—Izumi Morino-san, Kurumi Morino-chan, and Saki Asakura-san—but there's not much worth mentioning besides that.
+387||The only thing that bothered me was how Haruka's expression changed slightly when she saw those three.
+388||It was only for a moment, but I definitely saw her expression shift. Even while chatting after dinner, her smile felt forced, somehow.
+389||...Well, not everyone in the world is going to get along with you. There are probably more people you don't mesh with than those you do.
+390||I figure Haruka thought those three fell into the former camp, but still wanted to be polite to not ruin things for the rest of us.
+391 =dup42||.........
+392 =dup43||......
+393 =dup39||...
+394||Asakura-san was swept away by a large wave.
+395||But thanks to Izumi-san's quick thinking in jumping in to save her, she was brought back to shore safe and sound.
+396||She was to remain at the hospital overnight, but it's clear that's just a precaution. She's totally fine.
+397||However, there was yet another thing that bothered me. Right before Asakura-san was swallowed by the wave, she and Haruka had been arguing.
+398||I couldn't make out most of what they said, but even from afar, I could tell by their faces that it was something serious.
+399||That night, I tried bringing up the topic with Haruka after dinner, but...
+400||“U-Um... I'm really sorry...”
+401||Her face made it clear it was something she didn't want me knowing...
+402|沙紀|What do you want? Stay the hell away from me...
+403|沙紀|I don't want anything to do with you, you damn clone!
+404 =dup241|遙|Ah!
+405 =dup241|誠|Ah!
+406 =dup263|億彦|Ah...
+407 =dup33|優夏|Huh?
+408|くるみ|Clone?
+409||In that instant, it feels like time has frozen.
+410||—Haruka's a clone? What do you mean?
+411|沙紀|I'm not lying. I know all about it!
+412||...What could lead Asakura-san to say something like this?
+413||Well, I think it all started with someone spilling coffee or orange juice on her shirt. She exploded into a fit of rage, and then Haruka stepped in...
+414||The two of them had been on edge with each other ever since the trouble at the pier yesterday.
+415||I don't know why they were arguing, but from the moment Asakura-san set foot in the lodge this morning, she refused to make eye contact with Haruka, and Haruka seemed to be avoiding her too.
+416||The stain on her shirt was just the spark that lit the fuse.
+417|沙紀|Don't you dare speak to me like we're the same! Know your place!
+418 =dup39|遙|...
+419 =dup39|億彦|...
+420 =dup39|優夏|...
+421 =dup39|くるみ|...
+422 =dup39|誠|...
+423||Everyone is too stunned to speak. We stand with our eyes wide and mouths agape.
+424||“The heck is she talking about?”
+425||“Come on, she's just joking, right?”
+426||“Should we laugh?”
+427||“No, we gotta wait for the punchline first.”
+428||But the punchline never comes. Asakura-san stands raging, waving her hands in the air like she's senile.
+429||Eventually...
+430|億彦|...Pfft.
+431 =dup430|優夏|...Pfft.
+432 =dup430|くるみ|...Pfft.
+433 =dup430|誠|...Pfft.
+434|億彦|Heh, heh...
+435 =dup434|優夏|Heh, heh...
+436 =dup434|くるみ|Heh, heh...
+437 =dup434|誠|Heh, heh...
+438|億彦|Bwahahahahaha!
+439|優夏|A-Ahahahahaha!
+440|くるみ|Hahahahaha! Way to go, Saki-san!
+441|誠|Wahahahahaha!
+442||Everyone bursts out laughing.
+443|沙紀|Wh-What are you all laughing at!? What's so funny!?
+444|億彦|C'mon, Saki-chan... Give us a break already.
+445|優夏|Seriously, that joke's not funny at all!
+446|くるみ|...What are you laughing for, then, Yuka-san?
+447|優夏|Oh, I'm not laughing at the joke—I'm laughing at how spectacularly it bombed!
+448|沙紀|Grr...
+449|億彦|Haruka-chan's a clone? Seriously? Did I nap through to the 22nd century or something?
+450|優夏|Nope! Still the 21st century, Teach!
+451|億彦|Thank you, Kawashima-kun. Right, we're living in good old 2019, last I checked. I dunno about you, but I haven't seen any clones around lately.
+452|億彦|It's hardly even been 20 years since Dolly the Sheep was born, and you're saying human clones are living right under our noses?
+453 =dup438|億彦|Bwahahahahaha!
+454|沙紀|Grr, ghk...
+455|誠|...Wait!
+456|億彦|Ahahahahahaha!
+457|優夏|Hahahahahaha!
+458|誠|H-Hey, guys, hold on...
+459|沙紀|I'll be on my way!
+460||Laughter still booming behind her, Asakura-san storms out of the lodge and slams the door.
+461|億彦|The hell's her problem? Talk about a buzzkill.
+462|優夏|Saki's always been like that. Put her up against the wall, and she'll come out with the most out-of-pocket stuff.
+463|くるみ|But still, a clone? Where was she even going with that?
+464|億彦|Looks like someone's gotta work on their humor.
+465||Everyone nods in agreement. Of course, I'm among them.
+466|遙|...H-Hahaha, yeah.
+467||Even Haruka's smiling, despite her having been the target of the outburst to begin with.
+468|優夏|Sorry about that, Haruka. Don't take it personally. It's just always been a bad habit of Saki's.
+469|遙|N-No, don't worry. I don't mind.
+470|優夏|I'll make sure she says sorry next time she's here. She just got caught up in the heat of the moment, but I promise you, she's got a good heart.
+471|遙|Yes, I know she does.
+472 =dup33|誠|Huh?
+473||The conversation is interrupted by six chirps from the clock's cuckoo.
+474|億彦|Yikes, didn't realize it was this late. What'll we do about dinner tonight, Yuka-chan?
+475|優夏|Well, let's see. We've been eating at Lunabeach since the day we got here, so how about we cook here for a change?
+476|遙|I'll cook.
+477||Haruka chimes in without missing a beat.
+478||Nice.
+479|くるみ|Oh, Kurumi'll help too! ♪
+480||Even nicer.
+481|億彦|We'll leave the cooking to you two, then. In the meantime, Makoto, Yuka-chan, and me can do a little cleaning up. We haven't done any since we got here.
+482|優夏|Oh yeah. That's true.
+483||Perfect positioning. An ideal formation.
+484|億彦|All right, let's get sta—
+485|いづみ|Hello all!
+486|億彦|H-Huh?
+487||Just as we're about to get to work, Izumi-san's voice rings throughout the lodge.
+488|いづみ|I came over thinking I'd cook here today. I even closed the shop early! ♪
+489||...In the end, we end up letting her take care of everything yet again.
+490|誠|Y-Yeah!?
+491||As I doze off on my bed after dinner, I'm startled wide awake by a sudden knock at the door.
+492|いづみ|Makoto-kun, it's me.
+493|誠|Izumi-san?
+494|いづみ|Pardon me.
+495||The door opens, and the owner of the gentle voice on the other side glides in.
+496|誠|Wh-What's up?
+497|いづみ|I just wanted to talk.
+498||Izumi-san smiles and sits down next to me on the bed.
+499|いづみ|Yuka-chan told me what happened.
+500|誠|Huh? What do you mean?
+501|いづみ|You know, the argument earlier this evening.
+502|誠|Oh, you mean what happened with Asakura-san?
+503|いづみ|Yes.
+504||Izumi-san answers practically sighing, keeping her gaze fixed on me.
+505|誠|But everyone knew better than to take her seriously. We're not kids.
+506|いづみ|I suppose...
+507|誠|Seriously though, what the hell was she thinking? Blurting complete nonsense out in desperation wasn't gonna get her anywhere.
+508||I start to chuckle, but...
+509 =dup39|いづみ|...
+510||Her eyes are dead serious.
+511 =dup493|誠|Izumi-san?
+512 =dup39|いづみ|...
+513|誠|Hey, what's wrong?
+514|いづみ|Makoto-kun...
+515|誠|Y-Yeah?
+516||My heart skips a beat as our eyes meet. Gone is the nurturing gaze of the regular Izumi-san, instead replaced with the probing eyes of a doctor or scientist.
+517|いづみ|It's easier to clone someone than you think.
+518 =dup33|誠|Huh?
+519|いづみ|Cases of human cloning absolutely exist as of present day.
+520|誠|Wh-What are you talking about? Don't tell me you took her seriously?
+521||I feel a pounding in my chest.
+522||And it's not because Izumi-san's sitting next to me. It's an uneasy feeling, like a premonition something terrible's about to happen.
+523|いづみ|...I'm sorry, I know that might be hard to wrap your head around. Let me start from the beginning.
+524||From there, Izumi-san began her frankly unbelievable explanation.
+525||First, she told me that her father is Shigezo Morino, an authority in the field of genetic engineering.
+526||And according to him, the theories behind cloning technology have existed for decades.
+527||We all know Dolly the Sheep as the first mammal to be cloned.
+528||And how afterward, they succeeded in cloning primates as well.
+529||But supposedly, this process could be applied exactly as is to us homo sapiens; in other words, human cloning.
+530||Which is to say that the technology has been there for a long time. The only thing holding clones back from being mass-produced and running rampant are ethical concerns.
+531|誠|Y-You can't be serious...
+532|いづみ|Cloning technology has existed since World War II. There's even a theory that Adolf Hitler's suicide was actually staged by a clone, and the original escaped to South America.
+533 =dup39|誠|...
+534|いづみ|This is all purely based on what my father told me, but there's one more thing that lends even more credibility to the existence of clones.
+535|誠|What's that?
+536|いづみ|Nine years ago, a renowned scientist was put on trial, sentenced to death, and executed within mere days.
+537|誠|...Oh, I remember hearing about that. Wasn't he manufacturing some super deadly poison?
+538||Even as an elementary schooler at the time, it was still pretty shocking.
+539||A Nobel Prize contender was reported to have created a poison that could kill instantly with just a few milligrams consumed.
+540||There were even stories in tabloids about his selling it to some new religious cult. It really spooked me back then.
+541||I remember they called it the “Trial by Poison”.
+542|いづみ|Well, the truth is, he didn't make any poison...
+543|誠|He didn't? Then what did he...%N%T030%T030Wait! Surely not, right!?
+544||The very same fear I felt as a kid rushes down my spine.
+545|いづみ|Right. What that scientist made...
+546|いづみ|...was a clone.
+547 =dup262|誠|...!
+548||I feel dazed in shock, but I have to keep listening.
+549|いづみ|The scientist in question was an authority on genetic engineering on par with my father. Specifically, he specialized in cloning technology.
+550|いづみ|He had long been advocating for the necessity of cloning technology in preparation for food shortages in the future... but one day, tragedy struck him.
+551|誠|Tragedy...?
+552|いづみ|His son died in an accident.
+553|誠|What!?
+554|いづみ|Yes. He was overcome with grief, of course.
+555|いづみ|And in his sorrow, he let himself go. His hair turned white, his body wasted away, and everyone who saw him worried he wanted to join his son in the afterlife. However...
+556 =dup39|誠|...
+557|いづみ|About a year after the accident, my father saw him walking around town holding a little boy.
+558|いづみ|When they got talking, the man excitedly began bragging about ‘his child’. He looked like a new man compared to the one who had been wasting away a year prior.
+559|いづみ|My father was suspicious. He knew something was wrong. The man's wife had passed away years before, and he wasn't the type to remarry...
+560|誠|Y-You mean...
+561 =dup39|いづみ|...
+562||Izumi-san quietly nods.
+563||...I don't believe it.
+564||I don't want to believe it.
+565||I don't want to say it.
+566||But if this is all for real...
+567||Then that means...
+568|誠|The boy was a clone...
+569|いづみ|That's the natural conclusion. And soon enough, he was put on trial and executed because his ‘secret’ got out.
+570 =dup39|誠|...
+571|いづみ|It wasn't a trial by poison, but by clone.
+572|誠|A clone trial...
+573|いづみ|Makoto-kun, just remember this: it's more than possible to clone a human being with the technology that exists today.
+574|いづみ|From a purely technical standpoint, it wouldn't be surprising for any random stranger you meet on the street to be a clone. The issue isn't the technology, but purely ethical concerns.
+575 =dup39|誠|...
+576||I'm speechless.
+577||No, I'm beyond speechless.
+578 =dup39|いづみ|...
+579||Izumi-san gently caresses my cheek with her warm hand.
+580|誠|Do the others know this...?
+581|いづみ|No, not Okuhiko-kun, Yuka-chan, or Kurumi. And of course, I haven't said a word to Haruka-chan, either.
+582|いづみ|But knowing you're the closest of us to her, I figured you need to know in case it ever comes up again.
+583 =dup208|誠|I see...
+584||In case it ever comes up again...
+585||I need to know, huh?
+586|いづみ|Well, I should be going...
+587|誠|Oh, right. Hey, Izumi-san...
+588|いづみ|Yes?
+589|誠|Thank you.
+590|誠|Whew...
+591||I walk Izumi-san and Kurumi back to Lunabeach, then head back to the lodge myself.
+592||“It's more than possible to clone a human being with the technology that exists today.”
+593||“The issue isn't the technology, but purely ethical concerns.”
+594||“But knowing you're the closest of us to her...”
+595|誠|What the hell is all this...?
+596||“Haruka is a clone”. I figured it was no more than Asakura-san's ridiculous nonsense.
+597||At the time, none of us gave it a second thought. We all laughed our heads off at it.
+598||Okuhiko laughed, Yuka and Kurumi did, and I did too.
+599||Even Haruka...%T030 laughed.
+600||But...
+601||“I figured you need to know in case it ever comes up again.”
+602||...Don't scare me like that, Izumi-san.
+603|誠|Haah...
+604||Each sigh comes out deeper than the last... Why am I so hung up on this, anyway? Am I just tired?
+605 =dup210|？？|Makopii!
+606|誠|...Hm?
+607||A voice from right in front of me.
+608|？？|Hey, over here!
+609|誠|...Oh, it's just you.
+610|億彦|The hell do you mean, ‘just’ me!?
+611||Since I was gazing up at the sky, lost in thought, I hadn't even noticed Okuhiko walking toward me from the direction of the lodge.
+612|誠|Where are you off to? Shopping?
+613|億彦|Something like that, yeah. Oh, I know—wanna come? Got a feeling you'll like what I have to show you.
+614|誠|...Knowing you, you probably wanna check out some run-down old cabaret or a shady thrift store.
+615|億彦|Hey, I'm not taking you if you're gonna be a jerk about it.
+616|誠|Fine, fine. I'll come.
+617||And so, the two of us set off back the way I came.
+618||Okuhiko Iida; the heir to the Iida Financial Group. I'd heard all sorts of rumors about him on campus, but...
+619||Actually hanging out with him, he's a surprisingly decent guy—basically the total opposite of the stuck-up rich kid you might expect him to be.
+620||Although, I'm sure those perverted tendencies of his'll get him into trouble sooner or later...
+621|誠|What's Kawashima-san up to?
+622|億彦|Got drunk and fell asleep. I tell ya, not a shred of feminine charm in that broad.
+623||Must be pretty damn bad if you're saying that...
+624|誠|What about Haruka?
+625|億彦|She was reading in her room when I left. I thought about inviting her along, but I couldn't leave Yuka-chan snoring away by herself, so I asked her to watch the place.
+626|誠|Oh, makes sense.
+627|億彦|Boy, am I jealous of you or what?
+628|誠|Th-The hell are you talking about?
+629|億彦|Haruka-chan, duh!
+630||There's that playboy personality taking over.
+631|億彦|She's totally head over heels for you, dude. Heck, I bet that's why she was so eager to cook dinner tonight—she wanted her future husband to taste her cooking firsthand!
+632|億彦|She looked real disappointed when Izumi-san showed up, actually.
+633|誠|Th-That doesn't mean...
+634|億彦|Sure it does. Man, I give up. When you get shown up this hard, it's embarrassing to watch.
+635|誠|...Whatever, idiot.
+636|億彦|Well, here we are.
+637 =dup33|誠|Huh?
+638||A sky full of stars. Twinkling lights stretching above and below.
+639||It feels like we're at the edge of the Earth you'd hear about in heliocentric theory.
+640|億彦|Amazing, right?
+641|誠|Y-Yeah.
+642||It's the observation deck at the tip of the cape—Viewpoint Park.
+643|億彦|I came across this spot while we were out exploring the island the day we got here, and gorgeous as it was then, I figured it'd be even better at night. Guess I was right.
+644|誠|Wow...
+645||Sheer wonder steals my breath away.
+646||Stars of all shapes and sizes put on a show. At the forefront, the protagonist and star of the troupe, shining bright.
+647||Twinkling beside it is the heroine princess, and the red-tinged close friend who's inseparable from the hero.
+648||The blue-glow below is the protagonist's greatest rival—a superb veteran actor that ties the whole production together.
+649||And this other star is full of mischief, a talented child actor making everyone laugh...
+650|億彦|Hey.
+651 =dup33|誠|Huh?
+652||Okuhiko snaps me back to reality.
+653|億彦|You should bring Haruka-chan here.
+654|誠|What?
+655|億彦|I'll be reading in my room tomorrow night, and Yuka-chan'll be blackout drunk, of course... so invite her here.
+656|誠|Wh-Why?
+657|億彦|Whaddaya mean, ‘why’? You know how happy she'll be? Even a ‘romance newbie’ like you might be able to go all the way!
+658|誠|L-Look...
+659|億彦|Relax, dude—that was a joke. But y'know, it can't hurt to do things that'll make the other person happy.
+660|誠|You've got a point, yeah...
+661||“Doing things that'll make the other person happy”, huh?
+662||Whether in love or friendship, those words always ring true. If everyone had that kind of consideration, the world would be a much happier place.
+663 =dup600||But...
+664|億彦|Hmm?
+665 =dup39|誠|...
+666|億彦|Hey, Makoto, what's up? I've seen cheerier people at funerals.
+667|誠|Huh? Oh, it's nothing...
+668|億彦|It's gotta be something—your face is all pale, too.
+669|誠|...How can you tell with how dark it is?
+670|億彦|Intuition.
+671||...Your intuition's right on the money.
+672|億彦|That thing earlier still bothering you?
+673|誠|I'd be lying if I said it wasn't.
+674|億彦|No need to wear yourself down over it. It was just a spoiled rich girl lashing out.
+675|誠|...Yeah, you're right.
+676||“What do you want? Stay the hell away from me...”
+677||“I don't want anything to do with you, you damn clone!”
+678||Clone...
+679|誠|Hey, Okuhiko... Can you just hear me out for a second?
+680|億彦|Oh? Looking for love advice?
+681 =dup39|誠|...
+682|億彦|...Something a little more serious, huh?
+683|誠|Yeah.
+684|億彦|Shoot. I'll help with whatever I can.
+685||With that, I launch into a recount of everything Izumi-san told me.
+686||How cloning humans is more than possible. How the Trial by Poison nine years ago was a front, and...
+687|誠|...Which means it's not technically impossible that Haruka's a clone.
+688 =dup39|億彦|...
+689||He listens in earnest. Gotta say, I'm grateful for that.
+690|億彦|All right, I think I've got the gist of it. There are two things I think are a little dubious.
+691|誠|Two?
+692|億彦|First, suppose Haruka-chan really is a clone... How would Saki-chan know that?
+693|億彦|She's just a student at... uh, it was K University, right? It's not like any of this stuff you just told me is public knowledge, so how would she know?
+694 =dup39|誠|...
+695|億彦|And second, HOW exactly could Haruka be a clone? Not like I've asked her myself, but from all I know, her folks sound like your run-of-the-mill middle-class family.
+696|億彦|Think about how much fuss there was over Dolly the Sheep all those years ago. Even if it's technically possible, creating a human clone would need enormous funds and a serious reason.
+697|億彦|Money the Iidas or Asakuras might have, but I can't imagine where her family would be getting it from.
+698|誠|Yeah, fair point...
+699|億彦|...Thus, I conclude that all this clone business is just a spoiled rich girl throwing a fit. Case closed.
+700||Finished with his rebuttal, Okuhiko takes a cigarette out of his pocket and lights it.
+701|誠|...Wait, you smoke?
+702|億彦|Yeah. Even got this nifty little portable ashtray, see?
+703|誠|I'd hope you would if you're smoking out here...
+704|億彦|A man's gotta have manners, y'know.
+705||With a long exhale, he puffs whisps out into the night air.
+706|億彦|Wait a second...
+707 =dup286|誠|Hm?
+708|億彦|Y'know, this reminds me... Apparently there's a surefire way to tell if something's a clone or not.
+709 =dup654|誠|What?
+710|億彦|Yeah. If I remember right, one of the researchers that cloned Dolly did a paper on it.
+711|誠|What did it say?
+712|億彦|Cloning is a special technique. There's more to it than just following a manual to remove the egg cell's nucleus and transplant another cell's nucleus.
+713|億彦|To maintain its state and process, they need to use huge quantities of all sorts of chemicals.
+714 =dup208|誠|I see...
+715|億彦|And... yeah, I'm pretty sure just one of those chemicals has a special property.
+716|誠|What property?
+717|億彦|It reacts to cigarette smoke.
+718|誠|Cigarette smoke...?
+719|億彦|More specifically, it reacts to a substance in the smoke and causes discoloration—and this chemical can end up being absorbed into cells and the fetus during the cloning process.
+720|億彦|Plus, it's hard to break down and excrete from the human body, so it stays in the clone's body indefinitely.
+721|誠|...So what happens when a clone inhales cigarette smoke?
+722|億彦|It turns black.
+723|誠|...What does?
+724|億彦|Their fingernails.
+725|誠|Their fingernails...
+726|億彦|Not that I've read the paper myself, though—I just remember seeing something about it in some tabloid I was reading, so I don't know if it's 100％ true.
+727 =dup39|誠|...
+728||When clones inhale cigarette smoke, their fingernails turn black...
+729||Haruka...
+730|億彦|...You know why I'm telling you this?
+731 =dup33|誠|Huh?
+732||His abrupt question leaves me at a loss for words.
+733|億彦|Under no circumstances should you ever let Haruka-chan inhale cigarette smoke.
+734|誠|Why not...?
+735|億彦|Because we don't know what'll happen...
+736|誠|What'll happen?
+737|億彦|Look, it gets a bit complicated from here, so I won't explain, but do NOT let Haruka-chan inhale cigarette smoke. Whether there was any truth to that story or not, nothing good will come of it.
+738||There's ironclad seriousness in Okuhiko's voice.
+739||I gulp.
+740|億彦|It can't hurt to do things that'll make the other person happy, but it's equally important to not do anything that'll make 'em uncomfortable.
+741|億彦|That goes for both romance and friendship, so don't you go forgetting it on me, Makopii!
+742|誠|S-Sure thing...
+743||Do things that'll make the other person happy...
+744||Don't do anything that'll make them uncomfortable...
+745||I repeat both of those phrases a couple times in my head.
+746|億彦|We should get going soon enough.
+747||Saying that, Okuhiko crushes his cigarette in the portable ashtray and gets to his feet.
+748|誠|Hey, Okuhiko.
+749|億彦|Yeah?
+750|誠|Thanks, man.
+751|億彦|Don't mention it.

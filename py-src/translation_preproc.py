@@ -24,6 +24,7 @@ STATE_JP = 1
 STATE_TRANSLATED_EN = 2
 STATE_TRANSLATED_CN = 3
 STATE_TRANSLATED_RU = 4
+STATE_TRANSLATED_ES = 5
 
 class TlBucket:
   def __init__(self):
@@ -31,6 +32,7 @@ class TlBucket:
     self.en = None
     self.cn = None
     self.ru = None
+    self.es = None
 
 control_tip_pattern = re.compile(r"(?:%TS([0-9]{3}))")
 
@@ -94,10 +96,60 @@ def loadTlBuckets(lines):
       current_tl_bucket.ru = line
       if line.strip() == "":
         eprint("RU line was empty! (jp)'{}'".format(current_tl_bucket.jp))
-      # we have all lines, start looking for a JP line again
+      # 5th line (ES) is optional
+      state = STATE_TRANSLATED_ES
+
+    elif state == STATE_TRANSLATED_ES:
+      if line.strip() == "":
+        state = STATE_JP
+        continue
+      current_tl_bucket.es = line
       state = STATE_JP
   #/for
   return tl_buckets
+
+# --- Ajuste de línea para el español (la ISO inglesa v0.3 usa texto con %N ya insertados) ---
+ES_WRAP_PX = int(os.environ.get("ES_WRAP_PX", "420"))
+_es_meta = None
+def _es_char_w(ch):
+  global _es_meta
+  if _es_meta is None:
+    _es_meta = {}
+    mp = os.path.dirname(__file__) + "/../text/font/es-glyph-widths.txt"
+    if os.path.exists(mp):
+      for ln in open(mp, encoding="utf-8").read().split("\n")[4:]:
+        m = re.match(r"\s*(\d+): (\d+):(\d+)", ln)
+        if m: _es_meta[int(m[1])] = int(m[3]) - int(m[2]) + 1
+  if ch == " ": return 4  # medido en el juego: espacio 4, letra ancho + 2
+  try:
+    idx = r11._init_r11_charset("es")[1][ch][0]
+    return _es_meta.get(idx, 16) + 2
+  except KeyError:
+    return 18
+
+def es_wrap(line: str, speaker: str = "") -> str:
+  # el nombre de quien habla va en su propia placa: no ocupa sitio en la linea
+  if speaker and line.startswith(speaker):
+    return speaker + es_wrap(line[len(speaker):])
+  out = []; cur = 0; last_space = None  # index in out of last breakable space
+  i = 0
+  while i < len(line):
+    ch = line[i]
+    if ch == "%":
+      seq = r11.handle_control_sequence(line, i)
+      tok = "%" + seq; out.append(tok); i += len(tok)
+      if seq in ("N", "P", "O"):
+        cur = 0; last_space = None
+      continue
+    w = _es_char_w(ch)
+    if ch == " ":
+      last_space = len(out)
+    out.append(ch); cur += w; i += 1
+    if cur > ES_WRAP_PX and last_space is not None:
+      out[last_space] = "%N"
+      cur = sum(_es_char_w(c) for c in out[last_space+1:] if not c.startswith("%"))
+      last_space = None
+  return "".join(out)
 
 def prepareTlLines(tl_buckets, tl_suffix, game, current_filename, jp_mac_chapter_lines = None) -> bytes:
   out_lines_of_bytes_tl = []
@@ -113,6 +165,9 @@ def prepareTlLines(tl_buckets, tl_suffix, game, current_filename, jp_mac_chapter
     en_line = tlb.en
     cn_line = tlb.cn
     ru_line = tlb.ru
+    es_line = tlb.es
+    if tl_suffix == "es" and (not es_line or es_line.strip() == "ES PLACEHOLDER"):
+      es_line = en_line  # sin traducir todavía -> se muestra el inglés
 
     jp_line = r11.clean_translation_enc_issues(jp_line)
     if jp_true_lines:
@@ -123,7 +178,7 @@ def prepareTlLines(tl_buckets, tl_suffix, game, current_filename, jp_mac_chapter
 
     jp_tips = detectTips(jp_line)
 
-    if (tl_suffix == "en" and not en_line) or (tl_suffix == "ru" and not ru_line) or (tl_suffix == "cn" and not cn_line):
+    if (tl_suffix == "en" and not en_line) or (tl_suffix == "ru" and not ru_line) or (tl_suffix == "es" and not es_line) or (tl_suffix == "cn" and not cn_line):
       # output original if there's no TL
       out_lines_of_bytes_tl.append(r11.str_to_r11_bytes(jp_line, tl_suffix, exception_on_unknown=True) + b"\n")
       continue
@@ -148,11 +203,11 @@ def prepareTlLines(tl_buckets, tl_suffix, game, current_filename, jp_mac_chapter
     leading_bracket = jp_leading_bracket
     trailing_bracket = jp_trailing_bracket
 
-    if tl_suffix in ("en", "ru"):
-      if tl_suffix == "en":
+    if tl_suffix in ("en", "ru", "es"):
+      if tl_suffix in ("en", "es"):
         if leading_bracket: leading_bracket = "“" if leading_bracket in "「『" else "(" if leading_bracket == "（" else ""
         if trailing_bracket: trailing_bracket = "”" if trailing_bracket in "」』" else ")" if trailing_bracket == "）" else ""
-        tl_line = en_line
+        tl_line = es_line if tl_suffix == "es" else en_line
       elif tl_suffix == "ru":
         if leading_bracket: leading_bracket = "《" if leading_bracket in "「『" else "(" if leading_bracket == "（" else ""
         if trailing_bracket: trailing_bracket = "》" if trailing_bracket in "」』" else ")" if trailing_bracket == "）" else ""
@@ -231,6 +286,8 @@ def prepareTlLines(tl_buckets, tl_suffix, game, current_filename, jp_mac_chapter
         page_buf = 0
 
     export_translated_line = leading_control + export_translated_line + trailing_control
+    if tl_suffix == "es":
+      export_translated_line = es_wrap(export_translated_line, translated_speaker)
 
     out_lines_of_bytes_tl.append(r11.str_to_r11_bytes(export_translated_line, lang=tl_suffix, exception_on_unknown=True) + b"\n")
   # end of for i, tlb in enumerate(tl_buckets):
@@ -243,7 +300,7 @@ def main():
             " Also appends names, changes the encoding to sjis and replaces unsupported characters.")
   parser.add_argument('--input', '-i', required=True, help='input file')
   parser.add_argument('--output', '-o', required=True, help='output file')
-  parser.add_argument('--tl', '-t', required=True, help="what translation to use. Provide 'en', 'cn', or 'ru'", choices=['en', 'cn', 'ru'])
+  parser.add_argument('--tl', '-t', required=True, help="what translation to use. Provide 'en', 'cn', or 'ru'", choices=['en', 'cn', 'ru', 'es'])
   parser.add_argument('--game', '-g', required=True, help="what game to translate for. Provide 'e17', 'n7', or 'r11'", choices=['e17', 'n7', 'r11'])
   parser.add_argument('--onlytl', action='store_true', help="If specified, will only output translated lines and nothing else.")
 

@@ -1,0 +1,101 @@
+# SPOOL: 100 bloques sin traduccion global (de 110)
+0|Her dazzling, marble-like white skin makes it clear that she's been well bred, as expected...
+1|Hmmmmm...
+2|I just stand there, admiring her for a while. I wonder if I should say something.
+3|Pass by silently.
+4|Praise her dazzling body?
+5|Spontaneously introduce myself.
+6|Just when I decide to pass by silently...
+7|Just when I'm thinking about how I should praise her dazzling body...
+8|Hey, don't look at me like that!
+10|I can't think of a comeback...
+11|You can't do that kind of thing to a girl!
+12|Gah!!
+13|Why does Saki know that?
+14|No, wait, does she really think I was looking at her like a pervert?
+15|I am struck speechless by her embarrassing accusation...
+16|Well, if you want to stare, then I don't really care...
+17|Dammit, she's so full of herself.
+18|She's so obscene...
+19|I leave her without a retort, and quickly head for the stand.
+20|When I reach the stand, I look back once, but Saki has already disappeared from the deck chair...
+23|What the hell? Don't just drop the honorifics with me. You're talking way too familiar with me!
+24|Well, it's not like I care...
+25|Anyway, I realized that I haven't really introduced myself to you!
+26|You don't really need to do that!
+27|It's fine, just listen!
+28|My name is Makoto Ishihara, 20 years old, and my type is...
+29|I told you, I'm fine!
+30|I thought I told you not to talk to me until I say so!
+34|So, what's your type, then!?
+35|No, never mind.
+36|You've already started talking, so finish what you were saying, dammit!
+37|She's quite a domineering woman, but I'm starting to find her sassy attitude alluring.
+38|Plus, I have to admit she's incredibly beautiful (in other words, she's hot).
+39|This isn't bad at all...
+40|Why the hell are you smirking!? Don't tell me it's some crap like ‘love at first sight’!?
+41|“However, she's quite self-conscious.” I barely manage to stop myself from saying this out loud...
+42|That's a secret.
+43|Would you like me to get you a drink?
+44|For now, I've got to make an excuse to get out of this awkward situation.
+45|All right, please get me a ginger ale.
+47|With that cheerful reply, I go to the stand...
+48|... But unfortunately, they're sold out of ginger ale.
+50|Go back and ask her.
+51|Just get some beer.
+52|It seems they don't have ginger ale.
+53|What the hell!? If they didn't have any, then it would have been fine if you just bought something else! Geez, this is something a kid could do!
+54|You self-centered... I was just trying be nice...
+55|Well, I might as well ask her now that I'm here.
+56|Then will you be fine with beer?
+57|I'll be fine with anything!
+58|She's so bitchy...
+59|They're all out, so is beer okay?
+60|Don't say that when you've already bought it!
+62|While the two of us drink beer, I strike up a conversation.
+63|By the way, Saki, do you prefer strong alcohol?
+64|Well, I like normal.
+65|How much is normal?
+66|Normal is normal.
+67|So how much?
+68|You're so damn persistent! If I say normal, I mean normal!
+70|We never seem to be able to get a pleasant conversation rolling.
+71|I'll try changing the topic.
+72|So why did you come to this island in the boonies all alone?
+73|I'm just summering!
+74|You're ‘summering’ even though it's still April?
+75|It's fine, isn't it!? Why the hell are you just asking me questions!?
+77|So, is anything going on between you and Yuka?
+79|I'm asking if something's going on between you two.
+80|I don't think I can decide that when we've only just met...
+81|Nevertheless, you two seem to be on pretty good terms, no?
+82|Saki's certainly right.
+83|I think so too.
+84|I don't think anything's going on yet.
+85|What do you mean, ‘yet’!? So are you gonna do something about that later?
+86|N-Not to my knowledge, no...
+87|I can't help but stutter.
+88|That's kind of suspicious... I'll just ask Yuka later.
+89|Hey, hey, I said there's nothing going on!
+90|Don't go asking unnecessary things!!
+91|I'm joking. There's no way I'd ask something like that.
+92|But you're not annoyed with her?
+93|What's with this girl...
+94|Why's she so concerned about Yuka?
+95|Well, I guess Yuka's okay.
+96|But I think you're pretty good yourself.
+97|Oh, is that so? I didn't think you'd be the kind of person who'd say things like that.
+98|Well, all guys tend to say such trite compliments anyway.
+99|She says that, but considering how much she's blushing, it probably made her happy.
+101|See you.
+102|... Saki flashes me a smile before diving into the pool.
+103|She left me alone...
+105|I already drank all the beer in the cup.
+106|Guess I should I get another one.
+107|I head back towards the stand to get more beer.
+110|Huh? Well, if it isn't Makoto.
+111|Oh... Yuka.
+112|Anyway, are you thirsty? It's on me.
+113|Oh! Looks like I got lucky! Thank you very much!
+114|Well then, just wait in that deck chair, and I'll get one for you.
+115|Okay♪

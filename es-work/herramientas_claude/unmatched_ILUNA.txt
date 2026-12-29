@@ -1,0 +1,278 @@
+# ILUNA: 277 bloques sin traduccion global (de 349)
+3|Hmm? What's wrong, Kurumi?
+4|Kurumi was going to go to Princess Beach to watch some crab sumo, so she thought she could go with you up until she got there...
+7|So, where are you going, Onii-chan?
+8|To Lunabeach... I thought I'd try my hand at being Izumi-san's assistant...
+9|Hmm... you're going to see Onee-chan then...
+10|She looks like she wants to say something.
+11|Do you want to go with me?
+12|Is there something you want to say?
+13|Do you want to go to Lunabeach too?
+14|Huh? But... Kurumi wants to watch the crab sumo...
+15|The crabs won't go extinct today, right?
+17|What I'm saying that is that you could see it whenever, like tomorrow or the day after tomorrow, right?
+18|Oh, that's what you mean... But Kurumi wants to see the crab sumo today, no matter what...
+19|Then I guess that's a ‘no’...
+20|But couldn't you do the same, Onii-chan?
+22|Onee-chan won't go extinct today, right?
+24|You also can help Onee-chan whenever, right? Like tomorrow, or the day after that...
+25|Ah... well, that's true, but...
+26|Then go to Princess Beach with Kurumi today!
+27|Hmm... Crab sumo, huh...
+28|Well, that does sound kinda fun...
+29|But I've already decided to go to Lunabeach.
+30|However, I decide that when I'm done with that... I'll go see the crab sumo next time.
+31|I'm sorry Kurumi, but I've already decided to go to Lunabeach today.
+32|I'll see the crab sumo next time... okay?
+33|Next time, huh...
+34|Kurumi slumps her shoulders.
+35|But she soon seems to pull herself together...
+36|All right, got it. Then be sure to come next time, okay?
+37|... and replies cheerfully.
+39|Well then, see you later, Onii-chan.
+41|Do you want to say something?
+42|Not really... there's nothing in particular Kurumi wants to say.
+43|I don't know why, but Kurumi seems to be getting angry right now...
+44|Why are you angry?
+45|Kurumi's not angry!
+46|Hmm... all right, then...
+51|Hey! How is it ‘all right’!? Kurumi's angry!
+52|So you were mad after all, weren't you...
+53|There's no way Kurumi's mad!
+54|Hey, hey... which is it?
+55|Whatever! Onii-chan, you, you...
+57|Even though Kurumi thought she'd take the the trouble of trying to invite you to the crab sumo!
+58|‘Trouble’... how is saying the words, ‘Onii-chan, wanna go watch crab sumo with me?’ trouble?
+59|Waaaaah...
+60|Onii-chan, you idiot!
+61|Kurumi shouts this and runs off...
+62|(Damn it... what's up with Kurumi...?)
+63|I can't understand Kurumi's indignant behavior at all...
+70|An employee...
+71|Huh? Would that be too bothersome?
+72|No, I'm really grateful that you're offering to help, but...
+73|Um... we're not accepting part-time workers right now.
+74|Ha ha ha... I didn't come here for a job.
+75|I'm just volunteering, that's all...
+79|Anything you ask me to do.
+80|Well then... Let's see...
+81|... I know. First... could you wash the plates?
+82|Sure thing. Leave it to me to get any job done!
+83|When that's done, can you clean the shop's windows for me?
+85|Then when that's done, mop the floor, then when it's dry, wax it...
+86|Y-Yeah, that's fine.
+87|After that, sweep and clean the front of the shop for me...
+88|Next, refill the sugar and fresh cream on the tables...
+89|While you're at it, the lightbulbs on the second floor are dead, so I'd like it if you could replace those...
+91|Oh! And finally, I need you to go shopping with me!
+93|Makoto-kun, you've heard about today's barbecue, right?
+94|Barbecue?
+95|You haven't heard? Everyone's gathering here today at 5:00.
+96|Ah... I see, that's what Yuka was talking about...
+97|... Does that mean that we're going to have a barbecue here at 5:00?
+98|There's no way we can do it here, so... we're having it on Princess Beach.
+100|That's why I have a lot of preparations I need to make beforehand...
+101|I see now.
+102|But because the car isn't working, I don't think I can carry all the groceries back here on my own.
+103|Oh ho.
+104|So when I'm going shopping, I would like you to come with me, Makoto-kun.
+105|O-Oh...
+106|Am I asking too much of you?
+107|Not at all!
+108|Maybe a little.
+109|That much? It'll be a piece of cake! It's no problem at all!!
+110|I'm bluffing.
+111|I already told her I'd help with whatever she wanted me to, so there's no way I can back down now.
+112|A man's word is his honor.
+113|Really? You're a lifesaver〜♪
+115|That smile is all I need to get bursting with energy.
+116|I'll get to work right away!
+117|It does seem a bit too much... maybe...
+118|I-Is that so... No matter what the circumstances may be... huh...
+125|It's no problem at all! This much will be a piece of cake!
+126|That's too little! It's simple! It'll be easy! Please leave it to me!
+129|That smile fills me with a dreaded sense of impending doom...
+130|Have I... been trapped...?
+131|There's eight chores which have to be done.
+132|I have to wash the plates, clean the windows, mop the floor, wax it, sweep and clean the front of the shop, refill the sugar and fresh cream, change the light bulbs, and go shopping for the barbecue.
+133|Well, I've already finished washing the plates.
+134|Right now, I'm wiping the windows outside of the shop.
+135|*Wipe wipe wipe wipe wipe...*
+136|The windows are facing the ocean, which means they aren't filthy because of dirt.
+137|Rather, there's salt stuck to them. The grains of sand are now sticking to the windows due to the adhesion effect, as stiff and as hard as rocks.
+138|At this rate, it seems it'll probably take half a day just to polish the windows.
+139|Even it's too late, I'm regretting forcing myself to undertake such a Herculean task.
+140|And... Just then...
+141|—An earthquake hits.
+142|It feels stronger than the one on the 1st...
+144|Izumi-san...
+145|I anxiously burst inside Lunabeach.
+146|Are you all right, Izumi-san!?
+147|By the time I say that, the tremors have already calmed down.
+148|Yes... I'm all right. But...
+150|Were those the ones that I washed and placed in the strainer earlier?
+152|It seems that all the time and effort I put into carefully washing them has gone to waste...
+153|No, wait... in the first place, if I hadn't washed them and just piled them up in the sink, then they probably wouldn't have broken like this.
+155|I apologize.
+156|‘Sorry’? ... Makoto-kun, it's not like you caused the earthquake to happen, right?
+157|It's not your fault...
+158|Izumi-san smiles gently at me.
+159|I feel a little better now.
+160|But this is really annoying... There's a lot of earthquakes at this place...
+161|Whenever an earthquake occurs, we lose more and more tableware...
+162|Half of the reason the manager went shopping in Italy is because of this.
+164|Well, no use in crying over spilled milk, right? Let's hurry and clean it up.
+166|I hold the dustpan as Izumi-san gathers the pieces with the broom.
+167|The tableware and glass have broken into neat shards.
+168|Valuable things are still beautiful even after they've broken, aren't they?
+169|For some reason, that's what I think...
+170|When I've finished seven of my eight assignments, it's a little past 3:30.
+171|I finished window cleaning much earlier than I had expected, thanks to a salt removing detergent Izumi-san lent me.
+172|“A salt removing detergent.”%N
+173|—I never knew until now something like that existed in this world.
+174|This is the same feeling of culture shock I felt in the past when a friend of mine who worked in a screw factory proudly showed me a magazine called “Monthly Toolbox”.
+175|“Necessity is the mother of invention,”
+176|as he would frequently say.
+177|... Huh? ... Or was it something different than that?
+178|Well, anyway, because all the tasks are done, Izumi-san and I are in the shopping district now, buying things.
+179|This is the eighth and final task... to gather everything we need for the barbecue.
+180|We buy meat, vegetables, oil, grilling sauce, and large quantities of canned beer.
+181|Do we really... need to buy so much beer?
+182|I'm worried that I already know what her answer will be when Izumi-san...
+183|Well, Yuka-chan requested it.
+184|... confirms my fear with that answer.
+185|Lunabeach's storehouse already has the other necessary tools, like the iron plate and charcoal.
+186|With this, we've obtained everything that we'll be using for the barbecue.
+187|Well then, shall we head back now?
+188|I say this as I hold several bloated shopping bags in both of my hands.
+190|Oh, this is bad... I forgot something. Wait here a bit, okay?
+191|... Izumi-san heads back into the store to get that something she forgot to buy.
+193|Several minutes later, Izumi-san comes out with a plastic bottle of orange juice.
+196|Yes. I feel she said so earlier.
+197|Well, either way, Kurumi can't drink, so at least the juice won't go to waste.
+198|Oh, that's right... Kurumi's still in high school, right?
+199|Right. After all, high-schoolers can't drink alcohol, even if they want to.
+200|Hmm... Izumi-san... she's very straight-laced.
+205|Ah... now that you mention it, Kurumi was the one who suggested the Test of Courage yesterday.
+207|Occult...
+208|The word suddenly triggers a memory.
+209|“An interesting place”... last night, Kurumi said that, and took me to the shrine.
+210|She was really tenacious about investigating that place. as if she were thinking “I want to confirm the shrine's true nature!”
+211|Izumi-san sure hit the nail on the head when she said that “Kurumi's filled with more curiosity than most people.”
+212|I ought to talk to her about that.
+213|Yesterday, when you all went to the hot springs, Kurumi...
+215|Oh shit!!
+216|Izumi-san was extremely opposed to Kurumi going to the shrine.
+217|If I let it slip that Kurumi went to the shrine, Izumi-san will scold her. I'd be getting her into unnecessary trouble.
+218|... K-Kurumi told me she ‘wanted to have another Test of Courage♪’...
+220|Whew... it seems she bought it...
+221|But... now I remember what I wanted to ask Izumi-san about regarding Kurumi.
+222|Why is it that Izumi-san doesn't want Kurumi to go to the shrine?
+223|Does she seriously believe that story about the Demon of Death?
+224|Is that really the only reason?
+226|There shouldn't be anything wrong with at least asking...
+227|“After this, do you want to go on a Mystery Tour?”
+228|... After Izumi-san finished her story on Moon Beach, Kurumi spoke with a mischievous glint in her eyes.
+229|Izumi-san sure hit the nail on the head when she said “Kurumi's filled with more curiosity than most people.”
+230|At that time, because Izumi-san was extremely against it, it looked like she'd give up her plans...
+231|But... Wait, now I remember what I wanted to ask Izumi-san about regarding Kurumi.
+235|I resolve myself, and decide to ask her.
+239|Izumi-san's expression darkens the the instant I utter those words.
+243|Makoto-kun... Weren't you listening? It's because over there is the Demon of De-
+244|I don't think that's the only reason.
+246|You're not telling me something, right?
+248|Izumi-san's mouth is shut.
+249|It seems I'm not going to make any progress by directly asking.
+250|I'll just have to trick her into confessing...
+251|“I plan to go to the shrine tonight.”
+252|“I know the truth about the Demon of Death.”
+253|Izumi-san... the truth is, I was thinking about trying to go to the shrine tonight.
+254|I'm bluffing, of course.
+255|But with this, I should hopefully be able to pry the real reason out of Izumi-san, who will inevitably try to stop me.
+256|Don't! Don't do it, Makoto-kun! You mustn't do it!
+257|And why is that? I can't agree with you unless you give me a clear reason.
+258|I told you, that's because...
+259|I'll pressure her again.
+260|I'm going... to the shrine.
+262|Of course, I'm bluffing.
+263|This way, I can get her to think that there's no use hiding the information, meaning she'll spill the beans.
+267|—Made up!?
+268|—So that means she created the story about the Demon of Death?!
+270|I reply nonchalantly.
+278|But not here. Shall we move to a different place?
+279|Exactly as planned...
+281|But... why do I feel like such an asshole?
+282|Perhaps I might be just as interested in the shrine as Kurumi is.
+283|Izumi-san stands on the pier, staring out at the golden sea.
+284|She softly runs her hand through her soft hair as a gentle breeze strokes it...
+285|It's clear from her sorrow filled eyes that she's brooding about something...
+286|This is beginning to feel like déjà vu.
+287|I've seen a pair of eyes like that quite recently before, eyes full of secrets kept locked away.
+288|Just then, Izumi-san quietly begins to bequeath me those secrets.
+293|The story about the Demon of Death I told you about on Moon Beach...
+294|That bit was of my own fabrication.
+295|A-A fabrication!?
+296|Yes... But of course, it's not like it was all fake.
+298|But you know what? I thought that alone was insufficient...
+299|Insufficient... what do you mean by that?
+300|I thought that it would be insufficient to keep you all from approaching that shrine.
+301|If the thought of people going missing was all there was to it, then you all surely would have gone to the shrine...
+302|So, using the shrine's name, I added what I thought was a plausible folktale to it.
+303|I didn't care what I did as long as I could emphasize how terrifying the shrine is, even if only a little...
+304|... Well then... what was the reason for you... not wanting us to approach the shrine?
+305|I thought if you all went there, then one day, Kurumi would definitely decide to explore it...
+306|She really is very curious, but even she wouldn't think of pulling a stupid stunt like going to a dangerous place by herself.
+307|In short, if even we didn't approach the shine, then in the end, Kurumi wouldn't go there either...?
+309|So it was all for Kurumi's sake, then...
+310|Honestly, I never ever wanted Kurumi to learn about the shrine's existence...
+311|Kurumi came back earlier than expected from visiting Saki at the clinic...
+312|Since you were already in the middle of your story and couldn't stop there, you had no choice but to tell her as well...
+318|Huh? You're still not finished.
+319|I haven't heard the most important part yet.
+320|You mean why I don't want Kurumi to get near the shrine... right?
+322|Izumi-san runs her hand through her hair again, and sighs deeply.
+323|It seems as if she's steeling herself for something important...
+324|The anticipation causes my heart to pound loudly...
+325|I patiently wait for Izumi-san to begin talking again.
+329|I can't say a word...
+330|I can't even breathe.
+331|(Kurumi... isn't Izumi-san's... sister!?!?!?)
+334|To put it accurately, she was kidnapped...
+335|K-Kidnapped!?
+336|—And just then!
+337|Ah! Finally found you...
+339|K-Kurumi...
+340|Are you two confessing your love during a romantic sunset?
+342|Then that's fine, but... If we don't hurry back, we won't make it in time, right?
+344|For the barbecue!
+345|If we go back now... hmm... We'll be ten minutes late, right?
+347|“4:40 P.M.”—On foot, it's about half an hour from here to Lunabeach...
+348|... Kurumi's right.
+349|W-Well then, shall we run back?
+350|Kurumi'll be fine, but... won't it be rough on Onii-chan?
+351|If he carries that much while running, it's bound to strain him.
+352|Th-That's true. Then... let's use a boat!
+353|Izumi-san has clearly lost her mind...
+354|Huh? What are you saying, Onee-chan?
+355|... W-Well then... what should we do...?
+356|Hee hee hee... Kurumi thought something like this would happen.
+359|Kurumi dramatically points towards the fish market.
+360|In that direction is a black car.
+361|Kurumi honorably prepared this taxi for you to accept.
+362|There are taxis... on this island?
+363|Yeah, but just three of them.
+364|C'mon, hurry! We've got quite some ground to cover!
+365|Kurumi pushes Izumi-san and I forward, and we get into the taxi.
+366|In the end, I never got to hear the rest of Izumi-san's story.
+367|—Kurumi's kidnapping...
+368|—The reason Izumi-san doesn't want Kurumi to go to the shrine...
+369|—And the fact that Kurumi may not be Izumi-san's sister...
+370|Just where is the so-called tangent point between these three stories?
+371|Only Izumi-san knows everything...
+372|Thanks to the taxi, we were able to make it on time to meet everyone.
+373|We meet everyone at 5:00 before deciding who would carry what to Princess Beach.
+374|Everyone smiles cheerfully...
+375|Amongst all of us, Kurumi is the most enthusiastic.
+376|She's clearly looking forward to the barbecue.
+377|Izumi-san has also completely returned to her usual self.
+378|I'm engulfed in this cheerful atmosphere, and before I know it, the issue with Kurumi has been buried in the corners of my mind...

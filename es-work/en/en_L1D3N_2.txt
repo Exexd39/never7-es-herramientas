@@ -1,0 +1,2955 @@
+[1]
+EN: The road to the graveyard appears to be west from here.
+JP: 墓地へと続く道は、ここから西の方角に%N伸びている（らしい）。%K
+
+[2]
+EN: Well, I say “road,” but I doubt you could even call it that.
+JP: （らしい）と言うのは、%Nその道が、道とは呼べぬ道だったからだ。%K%P
+
+[3]
+EN: Up until Kurumi told us of its existence, I thought it was just a part of the thicket.
+JP: くるみにその存在を教えられるまで、そこは周りと同じ、ただの茂みだとばかり思っていた。%K%P
+
+[4]
+EN: Is there really something like a graveyard at the other end of that thing?
+JP: そんな『道』の果てに、本当に墓地なんかあるのだろうか？%K%P
+
+[5]
+EN: If it really does exist, then it's almost certain that it could be a dangerous place.
+JP: あるとすれば、そうとうにヤバい場所であることは確かだろう。%K%P
+
+[6]
+EN: Everyone seemed so enthusiastic and excited about it up until now, but that's all been replaced with nervous anxiety.
+JP: さっきまではあんなに威勢のよかった%Nみんなだったが、この期に及んで、%Nさすがにその表情には緊張の色が浮かんでいた。%K%P
+
+[7]
+EN: Only Kurumi seems to be enthusiastic as she leads the group into the forest.
+JP: しかしくるみだけは相変わらずやる気満々なようで、先頭に立って森の中に入って行ったのも、やはり彼女だった。%K%P
+
+[8]
+EN: Everyone tails closely behind her, as if they were scared of some unknown horror hiding in the bushes.
+JP: みんなは『おいてけぼりだけは勘弁』とばかりに、しがみつくようにしてくるみの後について行く。%K%P
+
+[9]
+EN: Just as I'm about to enter the thicket...
+JP: オレも、彼らに続いて、茂みの中へと片足を伸ばしたのだったが……%K%P
+
+[10]
+EN: Ah! Hold on!
+JP: くるみ「あっ！　ちょっとタンマ！」%K%P
+
+[11]
+EN: ... Suddenly, our fearless leader Kurumi halts.
+JP: ……急に先頭のくるみがブレーキをかけた。%K%P
+
+[12]
+EN: It seems like everyone is about to fall one after the other, but they manage to regain their balance.
+JP: 危く将棋倒しになりそうだったが、すんでの所で踏みとどまる。%K%P
+
+[13]
+EN: G-Geez... what was that all about, Kurumi-chan!?
+JP: 優夏「も、%W%Wもう……いきなり立ち止まらないでよ、%Nくるみちゃん！」%K%P
+
+[14]
+EN: Sorry, sorry...
+JP: くるみ「ごめんごめんっ……」%K%P
+
+[15]
+EN: You see, it seems like Kurumi forgot something at the lodge.
+JP: くるみ「あのね？　くるみ、ロッジに忘れ物してきちゃったみたい」%K%P
+
+[16]
+EN: Forgot something?
+JP: 優夏「忘れ物？」%K%P
+
+[17]
+EN: Yep. So go on ahead, guys!
+JP: くるみ「うん。だからみんなは、先に行っててよ！」%K%P
+
+[18]
+EN: ‘G-Go on ahead’... you say that, but... Who will... lead us...?
+JP: 優夏「さ、先に、って言われても……%W%W誰が先頭に…%W%W立つのよ…？」%K%P
+
+[19]
+EN: I guess I can.
+JP: 誠「じゃあ、オレが前に出ようか？」%K%P
+
+[20]
+EN: No way! Onii-chan, you're going to go with Kurumi to get what she forgot!
+JP: くるみ「ダメッ！　お兄ちゃんは、くるみと一緒に忘れ物を取りに行くの！」%K%P
+
+[21]
+EN: It doesn't seem like she's going to let me have a say in this...
+JP: 何故か断定口調のくるみ……。%K%P
+
+[22]
+EN: It'll be fine. With the exception of Onii-chan, there's still one person here reliable enough, right!?
+JP: くるみ「大丈夫だよ！%Nお兄ちゃん以外にも、ここに頼もし〜い人がいるじゃな〜いっ！？」%K%P
+
+[23]
+EN: ...?
+JP: みんな「…………？」%K%P
+
+[24]
+EN: Will you protect everyone, Okkun?
+JP: くるみ「おっくん？　みんなを守ってあげてね？」%K%P
+
+[25]
+EN: M-M-M-ME!?
+JP: 億彦「ぼ、%W%Wぼ、%W%Wぼ、%W%W僕がぁ！？」%K%P
+
+[26]
+EN: You're a guy, so it's only natural, right?
+JP: くるみ「男の子なんだから、当たり前でしょ？」%K%P
+
+[27]
+EN: ...
+JP: ……………………。%K%P
+
+[28]
+EN: In the end, Okuhiko leads the group through the forest as he loudly complains...
+JP: 結局、ぶつぶつと文句を言いながらも、億彦は列の最前に立って森の中を進んで行った……。%K%P
+
+[29]
+EN: Kurumi and I have returned to the lodge.
+JP: 再び、ロッジの前に戻って来たオレとくるみ。%K%P
+
+[30]
+EN: Kurumi looks like she's trying to suppress a mischievous grin. What's she up to...?
+JP: 何だかくるみの口元が『懸命に笑いをこらえている』といった感じにほころんで見えるのだが、%Nこれは……？%K%P
+
+[31]
+EN: Hey, Kurumi? What did you forget?
+JP: 誠「なあくるみ？　忘れ物っていったいっ」%K%P
+
+[32]
+EN: Kurumi lied♪
+JP: くるみ「うっそぴょーん♪」%K%P
+
+[33]
+EN: Huh?
+JP: 誠「はぁ？」%K%P
+
+[34]
+EN: Kurumi lied about forgetting something♪
+JP: くるみ「忘れ物なんて、ウソだよ〜ん♪」%K%P
+
+[35]
+EN: Th-Then why did you have us come back here?
+JP: 誠「じゃ、じゃあなんでわざわざ、戻って来たりしたんだよ？」%K%P
+
+[36]
+EN: Heh heh heh heh heh...
+JP: くるみ「ふっふっふっふっふっふっふっ……」%K%P
+
+[37]
+EN: ?
+JP: 誠「？」%K%P
+
+[38]
+EN: Nahahahahahaha...
+JP: くるみ「なっはっはっはっはっはっはっ……」%K%P
+
+[39]
+EN: That's it, I'm leaving.
+JP: 誠「ごめん。オレ先に行くな？」%K%P
+
+[40]
+EN: Hold on!
+JP: くるみ「ちょ〜っと待ったぁ〜！」%K%P
+
+[41]
+EN: Kurumi firmly grabs my arm and pulls me back.
+JP: くるみがぐっとオレの腕をつかんで引き戻す。%K%P
+
+[42]
+EN: Now that we're alone, Kurumi will promptly brief you on the details of our strategy.
+JP: くるみ「ではこれから、作戦の内容をお伝え致します」%K%P
+
+[43]
+EN: Strategy?
+JP: 誠「作戦？」%K%P
+
+[44]
+EN: Right, strategy!
+JP: くるみ「そう、作戦！」%K%P
+
+[45]
+EN: Did you know that there are two types of ways to enjoy a Test of Courage?
+JP: くるみ「肝だめしには２種類の楽しみ方がある、っていうのは、知ってるよねぇ？」%K%P
+
+[46]
+EN: No, I didn't.
+JP: 誠「いいや、知らないけど？」%K%P
+
+[47]
+EN: Huh? Really?
+JP: くるみ「え？　知らないのぉ？」%K%P
+
+[48]
+EN: One: try to get scared to your heart's content.
+JP: くるみ「１つ目は、思いっ切り怖がってみること」%K%P
+
+[49]
+EN: Two: scare others to their heart's content.
+JP: くるみ「２つ目は、思いっ切り怖がらせてあげること」%K%P
+
+[50]
+EN: Oh, I get it.
+JP: 誠「なるほどねぇ」%K%P
+
+[51]
+EN: Right? And you see, Kurumi was thinking she'd like to fully enjoy it by trying the latter method.
+JP: くるみ「でね？　くるみはぁ、その後の方の楽しみを満喫したいなぁ、なんて思ってるんだけどぉ」%K%P
+
+[52]
+EN: You want to scare the others?
+JP: 誠「つまりみんなをおどかしたい、と？」%K%P
+
+[53]
+EN: Bingo. But in order for the mission to work, Kurumi needs a partner in crime.
+JP: くるみ「うん。だけどぉ、それをやるにはどうしても協力してくれる人が必要なわけでぇ」%K%P
+
+[54]
+EN: And for that role, you picked... me?
+JP: 誠「その役を……%W%W%Wオレに？」%K%P
+
+[55]
+EN: That's right!
+JP: くるみ「そういうこと！」%K%P
+
+[56]
+EN: Hmm...
+JP: 誠「う〜ん……」%K%P
+
+[57]
+EN: Therefore, Kurumi has deducted that step one of the operation is for you and her to become a pair.
+JP: くるみ「それで、まずはその第１段階として、お兄ちゃんとくるみがペアにならなきゃいけないと思うの」%K%P
+
+[58]
+EN: A pair?
+JP: 誠「ペア？」%K%P
+
+[59]
+EN: Right! In Tests of Courage, it's a general rule of thumb for people to be paired up in groups of two, right?
+JP: くるみ「そっ。だって肝だめしって、たいがい２人組のペアになってやるのが普通でしょ？」%K%P
+
+[60]
+EN: Well, that's true.
+JP: 誠「まあ、確かにそうだな」%K%P
+
+[61]
+EN: That's why, when the time comes, Kurumi will suggest, ‘Let's try dividing people into pairs through Rock-Paper-Scissors!’...
+JP: くるみ「だからぁ、向こうに着いたときに、くるみが『ペア分けのジャンケンをやろう！』って言ってみるから……」%K%P
+
+[62]
+EN: If we do that and it's your turn for ‘Rock, Paper, Scissors’... use rock, okay?
+JP: くるみ「そしたらお兄ちゃんは、グーパーグーパー…の順で手を出してね？」%K%P
+
+[63]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[64]
+EN: Because Kurumi is also going to be using rock.
+JP: くるみ「くるみも、その順番通りに出すから」%K%P
+
+[65]
+EN: Ah, I see... By doing that, that means as long as we continue using rock, no matter how many rounds we go for, you and I will eventually become a pair?
+JP: 誠「ああ、なるほど……。そうやって２人がずっと同じ手を出し続けていれば、どう転んでも、最終的にはオレとくるみがペアを組むことになるもんな？」%K%P
+
+[66]
+EN: Well? Don't you think it's a good idea?
+JP: くるみ「ね？　名案だと思わない？」%K%P
+
+[67]
+EN: Calling it a good idea is a bit of a stretch, but it's pretty solid...
+JP: 名案、って言うほど大それたもんでもないと思うが……。%K%P
+
+[68]
+EN: Well then, what's step two?
+JP: 誠「で、作戦の第２段階っていうのは、何なんだ？」%K%P
+
+[69]
+EN: W-Well...
+JP: くるみ「そ、%W%Wそれは……」%K%P
+
+[70]
+EN: Kurumi will have to wing it once we get there.
+JP: くるみ「それは、向こうに行ってから、考えるよ」%K%P
+
+[71]
+EN: Some plan... you've already hit a dead end.
+JP: 誠「何だよ、行き当たりバッタリ作戦だったのか？」%K%P
+
+[72]
+EN: But we need to go, since Kurumi doesn't know what kind of props are lying around.
+JP: くるみ「だってぇ、行ってみなくちゃ、どんな小道具が落ちてるかなんて分からないもん」%K%P
+
+[73]
+EN: “Props”...?
+JP: 小道具、って……。%K%P
+
+[74]
+EN: Well, whatever. I understand. So you'll think about it?
+JP: 誠「まっ、いいや。分かった分かった。じゃあ、考えとくな？」%K%P
+
+[75]
+EN: Yep. Expect an amazing plan♪
+JP: くるみ「うん。すごい作戦、期待してるから♪」%K%P
+
+[76]
+EN: Departing with those words, I once again force my way through the thicket.
+JP: そう言い残し、オレは再び茂みの中へと分け入った。%K%P
+
+[77]
+EN: W-Wait up〜
+JP: くるみ「ちょ、%W%Wちょっと待ってよぉ〜」%K%P
+
+[78]
+EN: Kurumi jogs right after me.
+JP: くるみが小走りに、オレの後をついて来る。%K%N
+
+[79]
+EN: Everyone else has gone so far ahead that we can no longer see them.
+JP: 先を行くみんなの姿は、もうとっくに見えなくなっていた。%K%P
+
+[80]
+EN: Ta-da♪
+JP: くるみ「パンパカパーーン♪」%K%P
+
+[81]
+EN: Well then, now that we're here, Kurumi will explain the rules.
+JP: くるみ「それではここらへんでルールをご説明いたします」%K%P
+
+[82]
+EN: For some reason, Kurumi seems really impatient.
+JP: なぜかくるみだけ異常にテンションが高い。%K%N
+
+[83]
+EN: It feels like she wants to just hurry up and begin.
+JP: 早くもやる気満々といった感じだ。%K%P
+
+[84]
+EN: According to the Japanese Test of Courage Awareness Club Official Rulebook, first edition... ‘A Test of Courage is a trial held in a scary place to test one's courage.’
+JP: くるみ「日本肝試し振興会発行の本年度版公式ルールブックによりますと……『肝試しとは、人が恐れるべき場所に行き度胸が有るかどうか試す競技』……となっていますがぁ……」%K%P
+
+[85]
+EN: This time around, the ‘scary place’ has been decided to be an old well in the graveyard♪
+JP: くるみ「今回の人が恐れるべき場所は、墓地の奥にある古井戸になっておりまーーす♪」%K%P
+
+[86]
+EN: The judge who will see whether or not you make it there, an official referee appointed by the Japanese Test of Courage Awareness Club, is none other than I, Kurumi!
+JP: くるみ「そこでぇ、そこまで到達できたかどうかのジャッジを、日本肝試し振興会正式審判員のぉ、わたくし、くるみがつとめさせていただきまーーす」%K%P
+
+[87]
+EN: Hey, hey, then you're not participating, Kurumi?
+JP: 誠「おい、%W%W%Wおい、それじゃくるみは行かないというわけか？」%K%P
+
+[88]
+EN: That's not true. From the start, she'll be judging the results of the match!
+JP: くるみ「そうじゃなくて最初から行ってて競技の結果を判定する係！」%K%P
+
+[89]
+EN: That's unfair, isn't it?
+JP: 誠「それは卑怯でしょ」%K%P
+
+[90]
+EN: But Kurumi always goes, so it's not scary at all for her♪
+JP: くるみ「だってくるみはいつも行ってるから%N全然恐くないもーーん♪」%K%P
+
+[91]
+EN: Well, that's true.
+JP: 誠「うーーん確かに」%K%P
+
+[92]
+EN: Besides, it'd be more scary for one of you guys to be waiting over there by yourself, you know?
+JP: くるみ「それに１人で向こうで待ってるほうが普通恐いよ」%K%P
+
+[93]
+EN: That's also true. Well then, we'll leave it to you, Kurumi-chan.
+JP: 億彦「それもそうだね、じゃあくるみちゃんよろしくたのむよ」%K%P
+
+[94]
+EN: All right.
+JP: 優夏「そうね」%K%P
+
+[95]
+EN: ...
+JP: 遙「……」%K%P
+
+[96]
+EN: Geez, do you have to be so self-centered...?
+JP: いづみ「もう、そうやって自分勝手なんだからぁ」%K%P
+
+[97]
+EN: Well then, let's go〜♪
+JP: くるみ「それじゃあ、しゅっぱぁ〜つ♪」%K%P
+
+[98]
+EN: Only Kurumi seems to be enthusiastic as she leads the group into the forest.
+JP: しかしくるみだけ相変わらずやる気満々なようで、先頭に立って森の中に入って行ったのも、やはり彼女だった。%K%P
+
+[99]
+EN: Everyone tails closely behind her, as if they're begging her not to leave them behind.
+JP: みんなは『おいてけぼりだけは勘弁』とばかりに、しがみつくようにしてくるみの後について行く。%K%P
+
+[100]
+EN: Just as I'm about to step into the thicket...
+JP: オレも、彼らに続いて、茂みの中へと片足を伸ばしたのだったが……%K%P
+
+[101]
+EN: H-Hey... Makoto...
+JP: ？？「ね、%W%Wねぇ……%W%W誠……」%K%P
+
+[102]
+EN: ... I turn around when someone behind me suddenly calls me.
+JP: ……後ろから、ふいに呼びかけられて振り向いた。%K%P
+
+[103]
+EN: Yuka... Huh, I thought you were ahead of me...
+JP: 誠「優夏、か……。なんだぁ、先に行ったのかと思ってたけど……」%K%P
+
+[104]
+EN: Aha, lost your nerve?
+JP: 誠「ははぁ〜ん、さては怖じ気づいたな？」%K%P
+
+[105]
+EN: N-No way, there's no way... that's it...
+JP: 優夏「ま、%W%W%Wまっさかぁ〜、そんなわけ…%W%W%Wないでしょ…」%K%P
+
+[106]
+EN: Well then... what is it?
+JP: 誠「じゃあ……%W%Wなんだよ？」%K%P
+
+[107]
+EN: R-Right... U-Umm?
+JP: 優夏「う、%W%Wうん……%W%W%Wあ、%W%Wあのね？」%K%P
+
+[108]
+EN: What?
+JP: 誠「うん」%K%P
+
+[109]
+EN: So we're really going to do this... Test of Courage?
+JP: 優夏「これから肝だめし……%W%W%Wやるよねぇ？」%K%P
+
+[110]
+EN: Yeah.
+JP: 誠「ああ」%K%P
+
+[111]
+EN: And... in a Test of Courage... people usually get put into pairs... right?
+JP: 優夏「で…肝だめしっていうのは…たいがい%N２人組の…ペアになったり…するでしょ？」%K%P
+
+[112]
+EN: Well, that's how it's usually done.
+JP: 誠「まあ、普通はそうだなぁ」%K%P
+
+[113]
+EN: B-But you know what? I was thinking a bit...
+JP: 優夏「で、%W%Wでもね？　ちょっと思ったんだけどぉ……」%K%P
+
+[114]
+EN: ?
+JP: 誠「？」%K%P
+
+[115]
+EN: There's... six of us... aren't there?
+JP: 優夏「私達って…全員で…６人いるよねぇ？」%K%P
+
+[116]
+EN: And since Kurumi-chan will be the judge, that means there's essentially five of us, right?
+JP: 優夏「それで、くるみちゃんは審判だから実質５人じゃない？」%K%P
+
+[117]
+EN: Five people... that's an odd number, isn't it?
+JP: 優夏「５人ってことは…奇数ってことじゃない？」%K%P
+
+[118]
+EN: Hey, Yuka? Stop stalling and get to the point!
+JP: 誠「なあ優夏？　もったいつけてないで、早く結論を言えよ、結論を！」%K%P
+
+[119]
+EN: R-Right... So you know? When it's... time for... Rock-Paper-Scissors, I'll use rock...
+JP: 優夏「う、%W%Wうん……。だからね？　%N私……グーパーグーパー…の順で、%N手を出すから……」%K%P
+
+[120]
+EN: Huh?
+JP: 誠「はい？」%K%P
+
+[121]
+EN: Ma-Makoto, I thought... if you... used... rock... at that time as well... it would be nice...
+JP: 優夏「ま、%W%W誠も…%W%W%Wその順番で出してくれると…嬉しいなぁ…なんて…思ったり…してみたりして……」%K%P
+
+[122]
+EN: ... So let's see if I'm thinking what you're thinking.
+JP: 誠「…………つまり、こういうことか？」%K%P
+
+[123]
+EN: When we have to divide into pairs via Rock-Paper-Scissors, we'll keep using rock. That way, in case we're divided into pairs of 2-2-1, you won't be the one all alone, right?
+JP: 誠「最初のペア分けジャンケンの時に、オレと優夏が同じ手を出し続けていれば、最終的に２・２・１で分かれた場合、最後の１人にならなくて済む、と？」%K%P
+
+[124]
+EN: You... may be right.
+JP: 優夏「そう……%W%W%Wかも」%K%P
+
+[125]
+EN: It's not ‘may be’ right, it is right, isn't it?
+JP: 誠「かも、じゃなくて、そうなんだろ？」%K%P
+
+[126]
+EN: ... Y... Yeah.
+JP: 優夏「……う…%W%W%Wうん」%K%P
+
+[127]
+EN: Although she hesitates to say this, she gives me a quiet nod.
+JP: 口ごもりながらも、優夏は静かにうなずいて見せた。%K%P
+
+[128]
+EN: See! You really are scared, aren't you!?
+JP: 誠「なんだよ！　やっぱり怖いんじゃないかぁ！」%K%P
+
+[129]
+EN: T-T-T-There's no way in hell I'm scared!
+JP: 優夏「こ、%W%W%Wこ、%W%W%Wこ、%W%W%Wこわくなんか、ないってばぁ！」%K%P
+
+[130]
+EN: Her tone says otherwise...
+JP: その言い方が、全てを物語っている……。%K%P
+
+[131]
+EN: Ok, I get it, I get it. Well, I'll think about it.
+JP: 誠「うん。分かった分かった。%Nじゃあ、考えとくな？」%K%P
+
+[132]
+EN: ‘Think about it’... are you going to or not!?
+JP: 優夏「考えとく、って……%W%W%W結局どっちなのよぉ！？」%K%P
+
+[133]
+EN: Who knows...?
+JP: 誠「さぁ……？」%K%P
+
+[134]
+EN: Well, it sounds fun, so maybe I'll give it a try.
+JP: 誠「まっ、あけてみてからのお楽しみってことで」%K%P
+
+[135]
+EN: Departing with those words, I once again step into the thicket.
+JP: そう言い残し、オレは再び茂みの中へと踏み込んだ。%K%P
+
+[136]
+EN: W-Wait up〜
+JP: 優夏「ちょ、ちょっと待ってよぉ〜」%K%P
+
+[137]
+EN: Yuka jogs after me.
+JP: 優夏が小走りに、オレの後をついて来る。%K%P
+
+[138]
+EN: Everyone else has gone so far ahead that we can no longer see them.
+JP: 先を行くみんなの姿は、もうとっくに見えなくなっていた。%K%P
+
+[139]
+EN: Well then, let's go♪
+JP: くるみ「それじゃあ、しゅっぱぁ〜つ♪」%K%P
+
+[140]
+EN: Only Kurumi seems to be enthusiastic as she leads the group into the forest.
+JP: くるみだけは相変わらずやる気満々なようで、%N先頭に立って森の中に入って行ったのも、%Nやはり彼女だった。%K%P
+
+[141]
+EN: Everyone tails closely behind her, as if they're begging her not to leave them behind.
+JP: みんなは『おいてけぼりだけは勘弁』とばかりに、しがみつくようにしてくるみの後について行く。%K%P
+
+[142]
+EN: Just as I'm about to step into the thicket...
+JP: オレも、彼らに続いて、茂みの中へと片足を伸ばしたのだったが……%K%P
+
+[143]
+EN: Hey, Makoto-kun...
+JP: ？？「ねぇ、誠くん……」%K%P
+
+[144]
+EN: ... I turn around when someone behind me suddenly calls my name.
+JP: ……後ろから、ふいに呼びかけられて振り向いた。%K%P
+
+[145]
+EN: Izumi-san... is something up?
+JP: 誠「いづみさん……%W%W%Wどうしたの？」%K%P
+
+[146]
+EN: Y-Yes... Umm?
+JP: いづみ「う、%W%W%Wうん……%W%W%Wあのね？」%K%P
+
+[147]
+EN: So we're really going to do this Test of Courage, right?
+JP: いづみ「これから肝だめし、やるでしょ？」%K%P
+
+[148]
+EN: Yeah.
+JP: 誠「うん」%K%P
+
+[149]
+EN: And in a Test of Courage, people usually get put into pairs, right?
+JP: いづみ「で、肝だめしっていうのは、たいがい２人組のペアになって、やったりするじゃない？」%K%P
+
+[150]
+EN: Well, that's how it's usually done.
+JP: 誠「まあ、普通はそうかもね」%K%P
+
+[151]
+EN: Isn't it? And I think that when we get there, it's likely that we'll be divided into pairs via Rock-Paper-Scissors...
+JP: いづみ「でね？　%W%W%Wたぶん向こうに着いたら、ペア分けのジャンケンかなんかを、すると思うんだけど……」%K%P
+
+[152]
+EN: Right, those who have the same hand become pairs... isn't that right?
+JP: 誠「ああ、同じ手になった人とペアになる、%Nって……アレね？」%K%P
+
+[153]
+EN: Yes, it is...
+JP: いづみ「うん。そう……」%K%P
+
+[154]
+EN: Therefore... I wanted to discuss something with you.
+JP: いづみ「そこで……%W%W%Wものは相談なんだけど……」%K%P
+
+[155]
+EN: ?
+JP: 誠「？」%K%P
+
+[156]
+EN: Makoto-kun, would you use rock during Rock-Paper-Scissors?
+JP: いづみ「誠くん、グーパーグーパー…の順で手を出してくれないかなぁ？」%K%P
+
+[157]
+EN: Wh-What!?
+JP: 誠「は、はい！？」%K%P
+
+[158]
+EN: I'll also use rock like you.
+JP: いづみ「私もその順番通りに出すから」%K%P
+
+[159]
+EN: Huh...? Wait, are you saying...
+JP: 誠「え……？　%W%W%Wそれってつまり……」%K%P
+
+[160]
+EN: In other words, if we continue to use rock, me and Izumi-san will eventually become a pair.
+JP: つまり、２人がずっと同じ手を出し続けていれば、%Nどう転んでも、最終的にはオレといづみさんが%Nペアを組む、ということになるのだ。%K%P
+
+[161]
+EN: Yes, you seem to have realized it.
+JP: いづみ「そう。そういうこと」%K%P
+
+[162]
+EN: ...
+JP: 誠「…………」%K%P
+
+[163]
+EN: I'm at a loss for words.
+JP: オレは答に途惑った。%K%P
+
+[164]
+EN: I don't know what Izumi-san's true intentions are.
+JP: いづみさんの真意が分からなかったからだ。%K%P
+
+[165]
+EN: Does she think she'll be safer if she's with a guy?
+JP: ただ単純に『男の子と組んだ方が怖くないから』というだけの意味なのか？%K%P
+
+[166]
+EN: Or could it be...
+JP: それとも……。%K%P
+
+[167]
+EN: That she's taking a proactive motion towards wanting to pair up with me?
+JP: それとも『オレとペアになりたい』という積極的なモーションなのか？%K%P
+
+[168]
+EN: W-Well... if you don't want to, that's fine...
+JP: いづみ「ま、%W%Wまあ……%W%W%W嫌なら別に、いいんだけど……」%K%P
+
+[169]
+EN: No, that's not it...
+JP: 誠「いや、そういうんじゃなくて……」%K%P
+
+[170]
+EN: Anyway, I'll be going with rock.
+JP: いづみ「とにかく私は、その順番で出すから」%K%P
+
+[171]
+EN: Makoto-kun... will you think about it?
+JP: いづみ「誠くん……%W%W%W考えといてね？」%K%P
+
+[172]
+EN: Departing with those words, Izumi-san jogs after everyone.
+JP: そう言い残し、いづみさんはみんなの後を追いかけて行った。%K%P
+
+[173]
+EN: O-Okay...
+JP: 誠「考えといて、って言われてもなぁ……」%K%P
+
+[174]
+EN: I mumble to myself, bewildered.
+JP: 困惑の独り言。%K%P
+
+[175]
+EN: I feel my face grow hot as I try settle my nerves...
+JP: しかし実際は、オレ自身に対する照れ隠しだったのだけれど……。%K%P
+
+[176]
+EN: Well then, let's go♪
+JP: くるみ「それじゃあ、しゅっぱぁ〜つ♪」%K%P
+
+[177]
+EN: Only Kurumi seems to be enthusiastic as she leads the group into the forest.
+JP: くるみだけは相変わらずやる気満々なようで、先頭に立って森の中に入って行ったのも、やはり彼女だった。%K%P
+
+[178]
+EN: Everyone tails closely behind her, as if they're begging her not to leave them behind.
+JP: みんなは『おいてけぼりだけは勘弁』とばかりに、しがみつくようにしてくるみの後について行く。%K%P
+
+[179]
+EN: Just as I'm about to step into the thicket...
+JP: オレも、彼らに続いて、茂みの中へと片足を伸ばしたその時……%K%P
+
+[180]
+EN: Someone pokes me from behind. I turn around, and see it's Haruka.
+JP: 後ろからオレをつっつくやつがいたので振り返ってみるとそれは遙だった。%K%P
+
+[181]
+EN: Hey, Makoto...
+JP: 遙「ねぇ、%W%W誠……」%K%P
+
+[182]
+EN: I'll always go with paper...
+JP: 遙「私、ずーーとパー出すから……」%K%P
+
+[183]
+EN: Huh?
+JP: 誠「へっ？」%K%P
+
+[184]
+EN: I won't use anything but paper...
+JP: 遙「パーしか出さないから……」%K%P
+
+[185]
+EN: I don't really get what she's trying to say, but I give her a nod as a safe, suitable response.
+JP: なんのことを言っているのかよくわからなかったが適当に相づちを打っておいた。%K%P
+
+[186]
+EN: The graveyard is dimly lit by the pale moon. Half of the moss-covered tombstones are either half-fallen or completely fallen to the ground.
+JP: 墓場は青い闇だった。苔むした墓石は半分倒れかかっていたり、あるいは完全に倒壊して地べたに転がっていたりしている。%K%P
+
+[187]
+EN: The air is cool and damp, in spite of the relatively warm weather we've had over the past few days.
+JP: この連日の好天にもかかわらず、辺りは独特のひんやりとした湿気に満ちていた。%K%P
+
+[188]
+EN: Did you know? Everyone buried here is a ‘muenbotoke’, someone who died without family or friends to bury them!
+JP: くるみ「あのね？　ここに眠ってるのは、ぜ〜んぶ無縁仏なんだって！」%K%P
+
+[189]
+EN: Muen... botoke?
+JP: 優夏「無縁……%W%W仏？」%K%P
+
+[190]
+EN: Right. For example, unidentified drowned corpses that wash up on the beach, old-timers with no relatives who hang themselves in the forest...
+JP: くるみ「うん。例えばぁ、浜にあがった身元不明の水死体とかぁ、森の中で首をくくった身寄りのない老人とかぁ……」%K%P
+
+[191]
+EN: Innocent ‘criminals’ thrown to the bottom of deep holes while still alive... Let's see, what else...
+JP: くるみ「生きながらにして深い穴の底に放り込まれた無実の罪人とかぁ……%W%W%Wあとはねぇ……」%K%P
+
+[192]
+EN: Th-Thanks, Kurumi-chan... That's... enough...
+JP: 優夏「あ、%W%Wありがとう、くるみちゃん……%W%Wもう…%W%W十分よ……」%K%P
+
+[193]
+EN: The instant we hear, “unidentified drowned corpses”, we all instinctively take a half step backwards.
+JP: 『身元不明の水死体』と聞いたとたん、みんなはいつの間にか、それぞれの距離を半歩ずつ縮めていた。%K%P
+
+[194]
+EN: Well then, let's get this show on the road♪
+JP: くるみ「じゃ〜あ、早くやろっ？　肝だめし♪」%K%P
+
+[195]
+EN: None of us answer Kurumi, who seems indifferent to our plight.
+JP: あっけらかんとしたくるみの言葉に、返事をかえす者はいない。%K%P
+
+[196]
+EN: Everyone exchanges worried glances with each other.
+JP: みんなはチラチラとお互いに目配せをして、何かを訴えているようだった。%K%P
+
+[197]
+EN: “Is it too late to turn back now?” ... is a question we all seem to be asking ourselves.
+JP: つまり……『やっぱりヤメにしない？』と……。%K%P
+
+[198]
+EN: Geez, everyone's so scared. It's all right...
+JP: くるみ「もう、みんな怖がりだなぁ。大丈夫だよぉ……」%K%P
+
+[199]
+EN: Even if, by any chance, you happen to get possessed by a ghost, Kurumi will refer you to a famous spirit medium!
+JP: くるみ「万が一、取り憑かれたとしても、くるみが有名な霊媒師を紹介してあげるからっ！」%K%P
+
+[200]
+EN: Kurumi's “reassurance” only scares us further, clearly her intent.
+JP: 安心させるフリをしながらも、くるみは更に恐怖をあおった。%K%P
+
+[201]
+EN: Well then, let's get right to dividing the pairs through Rock-Paper-Scissors, okay?
+JP: くるみ「それじゃあ早速、ペア分けのジャンケン、だね？」%K%P
+
+[202]
+EN: If two people have the same hand, those two will become a pair.
+JP: くるみ「同じ手を出した人が２人いたら、それでペアが成立ね？」%K%P
+
+[203]
+EN: But if there are three, four, or five people with the same hand, they have to go through another round.
+JP: くるみ「でぇ、３人とか４人とか５人とか同じ手の人がいたら、その人達だけで、またジャンケンするの」%K%P
+
+[204]
+EN: Got it?
+JP: くるみ「分かった？」%K%P
+
+[205]
+EN: Everything's completely going at Kurumi's pace...
+JP: 完全にくるみのペースに呑まれたみんな……。%K%P
+
+[206]
+EN: This is no longer a situation we can just back out of anymore.
+JP: もはや、さすがに『ＮＯ』とは言い出しづらい状況だった。%K%P
+
+[207]
+EN: Can't be helped. Well then, let's go.
+JP: 誠「しょうがねぇなぁ、それじゃいくぞ」%K%P
+
+[208]
+EN: At that instant, Yuka and I make eye contact.
+JP: とその瞬間、オレと優夏の目が合った。%K%P
+
+[209]
+EN: Ready, Set! Rock, Paper, Scissors...
+JP: くるみ「せーのっ、%W%W%Wジャーンケーン……」%K
+
+[210]
+EN: Rock!
+JP: グーを出す
+
+[211]
+EN: Scissors!
+JP: チョキを出す
+
+[212]
+EN: Paper!
+JP: パーを出す
+
+[213]
+EN: ... Go!
+JP: 誠「……ポン！」%K%P
+
+[214]
+EN: Everyone releases their hands simultaneously.
+JP: みんなが一斉に手を出した。%K%P
+
+[215]
+EN: I have rock, Haruka has scissors, Izumi-san has scissors, Okuhiko also has scissors...
+JP: オレがグー、遙がチョキ、いづみさんもチョキ、億彦も同じくチョキで……%K%N
+
+[216]
+EN: ... And just as she had planned earlier, Yuka has rock.
+JP: ……さっきの打ち合わせ通り、優夏はやはりグーを出した。%K%P
+
+[217]
+EN: Ah... For now, one pair has been decided, Onii-chan and Yuka-san.
+JP: くるみ「あ……これでいちおう『お兄ちゃんと優夏さん』は決まったね？」%K%P
+
+[218]
+EN: Yuka looks towards me and mouths a silent “thanks.”
+JP: 優夏はオレの方を見ながら『ありがと』と声に出さずにつぶやいた。%K%P
+
+[219]
+EN: Well then, it's time for another round for, Haruka-san, Okkun, and Onee-chan.
+JP: くるみ「ほんじゃあ今度は、遙さんとおっくんとお姉ちゃんで、グーパーだよ？」%K%P
+
+[220]
+EN: ... Go!
+JP: 誠「……ポン！」%K%P
+
+[221]
+EN: Everyone releases their hands simultaneously.
+JP: みんなが一斉に手を出した。%K%N
+
+[222]
+EN: True to her word, Yuka releases a tight fist—rock.
+JP: 律義にも、優夏はさっきの言葉通り、突き出した拳を握りしめている。%K%P
+
+[223]
+EN: When I release scissors, Yuka mouths a silent “What the hell!?”.
+JP: チョキを出したオレに向かって『なんでよぉ！！』と声に出さずに非難した。%K%P
+
+[224]
+EN: I immediately avoid her cold glare while checking the others' hands.
+JP: そんな優夏の冷たい視線を、オレはさらりとかわしながら、他のメンバーの手を確認してみる。%K%P
+
+[225]
+EN: Haruka has rock, and Okuhiko also has rock...
+JP: 遙がグー、億彦も同じくグーで……%K%N
+
+[226]
+EN: And like me, Izumi-san also has scissors.
+JP: オレと同じチョキを出したのは、いづみさん%Nだった。%K%P
+
+[227]
+EN: Well then, it's time for another round where Okkun, Yuka-san, and Haruka-san can only use rock or paper, okay?
+JP: くるみ「ほんじゃあ今度は、おっくんと優夏さんと遙さんで、グーパーだよ？」%K%P
+
+[228]
+EN: Izumi-san has rock, Okuhiko also has rock...
+JP: いづみさんがグー、億彦も同じくグーで……%K%N
+
+[229]
+EN: And like me, Haruka also has scissors.
+JP: オレと同じチョキを出したのは、遙だった。%K%P
+
+[230]
+EN: Well then, this time around, Yuka-san, Okkun, and Onee-chan can only use rock or paper, okay?
+JP: くるみ「ほんじゃあ今度は、優夏さんとおっくんとお姉ちゃんで、グーパーだよ？」%K%P
+
+[231]
+EN: ... Go!
+JP: 誠「……ポン！」%K%P
+
+[232]
+EN: Everyone releases their hands simultaneously.
+JP: みんなが一斉に手を出した。%K%N
+
+[233]
+EN: True to her word, Yuka releases a tight fist—rock.
+JP: 律義にも、優夏はさっきの言葉通り、突き出した拳を握りしめている。%K%P
+
+[234]
+EN: When I release paper, Yuka mouths a silent “What the hell!?”.
+JP: パーを出したオレに向かって『なんでよぉ！！』と声に出さずに非難した。%K%P
+
+[235]
+EN: I immediately avoid her cold glare while checking the others' hands.
+JP: そんな優夏の冷たい視線を、オレはさらりとかわしながら、他のメンバーの手を確認してみる。%K%P
+
+[236]
+EN: Haruka has rock, and Okuhiko also has rock...
+JP: 遙がグー、億彦も同じくグーで……%K%N
+
+[237]
+EN: And like me, Izumi-san also has paper.
+JP: オレと同じパーを出したのは、いづみさんだった。%K%P
+
+[238]
+EN: Well then, it's time for another round where Okkun, Yuka-san, and Haruka-san can only use rock or paper, okay?
+JP: くるみ「ほんじゃあ今度は、おっくんと優夏さんと遙さんで、グーパーだよ？」%K%P
+
+[239]
+EN: Izumi-san has rock, and Okuhiko also rock...
+JP: いづみさんはグー、億彦も同じくグーで……%K%N
+
+[240]
+EN: And like me, Haruka also has paper.
+JP: オレと同じパーを出したのは、遙だった。%K%P
+
+[241]
+EN: Well then, this time around, Yuka-san, Okkun, and Onee-chan can only use rock or paper, okay?
+JP: くるみ「ほんじゃあ今度は、優夏さんとおっくんとお姉ちゃんで、グーパーだよ？」%K%P
+
+[242]
+EN: At that instant, Kurumi and I make eye contact.
+JP: とその瞬間、オレとくるみの目が合った。%K%P
+
+[243]
+EN: Just as we had planned earlier, we prepare to release rock.
+JP: オレはさっきの打ち合わせ通りグーを出すことにした。%K%P
+
+[244]
+EN: Ready, Set! Rock, Paper, Scissors...
+JP: くるみ「せーのっ、ジャーンケーン……」%K%P
+
+[245]
+EN: ... Go!
+JP: くるみ「……ポン！」%K%P
+
+[246]
+EN: Everyone releases their hands simultaneously.
+JP: みんなが一斉に手を出した。%K%P
+
+[247]
+EN: I have rock, Haruka has scissors, Yuka also has scissors, Izumi-san has paper, and Okuhiko also has paper...
+JP: オレがグー、遙がチョキ、優夏もチョキ、いづみさんはパー、億彦も同じくパーで……%K%N
+
+[248]
+EN: ... As expected, Kurumi has rock.
+JP: ……くるみはやはりグーを出した。%K%P
+
+[249]
+EN: Ah... For now, the pairs are Haruka-san and Yuka-san, Onii-chan and Kurumi, and Onee-chan and Okkun.
+JP: くるみ「あ……これでいちおう『遙さんと優夏さん』『お兄ちゃんとくるみ』『お姉ちゃんとおっくん』だね？」%K%P
+
+[250]
+EN: Kurumi looks towards me and mouths a silent “thanks.”
+JP: くるみはオレの方を見ながら『ありがと』と声に出さずにつぶやいた。%K%P
+
+[251]
+EN: Let's do our best, Haruka!
+JP: 優夏「頑張ろうね、遙！」%K%P
+
+[252]
+EN: Y-Yes...
+JP: 遙「う、うん……」%K%P
+
+[253]
+EN: And in that instant, me and Izumi-san make eye contact.
+JP: とその瞬間、オレといづみさんの目が合った。%K%P
+
+[254]
+EN: Ready, Set! Rock, Paper, Scissors...
+JP: くるみ「せーのっ、ジャーンケーン……」%K
+
+[255]
+EN: Rock!
+JP: グーを出す
+
+[256]
+EN: Scissors!
+JP: チョキを出す
+
+[257]
+EN: Paper!
+JP: パーを出す
+
+[258]
+EN: ... Go!
+JP: 誠「……ポン！」%K%P
+
+[259]
+EN: Everyone releases their hands simultaneously.
+JP: みんなが一斉に手を出した。%K%P
+
+[260]
+EN: I have rock, Haruka has paper, Yuka has paper, and Okuhiko also has paper...
+JP: オレがグー、遙はパー、優夏もパー、%N億彦も同じくパーで……%K%N
+
+[261]
+EN: ... Just as she had planned earlier, Izumi-san releases rock.
+JP: ……さっきの打ち合わせ通り、いづみさんはやはりグーを出した。%K%P
+
+[262]
+EN: Ah... For now, one pair has been decided, Onee-chan and Onii-chan.
+JP: くるみ「あ……%W%W%Wこれでいちおう『お姉ちゃんとお兄ちゃん』は決まったね？」%K%P
+
+[263]
+EN: Izumi-san looks towards me and mouths a silent “thank you.”
+JP: いづみさんはオレの方を見ながら『ありがと』と声に出さずにつぶやいた。%K%P
+
+[264]
+EN: Well then, it's time for another round for Okkun, Yuka-san, and Haruka-san.
+JP: くるみ「ほんじゃあ今度は、おっくんと優夏さんと%N遙さんで、グーパーだよ？」%K%P
+
+[265]
+EN: ... Go!
+JP: 誠「……ポン！」%K%P
+
+[266]
+EN: Everyone releases their hands simultaneously.
+JP: みんなが一斉に手を出した。%K%N
+
+[267]
+EN: True to her word, Izumi-san releases a tight fist for rock.
+JP: 律義にも、いづみさんはさっきの言葉通り、突き出した掌を握りしめている。%K%P
+
+[268]
+EN: When I release scissors, Izumi-san throws me a slightly disheartened look.
+JP: チョキを出したオレに向かって、ちょっと淋しげな視線を投げかけていた。%K%P
+
+[269]
+EN: (I feel kinda bad for turning her down...)
+JP: （何だか、悪いことしちゃったかな……）%K%P
+
+[270]
+EN: Although I feel a little guilty, I avoid her gaze and check the others' hands.
+JP: オレはかすかな罪悪感を抱きながらも、彼女の視線を避けるようにかわし、他のメンバーの手を確認してみた。%K%P
+
+[271]
+EN: Haruka has rock, and Okuhiko also has rock...
+JP: 遙がグー、億彦も同じくグーで……%K%N
+
+[272]
+EN: And like me, Yuka has scissors.
+JP: オレと同じチョキを出したのは、優夏だった。%K%P
+
+[273]
+EN: Well then, it's time for another round for, Haruka-san, Okkun, and Onee-chan.
+JP: くるみ「ほんじゃあ今度は、遙さんとおっくんとお姉ちゃんで、グーパーだよ？」%K%P
+
+[274]
+EN: Yuka has rock, and Okuhiko also has rock...
+JP: 優夏がグー、億彦も同じくグーで……%K%N
+
+[275]
+EN: And like me, Haruka also has scissors.
+JP: オレと同じチョキを出したのは、遙だった。%K%P
+
+[276]
+EN: Well then, this time around, Yuka-san, Okkun, and Onee-chan can only use rock or paper, okay?
+JP: くるみ「ほんじゃあ今度は、優夏さんとおっくんとお姉ちゃんで、グーパーだよ？」%K%P
+
+[277]
+EN: ... Go!
+JP: 誠「……ポン！」%K%P
+
+[278]
+EN: Everyone releases their hands simultaneously.
+JP: みんなが一斉に手を出した。%K%N
+
+[279]
+EN: True to her word, Izumi-san releases a tight fist for rock.
+JP: 律義にも、いづみさんはさっきの言葉通り、突き出した掌を握りしめている。%K%P
+
+[280]
+EN: When I release scissors, Izumi-san throws me a slightly disheartened look.
+JP: パーを出したオレに向かって、ちょっと淋しげな視線を投げかけていた。%K%P
+
+[281]
+EN: (I feel kinda bad for turning her down...)
+JP: （何だか、悪いことしちゃったかな……）%K%P
+
+[282]
+EN: Although I feel a little guilty, I avoid her glance and check the others' hands.
+JP: オレはかすかな罪悪感を抱きながらも、彼女の視線を避けるようにかわし、他のメンバーの手を確認してみた。%K%P
+
+[283]
+EN: Haruka has rock, and Okuhiko also has rock...
+JP: 遙がグー、億彦も同じくグーで……%K%N
+
+[284]
+EN: And like me, Yuka has paper.
+JP: オレと同じパーを出したのは、優夏だった。%K%P
+
+[285]
+EN: Well then, it's time for another round for, Haruka-san, Okkun, and Onee-chan.
+JP: くるみ「ほんじゃあ今度は、遙さんとおっくんとお姉ちゃんで、グーパーだよ？」%K%P
+
+[286]
+EN: Yuka has rock, Okuhiko has rock...
+JP: 優夏はグー、億彦も同じくグーで……%K%N
+
+[287]
+EN: And like me, Haruka also has paper.
+JP: オレと同じパーを出したのは、遙だった。%K%P
+
+[288]
+EN: Well then, this time around, Yuka-san, Okkun, and Onee-chan can only use rock or paper, okay?
+JP: くるみ「ほんじゃあ今度は、優夏さんとおっくんとお姉ちゃんで、グーパーだよ？」%K%P
+
+[289]
+EN: In that instant, Haruka and I make eye contact.
+JP: とその瞬間、オレと遙の目が合った。%K%P
+
+[290]
+EN: Ready, Set! Rock, Paper, Scissors...
+JP: くるみ「せーのっ、%W%W%Wジャーンケーン……」%K
+
+[291]
+EN: Rock!
+JP: グーを出す
+
+[292]
+EN: Scissors!
+JP: チョキを出す
+
+[293]
+EN: Paper!
+JP: パーを出す
+
+[294]
+EN: ... Go!
+JP: くるみ「……ポン！」%K%P
+
+[295]
+EN: Everyone releases their hands simultaneously.
+JP: みんなが一斉に手を出した。%K%N
+
+[296]
+EN: True to her word, Haruka releases her stretched out palm for paper.
+JP: 律義にも、遙はさっきの言葉通り、突き出した掌を広げている。%K%P
+
+[297]
+EN: When I release rock, Haruka throws a slightly lonely glance at me.
+JP: グーを出したオレに向かって、ちょっと淋しげな視線を投げかけていた。%K%P
+
+[298]
+EN: (I feel kinda bad for turning her down...)
+JP: （何だか、悪いことしちゃったかな……）%K%P
+
+[299]
+EN: Although I feel a little guilty, I avoid her glance and check the others' hands.
+JP: オレはかすかな罪悪感を抱きながらも、彼女の視線を避けるようにかわし、他のメンバーの手を確認してみた。%K%P
+
+[300]
+EN: Yuka has paper, and Okuhiko also has paper...
+JP: 優夏はパー、億彦も同じくパーで……%K%N
+
+[301]
+EN: And like me, Izumi-san has rock.
+JP: オレと同じグーを出したのは、いづみさんだった。%K%P
+
+[302]
+EN: Well then, it's time for another round where Okkun, Yuka-san, and Haruka-san can only use rock or paper, okay?
+JP: くるみ「ほんじゃあ今度は、おっくんと優夏さんと遙さんで、グーパーだよ？」%K%P
+
+[303]
+EN: Izumi-san has paper, and Okuhiko also has paper...
+JP: いづみさんはパー、億彦も同じくパーで……%K%N
+
+[304]
+EN: And like me, Yuka has rock.
+JP: オレと同じグーを出したのは、優夏だった。%K%P
+
+[305]
+EN: Well then, it's time for another round for, Haruka-san, Okkun, and Onee-chan.
+JP: くるみ「ほんじゃあ今度は、遙さんとおっくんとお姉ちゃんで、グーパーだよ？」%K%P
+
+[306]
+EN: ... Go!
+JP: くるみ「……ポン！」%K%P
+
+[307]
+EN: Everyone releases their hands simultaneously.
+JP: みんなが一斉に手を出した。%K%N
+
+[308]
+EN: True to her word, Haruka releases her stretched out palm for paper.
+JP: 律義にも、遙はさっきの言葉通り、突き出した掌を広げている。%K%P
+
+[309]
+EN: When I release scissors, Haruka throws a slightly lonely glance at me.
+JP: チョキを出したオレに向かって、ちょっと淋しげな視線を投げかけていた。%K%P
+
+[310]
+EN: (I feel kinda bad for turning her down...)
+JP: （何だか、悪いことしちゃったかな……）%K%P
+
+[311]
+EN: Although I feel a little guilty, I avoid her glance and check the others' hands.
+JP: オレはかすかな罪悪感を抱きながらも、彼女の視線を避けるようにかわし、他のメンバーの手を確認してみた。%K%P
+
+[312]
+EN: Yuka has rock, Okuhiko has rock...
+JP: 優夏はグー、億彦も同じくグーで……%K%N
+
+[313]
+EN: And like me, Izumi-san also has scissors.
+JP: オレと同じチョキを出したのは、いづみさんだった。%K%P
+
+[314]
+EN: Well then, it's time for another round where Okkun, Yuka-san, and Haruka-san can only use rock or paper, okay?
+JP: くるみ「ほんじゃあ今度は、おっくんと優夏さんと遙さんで、グーパーだよ？」%K%P
+
+[315]
+EN: Izumi-san has paper, and Okuhiko also has paper...
+JP: いづみさんはパー、億彦も同じくパーで……%K%N
+
+[316]
+EN: And like me, Yuka has scissors.
+JP: オレと同じチョキを出したのは、優夏だった。%K%P
+
+[317]
+EN: Well then, it's time for another round for, Haruka-san, Okkun, and Onee-chan.
+JP: くるみ「ほんじゃあ今度は、遙さんとおっくんとお姉ちゃんで、グーパーだよ？」%K%P
+
+[318]
+EN: ... Go!
+JP: 誠「……ポン！」%K%P
+
+[319]
+EN: Everyone releases their hands simultaneously.
+JP: みんなが一斉に手を出した。%K%P
+
+[320]
+EN: I have paper, Yuka has rock, Izumi-san has rock, and Okuhiko also has rock...
+JP: オレがパー、優夏がグー、いづみさんもグー、%N億彦も同じくグーで……%K%N
+
+[321]
+EN: ... Just as she had planned earlier, Haruka releases paper.
+JP: ……さっきの打ち合わせ通り、遙はやはりパーを出した。%K%P
+
+[322]
+EN: Ah... For now, one pair has been decided, Haruka-san and Onii-chan.
+JP: くるみ「あ……%W%W%Wこれでいちおう『遙さんとお兄ちゃん』は決まったね？」%K%P
+
+[323]
+EN: Haruka looks towards me and mouths a silent, “thank you.”
+JP: 遙はオレの方を見ながら『ありがとう』と声に出さずにつぶやいた。%K%P
+
+[324]
+EN: Well then, this time around, Yuka-san, Okkun, and Onee-chan can only use rock or paper, okay?
+JP: くるみ「ほんじゃあ今度は、優夏さんとおっくんとお姉ちゃんで、グーパーだよ？」%K%P
+
+[325]
+EN: Huh? Why's that? Can't we just form a group of three?
+JP: 億彦「え？　どうしてだい？　%N僕らは３人ひと組でっ」%K%P
+
+[326]
+EN: Bzzt Bzzt! Wrongamundo!
+JP: くるみ「ブブーッ！　ダメだぴょ〜ん！」%K%P
+
+[327]
+EN: According to the Japanese Test of Courage Awareness Club Rulebook, this year's Edition... ‘During a Test of Courage, there may only be groups of one or two’... that's how it is.
+JP: くるみ「日本肝試し振興会発行の本年度版公式ルールブックによると……『肝だめし中は、常に１人もしくは２人で行動すべし』%N……となってるんだもんね」%K%P
+
+[328]
+EN: Y-You've gotta be kidding me...
+JP: 億彦「そ、そんなものっ」%K%P
+
+[329]
+EN: Ready, Set! Rock, Paper, Scissors...
+JP: くるみ「せーのっ、%W%W%Wジャーンケーン……」%K%P
+
+[330]
+EN: Go...
+JP: 億彦「ホイ……」%K%P
+
+[331]
+EN: ... Dammit, why did I pick that one!?
+JP: 億彦「…………%W%Wって、何つられて出してるんだよ、%N僕はぁぁぁ！」%K%P
+
+[332]
+EN: When I quickly peep into the ring of three hands, I see that while Okuhiko picked rock, the other two picked paper.
+JP: ３人の輪の中をひょいと覗き込むと、億彦はグーで、他の２人は共にパーを出していた。%K%P
+
+[333]
+EN: So in conclusion, we have our pairs. Kurumi will now explain the rest of the rules♪
+JP: くるみ「というわけで、ペアも決まったことだし、%N次に今回のルールについて説明しま〜す♪」%K%P
+
+[334]
+EN: Okuhiko dejectedly sits down on a nearby tombstone...
+JP: 億彦は意気消沈し、近くにあった墓石の上にヘナヘナと座り込んでしまった……。%K%P
+
+[335]
+EN: Yuka seems to be relieved, as if she's saying “I'm so glad I'm not alone.” She takes a deep breath, and sighs...
+JP: 優夏は『ひとりにならなくて済んだ』ということに安堵したのだろう。%N『ふーっ』と大きく息をついていた……。%K%P
+
+[336]
+EN: Yuka seems to be relieved, as if she's saying “I'm so glad I'm not alone.” She takes a deep breath, and sighs...
+JP: 優夏は『ひとりにならなくて済んだ』ということに安堵したのだろう。%N『ふーっ』と大きく息をついていた……。%K%P
+
+[337]
+EN: Yuka seems to be relieved, as if she's saying “I'm so glad I'm not alone.” She takes a deep breath, and sighs...
+JP: 優夏は『ひとりにならなくて済んだ』ということに安堵したのだろう。%N『ふーっ』と大きく息をついていた……。%K%P
+
+[338]
+EN: Kurumi lays out the rules.
+JP: くるみの言ったルールとはこうだった。%K%P
+
+[339]
+EN: “There's an old well somewhere in this graveyard. Two of you will team up to look for it.”
+JP: 『この墓地のどこかに古い井戸があるので、それを２人で協力して探し出すこと』%K%P
+
+[340]
+EN: “If you find it, sign your names on the wall of the well with a pebble as proof.”
+JP: 『発見したら、その証拠として、井戸の壁に小石か何かで自分達のサインを刻む』%K%P
+
+[341]
+EN: “If you can do that, you can return to the start point.”
+JP: 『それが出来たら、スタート地点に戻って良い』%K%P
+
+[342]
+EN: It was decided that we should play Rock-Paper-Scissors to pick a representative to choose which pair goes first.
+JP: オレ達のペアは、代表者、つまりオレがジャンケンをして、一番最初に出発することとなった。%K%P
+
+[343]
+EN: They would also decide when the next pair will leave ten minutes after the first.
+JP: 次のペアは、オレ達が出てから１０分後にスタートすると言う。%K%P
+
+[344]
+EN: Incidentally, I won the match.
+JP: ちなみに、オレはジャンケンには勝っていた。%K%P
+
+[345]
+EN: When I heard that I could pick whatever order I liked, I immediately picked to go first, since I wanted to get this over with.
+JP: 好きな順番を選んで良い、とのことだったので、待ち時間の最も少ないトップバッターをオレは迷わず選んだのだ。%K%P
+
+[346]
+EN: Though I guess now that I think about it, it doesn't really matter if I go first or last...
+JP: とは言え、オレにとっては、最初だろうが、%N最後だろうが、別にどっちでもよかったのだ%Nけれど……。%K%P
+
+[347]
+EN: Yuka, on the other hand, thinks otherwise...
+JP: しかし優夏にとっては、それは最重要課題だったらしく……%K%P
+
+[348]
+EN: What possessed you to make us go first!?
+JP: 優夏「よりによってなんで最初なんか選ぶのよぉ！」%K%P
+
+[349]
+EN: ... She's not joking, she's seriously angry.
+JP: ……冗談ではなく、かなり本気で激怒していた。%K%P
+
+[350]
+EN: Well then, would you have preferred to go last?
+JP: 誠「じゃあ、最後の方がよかったのか？」%K%P
+
+[351]
+EN: That's out of the question! Normally, you'd pick to go in the middle, right!?
+JP: 優夏「最後なんて問題外！　普通こういうときは、%N真ん中を選ぶのがセオリーでしょ！？」%K%P
+
+[352]
+EN: Haah... I was an idiot to team up with you, Makoto...
+JP: 優夏「はぁ……誠と組もうなんて思った私がバカだったよぉ……」%K%P
+
+[353]
+EN: Hey, hey, how about a little gratitude?
+JP: 誠「おいおい、少しは感謝しろよな？」%K%P
+
+[354]
+EN: If I had picked paper, you would have ended up wandering around this graveyard all alone, wouldn't you?
+JP: 誠「オレがもしもパー出してたら、優夏は確実に、ひとりでこの墓地の中をさまようことになってたんだぞ？」%K%P
+
+[355]
+EN: If I were picking, I'd prefer to be alone and in the middle...
+JP: 優夏「先頭に立つぐらいなら、ひとりで真ん中歩いてた方が全然マシだよ……」%K%P
+
+[356]
+EN: ... Geez... Listen to yourself.
+JP: 誠「……ったく……よく言うよな」%K%P
+
+[357]
+EN: Huh? Are you... are you scared?
+JP: 誠「あれ？　ひょっとして……怖いんですか？」%K%P
+
+[358]
+EN: Th-Th-Th-There's no way that I'm sc-scared!
+JP: 優夏「こ、こ、こ、こわいわけ、な、ないでしょ！？」%K%P
+
+[359]
+EN: Her tone completely betrays her words...
+JP: その言い方が、全てを物語っているような気がするが……。%K%P
+
+[360]
+EN: Just how long has it been since we started walking?
+JP: 出発してから、いったいどれくらい歩いただろうか？%K%P
+
+[361]
+EN: We've taken countless turns, and we already lost sight of the others a long time ago.
+JP: いくつかの角を曲がって、もうとっくにみんなの姿は見えなくなっている。%K%P
+
+[362]
+EN: It's difficult to find the well in this darkness.
+JP: この暗闇の中では、意外と井戸を探すのは難しいということに気づいた。%K%P
+
+[363]
+EN: To think I thought this was going to be easy...
+JP: もっと簡単に見つかるもんだとばかり思っていたけれど……。%K%P
+
+[364]
+EN: —Suddenly,the sound of rustling leaves comes from the bushes between the tombstones.
+JP: ──ふと、墓石の間の草むらに、葉ずれの音を聞く。%K%P
+
+[365]
+EN: H-hey, Makoto... Did you... hear something just now?
+JP: 優夏「ね、ねぇ、誠……。%Nいまなんか……聞こえなかった？」%K%P
+
+[366]
+EN: It's probably just the wind.
+JP: 誠「風だろ？　きっと」%K%P
+
+[367]
+EN: Y-You think so?
+JP: 優夏「そ、そうかなぁ？」%K%P
+
+[368]
+EN: L-Listen! There really is something here!
+JP: 優夏「ほ、ほらぁ！　やっぱりなんかいるよぉ！」%K%P
+
+[369]
+EN: It's all right.
+JP: 誠「大丈夫だって」%K%P
+
+[370]
+EN: It's NOT all right!
+JP: 優夏「大丈夫じゃないって！」%K%P
+
+[371]
+EN: ...
+JP: 誠「…………」%K%P
+
+[372]
+EN: ...
+JP: 優夏「…………」%K%P
+
+[373]
+EN: ...
+JP: 誠「………………」%K%P
+
+[374]
+EN: H-Hey... why aren't you saying anything?
+JP: 優夏「ちょ、ちょっとぉ……なんで黙るのよぉ」%K%P
+
+[375]
+EN: ‘Why’...? Is this even the time to be chatting?
+JP: 誠「なんで、って言われても……。%Nこれは会話の間だろ？」%K%P
+
+[376]
+EN: Don't just ignore me!
+JP: 優夏「黙らないで！」%K%P
+
+[377]
+EN: Huh?
+JP: 誠「はぁ？」%K%P
+
+[378]
+EN: Say something!
+JP: 優夏「なんか喋ってて！」%K%P
+
+[379]
+EN: Something...? Like what?
+JP: 誠「なんか、って……なにを？」%K%P
+
+[380]
+EN: Anything's fine! It doesn't matter, just talk about something cheerful!
+JP: 優夏「なんでもいいからっ！　なんでもいいから、とにかく明るい話」%K%P
+
+[381]
+EN: Something cheerful, huh...?
+JP: 誠「明るい話ねぇ……」%K
+
+[382]
+EN: Talk about the latest idol.
+JP: 今話題のタレントの話を
+
+[383]
+EN: Talk about a rumor from college.
+JP: 大学の噂話を
+
+[384]
+EN: Oh, I know!
+JP: 誠「あっ、そうだ！」%K%P
+
+[385]
+EN: Recently, there was this idol who hung herself in her own apartment... umm, what was her name again...
+JP: 誠「この前、マンションの自室で首吊り自殺したタレント……えーっと名前、なんて言ったっけなぁ……」%K%P
+
+[386]
+EN: Oh, I know!
+JP: 誠「あっ、そうだ！」%K%P
+
+[387]
+EN: Recently, I heard that there was this student at our college who hung himself in the auditorium... um, what department were they from again...
+JP: 誠「この前、うちの大学の講堂で首吊り自殺した学生……えーっと学部、なんだったっけなぁ……」%K%P
+
+[388]
+EN: S-Sorry. Maybe you shouldn't talk.
+JP: 優夏「ご、ごめん。やっぱり黙っててもらえる？」%K%P
+
+[389]
+EN: What? Didn't you want me to?
+JP: 誠「なんだよ、人がせっかくっ」%K%P
+
+[390]
+EN: It's fine, just be quiet!
+JP: 優夏「いいから！　黙ってて！」%K%P
+
+[391]
+EN: ...
+JP: 誠「…………」%K%P
+
+[392]
+EN: ...
+JP: 優夏「…………」%K%P
+
+[393]
+EN: ...
+JP: 誠「………………」%K%P
+
+[394]
+EN: I can't take it! Talk to me!
+JP: 優夏「ウソォ！　やっぱ喋ってぇ〜！」%K%P
+
+[395]
+EN: Y-You...
+JP: 誠「お、お前なぁ……」%K%P
+
+[396]
+EN: B-But, could you talk about something else?
+JP: 優夏「だ、だけど、別の話ね？」%K%P
+
+[397]
+EN: I don't have any other stories.
+JP: 誠「別の話なんて、無いよ」%K%P
+
+[398]
+EN: Well then... could you sing a song?
+JP: 優夏「じゃあ……歌、唄って？」%K%P
+
+[399]
+EN: A song?
+JP: 誠「うたぁ？」%K%P
+
+[400]
+EN: Do you think you can sing something cheerful?
+JP: 優夏「できれば、陽気なやつがいいな」%K%P
+
+[401]
+EN: A cheerful song...
+JP: 誠「陽気な歌ねぇ……」%K
+
+[402]
+EN: “Requiem for the Grim Reaper.”
+JP: 『死神レクイエム』を
+
+[403]
+EN: “I Love Dolls♪”
+JP: 『お人形だ〜い好き♪』を
+
+[404]
+EN: Fresh blood dripping in the twilight〜♪
+JP: 誠「鮮血したたる夕闇にぃ〜♪」%K%P
+
+[405]
+EN: He'll cut your head off with his scythe〜♪
+JP: 誠「カマを掲げて首を刈るぅ〜♪」%K%P
+
+[406]
+EN: I love dolls, papapaya-♪
+JP: 誠「おにんぎょ大好き、パパパヤー♪」%K%P
+
+[407]
+EN: My favorite straw doll-♪ Carrying a mallet in one hand and nails in the other-♪
+JP: 誠「１番好きなのワラ人形ぉー♪　%N木づち片手に五寸釘ぃー♪」%K%P
+
+[408]
+EN: It'll curse that guy I hate most-♪ I'll try to kill him with that curse-♪
+JP: 誠「憎いアイツを呪うためぇー♪　%N呪って祟って殺してみせぇーるぅー♪」%K%P
+
+[409]
+EN: H-how was that cheerful!?
+JP: 優夏「そ、それのどこが陽気なのよぉ！」%K%P
+
+[410]
+EN: Idiot! If you'd have listened to the whole thing, you'd have known it gets more cheerful after that!
+JP: 誠「バカ！　%Nこれから徐々に陽気になってくんだろうが！　%Nちゃんと最後まで聞けよな」%K%P
+
+[411]
+EN: Enough!
+JP: 優夏「もういいっ！」%K%P
+
+[412]
+EN: Haah... Geez...
+JP: 優夏「はぁ……まったく……」%K%P
+
+[413]
+EN: Yuka lets out a weary sigh.
+JP: 優夏は心の底から疲れ切ったようなため息を%Nついた。%K%P
+
+[414]
+EN: I check my watch to find that it's past 9:00.
+JP: 腕時計を見ると、既に９時をまわっていた。%K%N
+
+[415]
+EN: Everyone's gone off to look for the well by now.
+JP: これで全員が出発したことになる。%K%N
+
+[416]
+EN: If that's true, then why can't I hear their voices or their footsteps?
+JP: にもかかわらず、話し声はおろか、足音さえも聞こえないのは何故だろう？%K%P
+
+[417]
+EN: It's possible that they might have already reached the goal.
+JP: もしかしたら、他のみんなは、もうゴールに辿り着いているのかもしれない。%K%P
+
+[418]
+EN: Kurumi and Izumi-san probably know where the well is...
+JP: くるみといづみさんは、井戸のある場所を知っているんだろうし……。%K%N
+
+[419]
+EN: If that's the case, then we're probably headed the wrong way.
+JP: だとすると、オレ達は見当違いの方角に来ていたことになるが？%K%P
+
+[420]
+EN: Hey, Yuka? Why don't we just head back to the starting point?
+JP: 誠「なあ、優夏？　とりあえず一度、スタート地点まで戻らないか？」%K%P
+
+[421]
+EN: ?
+JP: 優夏「？」%K%P
+
+[422]
+EN: I think we're going the wrong way... The well might be in another direction...
+JP: 誠「こっちの方は、あらかた探し終えたし……。%Nたぶん別の方角にあると思うんだよな、%N井戸……」%K%P
+
+[423]
+EN: R-Right... Okay...
+JP: 優夏「う、うん……。分かった……」%K%P
+
+[424]
+EN: Thus we head back the way we came.
+JP: かくしてオレ達は、来た道を戻ることとなった。%K%P
+
+[425]
+EN: Actually, since we took so many turns, I can't really tell if we are going the right way or not.
+JP: と言っても、実際にはどこをどう曲がって来たのかなんて、覚えてる筈がない。%K%P
+
+[426]
+EN: (We're not... lost, are we?)
+JP: （まさか……迷ったか？）%K%P
+
+[427]
+EN: Even though this Test of Courage doesn't scare me like it does Yuka, it's not like I don't feel discouraged by this turn of events.
+JP: さすがのオレでも、幾ばくかの心細さを感じないわけじゃなかった。%K%P
+
+[428]
+EN: The lingering clouds slowly cover the moon.
+JP: 漂うむら雲が、ゆっくりと月を覆っていく。%K%N
+
+[429]
+EN: Before I realize it, the darkness around me has grown thicker...
+JP: 辺りの闇は、いつしか一段とその深さを%N増していた……。%K%N
+
+[430]
+EN: —And, at that time!
+JP: ──と、その時！%K%P
+
+[431]
+EN: Once again, I hear something moving in the grass.
+JP: 再び、さっきとは別の場所で草の音を聞く。%K%P
+
+[432]
+EN: A-Again...?
+JP: 優夏「ま、まただよ……？」%K%P
+
+[433]
+EN: Y-Yeah...
+JP: 誠「あ、ああ……」%K%P
+
+[434]
+EN: Hey? Doesn't it feel like... that ever since earlier... someone's been following us?
+JP: 優夏「ねえ？　何だか私達……さっきから、誰かにつけられてるような……気がしない？」%K%P
+
+[435]
+EN: Following us?
+JP: 誠「つけられてる？」%K%P
+
+[436]
+EN: It feels like someone... is watching us...
+JP: 優夏「誰かに、じいっと見つめられてるような……%N気が……」%K%P
+
+[437]
+EN: ...
+JP: 誠「…………」%K%P
+
+[438]
+EN: I can't just laugh off what she said.
+JP: オレには、それを否定することはできなかった。%K%N
+
+[439]
+EN: It does feel like a pair of mysterious and cold eyes are spying at us from the bushes in the shadow of the tombstones.
+JP: 確かに、その墓石の陰や、茂みの奥に、%N得体の知れぬ冷たい視線のようなものを感じる。%K%P
+
+[440]
+EN: ... Suddenly, a moist breeze gently strokes the back of my neck.
+JP: ……ふいに、湿り気を帯びた生ぬるい風が、オレの首筋をふわりと撫でた。%K%N
+
+[441]
+EN: It's like the warm sigh of a living human.
+JP: それはあたかも、生きた人間の温かな吐息のようだった。%K%P
+
+[442]
+EN: H-Hey... Makoto?
+JP: 優夏「ね、ねえ……誠？」%K%P
+
+[443]
+EN: U-Um, can I ask you something?
+JP: 優夏「あ、あのね？」%K%P
+
+[444]
+EN: ?
+JP: 誠「？」%K%P
+
+[445]
+EN: Could you... hold my hand?
+JP: 優夏「手、つないでも……いい？」%K%P
+
+[446]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[447]
+EN: It's not like I mean anything by it, but...
+JP: 優夏「いや、別に、そういうんじゃ、%Nないんだけど……」%K
+
+[448]
+EN: Silently hold out my hand.
+JP: 黙って手を差し出す
+
+[449]
+EN: Silently take Yuka's hand.
+JP: 黙って優夏の手を握る
+
+[450]
+EN: Refuse.
+JP: 断る
+
+[451]
+EN: I silently hold out my hand.
+JP: オレは黙って手を差し出した。%K%P
+
+[452]
+EN: Yuka hesitates before slowly reaching for my open palm.
+JP: 優夏は、一瞬ためらいながらも、すぐにオレの手の平に触れてきた。%K%P
+
+[453]
+EN: I silently take Yuka's hand.
+JP: オレは黙って優夏の手を握った。%K%P
+
+[454]
+EN: Her arm trembles the moment I touch her.
+JP: そこに触れた瞬間、優夏の腕がぴくっと揺れた。%K%P
+
+[455]
+EN: No way!
+JP: 誠「ダメだ」%K%P
+
+[456]
+EN: I can't help but exclaim this.
+JP: オレは言い放った。%K%P
+
+[457]
+EN: Didn't you say you weren't scared?
+JP: 誠「だって優夏は、怖くなんかないんだろ？」%K%P
+
+[458]
+EN: ...
+JP: 優夏「……………………」%K%P
+
+[459]
+EN: Surprisingly, Yuka doesn't object.
+JP: 予想に反し、優夏は反論しなかった。%K%N
+
+[460]
+EN: I guess she can't even try to talk tough here.
+JP: もはや、強がりさえも言えぬ状況、ということらしい。%K%P
+
+[461]
+EN: Just then, Yuka suddenly—no, it's sudden, but it also feels natural, as if it were a completely normal action—takes my hand.
+JP: すると、優夏は唐突に──いや、唐突だったが、まるで当たり前のことのように極めて自然に──オレの手の平に触れてきた。%K%P
+
+[462]
+EN: Her hand is very soft.
+JP: とても、やわらかな手だった。%K%N
+
+[463]
+EN: It's damp with sweat... but faintly warm...
+JP: しっとりと汗に濡れ……ほのかに温かく……%K%N
+
+[464]
+EN: ... And it's shaking slightly.
+JP: ……そしてかすかに震えている。%K%P
+
+[465]
+EN: Her hand brushes against mine, tickling my palm.
+JP: 力を抜いた軽い握りかたのせいで、手の平が少しくすぐったい。%K%P
+
+[466]
+EN: I realize in alarm that my heart is pounding violently.
+JP: ふと気がつけば、いつの間にかオレの鼓動は暴れるように脈打っていた。%K%N
+
+[467]
+EN: She's not the one who's trembling; I am...
+JP: 震えていたのは、あるいはオレの方だったのかもしれない……。%K%P
+
+[468]
+EN: We've been holding hands for the past ten minutes.
+JP: 手をつなぎ始めて１０分。%K%N
+
+[469]
+EN: We walk and walk, but we still can't find the well.
+JP: 歩いても歩いても、いまだなお古井戸は見つからない。%K%P
+
+[470]
+EN: (Have we been duped?)
+JP: （もしや、オレ達は騙されているんじゃ？）%K%P
+
+[471]
+EN: (Maybe there was no well from the start...)
+JP: （最初っからここには井戸なんか無くって……）%K%P
+
+[472]
+EN: ... My doubt steadily grows.
+JP: ……そんな疑念が湧いてくる。%K%P
+
+[473]
+EN: Maybe the truth is that the others sent us out before returning to the lodge. Perhaps they're all relaxing right now in the living room, watching TV.
+JP: 実は、オレ達を送り出してから、他のみんなはさっさとロッジに帰ってしまっていて、今頃は、リビングでＴＶかなんかを見ながら、のんびりとくつろいでいるのかもしれない。%K%P
+
+[474]
+EN: Heh heh heh... They completely bought it!
+JP: 億彦「くっくっく……まんまと引っかかったな、あいつら！」%K%P
+
+[475]
+EN: (Okuhiko would say something like that...)
+JP: （億彦の考えそうなことだけど……）%K%P
+
+[476]
+EN: Before long... the clouds in the sky part, and the moon reappears.
+JP: やがて……天のむら雲が静かに流れ去り、再び月が姿を現した。%K%N
+
+[477]
+EN: The moon's light dispels the darkness we'd been walking through.
+JP: 今まで暗がりの中を歩いていたせいで、月の光が嘘みたいに明るく見える。%K%P
+
+[478]
+EN: Thanks to that, we can now clearly see our surroundings.
+JP: お陰で、周りの様子も鮮明にうかがい知ることができた。%K%N
+
+[479]
+EN: As my eyes adjust...
+JP: と思ったそばから……%K%P
+
+[480]
+EN: Ah! Found it!
+JP: 優夏「あっ！　あったぁ！」%K%P
+
+[481]
+EN: ... Yuka begins to drag me to whatever it is she has discovered.
+JP: ……優夏が何かを発見したらしく、オレの手をぐいぐいと引っ張ってどこかへと導いていく。%K%P
+
+[482]
+EN: F-Found it... Found what?
+JP: 誠「あ、あったって……何が？」%K%P
+
+[483]
+EN: This!
+JP: 優夏「こ〜れっ！」%K%P
+
+[484]
+EN: Yuka stops, and in front of her lies our target—the well.
+JP: 立ち止まった優夏の正面には、オレ達の探し求めていたもの──井戸があった。%K%N
+
+[485]
+EN: Her face was stiff with fear a few moments ago, but now a broad grin is stretched across her face.
+JP: ついさっきまで固くこわばっていた優夏の表情が、今は柔らかくゆるんでいる。%K%P
+
+[486]
+EN: Her delight at finding the well has overshadowed her previous fear.
+JP: きっと探し物を見つけた喜びが、恐怖に勝ったのだろう。%K%P
+
+[487]
+EN: Well then, let's just get this over with right away so we can go back.
+JP: 優夏「さっ、早いとこやる事やって、%Nとっとと退散しよっ？」%K%P
+
+[488]
+EN: Yuka bends over, and begins to look for a small pebble in order to carve her name into the well.
+JP: 優夏は腰をかがめて、井戸にサインを刻む為の適当な小石を探し始めた。%K%P
+
+[489]
+EN: I can't find anything to carve with...
+JP: 優夏「なんかちっちゃいのばっかで、全然落ちてないなぁ……」%K%P
+
+[490]
+EN: With her hands on her knees, Yuka takes two steps away from me.
+JP: ヒザに両手を添えながら、１歩、また１歩とオレのそばから離れて行く優夏。%K%P
+
+[491]
+EN: I'm starting to grow uneasy.
+JP: オレは、何だか嫌な胸騒ぎを覚えていた。%K%N
+
+[492]
+EN: My intuition is telling me that something is wrong.
+JP: この場合の胸騒ぎとは、オレの経験的な勘からくるものだ。%K%P
+
+[493]
+EN: How is it that only the area around the well got this clean when the rest of the graveyard is like a ruin?
+JP: こんな廃墟みたいな墓地の中で、どうしてこの井戸の周りだけ、こんなにもキレイになっているんだろう？%K%P
+
+[494]
+EN: Even though this is a place where it wouldn't be unnatural to find a pebble or two on the ground, there are trees; there ought to be fallen branches.
+JP: 石ころの１つや２つぐらい当然のように落ちていてもいい場所なのに、小枝１本見つからないとはいかにも不自然極まりない。%K%P
+
+[495]
+EN: —An old graveyard and an old well.
+JP: ──古い墓場と古い井戸。%K%N
+
+[496]
+EN: For some reason, I remember Kurumi's words from just before we left...
+JP: 何となく、オレは出発前のくるみの言葉を思い出していた……。%K%P
+
+[497]
+EN: “Or innocent ‘criminals’ who were thrown to the bottom of a deep hole while they were still alive.”
+JP: 『生きながらにして深い穴の底に放り込まれた無実の罪人とかぁ』%K%P
+
+[498]
+EN: (A deep hole?)
+JP: （深い穴の底？）%K%P
+
+[499]
+EN: (Could it be...?)
+JP: （それってひょっとして……？）%K%P
+
+[500]
+EN: The bushes shake.
+JP: 草むらが揺れた。%K%N
+
+[501]
+EN: Yuka freezes.
+JP: 優夏がピタリとその動きを止める。%K%N
+
+[502]
+EN: Our eyes peel onto the bushes as we listen warily.
+JP: オレ達はじっと凍りついたまま、静寂の中に耳を澄ませた。%K%P
+
+[503]
+EN: Whatever it is, it's in front of Yuka.
+JP: 音は今、優夏の目の前にあった。%K%N
+
+[504]
+EN: There's definitely something lurking in the overgrown bushes.
+JP: その高く生い茂った草むらの陰に、確かに何かがひそんでいるのだ。%K%P
+
+[505]
+EN: ... Yuka.
+JP: 誠「……優夏」%K%P
+
+[506]
+EN: I whisper hoarsely.
+JP: ささやくように声をかけた。%K%P
+
+[507]
+EN: Walk towards me... slowly.
+JP: 誠「ゆっくりと……戻って来い」%K%P
+
+[508]
+EN: However, Yuka is frozen in fear.
+JP: しかし優夏は、わなわなと震えるばかりで、その足を動かすことができないでいる。%K%P
+
+[509]
+EN: The tension in the air is like a strung up string...
+JP: はりつめる緊張の糸……。%K%N
+
+[510]
+EN: Shivers run up my spine...
+JP: 背筋を駆け抜けていく冷たい戦慄……。%K%P
+
+[511]
+EN: WAH!!!
+JP: ？？「わあっ！！！」%K%P
+
+[512]
+EN: Suddenly, a white, freshly severed head appears out of the bushes.
+JP: 突如、草の間からヌラッと現われ出たのは白い生首だった。%K%P
+
+[513]
+EN: The stiff, bent over Yuka...
+JP: 腰をかがめたまま硬直していた優夏が……%K%N
+
+[514]
+EN: ... slowly raises her head...
+JP: ……恐る恐る顔を上げ……%K%N
+
+[515]
+EN: ... and looks at it. In that instant...!
+JP: ……その白い生首を仰ぎ見たとたん！%K%P
+
+[516]
+EN: KYAAAAAAAAAAAA!!!
+JP: 優夏「キェェェェェェェアァァァァァァァ！！！」%K%P
+
+[517]
+EN: ... Her agonized scream is piercing, like that of a dying person.
+JP: ……まさしく断末魔のごとき悲鳴をあげる。%K%P
+
+[518]
+EN: A flashlight from underneath the severed head's chin is then turned off...
+JP: それを見た生首は、アゴの下にあてていた懐中電灯のスイッチを切り……%K%P
+
+[519]
+EN: Were you surprised? Were you surprised?
+JP: くるみ「びっくした？　びっくした？」%K%P
+
+[520]
+EN: ... and Kurumi gleefully asks this.
+JP: ……嬉々として尋ねてきた。%K
+
+[521]
+EN: “A little.”
+JP: 『ちょっとな』と答える
+
+[522]
+EN: “I'm not a kid, you know.”
+JP: 『子供じゃないんだから』とあしらう
+
+[523]
+EN: A little...
+JP: 誠「ちょっとな……」%K%P
+
+[524]
+EN: I decide to pretend to be a little surprised after seeing how delighted Kurumi was.
+JP: あまりにもくるみの様子が嬉しそうだったので、オレは驚いたフリをしてやることにした。%K%P
+
+[525]
+EN: Of course, I had a hunch that this was going to happen...
+JP: もちろん、本当は薄々感づいていたことなのだけれど……。%K%P
+
+[526]
+EN: I'm fine, but I think Yuka soiled herself...
+JP: 誠「だけど、オレよりももっとビックリしてたやつが……」%K%P
+
+[527]
+EN: I glance towards Yuka.
+JP: オレは横目で優夏の方を見た。%K%P
+
+[528]
+EN: Right now, she is standing completely still in a daze, like a deer in the headlights.
+JP: 彼女は今、ノリづけされたワイシャツみたいに固まったまま、放心状態で立ち尽くしている。%K%P
+
+[529]
+EN: I figured that something like this was going to happen.
+JP: こうなるだろうということは、薄々感づいていた。%K%P
+
+[530]
+EN: I'm not a kid, so there's no way such worn out tricks will work.
+JP: 誠「子供じゃないんだから、そんな使い古された手で驚くわけないだろ？」%K%P
+
+[531]
+EN: I tell Kurumi this.
+JP: と言って、くるみをあしらう。%K%P
+
+[532]
+EN: However, out of the corner of my eye, I see Yuka standing completely still.
+JP: しかしその直後、視界の片隅に放心状態で立ち尽くしていた優夏の姿を認め……%K%P
+
+[533]
+EN: Well, that's more than I can say for her.
+JP: 誠「まっ、一部の例外を除いてな？」%K%P
+
+[534]
+EN: I add.
+JP: とオレは付け加えた。%K%P
+
+[535]
+EN: Teehee♪ Sorry, Yuka-san.
+JP: くるみ「てへっ♪　ごめんね、優夏さん？」%K%P
+
+[536]
+EN: ... Ku... Kurumi... chan...
+JP: 優夏「…………く%W%W…くるみ…%W%Wちゃん……」%K%P
+
+[537]
+EN: ... Wh... Why... is Kurumi... chan...?
+JP: 優夏「……な%W%W…なんで…%W%Wくるみちゃん…%W%Wが…？」%K%P
+
+[538]
+EN: She still doesn't seem to understand what's going on.
+JP: いまだ状況を把握し切れていない様子の優夏。%K%P
+
+[539]
+EN: Ah!
+JP: 優夏「はっ！」%K%P
+
+[540]
+EN: She's finally snapped out of it...
+JP: やっと正気に戻ったか……。%K%P
+
+[541]
+EN: K-Kurumi-chan! H-Hurry, we've got to get out of here!
+JP: 優夏「く、%W%Wくるみちゃん！　%W%W%Nは、%W%Wはやく、逃げないと！」%K%P
+
+[542]
+EN: Huh?
+JP: くるみ「へ？」%K%P
+
+[543]
+EN: Th-Th-Th-There's a possessed head!
+JP: 優夏「な、%W%Wな、%W%Wな、%W%Wなまくびが！」%K%P
+
+[544]
+EN: Guess I spoke too soon...
+JP: やっぱり正気じゃなかった……。%K%P
+
+[545]
+EN: Kyahahahahahahaha♪ Geez, Yuka-san, you're the greatest!
+JP: くるみ「きゃはははははははっ♪　%Nもう優夏さん、さいこぉー！」%K%P
+
+[546]
+EN: Kurumi is delighted for having scared Yuka so much.
+JP: おどかしがいのある相手に巡り会えて、くるみは御満悦といった感じだった。%K%P
+
+[547]
+EN: —However!!
+JP: ──ところが！！%K%P
+
+[548]
+EN: For some reason, the bushes rustle again...
+JP: 何故か再び草が揺れた……。%K%N
+
+[549]
+EN: It's from a different place than where Kurumi was hiding.
+JP: くるみが隠れていたのとは別の場所だ。%K%P
+
+[550]
+EN: ... Ha ha, I see. Who's your accomplice?
+JP: 誠「……はは〜ん、なるほど。%N２段仕込みってわけか？」%K%P
+
+[551]
+EN: The first time was for your entrance, so this one... must be your partner?
+JP: 誠「くるみの登場でホッとさせといて、今度は……別の誰かがおどかす、と？」%K%P
+
+[552]
+EN: Huh...?
+JP: くるみ「え……？」%K%P
+
+[553]
+EN: Kurumi mutters this and shakes her head slowly in denial.
+JP: ひと言つぶやいたくるみは、首をぶるぶると振って否定した。%K%P
+
+[554]
+EN: I-I'm wrong? ... Then what was that sound?
+JP: 誠「ち、ちがうのか？　……じゃあ、今の音は？」%K%P
+
+[555]
+EN: Geez, what are you saying, Makoto!?
+JP: 優夏「もう、なに言っちゃってんのよ、誠！？」%K%P
+
+[556]
+EN: Didn't you see it earlier? That possessed head!?
+JP: 優夏「さっき誠も見たでしょ！？　%Nあの、なまくびだってば！」%K%P
+
+[557]
+EN: I'll just ignore Yuka for now...
+JP: まあ、優夏のことはほっとくとして……。%K%P
+
+[558]
+EN: Say, Kurumi? Can I ask you one thing?
+JP: 誠「なあ、くるみ？　ひとつ聞いても、いいか？」%K%P
+
+[559]
+EN: ?
+JP: くるみ「？」%K%P
+
+[560]
+EN: Kurumi... have you been hiding here since the start of the Test of Courage?
+JP: 誠「くるみ……%W%W肝だめしが始ってから、ずっとここに隠れてたのか？」%K%P
+
+[561]
+EN: Y-Yeah. That's right.
+JP: くるみ「う、%W%Wうん。そうだけど？」%K%P
+
+[562]
+EN: Which means that you weren't following us, were you...?
+JP: 誠「ってことは、オレ達の後を、つけて来たり%Nとか……」%K%P
+
+[563]
+EN: Sh-She never did that.
+JP: くるみ「そ、%W%Wそんなこと、してないよ」%K%P
+
+[564]
+EN: Kurumi's been here this whole time.
+JP: くるみ「くるみはずっと、ここにいたもん」%K%P
+
+[565]
+EN: She's turned ghastly pale.
+JP: くるみの顔からは、すっかりと血の気が失せていた。%K%P
+
+[566]
+EN: Judging by her expression, I don't think she's lying.
+JP: その表情から察するに、くるみが嘘をついているとはとても思えない。%K%P
+
+[567]
+EN: When Yuka hears this, her lips go white again, and her thin shoulders slowly start shaking.
+JP: 一方優夏はと言うと、彼女もまた、くちびるを真っ青にして細い肩を小刻みに震わせている。%K%P
+
+[568]
+EN: Her eyes widen and she looks so frightened that it seems she'll burst into tears any moment.
+JP: 大きく見ひらかれた瞳は、今にも泣き出しそうな程に脅えていた。%K%P
+
+[569]
+EN: The leaves shake violently.
+JP: 一段と激しく葉が揺れる。%K%P
+
+[570]
+EN: We all immediately stand on guard.
+JP: 反射的に身構えるオレ達。%K%P
+
+[571]
+EN: I gulp, and try to focus my eyes in the darkness...
+JP: かたずを呑んで、闇の中に目を凝らした……。%K%P
+
+[572]
+EN: Soon enough...
+JP: やがて……%K%P
+
+[573]
+EN: ... A small head sticks itself out of the base of the bushes.
+JP: ……草の根元にひょこっと突き出た小さな首。%K%N
+
+[574]
+EN: ... It's covered in fur.
+JP: ……体毛にまみれた小さな首。%K%N
+
+[575]
+EN: ... Fur?
+JP: ……体毛に？%K%P
+
+[576]
+EN: ...
+JP: 誠「……………………」%K%P
+
+[577]
+EN: ...
+JP: くるみ「……………………」%K%P
+
+[578]
+EN: ...
+JP: 優夏「……………………」%K%P
+
+[579]
+EN: I-It's a dog...
+JP: 誠「い、いぬ、だ……」%K%P
+
+[580]
+EN: How cute♪
+JP: くるみ「かわい〜いっ♪」%K%P
+
+[581]
+EN: It's a puppy, a puppy!
+JP: くるみ「子犬だよぉ、子犬！」%K%P
+
+[582]
+EN: Kurumi shouts in delight.
+JP: くるみが歓喜の声をあげる。%K%P
+
+[583]
+EN: The puppy, however...
+JP: しかし子犬は……%K%P
+
+[584]
+EN: ... barks once, then runs back into the bushes.
+JP: ……ひと言だけ吠えて、草むらの奥へと逃げ込んだ。%K%P
+
+[585]
+EN: Ah, hey! Wait!
+JP: くるみ「あっ、こらっ！　待てぇ〜！」%K%P
+
+[586]
+EN: Kurumi chases after it, and suddenly disappears into the bushes.
+JP: くるみは子犬の後を追いかけて、たちまち茂みの中へと消えて行ってしまった。%K%P
+
+[587]
+EN: Yuka and I are left behind, and we listen to the sound of the two of them steadily getting farther away in dumbfoundment.
+JP: 取り残されたオレと優夏は、どんどんと遠ざかっていく葉ずれの音を、茫然としながら聞いていた。%K%P
+
+[588]
+EN: Why was there... a puppy here of all places?
+JP: 誠「なんでこんなとこに……%W%W子犬が？」%K%P
+
+[589]
+EN: ...
+JP: 優夏「…………」%K%P
+
+[590]
+EN: H-Huh? Yuka?
+JP: 誠「あ、%W%Wあれっ？　%W%W優夏？」%K%P
+
+[591]
+EN: ...
+JP: 優夏「…………」%K%P
+
+[592]
+EN: Hey!
+JP: 誠「おーいっ！」%K%P
+
+[593]
+EN: I wave my hand in front of Yuka.
+JP: オレは優夏の目の前に手をかざした。%K%P
+
+[594]
+EN: I wave it three more times, but she doesn't even blink.
+JP: ２・３度左右に振ってみるが、優夏はまばたきすらしない。%K%P
+
+[595]
+EN: H-H-H-H-H-H-H...
+JP: 優夏「く、%W%Wく、%W%Wく、%W%Wく、%W%Wく、%W%Wく、%W%Wく……」%K%P
+
+[596]
+EN: H-Head, head, head...
+JP: 優夏「く、%W%Wくび、%W%Wくび、%W%Wくび……」%K%P
+
+[597]
+EN: No good... she's completely gone...
+JP: ダメだ……。完全にイッちゃってる……。%K%P
+
+[598]
+EN: One head... two heads...
+JP: 優夏「くびがひと〜つ……%W%Wくびがふた〜つ……」%K%P
+
+[599]
+EN: Haah... Oh brother...
+JP: 誠「はぁ……。やれやれ……」%K%P
+
+[600]
+EN: —After that, I drag Yuka back towards the the lodge as she continues rambling incoherently, like a drunk middle-aged salaryman...
+JP: ──その後、ロッジに帰り着くまで、オレに手を引かれた優夏は、まるで泥酔した中年サラリーマンみたいな意味不明のうわ言を延々とつぶやき続けたのだった……。%K%P
+
+[601]
+EN: Well then, Group #1, heading out!♪
+JP: くるみ「それじゃ１番目行ってきまーーす♪」%K%P
+
+[602]
+EN: Kurumi, in high spirits, grabs my hand and runs ahead.
+JP: くるみは意気揚々といった感じでオレの手を引いて先を急いだ。%K%P
+
+[603]
+EN: Good work.
+JP: くるみ「うまくいったね」%K%P
+
+[604]
+EN: Thanks... well then, what will we do?
+JP: 誠「ああ……、それでどうするんだ」%K%P
+
+[605]
+EN: About what?
+JP: くるみ「なにが？」%K%P
+
+[606]
+EN: About the plan.
+JP: 誠「作戦だよ、作戦」%K%P
+
+[607]
+EN: Truth is...
+JP: くるみ「実はねぇ……」%K%P
+
+[608]
+EN: Kurumi takes various things out from a pouch she secretly had.
+JP: くるみはこっそり持っていたポーチから何やら色々出してきた。%K%P
+
+[609]
+EN: Ta-da!!
+JP: くるみ「じゃーん！！」%K%P
+
+[610]
+EN: She takes out a flashlight, string, a scary mask, and... konnyaku...?
+JP: 中から出てきたものは、懐中電灯、糸、恐いお面、こんにゃく…………？%K%P
+
+[611]
+EN: Konnyaku?
+JP: 誠「こんにゃく？」%K%P
+
+[612]
+EN: Just when did you get all of these things ready?
+JP: 誠「お前、いつのまにそんなものそろえたんだ？」%K%P
+
+[613]
+EN: Heh heh, what do you think? It's KuruKuru Kurumi Magic♪
+JP: くるみ「へへーん、どうだ。くるくるくるみマジック♪」%K%P
+
+[614]
+EN: ...
+JP: 誠「……」%K%P
+
+[615]
+EN: So what's the plan?
+JP: 誠「そんでどうすんだ？」%K%P
+
+[616]
+EN: First, Kurumi will hide the mask in the well♪
+JP: くるみ「まず、くるみがこのお面を被って井戸の中に隠れまーーーす♪」%K%P
+
+[617]
+EN: I see, and then?
+JP: 誠「ほう、それで？」%K%P
+
+[618]
+EN: Then if someone comes, we'll shine the light from below... Ooooooo-boooooo, woooooo...
+JP: くるみ「誰か来たら下から光を当てて……%Nひゅーーどろどろ、どんどんどんどん……」%K%P
+
+[619]
+EN: Oh ho, and then?
+JP: 誠「ほほう、それで？」%K%P
+
+[620]
+EN: In that instant, Onii-chan-
+JP: くるみ「その瞬間、お兄ちゃんは！」%K%P
+
+[621]
+EN: Me?
+JP: 誠「オレは？」%K%P
+
+[622]
+EN: You'll scare them from behind!
+JP: くるみ「驚いてる相手に後ろから！」%K%P
+
+[623]
+EN: How so?
+JP: 誠「後ろから」%K%P
+
+[624]
+EN: By using the konnyaku and dripping it on their neck!
+JP: くるみ「そのこんにゃくで、首んとこ『ぴちゃ』とやるの！」%K%P
+
+[625]
+EN: Drip it?
+JP: 誠「ぴちゃっと？」%K%P
+
+[626]
+EN: It's called... The Scary Mask and Cold Dripping Konnyaku That's As Effective As A Diet Strategy♪
+JP: くるみ「名づけて……お面恐くて、こんにゃくはぴちゃっとひんやりダイエットに効きますだいさくせーーん♪」%K%P
+
+[627]
+EN: Damn, that's a long name.
+JP: 誠「なげーーんだよ」%K%P
+
+[628]
+EN: ...
+JP: 誠「……」%K%P
+
+[629]
+EN: But how am I supposed to sneak up on them?
+JP: 誠「でもなぁ、どうやってオレは後ろまで近づくわけ？」%K%P
+
+[630]
+EN: If they turn around when I'm holding the konnyaku, I'll just look like an idiot!
+JP: 誠「こんにゃく持って後ろ回ったって、振り向かれたら間抜けなだけだぞ！」%K%P
+
+[631]
+EN: Heh heh, that's what the string's for!
+JP: くるみ「へへーん、そのためにこの糸があるんですぅ！」%K%P
+
+[632]
+EN: Oh ho.
+JP: 誠「ほほーーっ」%K%P
+
+[633]
+EN: Onii-chan, find a branch nearby and tie the string to it to hang the konnyaku up!
+JP: くるみ「お兄ちゃんはその辺で、何か棒見つけて糸で%Nこんにゃくを吊るすの！」%K%P
+
+[634]
+EN: And then, hide in a nearby bush, and then from there, do it... Afterwards, that person will...
+JP: くるみ「それで、後ろの茂みに隠れてそっから%Nやれば……もう相手は……」%K%P
+
+[635]
+EN: They'll shake in fear, scream in agony, and horribly sully themselves...
+JP: くるみ「戦々恐々、阿鼻叫喚、空前絶後の酒池肉林……」%K%P
+
+[636]
+EN: ...
+JP: 誠「……」%K%P
+
+[637]
+EN: Kurumi'll call it...
+JP: くるみ「名づけて……」%K%P
+
+[638]
+EN: That's enough!!
+JP: 誠「もういいって！！」%K%P
+
+[639]
+EN: Oh come on! Kurumi spent months perfecting this plan!
+JP: くるみ「なによーっ、この日の為に何ヶ月も前から作戦練ってたのにぃ！」%K%P
+
+[640]
+EN: Liar!
+JP: 誠「嘘付けぇ！」%K%P
+
+[641]
+EN: But it's a good plan, right?
+JP: くるみ「でも、良い作戦でしょ？」%K%P
+
+[642]
+EN: ...
+JP: 誠「……」%K%P
+
+[643]
+EN: How should I answer?
+JP: さてどうだろうか？%K
+
+[644]
+EN: It's pretty good.
+JP: なかなかだな
+
+[645]
+EN: It's mere child's play.
+JP: 所詮子供だましだ
+
+[646]
+EN: Well, it's pretty good.
+JP: 誠「まあ、なかなかだな」%K%P
+
+[647]
+EN: If it's Yuka, she'll be pissing herself.
+JP: 誠「優夏だったらきっと腰抜かすだろう」%K%P
+
+[648]
+EN: Right, right!
+JP: くるみ「でしょ、でしょぉ！」%K%P
+
+[649]
+EN: You've just gained a ton of points in my book!
+JP: 誠「見直したよ！」%K%P
+
+[650]
+EN: Really?♪
+JP: くるみ「ほんとにぃ♪」%K%P
+
+[651]
+EN: Yeah, really.
+JP: 誠「ああ、ほんとだ」%K%P
+
+[652]
+EN: Really?♪
+JP: くるみ「ほんとに、ほんとにぃ♪」%K%P
+
+[653]
+EN: Really.
+JP: 誠「ほんとだって」%K%P
+
+[654]
+EN: Then how about a reward!?
+JP: くるみ「じゃぁご褒美ちょーだい！」%K%P
+
+[655]
+EN: Huh?
+JP: 誠「へ？」%K%P
+
+[656]
+EN: A re-war-d♪
+JP: くるみ「ご%W%W・ほ%W%W・う%W%W・び♪」%K%P
+
+[657]
+EN: Um... what kind of reward?
+JP: 誠「あのぉー、ご褒美ってなんですか？」%K%P
+
+[658]
+EN: Think of it yourself!
+JP: くるみ「そんなの自分で考えてよぉ！」%K%P
+
+[659]
+EN: ...
+JP: 誠「……」%K%P
+
+[660]
+EN: Got it. You're such a good girl...
+JP: 誠「わかった、わかった。いい子いい子……」%K%P
+
+[661]
+EN: I pet Kurumi's head, like a puppy.
+JP: オレはくるみの頭をなでてやった。%K%P
+
+[662]
+EN: Ah, geez, don't treat Kurumi like a kid...
+JP: くるみ「あーもぅ、そーやって子供扱いしてぇ……」%K%P
+
+[663]
+EN: Doesn't this sort of thing make you happy?
+JP: 誠「でもなかなか嬉しそうじゃん！」%K%P
+
+[664]
+EN: It doesn't!!
+JP: くるみ「そんなのうれしくないもん！！」%K%P
+
+[665]
+EN: Then what would make you happy?
+JP: 誠「じゃぁどんなのが嬉しいんだ？」%K%P
+
+[666]
+EN: Well, umm-
+JP: くるみ「それはぁー、%W%Wえーーと」%K%P
+
+[667]
+EN: It's mere child's play.
+JP: 誠「所詮子供だましだな」%K%P
+
+[668]
+EN: Hey! Well then, do you have any better ideas?
+JP: くるみ「なによーー、じゃあなにか他に作戦あるのぉーー」%K%P
+
+[669]
+EN: Huh? Hmm...
+JP: 誠「ん？　%W%Wうーーん……」%K%P
+
+[670]
+EN: ...
+JP: 誠「……」%K%P
+
+[671]
+EN: Don't ridicule Kurumi's plan if you can't think of anything yourself.
+JP: くるみ「お兄ちゃん自分で全然考えないくせに、くるみの作戦馬鹿にしないでよぉ」%K%P
+
+[672]
+EN: Hey, I'm still capable of cooking something up.
+JP: 誠「作戦って言ってもその程度だろう」%K%P
+
+[673]
+EN: Then think of something better.
+JP: くるみ「だったらもっといいの考えてよぉ」%K%P
+
+[674]
+EN: S-Sure.
+JP: 誠「おっ、おう」%K%P
+
+[675]
+EN: ...
+JP: 誠「……」%K%P
+
+[676]
+EN: Well, if we use this konyakku...
+JP: 誠「じゃぁ、そのこんにゃくを使って……」%K%P
+
+[677]
+EN: If we use the konyakku?
+JP: くるみ「こんにゃく使って？」%K%P
+
+[678]
+EN: (Crap, I've got to think of something...)
+JP: （いかん、何も思い付かん……）%K%P
+
+[679]
+EN: Ummmm-
+JP: 誠「うーーんと」%K%P
+
+[680]
+EN: What do you-
+JP: くるみ「どうすんのよぉ」%K%P
+
+[681]
+EN: Oh, found it!!
+JP: ？？「あっ、見ーつけた！！」%K%P
+
+[682]
+EN: AHHHHHHHH!!
+JP: くるみ「あーーーーーーっ！！」%K%P
+
+[683]
+EN: It was really loud over here, so I found it quickly.
+JP: 優夏「なんかすごくうるさかったから、すぐ分かったよ」%K%P
+
+[684]
+EN: Dammit!!
+JP: 誠「しまったーーーっ！！」%K%P
+
+[685]
+EN: Geeeeeeeeez, Onii-chan... YOU IDIOOOOOOOOOOT!!
+JP: くるみ「もーーーーーっ、お兄ちゃんの……%W%W%W%Nばかーーーーーーーっ！！」%K%P
+
+[686]
+EN: ...
+JP: 誠「……」%K%P
+
+[687]
+EN: The stone pavement is pleasantly cool. A breeze stirs the nearby trees, making me somehow uneasy.
+JP: 足許の石畳がひんやりと冷たい。微かな風が辺りの木々を揺らし、わけもなくオレの心を怯えさせた。%K%P
+
+[688]
+EN: Kurumi said that almost everyone buried in this group of moss-covered tombstones are muenbotoke. I absolutely don't believe in ghosts or monsters, but being here is making me feel strangely insecure.
+JP: 苔むした墓石の群れは、無縁仏がほとんどだという。オレは幽霊やらお化けだのは一切信じないが、%Nここにいると妙に不安定な気分になってくるように%N感じていた。%K%P
+
+[689]
+EN: Haruka, who's walking alongside me with her usual stony face, is completely unfazed by this atmosphere. Doesn't she have an imagination?
+JP: 一緒に歩みを進めている遙のほうは、相変わらずの無表情で全くこの雰囲気に動じていない様子だ。%N遙には想像力ってもんがないのか。と、オレは%N恨めしく思っていた。%K%P
+
+[690]
+EN: Kurumi sure knows this place well. Now that I think about it, she did say earlier that everyone buried here is a muenbotoke...
+JP: 誠「しかしくるみのやつ、よくこんな場所知ってるよな。そう言えばさっき、ここに眠ってるのはみんな%N無縁仏だ、なんて言ってたけど……」%K%P
+
+[691]
+EN: The silence is killing me. Sheesh, we shouldn't have done this Test of Courage.
+JP: 何か喋らずにはいられない気分だった。全く、%N肝だめしなんかするんじゃなかった。%K%P
+
+[692]
+EN: ‘Muenbotoke’?
+JP: 遙「ムエンボトケって？」%K%P
+
+[693]
+EN: You don't know? When someone dies and they have no family or relatives to bury them, they become muenbotoke.%K%PSee, you write the word with the characters ‘nothing’ (無), ‘relationship’ (縁), and ‘deceased’ (仏)... a dead person with no relationships.
+JP: 誠「知らないのか？　死んだとき家族とか親戚とか、葬ってくれる人が誰もいないと無縁仏になるんだよ。ほら『縁』が『無』い『仏』って書くだろ？」%K%P
+
+[694]
+EN: No ‘relationships’...
+JP: 遙「『縁』がない……」%K%P
+
+[695]
+EN: It sounds very lonely, dying without having a person who cares about you.
+JP: 誠「寂しいっちゃ寂しいよな、死んでも誰も何も感じてくれないって」%K%P
+
+[696]
+EN: When I die, it's likely that nobody will care either...
+JP: 遙「私が死んでも、たぶん誰も何も感じない……」%K%P
+
+[697]
+EN: Haruka... what are you saying?
+JP: 誠「遙……何を言い出すんだ」%K%P
+
+[698]
+EN: It's because I'm just someone's replacement... because I'm nothing more than a copy...
+JP: 遙「私は誰かの代わりだから……%Nコピーに過ぎないから……」%K%P
+
+[699]
+EN: Haruka... I won't forgive her for talking about you that way.
+JP: 誠「遙……オレは許せないよ。あんな言い方する%Nなんて」%K%P
+
+[700]
+EN: ...?
+JP: 遙「……？」%K%P
+
+[701]
+EN: I mean Saki. What gives her the idea that she has the right to look down on you like that? That's not right.
+JP: 誠「沙紀だよ。何の権利があってあんなふうに遙を%N貶める？　オレは許せない」%K%P
+
+[702]
+EN: Do you really think that?
+JP: 遙「本当にそう思う？」%K%P
+
+[703]
+EN: Yeah. It pisses me off when I think about the incident at the ocean yesterday, as well as what happened today... But how did she know that you're a clone in the first place?
+JP: 誠「思うよ。昨日の海のことといい、今日のことといい……だいたい何で沙紀は遙がクローンだって%N知ってたんだ？」%K%P
+
+[704]
+EN: ...
+JP: 遙「……」%K%P
+
+[705]
+EN: Did something happen between you and Saki? Was the day before yesterday not the first time you had met?
+JP: 誠「沙紀と何かあったのか？　一昨日初めて会った%Nわけじゃないのか？」%K%P
+
+[706]
+EN: ...
+JP: 遙「……」%K%P
+
+[707]
+EN: Haruka begins to step away from me. She moves to a stone paving by a large, conspicuous tombstone.
+JP: 遙はオレから後退り始めていた。ひときわ目立つ%N大きな墓標への石畳へと。%K%P
+
+[708]
+EN: Haruka's face says, “I don't want to talk about Saki.” Ignoring this, I step towards her. I'm partly surprised that I can read emotions off of Haruka's face...
+JP: 沙紀とのことには触れてほしくない。遙の顔がそう言っていた。オレはかまわずグイッと踏み込んだ。%N遙の表情から感情が読めたことに、%N半ば驚きながら……。%K%P
+
+[709]
+EN: It wasn't, was it?
+JP: 誠「どうなんだ？」%K%P
+
+[710]
+EN: A sudden gust of wind passes by, making the trees sound like they're in an uproar.
+JP: 突風が駆け抜けた。木々が凄まじい騒ぎ声あげる。%Nガタッ！　足許の石畳がずれた。%K%P
+
+[711]
+EN: CRASH! I slip on the stone paving. I catch my breath and look at Haruka.
+JP: オレは呼吸を整えて遙を見た。%K%P
+
+[712]
+EN: Haruka's eyes are shining with curiosity. She squats down and begins to crawl.
+JP: 遙の目が輝いていた。好奇心。それだった。遙は%Nオレの足許にしゃがみこむと、石畳を動かし始めた。%K%P
+
+[713]
+EN: Stop... stop acting so creepy. Come on, get up...
+JP: 誠「やめろ……ヘンなことすんな。ここはお前……」%K%P
+
+[714]
+EN: Haruka pays no heed to my words, and I hear the sound of scraping against the stone pavement.%K%PIt's completely dark; I can't see a thing. This is what they call true darkness.
+JP: 遙は意に介さない。ゴリゴリ、と音をたてて石畳が%N開いた。中は真暗だった。何も見えない。%N真の暗闇と言っていい。%K%P
+
+[715]
+EN: I immediately spring to my feet. I would try to run away, but Haruka grabs one of my ankles before I can do so.
+JP: オレは思わず飛びのいた。自然にそのまま逃げようとしていた。逃げられなかった。遙の手が、オレの足を掴んだのだ。%K%P
+
+[716]
+EN: She stole from me.
+JP: 遙「あの人は、私から奪った」%K%P
+
+[717]
+EN: Stole?
+JP: 誠「奪った？」%K%P
+
+[718]
+EN: Haruka still clings to my leg as she says this.
+JP: 立ち竦んだオレを見上げて、遙が吐き出すように%N言った。%K%P
+
+[719]
+EN: It wasn't just that day... she stole from me again...
+JP: 遙「あの日だけじゃなく……また、奪った……」%K%P
+
+[720]
+EN: What? What did she steal from you?
+JP: 誠「何を？　何を奪ったんだ？」%K%P
+
+[721]
+EN: My...
+JP: 遙「私……」%K%P
+
+[722]
+EN: —Then, at that time.
+JP: ──と、その時だった。%K%P
+
+[723]
+EN: KYAAAAAAAAAAAAAAAAAAAAA!!!
+JP: ？？「キェェェェェェェアァァァァァァァ！！！」%K%P
+
+[724]
+EN: Haruka and I turn around upon hearing this bloodcurdling scream from behind us.
+JP: 背後から聞こえた凄まじい叫び声に、オレと遙は振り向いた。%K%P
+
+[725]
+EN: WAAAAAAAAAAAHHHHHH!!
+JP: ？？「うわ〜〜〜〜〜んっ！！」%K%P
+
+[726]
+EN: As the crying gets louder, we see a black shadow running towards us with great speed...
+JP: 泣き声をあげながら、こちらに向かって猛スピードで駆け寄って来る黒い影は……%K%P
+
+[727]
+EN: ... It's Yuka.
+JP: ……優夏だった。%K%P
+
+[728]
+EN: Wh-What's wrong, Yuka!?
+JP: 誠「ど、どうした、優夏！？」%K%P
+
+[729]
+EN: H-H-H-H-H-H...
+JP: 優夏「く、く、く、く、く、く、く……」%K%P
+
+[730]
+EN: Calm down!
+JP: 誠「とにかく落ち着け！」%K%P
+
+[731]
+EN: I firmly grasp Yuka's shoulders, and calm her down.
+JP: オレは優夏の両肩をしっかりとつかんで、彼女を%Nなだめた。%K%P
+
+[732]
+EN: H-He-Head-Head...
+JP: 優夏「く、くび、くび、くび……」%K%P
+
+[733]
+EN: Head??
+JP: 誠「くびぃ？？」%K%P
+
+[734]
+EN: Soon enough...
+JP: と、そこに……%K%P
+
+[735]
+EN: Haah, haah... Geez, don't go running off without a word, Yuka-chan!
+JP: いづみ「はぁはぁ……もう、優夏ちゃん、急に走り出さないでよぉー！」%K%P
+
+[736]
+EN: ... Izumi, who was paired with Yuka, comes up to us, quite out of breath.
+JP: ……優夏とペアを組んでいたいづみさんが、%N息を切らしながらやって来た。%K%P
+
+[737]
+EN: That was a dog! ... It was just a puppy sticking its head out of the bushes!
+JP: いづみ「あれは犬！　……草むらから子犬が首を出した%Nだけでしょ？」%K%P
+
+[738]
+EN: A puppy...? To think there'd be a puppy in this graveyard...
+JP: 子犬……？　こんな墓場の中に、子犬がねぇ……。%K%P
+
+[739]
+EN: ... Wait a minute, that's what scared Yuka...!?
+JP: ……って言うか、そんなもんに驚くなよ、優夏……！%K%P

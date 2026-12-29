@@ -1,0 +1,106 @@
+0||I'm in the middle of the ocean.
+1||The sun in the blue sky shines on the azure sea...
+2||I can't see anything else.
+3||I'm leaning against the ship's railing while enjoying the spring sea breeze.
+4||I look at the sea, and see its surface being cut to pieces by the bow of the speeding ship.
+5||As a white sheet of water rises up, I see several dolphins playing around the ship.
+6||It's probably been about roughly one hour since we left the harbor.
+7||From behind, I can hear the innocent cheers of the others.
+8||—Wham.
+9||I feel someone tapping my shoulder, so I turn around.
+10||It's Saki...
+11||At her feet is a puppy, playfully circling her.
+12|沙紀|Here...
+13||With a kind gaze, Saki presents me with a beer can.
+14|誠|Oh, thank you!
+15||I take the beer can, open it up, and press it to my lips.
+16||I gulp it down a sip...
+17|誠|But anyway, Saki... Are you really okay with it?
+18|沙紀|With what?
+19|誠|Didn't you say earlier that you planned to transfer from K University to our college in spring next year?
+20|誠|There's too much of a difference in level between K University and my college, isn't there...?
+21|沙紀|Well, I've lost any interest I had in that university.
+22|沙紀|Besides, the atmosphere there is also the worst...
+23|誠|‘Atmosphere’... That's your only reason?
+24|沙紀|Hmm...
+25|沙紀|It might be a bit different than that...
+26|誠|Huh? Then what is it?
+27|沙紀|...
+28|誠|...?
+29|沙紀|... Hee hee♪
+30|誠|...???
+31|くるみ|It's because Onii-chan's there, right?
+32|誠|Oh, Kurumi...
+33|くるみ|Saki-san, you just want to go to the same college as Onii-chan.
+34|沙紀|Hell no! You're wrong!
+35|くるみ|But your ears are bright red, Saki-san.
+36|沙紀|I'm telling you, you're wrong!
+37|くるみ|Huh〜? You really sure about that〜?
+38|くるみ|Incidentally, Kurumi has also decided to attend your college.
+39|誠|... What?
+40|くるみ|That's why, starting next year, Kurumi's decided not to call you ‘Onii-chan’, but rather, ‘Senpai’♪
+41|誠|Wait a minute, Kurumi!
+42|誠|You do know that you have to take exams for these kinds of things, don't you?
+43|くるみ|Kurumi knows that.
+44|くるみ|But she will definitely be accepted.
+45|誠|Oh ho, you're quite confident about that, aren't you...?
+46|くるみ|Yep... That's because the one taking the exam won't be Kurumi.
+47|誠|... Huh?
+48|遙|Hey, Makoto?
+49 =dup27|誠|...
+50|遙|Geez. Hey, Makoto!
+51|誠|... A-Ah... Haruka... What is it?
+52|遙|Actually, there's something I wanted to ask you.
+53|誠|Me?
+54|遙|Yes. Do you know who wrote ‘The Ten Foot Square Hut’?
+55|誠|N-No. But why are you asking me?
+56|遙|Because I've already completely forgotten it...
+57|遙|It's been several years since I took the exam...
+58|誠|Exam...
+59|誠|Wait, you're the one taking it!?
+60|遙|Yes.
+61|誠|Say, Haruka? That's called a proxy exam, which is ille-
+62|遙|I know.
+63|遙|That's why this is a secret from Onee-chan... okay?
+64|いづみ|And what secret would that be〜?
+65|誠|Ah, Izumi-san, good timing...
+66|いづみ|I heard everything you said just now.
+67|遙|Huh? H-Heard what?
+68|いづみ|There's no use in playing dumb, Haruka.
+69 =dup27|遙|...
+70|いづみ|And Kurumi!
+71|いづみ|If you use a proxy, then Onee-chan will never forgive you.
+72|くるみ|But-
+73|いづみ|No buts!
+74|いづみ|If you want to enroll in our college, then you're going to have to study hard and take the exam fair and square!
+75|いづみ|... All right?
+76 =dup27|くるみ|...
+77|いづみ|It's all right, because Onee-chan will teach you properly...
+78|いづみ|—All about next year's entrance exam questions.
+79||(... Wh-What?)
+80|億彦|Shalom!!
+81|億彦|Hey there, ladies and gentlemen!
+82|億彦|Well? Do you have the resolution to join the Artificial Human Squadron?
+83 =dup27|みんな|...
+84|億彦|You too can get a handshake from me at my show at the Paradise Banquet Theme Park!
+85 =dup27|みんな|...
+86|億彦|Huh? Now that I think about it, I don't think I see Lady Jenny anywhere.
+87|誠|... Lady... Jenny???
+88|いづみ|You're right... I wonder where Yuka-chan could have gone.
+89|遙|Even though she was over there just earlier...
+90|くるみ|That's strange...
+91 =dup27|みんな|...
+92|沙紀|—Huh!?
+93|沙紀|Wh-What the hell!?
+94||Saki suddenly shouts up...
+95||When we hear her, we all turn simulaneously at the same time.
+96||When we look up at the aboveboard pilothouse, we see...
+97|優夏|Woohoo! Hard to shtarboard!
+98|優夏|Kyahahahahahahaha♪
+99|優夏|I've alwaysh wanted to doo dish wansh in mai life〜♪
+100||We see her holding a 1.8 liter bottle in one hand, staggering as she handles the steering wheel.
+101|優夏|Ngh, Ngh, Ngh, Ngh, Ngh... Phaaa!
+102|優夏|Shake really ish besht when ish drunk on a ship〜♪ Right? Right?
+103||Once again, she turns back to steering the ship around.
+104||We begin to see ourselves... slowly approaching something beyond the horizon.
+105||The thing that floats like a faint mirage is the silhouette of a small island covered with fresh green leaves.

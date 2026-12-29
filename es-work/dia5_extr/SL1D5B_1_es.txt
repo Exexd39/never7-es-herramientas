@@ -1,0 +1,693 @@
+text area offset and size:
+0x1220
+0x324D
+0x5C
+No veo a Saki por ning„Dn lado.%K%P
+
+0x68
+La casa de veraneo est„@ tan quieta y silenciosa%Nque parece una casa embrujada.%K%P
+
+0x74
+Aun as„B, doy vueltas alrededor del edificio muchas%Nveces.%K%P
+
+0x80
+(Es como si intentara rastrear el aroma que dej„C%NSaki.)%K%P
+
+0x8C
+Esto parece una escena sacada directamente de%Nuna novela rom„@ntica.%K%P
+
+0x98
+Me rindo y me doy vuelta para volver al albergue%Ncuando... el cachorro aparece de entre los arbustos%Nde enfrente.%K%P
+
+0xA4
+Parece que el cachorro tambi„An me reconoce.%K%P
+
+0xB0
+Sus ojitos negros e inocentes me hacen sentir un%Npoco culpable.%K%P
+
+0xBC
+Aunque no era mi intenci„Cn, igual termin„A lastim„@ndolo.%K%P
+
+0xC8
+Pero el cachorro se acerca a m„B cojeando.%K%N
+
+0xD4
+Empieza a enredarse entre mis pies como un ni„Eo%Nmimado.%K%P
+
+0xE0
+Me agacho despacio y le acaricio la cabeza al%Ncachorro. Encantado, me apoya las patas delanteras%Nen las rodillas.%K%P
+
+0xEC
+Makotog... „GAd„Cnde se fue tu due„Ea?h%K%P
+
+0xF8
+El cachorro suelta un gemido solitario.%K%P
+
+0x174
+Dejo al cachorro y vuelvo al albergue.%K%P
+
+0x180
+Yuka no est„@ en la sala de estar.%K%P
+
+0x18C
+(gLlama a Saki una vez m„@sh... Aunque me pidi„C eso,%N„Gad„Cnde se fue?)%K%P
+
+0x198
+Encuentro a Haruka recostada en el sof„@.%K%P
+
+0x1AC
+Makotog„GSabes... ad„Cnde fue Yuka?h%K%P
+
+0x1B8
+Le pregunto a Haruka.%K%P
+
+0x1C4
+Niega en silencio con la cabeza. Lo tomar„A como un%Nno.%K%P
+
+0x1D0
+MakotogAhora que lo pienso, parece que Okuhiko%Ntampoco est„@.h%K%P
+
+0x1DC
+Haruka apunta en silencio hacia el ba„Eo.%K%P
+
+0x1E8
+Desde ah„B se escucha el agua corriendo.%K%P
+
+0x1F4
+Parece que Okuhiko se est„@ duchando.%K%P
+
+0x200
+Mientras asiento varias veces, mis ojos vagan por la%Nsala sin raz„Cn.%K%P
+
+0x20C
+Estoy pensando en qu„A hacer ahora.%K%N
+
+0x218
+No, ni siquiera tengo que pensarlo.%K%P
+
+0x224
+Esta situaci„Cn... es una oportunidad poco com„Dn de%Nestar a solas con Haruka.%K%P
+
+0x230
+(„HVoy a intentar preguntarle a Haruka lo que no puedo%Npreguntarle a Saki!)%K%P
+
+0x23C
+Justo cuando lo pienso e intento hablarle... Haruka%Nhabla de repente.%K%P
+
+0x248
+Harukag... Makoto, hay demasiadas cosas que no%Nsabes.h%K%P
+
+0x254
+Makotog„G„G„GEh...???h%K%P
+
+0x260
+HarukagSer„Ba mejor que no te acercaras m„@s a ella...%NPorque no sabes... No sabes qu„A clase de persona%Nes en realidad... Lo aterradora que es...h%K%P
+
+0x26C
+Sus palabras repentinas me dejan at„Cnito.%K%P
+
+0x278
+(gEllah... cuando dice gellah, se refiere a Saki, „Gno?)%K%P
+
+0x284
+MakotogOye, „GHaruka? ... „GPor qu„A odias tanto a%NSaki?h%K%P
+
+0x290
+Harukag........h%K%P
+
+0x29C
+MakotogSaki de verdad es una buena chica... Eso lo%Ns„A.h%K%P
+
+0x2A8
+HarukagAs„B que conf„Bas m„@s en ella que en mis%Npalabras...h%K%P
+
+0x2B4
+Makotog„HTe equivocas! „HNo se trata de en cu„@l de las%Ndos conf„Bo!h%K%P
+
+0x2C0
+HarukagEntiendo. Est„@ bien...h%K%P
+
+0x2CC
+Makotog„HNo, no est„@ bien! „HHaruka! „GQu„A pas„C entre t„D%Ny Saki en el pasado?h%K%P
+
+0x2D8
+Harukag........h%K%P
+
+0x2E4
+MakotogLa campana... Esa campana tiene algo que%Nver, „H„Gcierto?!h%K%P
+
+0x2F0
+Harukag........h%K%P
+
+0x2FC
+MakotogVamos, „Gno me lo vas a decir?h%K%P
+
+0x310
+Harukag„GPor qu„A no se lo preguntas a ella...? Al final,%Ndices que la entiendes...h%K%P
+
+0x31C
+MakotogHaruka...h%K%P
+
+0x330
+Haruka me da la espalda. Parece que ya no tiene%Nganas de hablar.%K%P
+
+0x33C
+En este ambiente tan inc„Cmodo, Okuhiko sale del ba„Eo%Nen el peor momento posible.%K%P
+
+0x348
+Volteo la cara para ignorarlo pero, como era de%Nesperar, Okuhiko habla igual.%K%P
+
+0x35C
+OkuhikogIshihara... De verdad ser„Ba mejor que tuvieras%Ncuidado con Saki-chan.h%K%P
+
+0x368
+Este tipo... „Gescuch„C todo...?%K%P
+
+0x37C
+OkuhikogBueno, es solo mi intuici„Cn. Es dif„Bcil de leer.%NSiento que esconde algo oscuro en el fondo del%Ncoraz„Cn que, si intentamos hurgar, nos va a traer%Nproblemas.h%K%P
+
+0x388
+„GQu„A demonios est„@ diciendo...?%K%P
+
+0x394
+Ni siquiera sabe nada de Saki...%K%P
+
+0x3A0
+No quiero seguir escuchando a Okuhiko.%K%P
+
+0x3AC
+Voy en silencio hacia la puerta principal y estiro la%Nmano hacia la manija.%K%P
+
+0x3C0
+OkuhikogIshihara, ten cuidado. No hagas nada que%Nofenda a Saki-chan ahora...h%K%P
+
+0x3D4
+Okuhiko lo dice mientras me voy.%K%P
+
+0x3E0
+Aguanto las ganas de darle un pu„Eetazo y abro la%Npuerta principal.%K%P
+
+0x45C
+No voy a ning„Dn lugar en especial.%K%P
+
+0x468
+Es solo que ahora mismo es demasiado%Ndesagradable estar dentro del albergue.%K%P
+
+0x474
+Todos hablan tan mal de Saki...%K%P
+
+0x480
+En realidad, creo que todo esto es solo un gran%Nmalentendido.%K%P
+
+0x48C
+Claro que tampoco creo que Saki sea del todo%Ninocente.%K%P
+
+0x498
+Pero odiarla tanto me parece injusto...%K%P
+
+0x4A4
+Justo entonces, veo la silueta de una chica%Ncaminando hacia el puerto.%K%P
+
+0x4B0
+Aunque est„@ lejos, s„A que va por el camino que lleva%Na la zona comercial.%K%P
+
+0x4BC
+\Es Saki.%K%P
+
+0x4C8
+Al instante empiezo a correr hacia ella.%K%P
+
+0x4D4
+Me doy cuenta de que me ment„Ba a m„B mismo cuando%Ndije gno voy a ning„Dn lugar en especialh.%K%P
+
+0x4E0
+Sal„B a buscar a Saki.%K%P
+
+0x4EC
+Porque quiero verla...%K%P
+
+0x53C
+Por fin la alcanzo en la entrada de la zona comercial.%K%P
+
+0x548
+Makotog„HSaki!h%K%P
+
+0x554
+Me demoro en darme cuenta de que estoy gritando a%Ntodo pulm„Cn. Toda la gente de la calle se voltea a%Nmirarme.%K%P
+
+0x560
+Makotog„H„HSaki!!h%K%P
+
+0x56C
+Me da exactamente igual. La llamo otra vez en voz%Nalta.%K%P
+
+0x578
+Saki se da vuelta.%K%P
+
+0x584
+Mi coraz„Cn arde en llamas.%K%P
+
+0x590
+Corro hacia ella lo m„@s r„@pido que puedo...%K%P
+
+0x5AC
+Sakig... „H„GMakoto-kun?!h%K%P
+
+0x5DC
+Apoyo las manos en las rodillas, jadeando, y miro la%Ncara de Saki.%K%P
+
+0x5E8
+Tengo el coraz„Cn lleno de emociones profundas.%K%P
+
+0x5F4
+Es como si por fin hubiera encontrado a alguien que%Nbuscaba desde hace muchos a„Eos... es esa clase%Nde sensaci„Cn.%K%P
+
+0x600
+Sakig„GPor qu„A gritabas as„B...? „GPor qu„A corr„Bas como%Nun completo idiota...?h%K%P
+
+0x60C
+Makotog„HQuer„Ba verte!h%K%P
+
+0x620
+Sakig... „GEh?h%K%P
+
+0x62C
+Makotog„HQuer„Ba verte, Saki!h%K%P
+
+0x640
+Sakig........h%K%P
+
+0x654
+Saki me mira fijamente a la cara...%K%N
+
+0x660
+... Y al poco rato, se echa a re„Br.%K%P
+
+0x66C
+Me incorporo, sec„@ndome el sudor. Saki sigue%Nri„Andose.%K%P
+
+0x678
+Makotog„GDe qu„A te r„Bes?h%K%P
+
+0x684
+Sakig... Porque... ustedes dos se parecen mucho.h%K%P
+
+0x690
+Makotog„GgUstedes dosh?h%K%P
+
+0x6A4
+En el instante en que lo digo, me doy cuenta.%K%P
+
+0x6B0
+(Habla... de ese cachorro. O sea, no soy m„@s que un%Nperro callejero cualquiera.)%K%P
+
+0x6BC
+Makotog„GAs„B que me bajaron de esclavo a perro%Ncallejero?h%K%P
+
+0x6C8
+Al escucharme decir eso, Saki se larga a re„Br a%Ncarcajadas.%K%P
+
+0x6D4
+Ver esa cara tan feliz me hace re„Br a m„B tambi„An.%K%P
+
+0x6E0
+Nuestras risas resuenan por toda la zona comercial.%K%P
+
+0x6EC
+Ignoramos las miradas desconcertadas de la gente%Nen la calle y seguimos ri„Andonos...%K%P
+
+0x744
+Saki y yo vamos sin rumbo hasta el puerto.%K%P
+
+0x750
+Las risas nos refrescaron el „@nimo.%K%P
+
+0x75C
+(Por ahora puedo olvidarme de los detalles...)%K%P
+
+0x768
+(Al menos, entiendo a Saki.)%K%P
+
+0x774
+(Con eso basta, „Gno...?)%K%P
+
+0x788
+MakotogDe ni„Eo quer„Ba tener un perro... Seguido les%Ndaba comida a los perros callejeros, y eso%Nmolestaba a mis pap„@s.h%K%P
+
+0x794
+MakotogMe dec„Ban: g„H„GQu„A vas a hacer si se encari„Ea%Ncontigo?!h.h%K%P
+
+0x7A0
+SakigCuando eso pasa, empiezas a rogar, suplicando%Ncon l„@stima para qued„@rtelo. Pero a los pocos d„Bas%Nla gente se aburre del perro y lo echa a patadas%Ncuando los sigue.h%K%P
+
+0x7AC
+MakotogE-Eso...h%K%P
+
+0x7B8
+Parece que Saki malentendi„C lo que hice esta%Nma„Eana.%K%P
+
+0x7CC
+SakigSi es as„B, entonces es irresponsable tenerle%Nl„@stima desde un principio...h%K
+
+0x11F8
+gS„B... puede que tengas raz„Cn.h
+
+0x1204
+g„GCrees eso?h
+
+0x80C
+MakotogS„B... puede que tengas raz„Cn.h%K%P
+
+0x820
+Cuando respondo, aparece una expresi„Cn un poco%Nsorprendida en la cara de Saki.%K%P
+
+0x82C
+Enseguida aparta la mirada y responde hablando%Nr„@pido.%K%P
+
+0x850
+Makotog„GCrees eso?h%K%P
+
+0x85C
+Sakig„HClaro!h%K%P
+
+0x868
+MakotogMm...h%K%P
+
+0x87C
+Sakig„GQuieres decir que eso est„@ mal?h%K%P
+
+0x890
+MakotogNo creo que todo sea un error, pero... eh...%N„Gc„Cmo lo digo...?h%K%P
+
+0x89C
+Makotog... „GNo es lo importante simplemente poder%Nsentir compasi„Cn por un perro necesitado que da%Nl„@stima?h%K%P
+
+0x8A8
+Sakig........h%K%P
+
+0x8B4
+MakotogNo creo que sea irresponsable pensar as„B.%NNo est„@ mal sentir compasi„Cn por „Al.h%K%P
+
+0x8C0
+MakotogSi hasta la forma en que has ayudado a ese%Ncachorro solo demuestra lo amable y generosa que%Neres...h%K%P
+
+0x8CC
+MakotogLo m„@s importante es preguntarte cu„@nto%Nest„@s dispuesto a cuidarlo, y partir desde ah„B...h%K%P
+
+0x8E0
+Sakig........h%K%P
+
+0x8EC
+Aparece una expresi„Cn un poco sorprendida en la%Ncara de Saki.%K%P
+
+0x8F8
+Makotog... Ja, ja... „GQu„A demonios estoy diciendo? Ni%Nyo entiendo bien de qu„A hablo.h%K%P
+
+0x904
+Mientras me r„Bo para disimular la verg„Fenza, Saki%Naparta la mirada de m„B, nerviosa.%K%P
+
+0x918
+SakigLo entiendo solo un poquito...h%K%P
+
+0x92C
+SakigPero „Gcu„@nta gente podr„Ba pensar as„B de%Nverdad? „HEl mundo est„@ lleno de ego„Bstas, gente que%Nsolo se preocupa por s„B misma!h%K%P
+
+0x938
+SakigNo puedo confiar en la gente porque es as„B.h%K%P
+
+0x94C
+No puede... confiar en la gente...%K%P
+
+0x958
+Makotog„GEs por eso... que te gustan tanto las plantas%Ny los animales?h%K%P
+
+0x96C
+SakigAs„B es. Ellos no usan palabras. No las necesitan.h%K%P
+
+0x980
+MakotogSaki...h%K%P
+
+0x994
+De repente, Saki empieza a caminar.%K%P
+
+0x9A0
+Se dirige r„@pido hacia el muelle.%K%P
+
+0xA1C
+Saki camina directo hasta la punta del muelle.%K%P
+
+0xA28
+Yo la sigo.%K%P
+
+0xA3C
+La brisa del mar sopla fuerte. Las olas chocan contra%Nel muelle y levantan cortinas de espuma blanca.%K%P
+
+0xA48
+Saki est„@ en la punta del muelle, sin moverse ni un%Ncent„Bmetro.%K%P
+
+0xA54
+Me paro junto a Saki y empiezo a hablarle en voz%Nbaja.%K%P
+
+0xA60
+Makotog„GNo puedes confiar en la gente porque usa%Npalabras?h%K%P
+
+0xA6C
+Sakig........h%K%P
+
+0xA78
+Makotog„GPor qu„A...?h%K%P
+
+0xA84
+SakigPorque mienten.h%K%P
+
+0xA90
+Makotog„GMienten...?h%K%P
+
+0xA9C
+SakigLos humanos no son m„@s que mentirosos.h%K%P
+
+0xAA8
+Makotog........h%K%P
+
+0xAC4
+SakigPor eso no puedo.h%K%P
+
+0xB08
+„HSplash! Las olas rompen y una cortina de espuma le%Ngolpea la cara a Saki.%K%P
+
+0xB14
+Pero a Saki no parece importarle el agua, y solo mira%Nel mar en silencio.%K%P
+
+0xB20
+\gComo mienten, no puedo confiar en los humanos.h%K%P
+
+0xB2C
+En ese instante, me acuerdo de las palabras de%NYuka.%K%P
+
+0xB38
+MakotogEl Retrato del Mago...h%K%P
+
+0xB44
+Lo digo en voz alta.%K%P
+
+0xB58
+Sakig„H„H„H!!!h%K%P
+
+0xB64
+Saki tiembla de golpe por la impresi„Cn y se vuelve%Nhacia m„B.%K%P
+
+0xB70
+MakotogFue en el festival cultural de la secundaria,%N„Gver...?h%K%P
+
+0xB7C
+Sakig„GTe lo cont„C Yuka...?h%K%P
+
+0xB88
+Asiento despacio.%K%P
+
+0xB9C
+SakigYo... yo quer„Ba... mirarlo a solas.h%K%P
+
+0xBA8
+Los ojos de Saki se llenan de l„@grimas...%K%P
+
+0xBBC
+Sakig„HSolo quer„Ba verlo a solas, cuando no hubiera%Nnadie!h%K%P
+
+0xBC8
+En el instante en que lo dice, le caen l„@grimas%Ngrandes de los ojos.%K%P
+
+0xBD4
+Intenta contenerse qued„@ndose r„Bgida como si%Ntuviera ra„Bces en el suelo, pero sus hombros%Ndelgados tiemblan.%K%P
+
+0xBE0
+Aprieta las manos con fuerza.%K%P
+
+0xBEC
+Las l„@grimas que le caen de la cara... caen sobre%Nesos pu„Eos peque„Eos.%K%P
+
+0xBF8
+MakotogEl mago que dibuj„C Yuka... era realmente%Nincre„Bble, „Gno?h%K%P
+
+0xC04
+Saki me mira.%K%P
+
+0xC10
+Su mirada est„@ llena de soledad.%K%P
+
+0xC1C
+Saki asiente mordi„Andose el labio.%K%P
+
+0xC28
+Nuevas l„@grimas le brotan de los ojos.%K%P
+
+0xC34
+Est„@ intentando superar su gamargurah...%K%P
+
+0xC40
+Es cierto...%K%N
+
+0xC4C
+Saki estaba amargada.%K%N
+
+0xC58
+Solo estaba amargada...%K%P
+
+0xC64
+Por eso se meti„C a la escuela en plena noche: para%Nver el cuadro a solas.%K%P
+
+0xC70
+Seguro que lloraba como ahora mientras miraba el%NgRetrato del Magoh.%K%P
+
+0xC7C
+„GFue orgullo tonto? ... Quiz„@s.%K%P
+
+0xC88
+Era solo el orgullo de una ni„Ea rica y ego„Bsta que no%Nsab„Ba c„Cmo funciona el mundo.%K%P
+
+0xC94
+En cierto modo, me parece algo tierno.%K%P
+
+0xCA0
+Desde el fondo del coraz„Cn, creo que Saki es tierna.%K%P
+
+0xCAC
+MakotogOye, „GSaki? Estaba pensando...h%K%P
+
+0xCB8
+Sakig........h%K%P
+
+0xCC4
+MakotoggParece que un conserje que hac„Ba la ronda%Nvio a Saki corriendoh... Eso dijo Yuka, pero...h%K%P
+
+0xCD0
+MakotogEn realidad, no hu„Bas porque hubieras%Ndestruido el cuadro, „Gverdad?h%K%P
+
+0xCE4
+Sakig... „GEh?h%K%P
+
+0xCF0
+MakotogSolo... no quer„Bas que nadie te viera llorar...h%K%P
+
+0xCFC
+Sakig........h%K%P
+
+0xD08
+Makotog... „GNo es as„B?h%K%P
+
+0xD1C
+Saki asiente levemente, con soledad, mientras%Nmurmura.%K%P
+
+0xD28
+SakigLos „Dnicos que escuchan lo que de verdad%Ntengo que decir son un gato callejero que vive en mi%Nescuela y un cerezo del patio...h%K%P
+
+0xD34
+Makotog... Te equivocas, Saki...h%K%P
+
+0xD40
+MakotogHay una persona m„@s con quien puedes%Nhablar con sinceridad...h%K%P
+
+0xD54
+Sakig„G...?h%K%P
+
+0xD60
+MakotogEst„@ aqu„B mismo.h%K%P
+
+0xD6C
+SakigMakoto-kun...h%K%P
+
+0xD78
+MakotogNo necesitas palabras...h%K%P
+
+0xD84
+MakotogYo ser„A el gato y el cerezo.h%K%P
+
+0xD90
+Los ojos de Saki se vuelven a llenar de l„@grimas.%K%P
+
+0xD9C
+Abrazo a Saki sin decir nada.%K%P
+
+0xDB0
+MakotogYa basta. No quiero verte llorar...h%K%P
+
+0xDBC
+Saki asiente mientras hunde la cara en mi pecho.%K%P
+
+0xE20
+... Si esto fuera una pel„Bcula, todo habr„Ba terminado%Nperfecto, pero...%K%N
+
+0xE2C
+... La realidad no suele salir tan bien...%K%P
+
+0xE5C
+Sakig„GSiempre vas a confiar en m„B?h%K%P
+
+0xE68
+MakotogS„B.h%K%P
+
+0xE7C
+Sakig„GSolo en m„B?h%K%P
+
+0xE88
+Makotog... „GSolo... en ti?h%K%P
+
+0xE9C
+SakigNo lo acepto si no es solo en m„B.%N„HAb-so-lu-ta-men-te!h%K%P
+
+0xEA8
+MakotogS-S„B...h%K%P
+
+0xEB4
+Lo murmuro, intimidado.%K%P
+
+0xEC8
+Sakig„GQu„A es esa respuesta tan d„Abil?h%K%P
+
+0xED4
+Makotog„HLo digo en serio! „HSolo voy a confiar en ti!%N„HPase lo que pase!h%K%P
+
+0xEE8
+SakigEntonces j„Dralo.h%K%P
+
+0xEF4
+Makotog„H„GEh?!h%K%P
+
+0xF08
+Sakig„HJ„Dralo, rayos!h%K%P
+
+0xF14
+MakotogHaah... dame un respiro...h%K%P
+
+0xF28
+Sakig„GDijiste algo?h%K%P
+
+0xF34
+MakotogNo... nada...h%K%P
+
+0xF40
+Este deseo aterrador de acapararme seguro es%Nfruto del gran orgullo de Saki.%K%P
+
+0xF4C
+Dios, qu„A ni„Ea rica tan problem„@tica...%K%P
+

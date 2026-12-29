@@ -1,0 +1,195 @@
+[1]
+EN: I return to my room, and think about Haruka.
+JP: 部屋に戻ったオレは、遙のことを考えていた。%K%P
+
+[2]
+EN: Yuka's words are bothering me.
+JP: 優夏の言葉も気になった。%K%N
+
+[3]
+EN: Haruka's under the impression that she's a special being?
+JP: 遙が自分を特別な存在だと思い込んでいる？%K%N
+
+[4]
+EN: That's ridiculous!
+JP: そんなバカな！%K%P
+
+[5]
+EN: At that time, I hear someone knock on the door.
+JP: その時だ。ドアをノックする音が響いた。%K%P
+
+[6]
+EN: When I let out a flat “it's open”, Izumi-san opens the door.
+JP: オレが気の抜けた返事をすると、いづみさんが姿を現した。%K%P
+
+[7]
+EN: Can I come in?
+JP: いづみ「ちょっといい？」%K%P
+
+[8]
+EN: Yeah, go ahead... What is it?
+JP: 誠「あ、どうぞ……何ですか？」%K%P
+
+[9]
+EN: I heard the story from Yuka-chan about Haruka...
+JP: いづみ「優夏ちゃんから、話聞いたんだけど。遙ちゃんのこと……」%K%P
+
+[10]
+EN: Yeah, it doesn't matter anymore... We were just a little shocked to hear the truth about Haruka... No, I think that Haruka is Haruka.
+JP: 誠「ああ、そのことはもういいんです……%Nただ、遙のことはやっぱちょっとショックって言うか……いや、オレは、遙は遙だと思ってますけど」%K%P
+
+[11]
+EN: Do you want to think that there's no difference between humans and clones?
+JP: いづみ「誠くんは、人間もクローンも違わないって思いたいのね？」%K%P
+
+[12]
+EN: Do you think there's a difference?
+JP: 誠「いづみさんは違うって思ってるんですか？」%K%P
+
+[13]
+EN: No, but there was a time where people clearly thought differently.
+JP: いづみ「そうじゃないけど、ただ明確に違うって思われてた時代はあったのよ」%K%P
+
+[14]
+EN: No, but...!
+JP: 誠「いや、けど……！」%K%P
+
+[15]
+EN: Makoto-kun, do you know what the trigger was that made clone fertilization legal?
+JP: いづみ「誠くん、今みたいにクローン受精が自由になったきっかけって知ってる？」%K%P
+
+[16]
+EN: No...
+JP: 誠「いえ……」%K%P
+
+[17]
+EN: Even though the Clone Control Law was still in effect, a scientist made a clone of his son, who died in an accident. He just wanted to see his son again, no matter the cost...
+JP: いづみ「クローン取締法があった頃ね、それでも自分の息子のクローンを作った科学者がいたのよ。%N事故で死んじゃった息子に、どうしてももう一度会いたかったんだって……」%K%P
+
+[18]
+EN: ...
+JP: 誠「……」%K%P
+
+[19]
+EN: But when his secret leaked out, he was put on trial. He was sentenced to life imprisonment. That much was considered to be an extremely serious crime...
+JP: いづみ「けどその秘密が洩れて、裁判にかけられた。%Nそしていったんは無期懲役が決まったのね。%Nそれくらい極めて重大な違法行為だった%Nわけなんだけど……」%K%P
+
+[20]
+EN: No way...
+JP: 誠「そんなに……」%K%P
+
+[21]
+EN: However, when the contents of the cloned boy's testimony was reported, there was a complete turnover of public opinion, which grew powerful enough to lead to the amendment of the law.
+JP: いづみ「ところがそのクローンの少年の証言内容が報道されると、世論が一気にひっくり返って、最終的には法律を改正させるだけの力になったの」%K%P
+
+[22]
+EN: What did that cloned boy say?
+JP: 誠「そのクローン少年は、何て言ったんですか？」%K%P
+
+[23]
+EN: ‘Papa didn't do anything wrong. I'm so grateful to Papa. Because Papa is the one who gave me this life...’
+JP: いづみ「パパは何も悪いことなんかしてない。%N僕はパパに感謝してる。だって、僕の命はパパが与えてくれたものだから……」%K%P
+
+[24]
+EN: That was nine years ago... Izumi-san, you remember this quite well.
+JP: 誠「それが９年前ですか……いづみさん、ずいぶん詳しく覚えてるんですね」%K%P
+
+[25]
+EN: My father is currently the authority on genetic engineering. I'm... I'm just repeating what he told me.
+JP: いづみ「私の父親、一応遺伝子工学の権威だから。その……ホラ、ただの受け売り」%K%P
+
+[26]
+EN: (Her father is the authority on genetic engineering...?)
+JP: （父親が遺伝子工学の権威……？）%K%P
+
+[27]
+EN: ... Morino...
+JP: ……守野……。%K%N
+
+[28]
+EN: ... Morino...
+JP: ……守野……。%K%N
+
+[29]
+EN: ... Morino... no way...
+JP: ……守野って……まさか……。%K%P
+
+[30]
+EN: Izumi-san's father is...
+JP: いづみさんの父親って……%K%N
+
+[31]
+EN: —Dr. Shigezo Morino!?
+JP: ──守野茂蔵博士、なのか！？%K%P
+
+[32]
+EN: If I'm not mistaken, several decades ago, Dr. Morino participated in the Human Genome Project, and was the one who discovered the ground breaking analysis for the DNA sequence, right?
+JP: 確か守野博士って、何十年か前にヒトゲノム計画に参加して、ＤＮＡシークエンスの画期的な解析法を発見した人物だったよな？%K%P
+
+[33]
+EN: I guess it's a small world after all... wait, I have no time to think about that! I need to get back on topic...
+JP: 世間って狭いんだな……って、そんな事考えている場合かっ！　話を元に戻さなきゃ……。%K%P
+
+[34]
+EN: But aren't we past that era already? It's all in the past, isn't it? They've been freed. Human or clone, there's nothing we need to worry about anymore.
+JP: 誠「けどそういう時代は過ぎたわけでしょう？　もう過去のことでしょ？　もう自由になったんだ。人間だクローンだって、何も気にする必要ないですよ」%K%P
+
+[35]
+EN: That... might not quite be right.
+JP: いづみ「それ……ちょっと違うかもしれない」%K%P
+
+[36]
+EN: Huh?
+JP: 誠「え？」%K%P
+
+[37]
+EN: My friend was also a clone. Her name was Yumemi-chan, but I called her Yume-chan... When she confessed the truth to me, she was quite solemn...
+JP: いづみ「私の友達にもクローンがいたのね。%N夢美ちゃんっていって、私、ユメちゃんって呼んでたんだけど……その子がある日告白してくれたの、凄い深刻な顔して……」%K%P
+
+[38]
+EN: Makes sense.
+JP: 誠「うん」%K%P
+
+[39]
+EN: That's why I told Yume-chan not to worry about it, that Yume-chan was Yume-chan. That's really what I thought. When I did that, Yume-chan's face grew a little sad.
+JP: いづみ「だから、私、そんなの気にしない、ユメちゃんはユメちゃんよって、言ってあげたの。%N実際、そう思ってたしね。そしたらユメちゃん、ちょっと悲しそうな顔したのね」%K%P
+
+[40]
+EN: Why?
+JP: 誠「何で？」%K%P
+
+[41]
+EN: Now, I think it's probably... because Yume-chan felt like she had lost herself somehow.
+JP: いづみ「たぶん、だけど……ユメちゃんにとって、なんか自分がなくなっちゃうような感じだったんじゃないかなって、今になって思う」%K%P
+
+[42]
+EN: I don't get it...
+JP: 誠「よくわからないな……」%K%P
+
+[43]
+EN: Because she'd given up. The law said it was all right, but people's feelings don't change that simply...
+JP: いづみ「だって本人としては思い切ったわけでしょう。%N法律ではいいってことになったって言っても、そう簡単に変わらないじゃない、人の気持ちって……」%K%P
+
+[44]
+EN: Then would it have been better to give her special treatment?
+JP: 誠「じゃあ大袈裟に驚いたり、特別扱いしたりしたほうがよかったってことですか？」%K%P
+
+[45]
+EN: I don't think it was like that, but... Hmm, maybe I should have done so?
+JP: いづみ「そういうわけじゃないと思うけど……う〜ん、そういうとこもあるのかな？」%K%P
+
+[46]
+EN: Even if you ask me...
+JP: 誠「オレに訊かれても……」%K%P
+
+[47]
+EN: Right... But to Yume-chan, as clone, being told that it didn't matter may have been an even bigger shock.
+JP: いづみ「そうね……けど、ユメちゃんとしては、クローンだってこと、どうでもいいって言われるほうがショックだったんじゃないかな」%K%P
+
+[48]
+EN: I'm at a loss for words. Once again, Haruka appears in my mind.
+JP: オレは、返す言葉を失ってしまった。また、遙のことが心に浮かんだ。%K%P
+
+[49]
+EN: So back then, did Haruka lie when she said she was happy?
+JP: だから遙もあの時、嬉しいと言いながら、あまり嬉しそうじゃなかったんだろうか？　%K%P

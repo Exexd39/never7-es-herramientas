@@ -2,1569 +2,1883 @@
 An hour passes until Yuka stops weeping her eyes out. Her tears have finally dried and her eyes are no longer red.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pasó una hora hasta que a Yuka se le secaron las lágrimas y se le quitó el rojo de los ojos.
 
 今、優夏はすっかりと落ち着きを取り戻している。%K%P
 She's completely regained her composure now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora ya está completamente tranquila.
 
 あの大量の涙が、きっと優夏の心を洗い流してくれたのだろう。%K%P
 Those many tears were clearly the result of Yuka rinsing out her heart.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Seguro que tanto llanto le limpió el corazón.
 
 誠「優夏……いちおう確認の為、聞くけど……」%K%P
 Yuka... I have to confirm something with you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka... tengo que confirmar algo contigo...
 
 誠「優夏もさっきのこと、ちゃんと覚えてるんだろ？」%K%P
 Do you also remember everything from before?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Tú también recuerdas todo lo de antes?
 
 誠「オレ達の身に、何が起こったのか？」%K%P
 Do you remember what happened to us?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Recuerdas qué nos pasó a nosotros?
 
 優夏は静かにうなずいた。%K%P
 Yuka gives a nod.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka asiente.
 
 誠「ならその前のことも、忘れてないよな？　これまでの６日間のこと……？」%K%P
 Then you didn't forget anything else before that, right? What happened in the past six days, that is...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces tampoco olvidaste lo de antes, ¿verdad? Lo que pasó en estos seis días, quiero decir...
 
 優夏「うん……」%K%P
 No, I remember it all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, me acuerdo de todo...
 
 優夏「いづみさんの作ったパエリアの味……」%K%P
 The taste of Izumi-san's paella...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El sabor de la paella de Izumi-san...
 
 優夏「沙紀が高波にさらわれたこと……」%K%P
 Saki almost drowning at the pier...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Que Saki casi se ahoga en el muelle...
 
 優夏「遙がクローンだって知ったときの衝撃も、よく覚えてる……」%K%P
 The shock I felt from learning Haruka was a clone...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El impacto que sentí al enterarme de que Haruka era un clon...
 
 優夏「くるみちゃんがいなくなって、あの神社に探しに行って……」%K%P
 Kurumi-chan's disappearance, and then finding her at the shrine...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Que Kurumi-chan desapareció, y que la encontramos en el santuario...
 
 優夏「今思えばあのときから、全ては始まってたのかも……」%K%P
 Now that I think about it, that might have been when all of this began...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora que lo pienso, quizás fue cuando empezó todo esto...
 
 優夏「あのとき、神社にさえ行かなければ……」%K%P
 If we hadn't gone to the shrine back then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si no hubiéramos ido al santuario aquella vez...
 
 『神社にさえ行かなければ……』%K%P
 (If we hadn't gone to the shrine...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Si no hubiéramos ido al santuario...)
 
 確かに……そうかも知れなかった。%K%P
 That... might be true.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es verdad... puede que sí.
 
 だからあのとき、オレが神社に行こうとするのを、優夏は必死に止めようとしたのか……。%K%P
 That's why back then, when I tried to go to the shrine, Yuka desperately tried to stop me...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por eso Yuka intentó detenerme con tanta desesperación cuando quise ir al santuario...
 
 優夏「それからあの夜のことも、しっかりと覚えてるよ？」%K%P
 I also remember that night too...
 CN PLACEHOLDER
 RU PLACEHOLDER
+También recuerdo esa noche...
 
 優夏「誠と一緒に……星空を眺めた……あの夜……」%K%P
 When you and I... looked at the starry sky... that night...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando tú y yo... miramos el cielo estrellado... esa noche...
 
 その言葉は、オレの胸にズンと響いた。%K%P
 My heart beats very loudly at those words.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esas palabras me retumban en el pecho.
 
 それは、オレがあの誓いを立てた、夜だったから……。%K%P
 That was the night I made that vow...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque esa fue la noche en que hice aquel juramento...
 
 オレは……優夏を……。%K%P
 To... protect Y—
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo... a Yuka...
 
 優夏「振り出しに、戻っちゃったね？」%K%P
 It looks like we've gone back to the starting point.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que hemos vuelto al punto de partida.
 
 誠「…………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「でも本当に、そうなのかな？」%K%P
 But I wonder... is that really true?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero me pregunto... ¿es eso realmente verdad?
 
 誠「…………え？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 優夏「だって、ひょっとしたら誠の時計、狂ってるかもしれないでしょ？」%K%P
 Well, perhaps your watch might be malfunctioning.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, a lo mejor tu reloj anda mal.
 
 優夏「やっぱり腕時計だけじゃ、断言はできないよ」%K%P
 We can't be certain from the watch alone.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No podemos estar seguros solo con el reloj.
 
 優夏「他にも確かめてみなくちゃ」%K%P
 We've got to confirm it from other sources.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tenemos que confirmarlo con otras fuentes.
 
 誠「……確かめる？」%K%P
 ... Confirm what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Comprobar qué?
 
 優夏はつかつかとドアの前に歩み寄り、ドアノブに手をかけた。%K%P
 Yuka walks briskly to the door, and starts to grab the doorknob.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka camina decidida hacia la puerta y agarra el picaporte.
 
 優夏「本当に、タイムスリップしたのか……」%K%P
 If we really time traveled...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si de verdad viajamos en el tiempo...
 
 誠「……ちょ、ちょっと待った！」%K%P
 ... H-Hold on!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡...E-Espera!
 
 優夏「ん？」%K%P
 Hmm?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Hmm?
 
 振り向く優夏。%K%P
 Yuka turns around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka se da la vuelta.
 
 誠「もしかして、遙と億彦に、全部話すつもりなのか？」%K%P
 Don't tell me that you're planning to tell Haruka and Okuhiko everything?
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me digas que piensas contarles todo a Haruka y Okuhiko.
 
 優夏「まさか……」%K%P
 No way...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro que no...
 
 優夏「このことはまだ、黙ってた方がいいと思うの」%K%P
 I think it'd be best if we still kept this quiet.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Creo que sería mejor que sigamos manteniendo esto en secreto.
 
 優夏「だから誠も、何事もなかったように、いつもの誠っぽく普通にしてて……？」%K%P
 So pretend that nothing's happened and act like your usual self...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que haz como si nada y compórtate como siempre...
 
 何事もなかったように、って……そんなこと、オレにできるのだろうか？%K%P
 Pretend that nothing's happened... Can I really do that...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hacer como si nada... ¿De verdad seré capaz...?
 
 優夏「とにかく今は、確かめることが先決だよ……」%K%P
 Anyway, our first priority right now is to confirm the date...
 CN PLACEHOLDER
 RU PLACEHOLDER
+De todos modos, nuestra primera prioridad ahora mismo es confirmar la fecha...
 
 優夏「……話はその後でも、遅くないでしょ？」%K%P
 ... Even if we talk afterwards, it won't be too late, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ya hablaremos después, hay tiempo, ¿no?
 
 優夏はそう言って、リビングへと出て行った。%K%P
 With that, Yuka ventures out into the living room.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y con eso, Yuka sale hacia la sala.
 
 オレもすぐにその後を追った。%K%P
 I immediately follow after her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo la sigo enseguida.
 
 優夏「おはよう！」%K%P
 Good morning!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Buenos días!
 
 その声のトーンはオレを驚かせた。%K%P
 I am surprised by her tone.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me sorprende el tono de su voz.
 
 何しろ、ついさっきまでの深刻な語調からは、およそ想像もできぬ程の明るさに満ちていたのだから。%K%P
 In a matter of seconds, she's gone from an extremely serious tone to an almost unimaginably cheerful voice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En cuestión de segundos pasó de estar seriísima a hablar con una alegría increíble.
 
 『何事もなかったように』──きっとこれは、優夏の精一杯の演技なのだろう。%K%P
 “Pretend that nothing happened.”—Yuka is really trying her best to do so.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Hacer como si nada.” Yuka lo está haciendo con todas sus ganas.
 
 億彦「やあ！」%K%P
 Hey!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Hola!
 
 億彦の挨拶は、例の民衆を見下した独裁者のそれだった。%K%P
 Okuhiko's greeting still sounds like a dictator looking down on his people.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El saludo de Okuhiko sigue siendo el de un dictador que mira a su pueblo desde arriba.
 
 億彦「ずいぶん遅いお目覚めだねぇ？」%K%P
 You woke up really late, huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se levantaron bastante tarde, ¿eh?
 
 億彦「なんか今、２人とも、同じ部屋から出て来たみたいだけど、気のせいかな？」%K%P
 Is it my imagination, or did the two of you just come out of the same room?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Es idea mía, o acaban de salir los dos del mismo cuarto?
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 億彦「まさかひょっとして……」%K%P
 It can't be that you were...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No será que ustedes...
 
 億彦「……って、そんなわけないかぁ。ははっ」%K%P
 ... Nah, there's no way it's like that. Ha ha ha!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Nah, imposible. ¡Ja ja ja!
 
 笑いながら、さげすむような視線でオレの方を見る。%K%P
 While laughing, he glares at me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se ríe, pero me mira con odio.
 
 （ったく、億彦のやつ……）%K%P
 (Dammit, Okuhiko's the same as always...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Maldición, Okuhiko es el de siempre...)
 
 億彦は、遙と並んでソファに座っていた。%K%P
 Okuhiko is sitting down next to Haruka on the sofa.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko está sentado en el sofá, junto a Haruka.
 
 遙とは、５０ｃｍ程度の距離を保っている。%K%P
 There's about 50 cm between him and Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hay unos 50 cm entre él y Haruka.
 
 １日の朝に見た光景と、そっくり同じ……。%K%P
 It's the exact same scene from the 1st...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es exactamente la misma escena del día 1...
 
 何だか不思議な感覚だった。%K%P
 This feels kind of strange.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es una sensación rara.
 
 確かに違うチャンネルに変えた筈なのに、同じＣＭをやっているときのような、そんな感覚に似ている。%K%P
 It feels like changing the TV channel during commercial break, only to find the same commercial playing on that other channel.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es como cambiar de canal durante los comerciales y encontrarte con el mismo comercial.
 
 少し不気味でもあった……。%K%P
 It's a little creepy...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Da un poco de escalofríos...
 
 優夏「ねえ、億彦くん？」%K%P
 Hey, Okuhiko-kun?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, ¿Okuhiko-kun?
 
 優夏は問いかけた。%K%P
 Yuka speaks up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka rompe el silencio.
 
 優夏「今日、何日だったっけ？」%K%P
 What's today's date again?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿A qué fecha estamos hoy?
 
 億彦「ええっ！？　おいおい、どうしちゃったんだよ、優夏ちゃん？　頭でも打ったの？」%K%P
 Huh!? Hey, what's wrong, Yuka-chan? Did you hit your head?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Eh?! Oye, ¿qué te pasa, Yuka-chan? ¿Te golpeaste la cabeza?
 
 優夏「う、うーん……何か最近、物忘れがひどくって……」%K%P
 H-Hmm... Lately, I've been awfully forgetful...
 CN PLACEHOLDER
 RU PLACEHOLDER
+H-Hmm... Es que últimamente ando con pésima memoria...
 
 億彦「物忘れ、って……そういうレベルじゃないと思うけどなぁ……」%K%P
 Forgetful, huh... I didn't think you were that ditzy...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Olvidadiza, eh... no pensaba que fueras tan despistada...
 
 億彦は『やれやれ』といった感じで笑みを浮かべた。%K%P
 Okuhiko smiles as if he's saying, “Oh brother.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko sonríe, como diciendo “ay, qué cosas”.
 
 億彦「しょうがないなぁ……」%K%P
 Oh well...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, da igual...
 
 億彦「おい、石原？　このお嬢さんに、教えてやってくれ」%K%P
 Hey, Ishihara? Do this young lady a favor and tell her.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, Ishihara, hazle un favor a esta joven y díselo.
 
 誠「え、ええっ！？　……な、何を！？」%K%P
 H-Huh!? ... T-Tell her what!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Eh?! ...¡¿Q-Que le diga qué?!
 
 億彦「何をって、今日の日付をだよ！」%K%P
 Today's date, obviously!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡La fecha de hoy, obviamente!
 
 ま、まずい……。%K%P
 Th-This is bad...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-Ay, no...
 
 どう答えりゃいいんだ？？？%K
 How should I answer???
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué contesto?!
 
 ４月１日月曜日だ
 It's Monday, April 1st.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es lunes 1 de abril.
 
 ４月７日日曜日かも
 It's Sunday, April 7th.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es domingo 7 de abril.
 
 忘れた
 I forgot.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo olvidé.
 
 それとなく遙に話を振る
 Ask Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Preguntarle a Haruka.
 
 誠「４月１日月曜日だ。当たり前じゃないか、そんなの」%K%P
 It's Monday, April 1st. Isn't that obvious?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es lunes 1 de abril. ¿No es obvio?
 
 オレはすっとぼけてみせた。%K%P
 I try to play dumb.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me hago el tonto y lo digo.
 
 ちょっとした賭けでもあったが、オレには既に確信があったのだ。%K%P
 It's a trifling bet, but I'm confident in it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es una pequeña apuesta, pero me siento seguro.
 
 億彦「と、そういうわけだ」%K%P
 Right. And that's how it is.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso. Ya la oíste.
 
 優夏「あ、ああ……そうだよね？　そうそうそうそう……」%K%P
 Y-Yeah... Of course. Right, right, right, right...
 CN PLACEHOLDER
 RU PLACEHOLDER
+S-Sí... Por supuesto. Sí, sí, sí, sí...
 
 優夏「な〜に言っちゃってんだろね、私……。まだ寝ぼけてんのかなぁ」%K%P
 What was I saying... I wonder if I'm still half asleep.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay, qué cosas digo... Todavía debo de estar medio dormida.
 
 億彦「合宿初日の日付を忘れるなんて……ほんとに大丈夫かい？　優夏ちゃん……」%K%P
 Forgetting the date on the first day of the Camp... are you really all right, Yuka-chan...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Olvidar la fecha el primer día del Campamento... ¿De verdad estás bien, Yuka-chan...?
 
 優夏「ははっ、ははっ、はははははははは……」%K%P
 Haha, haha, hahahahahahahaha...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ja ja, ja ja, ja ja ja ja ja ja ja ja...
 
 優夏は笑って誤魔化した。%K%P
 Yuka fakes a laugh.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka se ríe, fingiendo.
 
 億彦「こりゃ先が思いやられるな……。しっかりしてくれよ、班長さん？」%K%P
 I can just tell it's going to be hard going... Hang in there, leader.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya veo que esto va a ser difícil... Ánimo, líder.
 
 誠「もしかすると、４月７日日曜日、かも……？」%K%P
 Perhaps it's Sunday, April 7th...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Será... domingo, 7 de abril...?
 
 恐る恐る言ってみた。%K%P
 I say this timidly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo digo con miedo.
 
 と、その瞬間、優夏がかかとでオレのつま先をグシャリと踏み付けた。%K%P
 Right as I say that, Yuka stomps on my tiptoes!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Y al instante, Yuka me da un pisotón!
 
 ──激痛！%K　……を懸命にこらえるオレっ！%K%P
 —Damn, this really hurts! ... But I've got to endure it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Maldición, qué dolor! ...¡Pero tengo que aguantar!
 
 億彦「はぁ〜！？」%K%P
 Huh!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué?!
 
 億彦「石原ぁ……つまらないよ、それ……」%K%P
 Ishihara... that's lame...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ishihara... qué malo...
 
 誠「ん？」%K%P
 Hmm?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Hmm?
 
 億彦「冗談のつもりかい？」%K%P
 Was that supposed to be your idea of a joke?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Se supone que eso era un chiste?
 
 ってことはやっぱり……。%K%P
 Then, that means it's really...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, en realidad hoy es...
 
 優夏「あ、ああ……思い出した思い出した！」%K%P
 A-Ah... I remember now!
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-Ah... ¡ya me acordé!
 
 優夏「今日は４月１日月曜日、だったよね？」%K%P
 Today's Monday, April 1st, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hoy es lunes 1 de abril, ¿verdad?
 
 優夏がすかさずフォローしてくれた。%K%P
 Yuka immediately follows up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka interviene enseguida.
 
 億彦「ははっ、当たり前じゃないか、そんなの」%K%P
 Ha ha, isn't that obvious?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ja ja, ¿no es obvio?
 
 億彦「合宿初日の日付を忘れるなんて……ほんとに大丈夫かい？　優夏ちゃん……」%K%P
 Forgetting the date on the first day of the Camp... are you really all right, Yuka-chan...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Olvidar la fecha el primer día del Campamento... ¿De verdad estás bien, Yuka-chan...?
 
 優夏「ははっ、ははっ、はははははははは……」%K%P
 Haha, haha, hahahahahahahaha...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ja ja, ja ja, ja ja ja ja ja ja ja ja...
 
 優夏は笑って誤魔化した。%K%P
 Yuka fakes a laugh.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka se ríe, fingiendo.
 
 億彦「こりゃ先が思いやられるな……。しっかりしてくれよ、班長さん？」%K%P
 I can just tell it's going to be hard going... Hang in there, leader.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya veo que esto va a ser difícil... Ánimo, líder.
 
 誠「忘れた」%K%P
 I forgot.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo olvidé.
 
 と、ひと言答える。%K%P
 I give a short answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Contesto así, sin más.
 
 ここは開き直るしかないだろう。%K%P
 I have no choice but to turn upon Okuhiko.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No me queda más remedio que devolverle la pregunta a Okuhiko.
 
 億彦「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 しかし億彦は答えない。%K%P
 But Okuhiko doesn't answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero Okuhiko no responde.
 
 （ん？？？）%K%P
 (Hmm???)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿...Hmm?)
 
 すると……%K%P
 Just then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo entonces...
 
 億彦「はは〜ん……なるほどねぇ」%K%P
 Ah ha... I see.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ajá... Ya veo.
 
 億彦「そうやって２人して、僕をからかってるんだろ？」%K%P
 So the two of you are trying to make fun of me?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Conque ustedes dos se quieren burlar de mí.
 
 優夏「う、ううん、そういうんじゃなくて、ほんとにっ」%K%P
 N-No, it's not like that, really!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡N-No, no es eso, de verdad!
 
 億彦「ほんとに忘れた、とでも言うのかい？」%K%P
 Are you going to say you really forgot?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Me vas a decir que de verdad se les olvidó?
 
 億彦「いくらなんでも、そんなのあり得ないよ」%K%P
 No matter what, that's impossible.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso no se lo cree nadie.
 
 億彦「今日が合宿の初日だっていうのに、その日付を忘れる奴なんて、いるわけがない」%K%P
 Today's the first day of the Camp, so there's no way anyone could have forgotten the date.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hoy es el primer día del Campamento, es imposible que alguien se olvide de la fecha.
 
 ってことはやっぱり……。%K%P
 Then, that means it's really...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, en realidad hoy es...
 
 優夏「あ、ああ……思い出した思い出した！」%K%P
 A-Ah... I remember now!
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-Ah... ¡ya me acordé!
 
 優夏「今日は４月１日月曜日、だったよね？」%K%P
 Today's Monday, April 1st, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hoy es lunes 1 de abril, ¿verdad?
 
 億彦「当たり前じゃないか、そんなの！」%K%P
 Isn't that obvious!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿No es obvio?!
 
 億彦「残念ながら、その程度のことで、僕は騙されたりしないよ！」%K%P
 Too bad, but it'll take more than that to trick me!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Lo siento mucho, pero a mí no se me engaña con tan poca cosa!
 
 優夏「ははっ、ははっ、はははははははは……」%K%P
 Haha, haha, hahahahahahahaha...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ja ja, ja ja, ja ja ja ja ja ja ja ja...
 
 優夏は笑って誤魔化した……。%K%P
 Yuka fakes a laugh...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka vuelve a reírse, fingiendo...
 
 誠「あ、ああ……今日の、日付な？　はいはいはいはい……」%K%P
 R-Right... today's date? Yes, yes, yes, yes, yes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+S-Sí... ¿la fecha de hoy? Sí, sí, sí, sí, sí...
 
 誠「大丈夫か、優夏？　そんなこと忘れるなんて、ちょっと重症だぞ、それ？」%K%P
 You okay, Yuka? You must be seriously ill to forget something like that, huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Estás bien, Yuka? Hay que estar muy mal para olvidarse de algo así.
 
 誠「なあ、遙？」%K%P
 Right, Haruka?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Verdad, Haruka?
 
 オレはそれとなく遙に話を振った。%K%P
 I indirectly bring the subject up to Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con disimulo, le paso la pregunta a Haruka.
 
 遙「きっと……まだ寝ぼけてるんだよ」%K%P
 She's probably... still half asleep.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Seguramente... todavía está medio dormida.
 
 誠「うんうん、なるほど、そうかもなぁ」%K%P
 Yes, I see, you might be right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, ya veo, puede que tengas razón.
 
 遙「今日は……４月１日月曜日」%K%P
 Today is... Monday, April 1st.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hoy es... lunes 1 de abril.
 
 優夏「あ、ああ……そうそうそうそうそうだよね？」%K%P
 A-Ah... r-r-r-r-r-r-right, of course!
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-Ah... ¡s-s-s-sí, claro, claro!
 
 優夏「な〜に言っちゃってんだろね、私ってば……」%K%P
 What am I saying...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero qué cosas digo...
 
 億彦「合宿初日の日付を忘れるなんて……ほんとに大丈夫かい？　優夏ちゃん……」%K%P
 Forgetting the date on the first day of the Camp... are you really all right, Yuka-chan...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Olvidar la fecha el primer día del Campamento... ¿De verdad estás bien, Yuka-chan...?
 
 優夏「ははっ、ははっ、はははははははは……」%K%P
 Haha, haha, hahahahahahahaha...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ja ja, ja ja, ja ja ja ja ja ja ja ja...
 
 優夏は笑って誤魔化した。%K%P
 Yuka fakes a laugh.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka se ríe, fingiendo.
 
 億彦「こりゃ先が思いやられるな……。しっかりしてくれよ、班長さん？」%K%P
 I can just tell it's going to be hard going... Hang in there, leader.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya veo que esto va a ser difícil... Ánimo, líder.
 
 ……やはり、オレ達の推測は間違いではなかった。%K%P
 Our guess was right after all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Teníamos razón.
 
 今日は４月１日月曜日──オレの時計は正確だった。%K%P
 Today is Monday, April 1st—My watch was correct.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hoy es lunes 1 de abril. Mi reloj no se equivocaba.
 
 優夏「あっ！」%K%P
 Ah!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah!
 
 急に優夏が叫んだ。%K%P
 Yuka suddenly shouts.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...exclama Yuka de repente.
 
 優夏「ちょっとちょっと誠！」%K%P
 Come on, Makoto!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Vamos, Makoto!
 
 テラスの方を指差している。%K%P
 She points at the terrace.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Señala hacia la terraza.
 
 誠「ん？」%K%P
 Hmm?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Hmm?
 
 と思う間もなく、今度はいきなりオレの手をつかんで、テラスに向かって歩き始めた……。%K%P
 Without giving me time to think, she suddenly grabs my hand, and starts walking out to the terrace...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin darme tiempo a pensar, me agarra de la mano y echa a andar hacia allá...
 
 誠「な、なんだよ、優夏？　ここに、何かいたのか？」%K%P
 Wh-What is it, Yuka? Is there something here?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Q-Qué pasa, Yuka? ¿Hay algo aquí?
 
 優夏「いないよ！　いるわけないでしょ？」%K%P
 Of course not! Why would there be?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Claro que no! ¿Por qué iba a haber algo?
 
 誠「じゃあ何で……？」%K%P
 Then why...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces ¿por qué...?
 
 優夏「あの２人に聞かれたくなかったから！」%K%P
 Because I don't want them to overhear us.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque no quiero que nos oigan.
 
 誠「あっ……そういうことな？」%K%P
 Ah... so that was it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... ¿así que era eso?
 
 優夏「もう、鈍感だなぁ……」%K%P
 Geez, you're so thickheaded...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay, qué lento eres...
 
 誠「……で、どうする？　これで、今日が１日ってことは確かめられたけど……」%K%P
 ... So what should we do? We've confirmed that today is the 1st, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Y ahora qué hacemos? Ya comprobamos que hoy es 1, pero...
 
 優夏「うーん……」%K%P
 Hmm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vaya...
 
 誠「やっぱり、２人に全部、話した方がいいんじゃないか？」%K%P
 Wouldn't it be best to tell them everything after all?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No sería mejor contarles todo, después de todo?
 
 優夏「それはダメだって！」%K%P
 We can't!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No podemos!
 
 誠「どうして？」%K%P
 Why not?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Por qué no?
 
 優夏「今は時間が無いから、後で話すよ」%K%P
 There's no time right now. I'll tell you later.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora no hay tiempo. Te lo digo después.
 
 優夏「あんまりここにいると、怪しまれるから……」%K%P
 If we spend too much time here, they may get suspicious of us...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si nos quedamos mucho tiempo aquí, pueden sospechar de nosotros...
 
 優夏「とりあえず誠は、いつも通りにしてて？」%K%P
 For now, just act normally.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por ahora, actúa normal.
 
 優夏「もう２度と、さっきみたいなこと……言わないでよ！？」%K%P
 Never say anything like what you said earlier again, all right!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No vuelvas a decir nada parecido a lo de hace un rato, ¿entendido?!
 
 優夏「とりあえず、誠はさっきみたいな感じで、いつも通りにしてて？」%K%P
 For now, can you act like you usually do, like you did just now?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por ahora, ¿puedes portarte como siempre, como hace un momento?
 
 誠「だけどっ」%K%P
 But—
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero...
 
 優夏「いいからっ！　私の言う通りにして！」%K%P
 It's fine! Just do as I say!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Da igual! ¡Tú haz lo que te digo!
 
 優夏「とにかく、いつも通りに……。いい？　わかった？」%K%P
 Anyway, act normal... Okay? Do you understand?
 CN PLACEHOLDER
 RU PLACEHOLDER
+En fin, actúa normal... ¿Sí? ¿Entendido?
 
 オレの返事も聞かず、優夏はロッジの中に戻ってしまった。%K%P
 Yuka has gone back inside without listening to my answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka vuelve adentro sin esperar mi respuesta.
 
 （う〜ん……）%K%P
 (Mmm...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Mmm...)
 
 （まあ、ここはひとまず、優夏の言ったことに従っておくか……）%K%P
 (Well, for the time being, I'll just do what Yuka says...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Bueno, por ahora haré lo que dice Yuka...)
 
 億彦「テラスに何か、いたのかい？」%K%P
 Was there something on the terrace?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Había algo en la terraza?
 
 優夏「うん。ウグイスがね？　手すりのとこにとまってたから……」%K%P
 Yeah, a bush warbler. It was perched on the railing...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, un ruiseñor. Estaba posado en la baranda...
 
 ひょうひょうと嘘をつく優夏。%K%P
 Yuka tells a quick lie.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka improvisa una mentira.
 
 億彦「へぇ〜、ウグイスかぁ……。何だか、季節を感じさせるねぇ……」%K%P
 Oh, a bush warbler... Really makes you feel that it's the start of spring, huh...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oh, un ruiseñor... Eso sí que da la sensación de que empezó la primavera, ¿eh...?
 
 優夏「……あっ、そうだ！」%K%P
 Ah, that's right!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah, es verdad!
 
 優夏「ところでみんな、朝ゴハンまだでしょ？」%K%P
 Guys, you haven't had breakfast yet, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Chicos, todavía no han desayunado, ¿verdad?
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 億彦「ああ。そう言えばさっきから、お腹がグーグーいってるよ」%K%P
 Yeah. Now that you mention it, my stomach's been growling for a while.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No. Ahora que lo dices, me ruge el estómago desde hace rato.
 
 優夏「じゃあ私が、腕によりをかけて作ってあげちゃおっかな」%K%P
 Well then, I'll start making something now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, entonces me pongo a preparar algo.
 
 誠「ええっ！？」%K%P
 WHAT!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿QUÉ?!
 
 優夏「何か御不満でも？」%K%P
 What, is there something wrong?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué? ¿Hay algún problema?
 
 誠「当たり前だろ！？　オレは断固反対だ！」%K%P
 You're damn right there is! I can't let you do that!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Claro que lo hay! ¡No puedo permitirlo!
 
 優夏「な、なんでよぉ！」%K%P
 Wh-Why!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿P-Por qué?!
 
 誠「なんでもだ！」%K%P
 I don't need to tell you!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No tengo por qué decírtelo!
 
 優夏「理由になってないよ！」%K%P
 What's your reason!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Cuál es tu razón?!
 
 誠「理由なんかどうでもいいんだ！」%K%P
 The reason doesn't matter!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡El motivo es lo de menos!
 
 誠「だいたい優夏、何を作るつもりなんだよ！？」%K%P
 In the first place, what do you plan on making!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para empezar, ¡¿qué piensas preparar?!
 
 優夏「……確か冷蔵庫に、卵とトマトとコンビーフ……」%K%P
 Well, in the fridge, there's eggs, tomatoes, corn beef...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A ver, en el refrigerador hay huevos, tomates, carne en conserva...
 
 優夏「……納豆、ナメタケ、マヨネーズ……」%K%P
 ... Fermented soybeans, enoki mushrooms, mayonnaise...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...soya fermentada, hongos enoki, mayonesa...
 
 優夏「……チョコとアイスとマスカットゼリーがあった筈だから……」%K%P
 ... Chocolate, ice cream, and muscat jelly, so...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...chocolate, helado y gelatina de uva moscatel, así que...
 
 優夏「……それを全部ミキサーにかけて、フライパンで焼こうかな？　とか思ってるんだけど……」%K%P
 ... I'll put it all in a mixer and cook it in a frying pan. What do you think...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...lo echo todo a la licuadora y lo paso por la sartén. ¿Qué tal...?
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 億彦「ぼ、僕は悪いけど……パスするよ……」%K%P
 S-Sorry, but... I'll pass...
 CN PLACEHOLDER
 RU PLACEHOLDER
+P-Perdón, pero... yo paso...
 
 遙「……わ、私も……」%K%P
 M-Me too...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y-Yo tampoco...
 
 誠「と、いうわけだ」%K%P
 See what I mean?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ves lo que te digo?
 
 優夏「なんでよぉー！　絶対美味しいってば！」%K%P
 Why!? It'll definitely taste good!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Por qué?! ¡Seguro que estará buenísimo!
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 億彦「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 遙「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 優夏「わかった！　だったらそれに、トーストも付けるから！」%K%P
 Fine! Then I'll add some toast to it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Muy bien! ¡Entonces también le pongo pan tostado!
 
 オレ達３人は何とか優夏を説得し、思いとどまらせることができた。%K%P
 Somehow, the three of us managed to convince her to give up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De algún modo, entre los tres logramos convencerla de que desistiera.
 
 ……その後、みんなは顔を洗い、歯を磨き、服を着替えた。%K%P
 ... After that, we washed our faces, brushed our teeth, and changed our clothes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Después nos lavamos la cara y los dientes, y nos cambiamos de ropa.
 
 億彦が、部屋の隅に置かれたＴＶのスイッチを入れる。%K%P
 Okuhiko turns on the TV in the corner of the room.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko prende la tele que hay en un rincón de la sala.
 
 ブラウン管に、見たことのある映像……さらさらと流れる小川のせせらぎが映った。%K%P
 The image I'm seeing from the cathode ray tubes is a familiar one... it's the image of a small stream flowing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La imagen de la tele me resulta conocida... Es un arroyito.
 
 速攻でチャンネルを変える億彦。%K%P
 Okuhiko quickly changes the channel.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko cambia rápidamente de canal.
 
 今度は料理番組のような映像が現れた。%K%P
 This time, an image of a cooking show appears.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esta vez aparece un programa de cocina.
 
 画面右上に『すこやかＹＯＵとぴあ』とタイトルロゴが表示されている。%K%P
 In the upper right hand corner of the screen is the title logo, “A Healthy YOUtopia”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la esquina superior derecha de la pantalla está el título, “A Healthy YOUtopia”.
 
 再び億彦がポチポチとチャンネルを切り替えたが、それ以外は全て砂嵐だった。%K%P
 Okuhiko changes the channel again, but all we see is the river from earlier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko cambia de canal otra vez, pero solo vemos el río de antes.
 
 億彦「どうやらここ、ローカル放送しか見れないらしいねぇ……」%K%P
 It seems like all they've got is this local broadcasting crap...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que aquí solo llega esta porquería de televisión local...
 
 億彦はそう言って『すこやかＹＯＵとぴあ』に画面を戻した。%K%P
 Okuhiko changes the channel back to “A Healthy YOUtopia”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko vuelve a cambiar el canal a “A Healthy YOUtopia”.
 
 遙「ゴハン……どうするの？」%K%P
 What should we do... about food?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué hacemos... con la comida?
 
 その番組に刺激され、遙の空腹感は倍増したのだろう。%K%P
 The cooking on screen only doubles Haruka's hunger.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los platos de la tele le dan todavía más hambre a Haruka.
 
 億彦「せっかくだから、外に食べに行くっていうのはどうだい？」%K%P
 We finally got dressed and everything, so how about going out to eat?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya que por fin nos vestimos, ¿qué tal si salimos a comer?
 
 誠「いや、だけど今食べたら、夕方ぐらいにまた腹が減るぞ？」%K%P
 No, if we eat now, then we'll just get hungry again too early in the afternoon, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, si comemos ahora, nos va a dar hambre otra vez a media tarde, ¿no?
 
 誠「出かけるんだったら、もうちょっと待った方がいいんじゃないかな？　あと……３０分ぐらい……」%K%P
 If we're going to go out, then wouldn't it be best to wait a little bit? Like, say... another half hour...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si vamos a salir, ¿no sería mejor esperar un poco? Digamos... otra media hora...
 
 当然、オレには魂胆があった。%K%P
 Of course, I have a plan.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por supuesto, tengo un plan.
 
 億彦「まあ、それもそうだな……」%K%P
 Well, you've got a point...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, tienes razón...
 
 億彦が言う。%K%P
 Okuhiko says this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...dice Okuhiko.
 
 遙もまた、コクッとうなずいて納得してくれた。%K%P
 Haruka also gives a nod of agreement.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka también asiente.
 
 優夏だけがオレの方を見て『ん？』と首を傾げている。%K%P
 This plan seems to bewilder Yuka and causes her to tilt her head in confusion.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka ladea la cabeza, sin entender cuál es el plan.
 
 オレは『アレだ！』と言葉に出さずに口だけを動かした。%K%P
 I mouth the words “That!” However, as it's only one syllable, Yuka doesn't get it. Therefore, I mouth the letters “T-H-A-T”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Muevo los labios para decirle “¡aquello!”, pero no me entiende. Así que lo hago letra por letra: “A-Q-U-E-L-L-O”.
 
 しかし、それでも優夏は意味がわかっていない様子だった。%K%P
 But Yuka still doesn't seem to understand what I mean.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero sigue sin captarlo.
 
 恐らく、覚えていないのだろう……。%K%P
 She probably doesn't remember...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Seguro que no se acuerda...
 
 そう……今から３０分後に『アレ』が届けられることを……。%K%P
 That's right... in half an hour, “that” will arrive...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro... Dentro de media hora llega “aquello”...
 
 チャイムが鳴った。%K%P
 The doorbell rings.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Suena el timbre.
 
 予想通りの時刻だった。%K%P
 Just on time.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo a tiempo.
 
 ４人が一斉に玄関の方を向く。%K%P
 The four of us look towards the front door all at once.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los cuatro miramos a la vez hacia la puerta principal.
 
 誠「ああ。今、開けるよ」%K%P
 Ah, I'll get it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, yo abro.
 
 オレは真っ先に立ち上がって、玄関へと歩いて行った。%K%P
 I stand straight up, and walk to the door.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me levanto y voy hacia la puerta.
 
 くるみ「毎度ありがとうございま〜す♪」%K%P
 Thank you for your continued patronage♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Gracias por su preferencia!♪
 
 くるみ「ご注文のシーフードピザ、お届けに参りましたぁ」%K%P
 Here's the seafood pizza you ordered!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Aquí está su pizza de mariscos!
 
 誠「おっ、サンキュー！」%K%P
 Oh, thank you!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oh, ¡gracias!
 
 億彦「ん？　石原ぁ、そんなもんいつの間に頼んだんだい？」%K%P
 Huh? Ishihara, when did you order that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? Ishihara, ¿cuándo pediste eso?
 
 誠「えっ？　あ、ああ……さっきな」%K%P
 Huh? O-Oh... earlier.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? O-Oh... hace un rato.
 
 億彦「さっき？」%K%P
 Earlier?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Hace un rato?
 
 億彦「……ああ、だから石原『３０分ぐらい待った方がいい』って、そう言ってたのかぁ……」%K%P
 ... Oh, so that's why you said ‘it'd be best if we waited half an hour’...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ah, por eso decías ‘mejor esperemos media hora’...
 
 億彦「だったら最初っから、そう言ってくれればいいのに……」%K%P
 Then you should have just said so from the beginning...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces lo hubieras dicho desde el principio...
 
 くるみ「ん？　何か、あったんですか？」%K%P
 Huh? Did something happen?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Pasó algo?
 
 誠「いや、何でもない何でもない。こっちの話……」%K%P
 No, it's nothing. Just talking amongst ourselves...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, no es nada. Cosas nuestras...
 
 優夏「ちょっと誠！　何でもないことないでしょ！」%K%P
 Hold on, Makoto! It's not nothing, is it!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Espera, Makoto! ¡¿Cómo que no es nada?!
 
 誠「……え？？？」%K%P
 ... Huh???
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿¿¿Eh???
 
 優夏「そのピザ、きっと間違いだと思うよ？」%K%P
 Isn't the pizza a mistake?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No será que la pizza es una equivocación?
 
 （うわっ！　言うなよ、それを！）%K%P
 (Ahh! Don't say that!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡Ay! ¡No digas eso!)
 
 くるみ「ええっ！？　間違い！？」%K%P
 Huh!? A mistake!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Eh?! ¡¿Una equivocación?!
 
 くるみは動揺の色を浮かべながら、空いた左手でポケットを探り、１枚の紙切れを取り出す。%K%P
 A disturbed expression clouds her face as she searches through her pocket with her free hand until she pulls out a scrap of paper.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La chica se extraña y, con la mano libre, rebusca en el bolsillo hasta sacar un papelito.
 
 くるみ「でも、伝票には確かに『シーフードピザ』って書いてあるよ？」%K%P
 But the receipt definitely says you ordered a “Seafood Pizza”, didn't you?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero en el recibo dice clarito que pidieron una ‘pizza de mariscos’...
 
 優夏「だからぁ、そういう意味じゃなくって、何も注文なんかしてないってこと」%K%P
 I'm telling you, that's not what I meant. I'm saying we didn't order anything.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Te digo que no es eso. Digo que nosotros no pedimos nada.
 
 くるみ「だけど……」%K%P
 But...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero...
 
 再び伝票を確認しながら……%K%P
 She checks the receipt again...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Revisa el recibo de nuevo...
 
 くるみ「……住所は確かにここなんだもん」%K%P
 ... This is definitely the right address.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...La dirección es esta, seguro.
 
 優夏「それじゃあ、届け先の名前は、何て書いてある？」%K%P
 Well then, what's the name on the receiver's address?
 CN PLACEHOLDER
 RU PLACEHOLDER
+A ver, ¿y a nombre de quién está el pedido?
 
 くるみ「あ・さ・く・ら……朝倉って書いてあるよ？」%K%P
 A-S-A-K-U-R-A... it says Asakura here.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-S-A-K-U-R-A... Aquí dice Asakura.
 
 優夏「ほーらね？　残念ながら、ここには朝倉なんて名前の人はっ」%K%P
 See? Unfortunately, there isn't anyone here named—
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ves? Lo siento, pero aquí no hay nadie que se llame―
 
 遙「ちょっと……」%K%P
 Wait...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Espera...
 
 遙「ちょっと……待って」%K%P
 Wait a... minute.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Espera un... momento.
 
 とそこに、いきなり遙が割り込んできた。%K%P
 Suddenly, Haruka cuts in.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De repente, Haruka interviene.
 
 遙「わ、私……」%K%P
 I-I...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y-Yo...
 
 遙「私が朝倉……です」%K%P
 I'm Asakura...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Asakura soy yo...
 
 優夏「！？」%K%P
 !?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?!
 
 億彦「！？」%K%P
 !?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?!
 
 誠「！？」%K%P
 !?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?!
 
 くるみ「ふぅ……よかった♪」%K%P
 Whew... that's a relief♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Uf... qué alivio♪
 
 くるみ「『間違い』なんて言うから、びっくりしちゃったよぉ」%K%P
 That was a little alarming when you said it was a ‘mistake’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me asusté un poco cuando dijiste que era una ‘equivocación’.
 
 くるみ「はいっ！　じゃあこれ……」%K%P
 All right! Well then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah, bueno! Entonces...
 
 くるみは銀色のバッグから正方形の薄い箱を取り出した。%K%P
 Kurumi takes a thin box out of the silver bag.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi saca una caja plana de la bolsa plateada.
 
 くるみ「１２００円になりま〜す！」%K%P
 It'll be 1200 yen!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Son 1200 yenes!
 
 遙が、ポケットから代金を取り出し、それをくるみに手渡す。%K%P
 Haruka takes some money out of her pocket, and gives it to Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka saca dinero del bolsillo y se lo da a Kurumi.
 
 くるみ「ありがとうございましたぁ♪」%K%P
 Thank you very much♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Muchas gracias!♪
 
 くるみは深々と一礼し、元気良く走り去って行った……。%K%P
 Kurumi gives a deep bow before she energetically runs off...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi hace una gran reverencia y se va corriendo, llena de energía...
 
 オレ達４人は黙々とピザを食べた。%K%P
 The four of us eat the pizza.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nos comemos la pizza entre los cuatro.
 
 オレの『横取り作戦』を阻止しようとした優夏でさえ、何だかんだ言いながらも、ちゃっかりそれを食べている。%K%P
 Yuka eats the pizza in content, even though she had tried to sabotage my plan to take the pizza and almost screwed everything up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka la come feliz, y eso que estuvo a punto de arruinarme el plan.
 
 ふと、オレは腹を空かして待っているだろう沙紀のことを思った。%K%P
 I suddenly wonder how hungry the waiting Saki is right now.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De pronto me pregunto cuánta hambre tendrá Saki, que sigue esperando.
 
 ちょっとした罪悪感が込み上げる。%K%P
 I feel kind of guilty.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me siento un poco culpable.
 
 しかしまあ、これもやむを得ないことだ。%K%P
 But I did what I had to do.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero no tenía otra opción.
 
 腹が減っては戦はできぬ……そう自分に言い聞かせた。%K%P
 I convince myself what I did was a necessary evil... our stomachs just couldn't fight off the hunger...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me convenzo de que fue un mal necesario... No había manera de aguantar tanta hambre...
 
 声「４月１日月曜日。お昼のニュースです」%K%P
 Today is Monday, April 1st. This is the afternoon news.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hoy es lunes 1 de abril. Estas son las noticias del mediodía.
 
 つけっぱなしにしていたＴＶから、アナウンサーの丁寧な言葉が聞こえた。%K%P
 We hear a polite voice from the announcer on the TV, which is still on.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se oye la voz formal del locutor en la tele, que sigue encendida.
 
 と同時に、やけに下手クソな鳩の鳴き声……。%K%P
 At the same time, that awful bird chirping noise starts...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al mismo tiempo empieza a cantar ese pájaro horrible...
 
 当然のように、オレはあの桜を見たときのことを思い出した。%K%P
 Suddenly, I remember when I saw the cherry blossoms.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De repente me acuerdo de cuando vimos los cerezos.
 
 初恋の相手にオレが似ている……そう優夏は言った。%K%P
 Yuka said... that her first love was similar to me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka dijo... que su primer amor se parecía a mí.
 
 『自由になりたいなら怖れてはいけない』%K%P
 “If you want to be free, then you mustn't be afraid.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Si quieres ser libre, no debes tener miedo.”
 
 そんなくさいセリフを言うような奴と、オレが似ているなんて考えられない。%K%P
 I don't think I could be similar to a guy who'd use a cheap line like that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No creo que yo me parezca a un tipo capaz de decir algo tan cursi.
 
 むしろ、それなら億彦の方が、オレよりも近いような気がする。%K%P
 It feels more like something Okuhiko would say rather than me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso le pega más a Okuhiko que a mí.
 
 そんなことを思いながら、オレは何気なく、優夏の方を見た。%K%P
 I think this as I casually look towards Yuka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mientras lo pienso, miro de reojo a Yuka.
 
 優夏の視線は鳩時計の方にはなく、オレの方にもなく、どこか不自然にそらしているようだった。%K%P
 She looks distracted, as if she's trying to avoid eye contact with someone or something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece inquieta, como si evitara mirar a alguien.
 
 億彦「ねえ、そろそろ行かないか？」%K%P
 Hey, shouldn't we go now?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oigan, ¿no deberíamos irnos ya?
 
 億彦が、長い前髪をかき上げながら立ち上がった。%K%P
 As he rises, Okuhiko flicks his long bangs away from his face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko se levanta y se aparta de la cara el largo fleco.
 
 優夏「行くって……どこに？」%K%P
 ‘Go’... where?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Irnos... adónde?
 
 億彦「ええっ？　何言ってるんだよ、優夏ちゃん。昨日の晩、話したじゃないかぁ……」%K%P
 Huh? What are you saying, Yuka-chan? We talked about it last night, right...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Qué dices, Yuka-chan? Lo hablamos anoche, ¿no...?
 
 億彦「テニスだよ。テ・ニ・ス！」%K%P
 To play tennis. T-E-N-N-I-S!
 CN PLACEHOLDER
 RU PLACEHOLDER
+A jugar tenis. ¡T-E-N-I-S!
 
 優夏「あ、ああ……あれね？」%K%P
 A-Ah... that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+A-Ah... ¿eso?
 
 優夏「そっかそっか……。じゃ、行こっか？　テニス……」%K%P
 Right, right... then shall we go play tennis...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, sí, sí... ¿Entonces vamos a jugar al tenis...?
 
 誠「だけど……遙は嫌なんじゃないか？」%K%P
 But... Haruka, you don't want to play, do you?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero... Haruka, no quieres jugar, ¿verdad?
 
 と言った瞬間、優夏がキッとオレのことをにらみつけた。%K%P
 In the instant I say that, Yuka glares at me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En cuanto lo digo, Yuka me fulmina con la mirada.
 
 遙「え？　……う、うん」%K%P
 Huh...? Y-Yes, that's right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh...? S-Sí, sí.
 
 遙「……テニスより……海が見たい」%K%P
 Instead of tennis... I want to see the ocean.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En lugar de tenis... quiero ver el mar.
 
 億彦「海！？　……そっかぁ、海かぁ……」%K%P
 The ocean!? ... I see, the ocean, huh...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿El mar?! ...El mar, eh... Ya veo.
 
 そう言ってしばらく考え込んだ後、やがて億彦はこう告げた。%K%P
 After thinking for a little while, he suggests this...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo piensa un momento y propone algo.
 
 億彦「それじゃあ僕も、そうしようかな」%K%P
 Then I'll go to the ocean, too.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces yo también voy al mar.
 
 億彦「せっかく海のそばに来たんだし、まず海を見なくちゃ何も始まらないからね？」%K%P
 We're finally by the ocean, so it's only natural that we ought to see it first!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya que por fin estamos junto al mar, ¡lo natural es ir a verlo primero!
 
 優夏「う〜〜〜ん…………うん！　わかった！」%K%P
 Hmmmmmmm... Yeah! I've got it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmmmmm... ¡Ya! ¡Ya sé!
 
 ポンと手の平を打つ優夏。%K%P
 Yuka slams her fist into her palm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka se golpea la palma con el puño.
 
 何か名案が浮かんだらしい。%K%P
 It seems she got a good idea.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que se le ocurrió algo.
 
 優夏「だったら、海チームとテニスチーム、ふた手に別れよっか？」%K%P
 Then why don't we split into an Ocean Team and a Tennis Team?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y si nos dividimos en un Equipo Mar y un Equipo Tenis?
 
 優夏「遙と億彦くんは海へ、誠と私はテニスへ……それで、どう？」%K%P
 Haruka and Okuhiko-kun will go to the ocean while Makoto and I go play tennis... how's that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka y Okuhiko-kun van al mar, y Makoto y yo, al tenis... ¿Qué les parece?
 
 なるほど。２人っきりになってゆっくりと話をしようってことか……。%K%P
 I see. That means we'll be all alone and have enough time for a long discussion...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya veo. Así nos quedamos solos y podemos hablar con calma...
 
 億彦「ああ、僕は全くかまわないよ？」%K%P
 Yeah, I don't mind at all.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por mí, perfecto.
 
 遙「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 遙は何も言わなかった。%K%P
 Haruka says nothing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka no dice nada.
 
 オレも、あえて口を出さずにいた。%K%P
 I also say nothing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo tampoco digo nada.
 
 本来なら、オレと遙はこれから姫ヶ浜に行く予定だったが、オレはあえて口を出さずにいた。%K%P
 Originally, it was Haruka and I who went to Princess Beach after this, but I say nothing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La vez pasada fuimos Haruka y yo los que fuimos a Princess Beach, pero no digo nada.
 
 優夏「さっ、それじゃあ出かけましょ？」%K%P
 All right then, shall we get going?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Muy bien, entonces, ¿nos vamos?
 
 オレ達はロッジを後にした……。%K%P
 We leave the lodge...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Salimos los cuatro del albergue...
 

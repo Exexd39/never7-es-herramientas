@@ -1,0 +1,486 @@
+text area offset and size:
+0xFF0
+0x24CB
+0x40
+Al final, no pude dormir nada despu„As de eso.%K%P
+
+0x4C
+Quedarme en mi habitaci„Cn se volvi„C insoportable, as„B%Nque fui a Lunabeach a esperar a que abriera.%K%P
+
+0x58
+En todo caso, quiero ver la sonrisa de Izumi-san lo%Nantes posible.%K%P
+
+0x64
+Me paro frente al local y abro la puerta de golpe.%K%P
+
+0xB0
+Izumig„GEh? „GMakoto-kun? „GQu„A pasa? Llegaste muy%Ntemprano.h%K%P
+
+0xBC
+La sonrisa amable de Izumi-san...%K%P
+
+0xC8
+Esa sonrisa me calma el coraz„Cn al instante.%K%P
+
+0xD4
+MakotogB-Bueno... hoy no tengo mucho que hacer, as„B%Nque pens„A en ayudarte...h%K%P
+
+0xE0
+Izumig„GMmm? Qu„A cosa m„@s curiosa. „GPor qu„A?h%K%P
+
+0xFC
+Makotog„GTe acuerdas de la promesa que hicimos%Ncuando perd„B la carrera en la piscina?h%K%P
+
+0x108
+Izumig„G?h%K%P
+
+0x114
+MakotoggAlg„Dn d„Ba te voy a ayudar en Lunabeach.hh%K%P
+
+0x120
+IzumigAh`. Te refieres a eso... Est„@ bien, no tienes que%Nhacerlo...h%K%P
+
+0x12C
+MakotogPero s„B tengo. gUn hombre nunca falta a su%Npalabrah, „Gte acuerdas?h%K%P
+
+0x138
+IzumigJi, ji... es cierto.h%K%P
+
+0x14C
+MakotogAdem„@s, aunque no lo creas, a veces me%Ngusta hacer buenas obras por diversi„Cn.h%K%P
+
+0x158
+IzumigMm... Eso suena a mentira total.h%K%P
+
+0x164
+Makotog„H„GQu„A...?!h%K%P
+
+0x170
+IzumigA ver, confiesa. „GQu„A est„@s planeando?h%K%P
+
+0x17C
+Makotog„HAy...! Eso duele...h%K%P
+
+0x188
+IzumigJi, ji, es broma... Solo estaba imit„@ndote,%NMakoto-kun...h%K%P
+
+0x194
+Makotog........h%K%P
+
+0x1A0
+IzumigBueno... Entonces, si no te molesta, adelante...h%K%P
+
+0x1AC
+IzumigTengo la sensaci„Cn de que hoy va a ser un d„Ba%Najetreado...h%K%P
+
+0x1B8
+Izumi-san vuelve a su rutina de siempre.%K%N
+
+0x1C4
+Me invade una ola de alivio...%K%P
+
+0x1D0
+La verdad es que la raz„Cn real por la que vine fue%Npara vigilar a Izumi-san y hacer de guardaespaldas.%K%P
+
+0x1DC
+Tengo que impedir que pase lo del sue„Eo, cueste lo%Nque cueste.%K%P
+
+0x1E8
+Tengo que... proteger a Izumi-san...%K%P
+
+0x1F4
+S„A que no va a pasar hoy.%K%P
+
+0x200
+Pero si hoy pasa algo, podr„Ba ser la causa de lo que%Npase ma„Eana...%K%P
+
+0x20C
+Cuando lo pienso as„B, me inquieto.%K%P
+
+0x218
+(„HEstos dos d„Bas... voy a proteger a Izumi-san s„B o s„B!)%K%P
+
+0x224
+Tengo que hacerlo.%K%P
+
+0x240
+...%N...%N...%K%P
+
+0x270
+Y as„B, hoy trabajo en Lunabeach sin sueldo...%K%P
+
+0x27C
+Curiosamente, Izumi-san dio en el clavo: hoy hay%Nmontones de clientes...%K%P
+
+0x290
+IzumigY encima... parece que Kurumi eligi„C justo hoy%Npara salir a jugar...h%K%P
+
+0x29C
+Izumi-san se queja cuando se pone incre„Bblemente%Nlleno.%K%N
+
+0x2A8
+No puedo evitar sonre„Br con amargura ante esas%Npalabras.%K%P
+
+0x2B4
+„HPero vaya, hoy est„@ MUY lleno!%K%N
+
+0x2C0
+No tengo idea de c„Cmo estamos atrayendo a tantos%Nclientes.%K%P
+
+0x2CC
+Como no est„@ acostumbrada a tantos clientes, el%Nmodo despistado de Izumi-san est„@ a toda m„@quina.%K%P
+
+0x2E0
+........%K%P
+
+0x2F4
+IzumigUf`, tengo los ojos un poco cansados...h%K%P
+
+0x300
+Makotog„HAH! „HIzumi-san! „H„HNo te frotes los ojos con el%Ncuchillo en la mano!!h%K%P
+
+0x314
+........%K%P
+
+0x328
+IzumigEh... el cliente del peperoncino y las almejas%Nsalteadas era... eh...h%K%P
+
+0x334
+Makotog„HIzumi-san! „HCuidado, adelante!h%K%P
+
+0x348
+Izumig„GEh? „H„H„HKyaa!!!h%K%P
+
+0x354
+Makotog„H„HA-AHHHH!!h%K%P
+
+0x588
+IzumigEstuvo cerca... Casi me caigo...h%K%P
+
+0x59C
+Izumig„GEh? Makoto-kun, „Gpor qu„A est„@s tirado en el%Nsuelo? „HAy, no voy a permitir flojeras!h%K%P
+
+0x5A8
+Makotog........h%K%P
+
+0x5BC
+........%K%P
+
+0x5D0
+IzumigMmm... No alcanzo...h%K%P
+
+0x5DC
+Makotog„HAh...! „HIzumi-san! „HYo lo hago! „HNo apiles todas%Nesas sillas, es demasiado peligroso!h%K%P
+
+0x5F0
+........%K%P
+
+0x5FC
+Los casi accidentes de Izumi-san me dieron unos%Nsustos de muerte.%K%P
+
+0x608
+Como hay tanto trabajo, el tiempo pasa volando%Ncomo una flecha...%K%P
+
+0x668
+Y entonces, al atardecer...%K%P
+
+0x690
+Por fin dejan de llegar clientes.%K%P
+
+0x6A4
+IzumigMakoto-kun, „Gtomamos un peque„Eo%Ndescanso...?h%K%P
+
+0x6B0
+Cuando se va el „Dltimo cliente, Izumi-san da vuelta el%Nletrero de la entrada de gOPENh a gCLOSEDh y vuelve.%K%P
+
+0x6C4
+IzumigAqu„B tienes...h%K%P
+
+0x6D0
+Mientras lo dice, Izumi-san deja una taza de t„A negro%Nfrente a m„B.%K%P
+
+0x6DC
+Supongo que esto se podr„Ba llamar la hora del t„A,%N„Gno...?%K%P
+
+0x6E8
+Izumi-san toma su propio t„A y se sienta frente a m„B.%K%P
+
+0x6F4
+Est„@ tan tranquilo que parece que el ajetreo de hace%Nunos minutos nunca hubiera pasado...%K%P
+
+0x700
+De repente, me acuerdo de esas palabras de%Nanoche.%K%P
+
+0x70C
+g... As„B que, por favor... Por este breve tiempo, d„Ajame%Namarte...h%K%P
+
+0x718
+... La persona que dijo esas palabras est„@ sentada%Nfrente a m„B ahora mismo.%K%P
+
+0x724
+Apenas lo pienso, siento el pecho caliente y me%Npongo un poco nervioso.%K%P
+
+0x730
+Estoy demasiado alterado para mirar a Izumi-san a%Nlos ojos.%K%P
+
+0x744
+Mientras aparto la mirada, me concentro en las%Npalabras de Izumi-san...%K%P
+
+0x750
+IzumigOye, Makoto-kun. Esta ma„Eana Kurumi me dio un%Nregalo.h%K%P
+
+0x75C
+IzumigSeg„Dn ella, parece que lo encontr„C en Princess%NBeach.h%K%P
+
+0x768
+Izumig... Oye, „Gpor qu„A miras hacia all„@?h%K%P
+
+0x774
+Makotog... Ah... es que anoche dorm„B mal y me est„@%Nmatando el cuello...h%K%P
+
+0x780
+Izumig„G...?h%K%P
+
+0x78C
+IzumigHablando de eso, sobre lo de anoche...h%K%P
+
+0x798
+MakotogA-Ah... anoche hizo mucho fr„Bo. Creo que me%Nestoy resfriando... Cof, cof.h%K%P
+
+0x7A4
+Izumig... „GE-Est„@s bien?h%K%P
+
+0x7B0
+MakotogS-S„B... Deber„Ba estar perfectamente bien.h%K%P
+
+0x7BC
+Esta conversaci„Cn me pone tan pendiente de m„B%Nmismo que me estoy poniendo nervioso.%K%P
+
+0x7C8
+Estoy inquieto. Por c„Cmo act„Da, parece que en%Ncualquier momento me va a preguntar g„GCu„@l es tu%Nrespuesta a lo de anoche?h...%K%P
+
+0x7E4
+Justo entonces, de la nada...%K%P
+
+0x80C
+IzumigPerd„Cn.h%K%P
+
+0x818
+... Izumi-san se disculpa.%K%P
+
+0x824
+Como no esperaba o„Br esas palabras, me quedo%Nmirando a Izumi-san, at„Cnito.%K%P
+
+0x838
+IzumigAnoche te dije esas cosas sin pensar en lo%Nque sent„Bas...h%K%P
+
+0x844
+IzumigSi hubiera sabido que todo se pondr„Ba tan%Ninc„Cmodo... no lo habr„Ba dicho.h%K%P
+
+0x850
+Makotog........h%K%P
+
+0x85C
+IzumigSoy... una tonta.h%K%P
+
+0x868
+Los ojos de Izumi-san se empa„Ean un poco.%K%P
+
+0x874
+MakotogPara nada... es solo que... yo...h%K%P
+
+0x880
+Izumig........h%K%P
+
+0x88C
+Makotog... Perd„Cn.%K Es que todav„Ba no s„A si siento lo%Nmismo...h%K%P
+
+0x898
+Makotog„GMe dar„Bas... un poco de tiempo... para%Npensarlo?h%K%P
+
+0x8A4
+IzumigS„B... no apures tu respuesta...h%K%P
+
+0x8B0
+Por c„Cmo lo dice, parece que le duele...%K%P
+
+0x8BC
+Yo... „Gqu„A deber„Ba hacer?%K%P
+
+0x924
+Al poco rato, llega la hora de cerrar el local.%K%P
+
+0x930
+Al final, el horario de Lunabeach termin„C sin problemas%Nni incidentes.%K%P
+
+0x93C
+A Izumi-san no le pas„C nada.%K%P
+
+0x948
+Aunque me siento aliviado, no puedo evitar ponerme%Nsombr„Bo.%K%P
+
+0x954
+Nuestra conversaci„Cn de esta tarde...%K%P
+
+0x960
+Por culpa de eso, el ambiente entre Izumi-san y yo se%Nvolvi„C inc„Cmodo.%K%P
+
+0x96C
+Izumi-san sigui„C con su trabajo en silencio, como si%Nnada hubiera pasado...%K%P
+
+0x978
+No pude decirle nada a Izumi-san en ese estado.%K%P
+
+0x984
+Los dos estamos solos en el local...%K%N
+
+0x990
+El ambiente sigue bastante inc„Cmodo...%K%P
+
+0x99C
+Para borrar ese ambiente, invito a Izumi-san al%Nalbergue.%K%P
+
+0x9A8
+Seguro que si estamos con los dem„@s, el „@nimo va a%Nmejorar.%K%P
+
+0x9B4
+Izumi-san acepta mi invitaci„Cn con gusto.%K%P
+
+0x9C0
+Los dos empezamos a caminar hacia el albergue.%K%P
+
+0x9FC
+Cuando llegamos al albergue, Izumi-san prepara la%Ncena.%K%P
+
+0xA08
+Est„@ rica, pero no tanto como su comida de siempre.%K%P
+
+0xA14
+Claro que puede ser solo idea m„Ba...%K%P
+
+0xA20
+Despu„As de comer...%K%P
+
+0xA6C
+IzumigBueno... cuando termine de ordenar, „Gno crees%Nque deber„Bamos volver, Kurumi?h%K%P
+
+0xA78
+... Izumi-san le avisa a Kurumi y se pone de pie.%K%P
+
+0xA94
+Kurumig„H„GMmm?! „GYa tenemos que volver?h%K%P
+
+0xAA0
+Kurumi se queja de lo que pide Izumi-san.%K%P
+
+0xAAC
+Y entonces decido hacer una propuesta.%K%P
+
+0xAB8
+MakotogOigan, „Gpor qu„A no se quedan a dormir aqu„B%Nesta noche?h%K%P
+
+0xACC
+Kurumig„H„GQu„A?! „GDe verdad se puede?h%K%P
+
+0xAE0
+Izumig„HKurumi! ... S„A que vinimos hasta aqu„B, pero de%Nverdad no podemos, Makoto-kun.h%K%P
+
+0xAEC
+IzumigMa„Eana tambi„An tengo que trabajar, as„B que...h%K%P
+
+0xB08
+YukagAy, est„@ bien, „Gno? Es simple. Mira, si te%Npreocupan los cuartos, tenemos ah„B y all„@ arriba...h%K%P
+
+0xB14
+Yuka apunta a mi habitaci„Cn y al altillo.%K%P
+
+0xB30
+Okuhikog„HOye! „HEsas son nuestras habitaciones, „Gno?!h%K%P
+
+0xB3C
+Yukag„HTranquilo, tranquilo!ôh%K%P
+
+0xB48
+MakotogIzumi-san, de verdad no tienes que%Npreocuparte, est„@ bien. Nos vamos a asegurar de%Nque te levantes temprano en la ma„Eana...h%K%P
+
+0xB6C
+Intento ser lo m„@s convincente posible.%K%P
+
+0xB78
+Si Izumi-san vuelve ahora, va a ser un problema.%K%P
+
+0xB84
+En tres horas, la fecha va a cambiar.%K%P
+
+0xB90
+Mientras pueda ver a Izumi-san, va a estar a salvo...%K%P
+
+0xBA4
+Izumig... Haah...h%K%P
+
+0xBB0
+Izumig... Est„@ bien, aceptamos.h%K%P
+
+0xBBC
+IzumigPero no se preocupen por las habitaciones.%NKurumi y yo podemos dormir juntas en el sof„@ de la%Nsala...h%K%P
+
+0xBC8
+MakotogEn ese caso, „Hpuedes usar el altillo,%NIzumi-san!ôh%K%P
+
+0xC00
+Okuhikog„HOye, esa es mi habitaci„Cn!h%K%P
+
+0xC0C
+MakotogSolo hay algo un poco grande ah„B dentro,%Npero se puede sacar.h%K%P
+
+0xC20
+Okuhikog„H„HE-Esc„Dchame, rayos!!h%K%P
+
+0xC2C
+Makotog„HTranquilo, tranquilo!ôh%K%P
+
+0xC38
+Okuhikog„H„HYo s„B me preocupo!!h%K%P
+
+0xC44
+Yukag„HNo pasa nada`!ô Si eres t„D, Okuhiko-kun,%Nseguro puedes dormir con elegancia hasta en el%Nsof„@ôh%K%P
+
+0xC50
+Okuhikog„H„HC„Cmo demonios se duerme con elegancia en%Nun sof„@!!h%K%P
+
+0xC5C
+Justo entonces, Haruka le tira la ropa a Okuhiko%Nmientras se queja.%K%P
+
+0xC78
+HarukagOkuhiko... si eres hombre, solo agu„@ntate...h%K%P
+
+0xC8C
+Okuhikog........h%K%P
+
+0xC98
+Harukag... „GNo es aqu„B donde dices gs„Bh?h%K%P
+
+0xCAC
+Okuhikog... S„B.h%K%P
+
+0xCB8
+Parece que Okuhiko no puede contra el comentario%Nde Haruka.%K%P
+
+0xCE4
+KurumigPerd„Cn, Okkun...h%K%P
+
+0xCF8
+OkuhikogNo, est„@ bien... Ahora que lo dices, hoy ten„Ba%Nganas de dormir en el sof„@...h%K%P
+
+0xD04
+Okuhiko lo dice bastante enfurru„Eado.%K%P
+
+0xD20
+Kurumig„HYupi!ô „HEsta noche juguemos todos a las%Ncartas!h%K%P
+
+0xD2C
+Kurumi, feliz, va dando saltitos por la habitaci„Cn.%K%P
+
+0xD48
+Izumi-san frunce el ce„Eo, como diciendo gqu„A se le va%Na hacerh.%K%P
+

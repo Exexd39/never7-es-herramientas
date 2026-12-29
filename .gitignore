@@ -53,3 +53,13 @@ misc/
 __pycache__/
 *.pyc
 /.vscode
+
+# ES: salidas de compilacion
+/es-build/
+/juego_og/
+/es-work/build/extract_scene_text_lenient
+/text/charset-tables/r11-es-font-table.txt
+/text/font/es-glyph-widths.txt
+
+# ES: archivo de traspaso entre PCs (61 MB, no subir al repo)
+/Never7_ES_traspaso.zip

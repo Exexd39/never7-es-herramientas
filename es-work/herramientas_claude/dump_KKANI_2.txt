@@ -1,0 +1,79 @@
+0||Having been ditched by Kurumi, I go to Lunabeach to satisfy my hunger.
+1||Of course, I'm also concerned about what Kurumi said earlier...
+2|いづみ|Oh, Makoto-kun. Welcome♪
+3||When I enter the shop, Izumi-san greets me, smiling as always.
+4|いづみ|Where's Kurumi? I heard the two of you were together.
+5||Kurumi... Right. Kurumi said that Izumi-san has some sort of connection to my college...
+6||Curious, I stare at Izumi-san's face.
+7|いづみ|...? Is there something on my face?
+8|誠|Oh, no... there isn't.
+9|いづみ|...
+10 =dup9|誠|...
+11|いづみ|... So there really is something?
+12||What should I do...?
+13||Well, there's no harm in asking, I suppose...
+14|誠|Hey, I heard it from Kurumi, but...
+15|いづみ|...?
+16|誠|... Izumi-san, do you have some connection to my college?
+17||Izumi-san instantly averts her gaze from me, and answers.
+18|いづみ|Hee hee hee... Geez, if Kurumi said it, I guess it can't be helped...
+19|誠|???
+20|いづみ|... The truth is, I'm a graduate from your college, Makoto-kun.
+21|誠|Huh!?
+22|いづみ|Are you surprised?
+23|誠|Y-Yes... It was quite unexpected.
+24|いづみ|It's not like it was something I was trying to hide, but I never felt it was necessary to mention it...
+25|いづみ|Though I feel like I should have done so earlier...
+26|いづみ|I suppose it's because it's embarrassing to think that we could have unwittingly missed each other on campus ...
+27||(Oh... so that's all it was...)
+28||(Izumi-san is a graduate from my college...)
+29||(It really is a small world...)
+30||What are the odds of that?
+31||...%N...%N...
+32|誠|Whew〜, thanks for the meal!
+33||Izumi-san's shrimp pilaf has finally satisfied my hunger.
+34||Izumi-san cleans up the plates I ate off of with a happy face.
+35|いづみ|By the way...
+36|誠|Yes?
+37|いづみ|Are you free from now on?
+38|誠|Huh? Y-Yeah, I'm free...
+39|いづみ|Have you heard from Yuka-chan? Everyone's gathering here at 5:00 today.
+40|誠|Yeah... What's happening at 5:00?
+41|いづみ|Hee hee hee... We're all having a barbecue♪
+42|誠|Wow.
+43|いづみ|So there's a lot of preparations that must be made...
+44|誠|I see, I see.
+45|いづみ|But I'm running the shop, you know?
+46|誠|Yes.
+47||I have no idea where she's trying to go with this, so I just nod my head.
+48|いづみ|That's why I want you to help with the preparations as well.
+49|誠|I see...%T060 What?
+50|いづみ|Could you please help out?
+51||“Leave it to me.”
+52||“... I've got an errand.”
+53|誠|Yes, leave it to me, Izumi-san!
+54|いづみ|Really? You're a lifesaver〜♪
+55|いづみ|Thank you, Makoto-kun♪
+56||Izumi-san takes my hand and grasps it tightly as she says this.
+57||But maybe she's gripping it a little too tightly...
+58||(Is this really something to get overjoyed about?)
+59||Although I think that, seeing Izumi-san's beaming smiling face causes my heart to skip a beat.
+60|いづみ|Can you do a favor for me?
+61|誠|... Crap! I just remembered! The truth is, there's something I have to do. Sorry, Izumi-san!
+62|いづみ|Whaaaat, really?
+63||Izumi-san pouts.
+64||Of course, I have nothing to do. I just quickly came up with an excuse.
+65||I don't think it's fair if I'm the only one helping out with preparations.
+66||Long story short... it's too much of a hassle.
+67|いづみ|... I see. Then it can't be helped.
+68|誠|I'm really sorry.
+69|いづみ|No, it doesn't really matter. I was planning to go on my own, anyway.
+70|いづみ|Besides, as you can see, the shop's as empty as always... There's more than enough time to take care of everything, so it should be okay.
+71|誠|... Right. Well, good luck. Thanks for the food.
+72|いづみ|Yes. Well then, don't be late for the meeting time, okay?
+73|誠|Ha ha, I'll be fine.
+74||With those words, I leave Lunabeach.
+75 =dup31||...%N...%N...
+76||Before long, the sun is setting, and the promised time arrives.
+77||We meet at Lunabeach, where we all pitch in carrying the tools needed for the barbecue to Princess Beach.
+78||And then...

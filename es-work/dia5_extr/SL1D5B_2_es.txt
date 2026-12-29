@@ -1,0 +1,585 @@
+text area offset and size:
+0x10B0
+0x2905
+0x5C
+Se acerca la noche.%K%N
+
+0x68
+Saki y yo vamos camino al albergue.%K%P
+
+0x7C
+SakigMakoto-kun, no crees que soy odiosa,%N„Gverdad?h%K
+
+0x1070
+gClaro que... no.h
+
+0x107C
+gEh...h
+
+0xC4
+MakotogClaro que... no.h%K%P
+
+0xD0
+Me cuesta sacar esa respuesta de la boca.%K%P
+
+0xDC
+Sakig„GDe verdad? ... „GDe verdad piensas eso?h%K%P
+
+0xE8
+MakotogS-S„B... Lo pienso. No te mentir„Ba, Saki...h%K%P
+
+0xF4
+Seguro tengo la cara tensa. Tampoco puedo mirarla a%Nlos ojos.%K%P
+
+0x108
+SakigMe alegra...h%K%P
+
+0x114
+Makotog... „GEh?h%K%P
+
+0x120
+Esas palabras inesperadas me sorprenden.%K%P
+
+0x12C
+No es propio de Saki hablar con tanta sinceridad...%K%N
+
+0x138
+Esas palabras que salieron directo de su boca... eran%Nsentimientos que ven„Ban del fondo de su coraz„Cn.%K%P
+
+0x144
+SakigMe alegra... aunque est„As mintiendo... No, no est„@s%Nmintiendo, „Gcierto? Al final, eres muy malo para mentir.h%K%P
+
+0x150
+Aunque sea un poquito, „Gser„@ que Saki empieza a%Nconfiar en m„B?%K%P
+
+0x15C
+Si es as„B... el que est„@ feliz soy yo.%K%P
+
+0x178
+MakotogEh...h%K%P
+
+0x184
+Sakig„GAs„B que de verdad lo piensas?h%K%P
+
+0x190
+Saki me mira con los ojos h„Dmedos.%K%P
+
+0x19C
+(„HEspera! „HDeber„Ba ser ilegal ponerse a llorar en%Nmomentos as„B!)%K%P
+
+0x1A8
+... Aunque lo pienso, no logro decir nada.%K%P
+
+0x1B4
+SakigMe conozco. Soy egoc„Antrica y ego„Bsta... por%Neso no soy tierna. Por una vez, me gustar„Ba dejar la%Nmente en blanco...h%K%P
+
+0x1C0
+MakotogEst„@ bien, yo no pienso nada de eso... Est„@%Nbien que sigas siendo como eres ahora.h%K%P
+
+0x1CC
+MakotogEs solo que parece que todos te%Nmalentienden, nada m„@s...h%K%P
+
+0x1D8
+Sakig........h%K%P
+
+0x1E4
+Makotog... Sobre todo... Haruka...h%K%P
+
+0x1F0
+En el instante en que lo digo...%K%P
+
+0x214
+Sakig„HDeja de hablar de Haruka!h%K%P
+
+0x220
+... Saki muestra su incomodidad de golpe.%K%P
+
+0x22C
+Makotog„GPor qu„A... por qu„A te alteras tanto cuando%Nse trata de Haruka?h%K%P
+
+0x238
+Sakig„HYa basta, d„Ajalo! No quiero o„Br hablar de ese%Nclon...h%K%P
+
+0x244
+Makotog... Entonces... dime solo una cosa...h%K%P
+
+0x250
+MakotogSobre esa campana...h%K%P
+
+0x25C
+Sakig........h%K%P
+
+0x268
+MakotogEsa campana... puede que yo tambi„An tenga%Nalg„Dn tipo de conexi„Cn con ella.h%K%P
+
+0x27C
+Sakig„GContigo? Imposible... porque no es m„@s que un%Njuguete.h%K%P
+
+0x288
+MakotogAyer tambi„An dijiste que era solo un juguete...%N„Gqu„A quieres decir con eso?h%K%P
+
+0x29C
+Sakig........h%K%P
+
+0x2A8
+Makotog... „GNi siquiera a m„B... me lo puedes decir?h%K%P
+
+0x2B4
+Sakig... Haruka me amenaz„C.h%K%P
+
+0x2C0
+Makotog„GTe amenaz„C?h%K%P
+
+0x2CC
+SakigS„B. Con esa campana...h%K%P
+
+0x2D8
+MakotogPero ayer Haruka definitivamente dijo%Ngdevu„Alvemelah...h%K%P
+
+0x2E4
+SakigEso es porque se la quit„A una vez. Pero fue%Ncuando me trag„C esa ola...h%K%P
+
+0x2F0
+Ya veo... As„B empez„C su pelea en el muelle...%K%P
+
+0x2FC
+Makotog„GEntonces la campana ya se hundi„C en el%Nmar?h%K%P
+
+0x308
+SakigPero esta ma„Eana me la volvi„C a mostrar.h%K%P
+
+0x314
+Makotog„H„GEh?!h%K%P
+
+0x320
+Makotog„GO sea que Haruka tiene la campana ahora%Nmismo?h%K%P
+
+0x32C
+Saki asiente.%K%P
+
+0x338
+MakotogSaki... T„D no eres la que la tiene de verdad,%N„Gcierto?h%K%P
+
+0x34C
+Sakig„H„GP-Por qu„A demonios la iba a tener yo?!h%K%P
+
+0x358
+MakotogNo, si no la tienes, est„@ bien... As„B que de%Nverdad no la tienes...h%K%P
+
+0x364
+SakigClaro. No te mentir„Ba.h%K%P
+
+0x370
+Conf„Bo en las palabras de Saki.%K%P
+
+0x37C
+Se lo acabo de prometer...%K%P
+
+0x388
+gPase lo que pase, solo voy a confiar en Saki.h%K%P
+
+0x3F4
+Mientras conversamos, pasamos frente a Lunabeach.%K%P
+
+0x400
+En ese momento, Izumi-san y Kurumi salen, reci„An%Ncerrado el local.%K%P
+
+0x40C
+Nos cuentan que van otra vez al albergue a%Npreparar la cena.%K%P
+
+0x418
+Los cuatro decidimos ir juntos al albergue.%K%P
+
+0x468
+Despu„As de caminar un rato, se pone oscuro a%Nnuestro alrededor.%K%P
+
+0x474
+Las nubes oscuras tapan el cielo, que seguro%Nestar„Ba lleno de estrellas y luz de luna.%K%P
+
+0x480
+Mientras subimos por el silencioso camino de la colina,%Nle hago una pregunta a Izumi-san.%K%P
+
+0x48C
+MakotogMe alegra que vengan, pero „Gno es muy%Ntemprano para cerrar el local?h%K%P
+
+0x4A0
+IzumigHoy, de d„Ba, no par„C de llegar gente, cosa%Nbastante rara. Estuvimos tan ocupadas que%Nquedamos agotadas. Por eso decidimos cerrar%Nantes.h%K%P
+
+0x4B4
+KurumigHoy Onee-chan tuvo diez veces m„@s clientes%Nque de costumbre, as„B que est„@ feliz con las%Nganancias. Es tan paranoica que hasta las lleva%Nencima.h%K%P
+
+0x4C0
+Ya veo... por eso la cartera que lleva Izumi-san est„@%Ntan abultada.%K%P
+
+0x4D4
+IzumigSilencio. Es porque dijiste que te ibas a quedar%Na dormir esta noche.h%K%P
+
+0x4E0
+Makotog„GQuedarse a dormir?h%K%P
+
+0x4F4
+IzumigAy, perd„Cn, Makoto-kun. Hace un rato llam„A a%NYuka-chan por esto, pero Kurumi dijo que quer„Ba ir a%Nquedarse en el albergue esta noche s„B o s„B...h%K%P
+
+0x500
+Makotog„GAs„B que usted tambi„An se queda?h%K%P
+
+0x50C
+IzumigLa acompa„Eo para vigilarla. Me voy a asegurar%Nde que Kurumi no cause problemas...h%K%P
+
+0x520
+Kurumig„HKurumi estar„Ba bien aunque fuera sola!%NOnee-chan, es solo porque t„D quieres ir.h%K%P
+
+0x534
+Cuando Kurumi dice eso, Izumi-san le da un golpecito%Nen la cabeza.%K%P
+
+0x548
+Kurumi infla los cachetes.%K%P
+
+0x554
+Ver esta escena de las dos hermanas tan unidas me%Nsaca una sonrisa.%K%P
+
+0x568
+Pero...%K%P
+
+0x58C
+SakigPero sin Izumi-san y Kurumi-chan, no hay nadie%Nque atienda el local si llega alguien m„@s.h%K%P
+
+0x598
+... Saki lo dice de repente.%K%P
+
+0x5B4
+Izumig„GEh?h%K%P
+
+0x5C8
+Kurumig„GEh?h%K%P
+
+0x600
+SakigSi hoy hubo tanto trabajo, „Gno deber„Ban haber%Ndejado el local abierto un rato m„@s?h%K%P
+
+0x614
+SakigAl final, el local normalmente no tiene clientes. As„B%Nque podr„Ba ser malo para su futuro no mantenerlo%Nabierto en momentos as„B... „GVerdad, Izumi-san?h%K%P
+
+0x630
+IzumigB-Bueno, puede ser. Pero no soy tan ambiciosa,%Nas„B que...h%K%P
+
+0x63C
+Makotog„HOye, Saki! „HCuida ese tono!h%K%P
+
+0x658
+SakigSolo digo lo que pienso. „GEso est„@ mal?h%K%P
+
+0x664
+MakotogClaro que est„@ mal. „GCon qui„An crees que%Nest„@s hablando?h%K%P
+
+0x670
+MakotogSaki... „Gqui„An crees que arregl„C tu canasta?h%K%P
+
+0x68C
+IzumigMakoto-kun, est„@ bien...h%K
+
+0x1088
+Decir la verdad.
+
+0x1094
+„HTodav„Ba tengo que guardar el secreto!
+
+0x6D4
+Makotog„H„GNo sabes... que Izumi-san y Kurumi se%Npasaron la noche en vela solo para arreglar esa%Ncanasta?! Todo por ti...h%K%P
+
+0x728
+Sakig„GEso... no lo hiciste t„D?h%K%P
+
+0x734
+MakotogS-S„B... as„B es. Yo... no la arregl„A.h%K%P
+
+0x748
+SakigSoy... una idiota...h%K%P
+
+0x754
+Makotog... „GEh?h%K%P
+
+0x760
+Sakig„H„HSoy una maldita idiota!!h%K%P
+
+0x774
+... „HRayos! En ese momento, por fin me doy cuenta.%K%P
+
+0x780
+Me dej„A llevar y habl„A demasiado...%K%P
+
+0x7D4
+Sakig„GQu„A... significa eso...?h%K%P
+
+0x7E0
+Saki me lanza una mirada fulminante.%K%P
+
+0x7EC
+Makotog... E-Eh... bueno...h%K%P
+
+0x7F8
+Sakig„GNo fuiste t„D el que la arregl„C?h%K%P
+
+0x804
+Makotog........h%K%P
+
+0x810
+La intensidad de Saki me hace titubear. Siento un%Nsudor fr„Bo baj„@ndome por las sienes.%K%P
+
+0x824
+SakigNo me digas que...h%K%P
+
+0x830
+Saki mira a Kurumi y a Izumi-san.%K%P
+
+0x84C
+KurumigJaja...h%K%P
+
+0x858
+IzumigE-Eh...h%K%P
+
+0x874
+SakigYa veo... as„B que era eso. Ahora lo entiendo...h%K%P
+
+0x880
+SakigSi era as„B, me lo hubieras dicho.h%K%P
+
+0x88C
+Kurumig........h%K%P
+
+0x898
+Izumig........h%K%P
+
+0x8A4
+MakotogEh... Saki...h%K%P
+
+0x8B8
+Sakig„H„HNo hables hasta que yo te diga!!h%K%P
+
+0x8CC
+Su voz atronadora me hace tragarme las palabras.%K%P
+
+0x8D8
+Saki baja la cabeza mientras le tiemblan los hombros.%K%P
+
+0x8EC
+SakigEsto es igual, „Gno...? „H„HEsto es igual que esa%Nvez...!!h%K%P
+
+0x8F8
+gEsa vezh...%K%P
+
+0x904
+No puede ser... „Ghabla de esa vez... en que crey„C%Nque Okuhiko era el que le hab„Ba salvado la vida?%K%P
+
+0x910
+MakotogSaki...h%K%P
+
+0x91C
+SakigSoy... una idiota...h%K%P
+
+0x928
+Sakig„H„HSoy una maldita idiota!!h%K%P
+
+0x93C
+Saki lo grita y se va corriendo.%K%P
+
+0x948
+Me quedo inm„Cvil en el lugar, aturdido.%K%P
+
+0x954
+Ni loco puedo ir tras ella.%K%P
+
+0x960
+Comet„B el mismo error que Okuhiko.%K%P
+
+0x96C
+Aunque no ten„Ba malas intenciones, igual termin„A%Nenga„E„@ndola, igual que „Al.%K%P
+
+0x978
+gLos humanos no son m„@s que mentirosos.h%K%N
+
+0x984
+Las palabras de Saki me pesan en el coraz„Cn...%K%P
+
+0xA0C
+Despu„As de cenar, me encierro en mi habitaci„Cn.%K%P
+
+0xA18
+Sentarnos todos en c„Brculo a conversar alegres%Ndespu„As de cenar... no estoy de „@nimo para eso.%K%P
+
+0xA24
+Me tiro en la cama y mis pensamientos vuelven a Saki,%Ndistra„Bdos.%K%P
+
+0xA4C
+En ese momento, mi puerta se abre en silencio.%K%P
+
+0xA58
+Me siento en la cama.%K%P
+
+0xA64
+Ah„B est„@ parada Haruka.%K%P
+
+0xA78
+Harukag„GPor qu„A eres el „Dnico que volvi„C a su%Nhabitaci„Cn?h%K%P
+
+0xA84
+Makotog........h%K%P
+
+0xA90
+HarukagAunque... se tomaron la molestia de venir.h%K%P
+
+0xA9C
+Makotog„GTe refieres a Kurumi y a Izumi-san?h%K%P
+
+0xAA8
+HarukagAunque tenemos visitas, te volviste a tu%Nhabitaci„Cn. Es raro.h%K%P
+
+0xAB4
+MakotogLo s„A...h%K%P
+
+0xAC0
+HarukagSi lo sabes, „Gpor qu„A no vienes con%Nnosotros?h%K%P
+
+0xACC
+Makotog........h%K%P
+
+0xAE0
+HarukagEntonces, adi„Cs...h%K%P
+
+0xAF4
+Makotog„HHaruka!h%K%P
+
+0xB00
+Llamo a Haruka para que se detenga mientras intenta%Nsalir de la habitaci„Cn.%K%P
+
+0xB0C
+Es cierto... tengo que preguntarle eso...%K%P
+
+0xB20
+Harukag„GQu„A?h%K%P
+
+0xB2C
+MakotogHaruka... la tienes t„D, „Gverdad? Esa campana...h%K%P
+
+0xB38
+Harukag........h%K%P
+
+0xB44
+HarukagNo la tengo... porque ella me la quit„C.h%K%P
+
+0xB50
+MakotogNo... est„@s mintiendo.h%K%P
+
+0xB5C
+HarukagNo estoy mintiendo.h%K%P
+
+0xB68
+MakotogSaki no la tiene.h%K%P
+
+0xB74
+Harukag„GLo comprobaste?h%K%P
+
+0xB80
+MakotogSaki dijo que la ten„Bas t„D...h%K%P
+
+0xB8C
+HarukagNo la tengo.h%K%P
+
+0xB98
+MakotogOye, „GHaruka? „GMe... confiar„Bas esa campana%Nsolo por un d„Ba?h%K%P
+
+0xBA4
+MakotogNo te puedo decir por qu„A...h%K%P
+
+0xBB0
+MakotogEs solo que... esa campana podr„Ba ser algo%Nmuy peligroso...h%K%P
+
+0xBC4
+En el instante en que lo digo, noto un cambio en la%Nactitud de Haruka.%K%P
+
+0xBD0
+Haruka estira despacio... la mano... hacia los botones%Nde su chaleco.%K%P
+
+0xBDC
+Sin decir nada, empieza a desabrocharlos uno por%Nuno...%K%P
+
+0xBE8
+Me quedo at„Cnito.%K%P
+
+0xBF4
+(Haruka... „Gqu„A est„@s...?)%K%P
+
+0xC00
+Cuando termina de desabrocharse, Haruka lleva la%Nmano al broche de su falda.%K%P
+
+0xC0C
+Y entonces, por fin reacciono.%K%P
+
+0xC18
+Por reflejo, le agarro la mano a Haruka para que no%Nsiga.%K%P
+
+0xC24
+Makotog„H„GQ-Qu„A est„@s haciendo?!h%K%P
+
+0xC38
+HarukagSi dejo que me registres, con eso quedar„@s%Nconforme, „Gno?h%K%P
+
+0xC44
+MakotogHaruka...h%K%P
+
+0xC50
+HarukagSi no conf„Bas en m„B, no queda otra, „Gno...?h%K%P
+
+0xC5C
+Makotog........h%K%P
+
+0xC68
+Harukag........h%K%P
+
+0xC74
+Makotog........h%K%P
+
+0xC80
+Harukag........h%K%P
+
+0xC8C
+MakotogYa entiendo... Ya entiendo, Haruka...h%K%P
+
+0xC98
+Haruka me mira fijamente.%K%P
+
+0xCA4
+Pero no puedo mirar a Haruka a los ojos.%K%P
+
+0xCB0
+Haruka empieza a abrocharse despacio el chaleco.%K%P
+
+0xCBC
+No puedo moverme ni un cent„Bmetro.%K%P
+
+0xCD0
+Cuando termina de arreglarse la ropa, Haruka sale de%Nla habitaci„Cn sin decir palabra.%K%P
+
+0xCDC
+Me dejo caer en la cama.%K%P
+
+0xCE8
+(As„B que no solo enga„E„A a la gente, tambi„An perd„B la%Ncapacidad de confiar en ella. Qu„A gran persona%Nresult„A ser, „Gno...?)%K%P
+
+0xCF4
+Pero...%K%N
+
+0xD00
+Pero Haruka y Saki... no est„@ claro cu„@l de las dos%Nmiente...%K%P
+
+0xD0C
+Me retuerzo mientras este conflicto intenso me%Nrevuelve la cabeza.%K%P
+
+0xD18
+Quiero escapar de esta agon„Ba ya.%K%P
+
+0xD24
+Cierro los ojos e intento apagar la mente.%K%P
+
+0xD30
+Estoy tan angustiado que est„@ claro que esta%Nnoche no voy a poder dormir bien...%K%P
+

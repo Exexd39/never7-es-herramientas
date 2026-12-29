@@ -1,0 +1,126 @@
+text area offset and size:
+0x418
+0x6B8
+0x40
+Vuelvo a mi habitaci„Cn y me meto en la cama...%K%P
+
+0x4C
+(Al final, no pude darle ninguna respuesta despu„As%Nde que me dijo eso...)%K%P
+
+0x58
+(„GPor qu„A no pude decir nada?)%K%P
+
+0x64
+(„GQu„A siento yo por Izumi-san?)%K%P
+
+0x70
+Aunque es una pregunta simple, ahora mismo no s„A la%Nrespuesta.%K%P
+
+0x7C
+La imagen de la sonrisa de Izumi-san se me qued„C%Ngrabada en los ojos.%K%P
+
+0x88
+Cuando los cierro, la imagen de su cara aparece%Nd„Abilmente en la oscuridad.%K%P
+
+0x94
+As„B no puedo dormir...%K%P
+
+0xA0
+...%N...%N...%K%P
+
+0xAC
+Un rato despu„As, miro mi reloj.%K%N
+
+0xB8
+Ya son m„@s de las 4:30 A.M.%K%N
+
+0xC4
+La fecha es gviernes 5 de abrilh...%K%P
+
+0xD0
+Obviamente, ma„Eana es gs„@bado 6 de abrilh.%K%P
+
+0xDC
+MakotogS„@bado 6 de abril...h%K%P
+
+0xE8
+Lo murmuro en voz alta.%K%P
+
+0x118
+Lo que pas„C en ese sue„Eo... al final no creo que de%Nverdad ocurra.%K%P
+
+0x124
+Pero mentir„Ba si dijera que no estoy preocupado.%K%P
+
+0x130
+(„GQui„An era la persona que mor„Ba en mi sue„Eo?)%K%P
+
+0x13C
+\„HY en el instante en que pienso eso!%K%P
+
+0x190
+...%N...%N...%N...%K%P
+
+0x1F8
+... Izumi... san...%K%P
+
+0x258
+Me invade la impresi„Cn.%K%P
+
+0x264
+Ahora mismo no logro comprender lo que acabo de%Nver.%K%P
+
+0x270
+La imagen que apareci„C frente a mis ojos.%K%P
+
+0x27C
+Izumi-san, tirada boca abajo en el barro...%K%P
+
+0x2A4
+\Un presentimiento.%K%P
+
+0x2B0
+(Es... imposible...)%K%P
+
+0x2BC
+Entonces la que aparec„Ba en mi sue„Eo...%K%P
+
+0x2C8
+... „Gera... Izumi-san...?%K%P
+
+0x2D4
+„GEs una broma?%K%N
+
+0x2E0
+Esto no puede...%K%P
+
+0x2EC
+Esto no puede... ser real.%K%P
+
+0x2F8
+Me agarro la cabeza con las manos y la sacudo con%Nviolencia.%K%N
+
+0x304
+La sacudo un mont„Cn de veces...%K%P
+
+0x310
+No puedo creerlo.%K%N
+
+0x31C
+No, ser„Ba una locura creerlo.%K%N
+
+0x328
+Fue solo una alucinaci„Cn.%K%P
+
+0x334
+He estado pensando demasiado en Izumi-san... Por%Neso la tuve.%K%P
+
+0x340
+MakotogIzumi-san...h%K%P
+
+0x34C
+Tiemblo en la cama.%K%P
+
+0x358
+Sigo temblando como un animalito asustado...%K%P
+

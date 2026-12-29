@@ -2,139 +2,167 @@
 (Why...?)
 CN PLACEHOLDER
 (Почему?..)
+(¿Por qué...?)
 
 それはオレの言葉だったのだろうか？%K%N
 Could those be my words?
 CN PLACEHOLDER
 Были ли это мои слова?
+¿Eran mías esas palabras?
 
 あるいは……別の誰かの？%K%P
 Or... someone else's?
 CN PLACEHOLDER
 Или... чьи-то ещё?
+¿O... de otra persona?
 
 いや、今となっては、そもそもそれが『言葉』だったのかどうかさえ疑わしい。%K%P
 No, right now, it's doubtful whether these are even “words” or not.
 CN PLACEHOLDER
 Нет. На самом деле я даже не уверен, были ли это вообще «слова».
+No, a estas alturas, ni siquiera sé si llegaron a ser “palabras”.
 
 ここには何も無かった。%K%N
 There's nothing here.
 CN PLACEHOLDER
 Здесь нет ничего.
+Aquí no hay nada.
 
 音も無く、色も無く、風も無く……。%K%N
 No sound, no color, no wind...
 CN PLACEHOLDER
 Ни звуков, ни красок, ни дуновения ветра...
+Ni sonidos, ni colores, ni viento...
 
 まるで、白濁した液体の中をゆらゆらとさまよっているような感覚だった。%K%P
 It feels like I'm swaying around in a cloudy liquid.
 CN PLACEHOLDER
 Ощущение, будто я плыву в мутной белой жидкости.
+Es como si flotara a la deriva en un líquido turbio.
 
 ただ、とても寒くて……。%K%N
 It's so cold...
 CN PLACEHOLDER
 Так холодно...
+Hace tanto frío...
 
 息を吸い込むたびに、肺や気管が、乾いた音を鳴らして凍りついていくようで……。%K%P
 With every breath I take, my windpipe and lungs let out a dry sound as if they're frozen...
 CN PLACEHOLDER
 С каждым глотком воздуха мои трахея и лёгкие хрипят, словно заледеневшие.
+Cada vez que respiro, los pulmones y la garganta me suenan secos, como si se me fueran congelando...
 
 重く垂れ下がったその手の平には、小さな光の欠片（かけら）が握りしめられていた。%K%P
 That heavily dangling palm is clutching onto a small fragment of light.
 CN PLACEHOLDER
 Тяжёлая ладонь, что свисает вниз, сжимает маленький кусочек света.
+Esa mano, que cuelga pesada, sujeta un pequeño fragmento de luz.
 
 ──鈴、か？%K%P
 —A bell?
 CN PLACEHOLDER
 – Колокольчик?
+―¿Una campana?
 
 ひとしずくの球体……なめらかに磨かれた金属製の表面が、冷たい光を放っている。%K%P
 It's a small sphere... The smooth, metal surface shines as it emits a cold light.
 CN PLACEHOLDER
 Маленький шарик... Его гладкая металлическая поверхность излучает холодный свет.
+Es una esfera pequeña... El metal, liso y pulido, despide una luz fría.
 
 鈴の底には細長い音孔が刻まれ、鈴の頂きには色あせた紅色のひもが結ばれていた。%K%P
 The bottom has a long, narrow hole carved into it, and a small, dull crimson string is tied to the top.
 CN PLACEHOLDER
 В его нижней части вырезано длинное узкое отверстие, а к верхней привязана тонкая нить тускло-малинового цвета.
+Abajo tiene una ranura larga y fina, y arriba lleva atado un cordón de un carmesí apagado.
 
 やがて手の平から、そうっとすり抜けるようにして…………鈴は……%K%P
 Before long, the bell begins to quietly slip out of the palm... It then...
 CN PLACEHOLDER
 Вскоре колькольчик выскользнул... из моей ладони...
+Poco a poco, en silencio, la campana se va resbalando de la mano... y entonces...
 
 ……こぼれ落ちた。%K%P
 ... slips out and falls.
 CN PLACEHOLDER
 ...и упал.
+...cae.
 
 オレは彼女の胸に泣きすがりながら、小刻みに激しく体を震わせていた。%K%P
 I tearfully cling to her chest as my body's trembling gradually intensifies.
 CN PLACEHOLDER
 Я со слезами прижимаюсь к её груди, моё тело испытывает сильную дрожь.
+Me aferro llorando a su pecho, y el cuerpo me tiembla cada vez más.
 
 腕の中に、冷たく濡れた肌の感触……。%K%N
 In my arms, I can feel her cold, wet skin...
 CN PLACEHOLDER
 В своих объятиях я чувствую её холодную, влажную кожу...
+Siento entre mis brazos su piel, fría y mojada...
 
 硬直した細い肢体……。%K%N
 Her thin limbs are stiff...%K%P
 CN PLACEHOLDER
 Её тонкие руки и ноги напряжены.
+Tiene los brazos y las piernas rígidos...%K%P
 
 透き通るような彼女の白い頬は、触れたら壊れてしまいそうな程に、はかなく見えた。%K%P
 Looking at her ghastly pale, almost transparent cheeks, I feel like she might shatter into a thousand pieces if I touched her cheek.
 CN PLACEHOLDER
 Глядя на ее ужасно бледные, почти прозрачные, щёки, я чувствую, что она может разлететься на тысячу осколков, если я прикоснусь к ее щеке.
+Tiene las mejillas pálidas, casi transparentes. Siento que, si las toco, se van a romper en mil pedazos.
 
 それはあたかも、ガラス細工の人形のようだった。%K%N
 As if she were a doll made of glass.
 CN PLACEHOLDER
 Как если бы она была фарфоровой куклой.
+Como si fuera una muñeca de cristal.
 
 もはやそれは動かない。%K%N
 She has already stopped moving.
 CN PLACEHOLDER
 Она уже больше не двигалась.
+Ya no se mueve.
 
 何も語らず、笑うこともない。%K%P
 She doesn't speak or smile.
 CN PLACEHOLDER
 Не издавала ни звука, не улыбалась.
+No habla, no sonríe.
 
 輝きを奪われ、温もりを剥ぎ取られ、残ったものはただの……脱け殻だけ。%K%P
 With her radiance and warmth completely gone, all that's left of her... is an empty shell.
 CN PLACEHOLDER
 Её лучезарность и тепло исчезли, и всё, что от неё осталось... лишь пустая оболочка.
+Sin su brillo, sin su calor, lo único que queda de ella... es un cuerpo vacío.
 
 空っぽの……%W%W%W脱け殻。%K%P
 A completely... empty shell.
 CN PLACEHOLDER
 Абсолютно... пустая оболочка.
+Un cuerpo... completamente vacío.
 
 ４月６日土曜日。%K%N
 Today is Saturday, April 6th, 2019.
 CN PLACEHOLDER
 Сегодня суббота, 6 апреля.
+Hoy es sábado, 6 de abril de 2019.
 
 ──オレは彼女を失った。%K%P
 —I've lost her.
 CN PLACEHOLDER
 – Я не смог её спасти.
+―La perdí.
 
 『どうして%W…%W…』%K%P
 (Why...?)
 CN PLACEHOLDER
 (Почему?..)
+(¿Por qué...?)
 
 重く沈み込むようなかすれた声だけが、虚しく宙をただよっていた……。%K%P
 Only that hoarse voice fills this empty void...
 CN PLACEHOLDER
 Лишь хриплый голос, столь тяжёлый и тонущий, бесцельно парит в воздухе...
+Solo esa voz ronca llena este vacío...
 

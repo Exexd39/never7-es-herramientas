@@ -1,0 +1,33 @@
+0||After dinner, we all thank Izumi-san again for cooking.
+1||Of course, her cooking was as good as always, but what happened between Haruka and Saki was still bothering me.
+2||I think everyone else feels the same way.
+3||Now that the meal's ended, we're stuck once again in an unpleasant silence...
+4|くるみ|Hey, Kurumi just got a good idea.
+5|億彦|What is it?
+6|くるみ|There's an old graveyard close by♪
+7|億彦|Huh?
+8|くるみ|How about having a Test of Courage there!!?
+9||As I thought, Kurumi too probably couldn't stand the awkward atmosphere any longer.
+10||This is probably her way of taking us into consideration.
+11|くるみ|Are you listening, Onii-chan!? Doesn't it sound fun!?
+12|誠|Huh? Ah, sure, I don't mind.
+13|くるみ|Yay—! Then it's decided!
+14|優夏|Huu—uuh!? Hold on!
+15|くるみ|Huh? Don't tell me you're scared, Yuka-san?
+16|優夏|I-It's not like that at all!
+17|くるみ|Then it's settled!!
+18||In the end, it's decided that we'll go with Kurumi's plan and have a Test of Courage.
+19||However, the whole Saki issue is still bugging me.
+20||Is it really impossible to convince Saki to come along with us?
+21||I start to toy with the idea, but after considering how stubborn she is, I wonder whether or not just to forget about it.
+22||It'll probably be better to just leave her alone for a while so she can cool her head off.
+23||Well then, what should I do?
+24||Go to the Test of Courage with everyone.
+25||I'm worried about Saki after all.
+26||Well, it'd probably be safer not to concern myself with her for now.
+27||Content with my decision, I follow Kurumi and the others.
+28|誠|I'll pass. I'm worried about Saki.
+29|誠|I feel kinda bad for her...
+30|くるみ|What!? Onii-chan, you're just scared, right?
+31|誠|Yeah, maybe.
+32||I head for Saki's summer house once again, leaving behind a sulky Kurumi.

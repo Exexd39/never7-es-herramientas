@@ -1,0 +1,37 @@
+# manual CURRY_2
+#
+#
+#
+ES = {
+0: "Después de cenar, todos volvemos a darle las gracias a Izumi-san por la comida.",
+1: "Por supuesto, estaba tan rica como siempre, pero lo que pasó entre Haruka y Saki me seguía inquietando.",
+2: "Creo que todos los demás sienten lo mismo.",
+3: "Ahora que terminamos de comer, volvemos a quedarnos en un silencio incómodo...",
+4: "Oigan, a Kurumi se le acaba de ocurrir una idea genial.",
+5: "¿Qué cosa?",
+6: "Hay un viejo cementerio cerca♪",
+8: "¡¡¿Qué tal si hacemos una Prueba de Valor ahí?!!",
+9: "Como pensaba, seguramente Kurumi tampoco soportaba más este ambiente incómodo.",
+10: "Debe ser su manera de preocuparse por nosotros.",
+11: "¡¿Me estás escuchando, Onii-chan?! ¡¿No suena divertido?!",
+12: "¿Eh? Ah, claro, por mí está bien.",
+13: "¡Yay―! ¡Entonces está decidido!",
+14: "¡¿Eee―eeh?! ¡Espera!",
+15: "¿Eh? ¿No me digas que tienes miedo, Yuka-san?",
+16: "¡N-No es eso para nada!",
+17: "¡¡Entonces no se diga más!!",
+18: "Al final, se decide que seguiremos el plan de Kurumi y haremos una Prueba de Valor.",
+19: "Sin embargo, el asunto de Saki me sigue dando vueltas en la cabeza.",
+20: "¿De verdad es imposible convencer a Saki de que venga con nosotros?",
+21: "Le doy vueltas a la idea, pero, con lo terca que es, me pregunto si no será mejor olvidarlo.",
+22: "Quizá lo mejor sea dejarla sola un rato para que se le enfríe la cabeza.",
+24: "Ir a la Prueba de Valor con todos.",
+25: "Después de todo, me preocupa Saki.",
+26: "Bueno, lo más prudente será no meterme con ella por ahora.",
+27: "Conforme con mi decisión, sigo a Kurumi y a los demás.",
+28: "Yo paso. Me preocupa Saki.",
+29: "Me da un poco de pena...",
+30: "¡¿Qué?! Onii-chan, lo que pasa es que tienes miedo, ¿verdad?",
+31: "Sí, puede ser.",
+32: "Me dirijo una vez más a la casa de veraneo de Saki, dejando atrás a una Kurumi enfurruñada.",
+}

@@ -2,884 +2,1061 @@
 Night is drawing near.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se acerca la noche.
 
 何の前ぶれもなく、ひたひたと忍び寄る闇の気配を肌で感じた。%K%P
 The darkness gradually creeps up on me without warning.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La oscuridad me va envolviendo poco a poco, sin avisar.
 
 今、オレは灯台の壁によりかかるようにして座っている。%K%P
 Right now, I'm sitting against the wall of the lighthouse.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estoy sentado con la espalda contra la pared del faro.
 
 背中には、ひんやりと冷たい壁の感触……。%K%P
 I feel the cold sensation of the lighthouse against my back...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Siento lo fría que está...
 
 足の裏が、熱を持ってズキズキと痛んだ。%K%P
 A hot, throbbing pain runs through the soles of my feet.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En las plantas de los pies tengo un dolor caliente que me palpita.
 
 けれど、１歩たりとも動く気にはなれない。%K%P
 Still, I don't feel like moving.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aun así, no tengo ganas de moverme.
 
 （これから、どうすればいいのか……？）%K%P
 (What should I do from now on...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Qué tengo que hacer ahora...?)
 
 （いったい、何が起ころうとしているのか……？）%K%P
 (Just what is going to happen...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Qué va a pasar...?)
 
 いまだ心は、渾沌の中にあった。%K%P
 Even now, my mind is lost in confusion.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sigo sin entender nada.
 
 遙「こんなとこで、何やってるの？」%K%P
 What are you doing in a place like this?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué haces en un sitio como este?
 
 顔をあげると、目の前に遙が立っていた。%K%P
 I lift my face, and see Haruka standing before me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Levanto la cabeza y veo a Haruka, de pie delante de mí.
 
 遙「何か、あった？」%K%P
 Did something happen?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Pasó algo?
 
 誠「……どうして？」%K%P
 ... Why do you think that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Por qué lo dices?
 
 遙「だって……顔色、悪いから……」%K%P
 Because... your face is pale...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque... estás pálido...
 
 誠「そうか……？」%K%P
 Really...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ah, sí...?
 
 遙「うん」%K%P
 Yes.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí.
 
 誠「まあ……ちょっといろいろ、あってな」%K%P
 Well... a lot of things happened.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno... Pasaron muchas cosas.
 
 遙「いろいろ？」%K%P
 A lot of things?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Muchas cosas?
 
 誠「ああ……」%K%P
 Yeah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí...
 
 オレが答えると、遙はミケンにきゅっとシワを寄せた。%K%P
 Haruka knits her eyebrows together at my answer.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka frunce el ceño.
 
 遙「誠？」%K%P
 Makoto?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, Makoto.
 
 誠「ん？」%K%P
 Hmm?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Mmm?
 
 遙「あんまり考え過ぎないほうが、いいよ？」%K%P
 Wouldn't it be best if you didn't think too much about it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No sería mejor que no lo pensaras tanto?
 
 誠「……えっ？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 遙「どんなに考えたって、すべては、なるようにしかならないんだから……」%K%P
 No matter how much you think, you can only deal with everything when you're at that point...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por más que lo pienses, las cosas solo se pueden enfrentar cuando llega el momento...
 
 遙「すでに起こったことなんて、誰にも変えることはできないし、これから起こることなんて、誰にもわからない……でしょ？」%K%P
 If it's already happened, then nobody can change it. If it's something that will happen in the future, then no one will know what it is... right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo que ya pasó no lo puede cambiar nadie. Y lo que va a pasar no lo sabe nadie... ¿No?
 
 オレは、動揺を隠すことができなかった。%K%P
 I was unable to hide my unrest.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No consigo disimular lo que siento.
 
 まるで、心の中を見透かされているようで……。%K%P
 It's like she can read my mind without trouble...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es como si me leyera el pensamiento...
 
 遙「人間って、過去に起きたことを、ああすれば良かった、こうすれば良かったって後悔したりするけど……」%K%P
 People tend to regret events that happened in the past, thinking they should have done this instead of that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La gente se arrepiente de lo que pasó, de no haber hecho esto o aquello...
 
 遙「でもそんなことで悩むの、意味ないことだと思わない？」%K%P
 But don't you think it's meaningless to worry about that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ¿no crees que no sirve de nada darle vueltas?
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 遙「未来も、同じ……」%K%P
 The future is the same...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con el futuro pasa lo mismo...
 
 遙「ほんとにツマラナイ、ちょっとしたことで、何か良いことがありそうな気がして浮かれたり、逆に悪いことが起きそうな気がしておびえたり……」%K%P
 It's really trifling and insignificant to be happy when you feel something good is going to happen, or to get scared when you feel something bad is going to happen...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Alegrarse porque presientes que va a pasar algo bueno, o asustarse porque presientes que va a pasar algo malo... es una tontería...
 
 遙「そういうのって、ムダだと思う」%K%P
 I think that doing that is useless.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Creo que no sirve de nada.
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 遙「私達が生きているのは、今目の前にある一瞬だけでしょ？」%K%P
 Isn't it best if you just focus on the present, on the reality you're living in right now at this very instant?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No es mejor pensar solo en el presente, en la realidad que estás viviendo en este mismo instante?
 
 遙「過去や未来じゃなく、この瞬間だけが、現実でしょ？」%K%P
 After all, the past is behind us and the future is uncertain, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+El pasado ya pasó, y el futuro es incierto, ¿no?
 
 遙「だから……」%K%P
 That's all...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nada más...
 
 そう言ったきり、遙は口を閉ざしてしまった。%K%P
 After saying this, Haruka closes her mouth.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dicho esto, Haruka se queda callada.
 
 けれど、その先に続く言葉は、聞かなくてもオレにはわかった。%K%P
 But she doesn't need to say any more for me to understand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero no hace falta que diga más. La entiendo.
 
 誠「ありがとう……遙」%K%P
 Thank you... Haruka.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Gracias... Haruka.
 
 オレは立ち上がった。%K%P
 I stand up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me levanto.
 
 暗闇の中、一条の光が唐突に、あたりを照らし始めた。%K%P
 In the darkness, a single strand of light begins to shine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la oscuridad empieza a brillar un hilo de luz.
 
 遙が、どうしてそんなことを言い出したのかはわからない。%K%P
 I don't know why Haruka said all of that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé por qué me dijo todo eso.
 
 ひょっとしたら、オレの浮かない顔つきを見て『きっとツマラナイことで悩んでいるに違いない』と、そう思っただけなのかもしれない。%K%P
 Perhaps she thought I must've been worrying about something insignificant when she saw my concerned expression.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Quizás, al verme tan preocupado, pensó que le estaba dando vueltas a alguna tontería.
 
 けれど、その言葉はオレにとって、救いとなった。%K%P
 But to me, those words have become salvation.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, para mí, esas palabras son una salvación.
 
 ──今、何をなすべきか？%K%P
 —What must I do now?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¿Qué tengo que hacer ahora?
 
 遙のおかげで、オレはようやく、その答えを見つけることができたのだ。%K%P
 Thanks to Haruka, I've finally been able to find the answer to that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Gracias a Haruka, por fin encontré la respuesta.
 
 誠「ありがとう……」%K%P
 Thank you...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Gracias...
 
 もう１度、礼を言った。%K%P
 I thank her once more.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le doy las gracias otra vez.
 
 遙は少し照れくさそうに、視線をすっと横にそらせた。%K%P
 Haruka seems to be a little embarrassed, as she averts her gaze to the side.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka aparta la mirada, un poco avergonzada.
 
 遙の肩越しに、鉄のフェンスが見える。%K%P
 I can see the iron fence over Haruka's shoulder.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por encima de su hombro veo la reja de hierro.
 
 何本かの細い鉄パイプが、ぐにゃりと曲がって、海側に飛び出していた。%K%P
 Several thin iron pipes have been bent terribly, while others on the seaward side have fallen into the ocean.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Varios de los tubos están completamente doblados, y algunos del lado del mar se cayeron al agua.
 
 さらにその向こう側には広大な海原……。%K%P
 I look beyond that side, at the wide ocean...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Más allá se extiende el inmenso mar...
 
 吹き渡る潮風の音を、オレは耳元で聞いていた……。%K%P
 The sound of the blowing sea breeze reaches my ears...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me llega el rumor de la brisa...
 
 展望公園で遙と別れたオレは、ルナビーチにやって来た。%K%P
 I split up from Haruka at Viewpoint Park, and head to Lunabeach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me despido de Haruka en el Parque Mirador y voy hacia Lunabeach.
 
 今、オレがやらなければならないことは何なのか？%K%P
 What is it that I have to do now?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué tengo que hacer ahora?
 
 考えてみれば、簡単なことだった。%K%P
 When I think about it, it's simple.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pensándolo bien, es muy sencillo.
 
 ──いづみさんのそばに、いること。%K%P
 —I have to be by Izumi-san's side.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Estar al lado de Izumi-san.
 
 予知だとか何だとか、そんなことはもう関係ない。%K%N
 It has nothing to do with the premonition I had or anything like that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No tiene nada que ver con premoniciones ni nada de eso.
 
 過去や未来のことなんか、どうでもいい。%K%P
 The past and the future don't matter.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El pasado y el futuro no importan.
 
 ただオレは、いづみさんのそばにいたかった。%K%P
 I just want to be by Izumi-san's side.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Solo quiero estar al lado de Izumi-san.
 
 今、この瞬間を、いづみさんと共に過ごしたかったのだ。%K%P
 Right now, at this very instant, I want nothing more than to spend time together with Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora, en este mismo instante, lo único que quiero es pasar el tiempo con ella.
 
 誠「いづみさん！」%K%P
 Izumi-san!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Izumi-san!
 
 ドアを開くなり、いつもの調子で声をかけた。%K%P
 I open the door and call out to her in my usual voice.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Abro la puerta y la saludo con mi voz de siempre.
 
 しかしいづみさんは……%K%P
 But Izumi-san...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero Izumi-san...
 
 いづみ「あ……」%K%P
 Ah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah...
 
 いづみ「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 ……昼に見たときと同じように、何か思いつめるような、浮かない顔だ。%K%P
 ... still has that same depressed expression she had at noon; the expression of one thinking deeply.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...sigue con la misma cara triste del mediodía, sumida en sus pensamientos.
 
 （あのトランプのこと……まだ考えてるのかな？）%K%P
 (Is she still thinking... about the card game...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Todavía está pensando... en lo de las cartas...?)
 
 誠「いづみさん？」%K%P
 Izumi-san?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y tú, Izumi-san?
 
 いづみ「ん？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 誠「なんか、手伝いましょうか？」%K%P
 Can I help you out?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Te ayudo en algo?
 
 いづみ「手伝う……って？」%K%P
 Help... out?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ayudarme...?
 
 誠「皿洗いでも、掃除でも、なんでもやりますよ？」%K%P
 I'll do whatever you ask, like washing the plates or cleaning up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hago lo que me pidas: lavar los platos, limpiar...
 
 いづみ「でも……もう全部、終わっちゃったから」%K%P
 But... that's all been done.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero... si ya está todo hecho.
 
 いづみ「お店……今日はいつもより、早く閉めちゃったの」%K%P
 Today... I closed the shop earlier than usual.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Hoy... cerré más temprano que de costumbre.
 
 誠「そっか……終わっちゃったんだ……」%K%P
 I see... so you're all done...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... Entonces ya terminaste...
 
 いづみ「あっ……」%K%P
 Oh...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah...
 
 いづみ「でもひとつだけ、手伝ってもらいたいことが……」%K%P
 But there is one thing I'd like your help with...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero sí hay una cosa en la que me podrías ayudar...
 
 誠「えっ？　何ですか？」%K%P
 Huh? What is it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿En qué?
 
 いづみ「うん……」%K%P
 Yes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí...
 
 いづみ「……あのね？」%K%P
 ... You know what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Sabes?
 
 あたりはすっかりと、夜の闇に包まれていた。%K%P
 The surrounding area has been completely enveloped in darkness.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya está todo envuelto en la oscuridad.
 
 昼間太陽が出ていなかったせいか、テラスに座っていると少し肌寒い。%K%P
 Since the sun hasn't been out once today, it's a little chilly when I sit down on the terrace.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como hoy no salió el sol en todo el día, en la terraza hace un poco de frío.
 
 目の前のテーブルの上には、空になった食器が置かれている。%K%P
 A now empty plate is on the table in front of me, only a few stains from food left behind on it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la mesa, delante de mí, hay un plato ya vacío, con apenas unos restos de comida.
 
 そう、いづみさんが言ってた『手伝ってもらいたいこと』とは『作った料理を食べること』だったのだ。%K%P
 Right, the thing Izumi-san said she “wanted help with” was “eating her cooking”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pues sí: lo que quería Izumi-san era que la “ayudara” a “comer lo que había cocinado”.
 
 閉店後『ロッジに遊びに行く』と言い残して出て行ったくるみの分を、いづみさんは余計に作ってしまったのだと言う。%K%P
 After the shop closed, Kurumi left saying she was “going over to visit the lodge”, without eating the food Izumi-san made for her, so Izumi-san ended up with too much.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al cerrar el local, Kurumi se fue “de visita al albergue” sin probar lo que le había preparado Izumi-san, y había sobrado demasiado.
 
 くるみ「なんか、優夏さんとしゃべってたらぁ、話が盛り上がっちゃって……」%K%P
 Kurumi and Yuka-san are having fun talking, actually...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que Kurumi se está divirtiendo mucho hablando con Yuka-san...
 
 くるみ「……ということだから、くるみ、今日はこっちに泊まるね？」%K%P
 ... So Kurumi will stay over here tonight, okay?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡así que esta noche Kurumi se queda a dormir aquí!
 
 くるみは電話で、そう伝えてきたそうだ。%K%P
 Kurumi said that over the phone.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso dijo Kurumi por teléfono.
 
 まあ、それはそれで、オレにとっては喜ばしいことだった。%K%P
 Well, in this case, it's left me quite happy.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, a mí me vino de maravilla.
 
 いづみさんの作った『ブイヤーベース風トルネッテ』を食べることができたわけだし……%K%P
 Because it means that I get to eat the bouillabaisse-style fish stew Izumi-san cooked...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pude comerme el guiso de pescado de Izumi-san, al estilo de la bullabesa...
 
 それに……%K%N
 And besides...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y además...
 
 くるみが帰って来ないということは……%K%P
 Kurumi won't be coming back here...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Kurumi no va a volver esta noche...
 
 いづみさんと……%K%N
 Which means...
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea que...
 
 ずっと２人っきりでいられる、ということでもあり……。%K%P
 Izumi-san and I will be here all alone the whole time...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...voy a estar todo el rato a solas con Izumi-san...
 
 いづみ「誠くん？」%K%P
 Makoto-kun?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Makoto-kun?
 
 誠「はい？」%K%P
 Yes?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Sí?
 
 いづみ「あの……あのね？」%K%P
 U... Umm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+E... Esto...
 
 ただひとつ気がかりなのは、この表情だ。%K%P
 Her expression only shows concern.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No tiene cara más que de preocupación.
 
 さっきからずっと、いづみさんは沈み込むような暗い顔をしている。%K%P
 For all this time, ever since that incident, Izumi-san's had a dark, depressed look on her face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Desde lo de esta mañana, Izumi-san tiene una expresión sombría.
 
 誠「何ですか？」%K%P
 What is it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué cosa?
 
 いづみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 いづみ「誠くん……」%K%P
 Makoto-kun...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun...
 
 ようやく発せられたその声は、胸に迫り来るような重々しい響きだった。%K%P
 She sounds grave, as if it she's speaking straight from her heart.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo dice en un tono grave, como si le saliera de lo más hondo.
 
 いづみ「落ち着いて、聞いてね？」%K%P
 Stay calm and listen to me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Escúchame con calma, ¿sí?
 
 誠「？？？」%K%P
 ???
 CN PLACEHOLDER
 RU PLACEHOLDER
+???
 
 いづみ「私……あれからずっと……考えてたんだけど……」%K%P
 I... Ever since then... I've been thinking about it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yo... Desde aquello... he estado pensando...
 
 誠「……あれから？」%K%P
 ... ‘Then’?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿‘Aquello’?
 
 いづみ「うん、そう……あのトランプのときから……ずっと……」%K%P
 Yes that's right... All this time... since the card game...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí... Todo este tiempo... desde lo de las cartas...
 
 いづみ「それで……思ったの」%K%P
 And then... I thought of it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y entonces... se me ocurrió una cosa.
 
 いづみ「なんとなく……わかったような気がしたの」%K%P
 Somehow... I feel that I understand it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No sé, pero... creo que ya lo entiendo.
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「予知のこと……」%K%P
 The premonitions...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo de las premoniciones...
 
 誠「えっ……？」%K%P
 What...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué...?
 
 いづみ「誠くんの予知のこと……」%K%P
 Makoto-kun, your premonitions...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Makoto-kun, tus premoniciones...
 
 いづみ「あれってきっと」%K%P
 Are surely-
 CN PLACEHOLDER
 RU PLACEHOLDER
+...seguramente son―
 
 誠「ちょ、ちょっと待った！」%K%P
 W-Wait a minute!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡E-Espera un momento!
 
 いづみ「……？」%K%P
 ...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...?
 
 誠「いづみさん、もういいんだよ、そのことは」%K%P
 Izumi-san, that's enough of that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san, ya basta.
 
 いづみ「もういい、って……？」%K%P
 ‘That's enough’...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿‘Ya basta’...?
 
 誠「予知のことは、もういいんだ」%K%P
 I've had enough of these premonitions.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estoy harto de las premoniciones.
 
 誠「そんなこと、オレは気にしてないし、信じてもいない」%K%P
 I've decided not to worry about them and stop believing them.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Decidí no hacerles más caso y dejar de creer en ellas.
 
 いづみ「……えっ？」%K%P
 ... What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Qué?
 
 誠「予知なんてバカなこと、考えるのはやめたんだよ」%K%P
 I'm done thinking about foolish things like premonitions.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No voy a pensar más en tonterías como las premoniciones.
 
 誠「未来のことは、誰にもわからない……」%K%P
 No one knows the future...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El futuro no lo conoce nadie...
 
 誠「たとえ今までの予知が１００回当たったとしても、次の予知が当たるとは限らない……」%K%P
 Even if I received a hundred correct premonitions up until now, there's no telling if the next one will actually be correct...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque hasta ahora haya acertado cien, nadie sabe si va a acertar la siguiente...
 
 誠「……そうでしょ？」%K%P
 ... Isn't that right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿No es así?
 
 誠「大事なのは、今目の前にあるこの瞬間……」%K%P
 What's important is now, the very moment before our eyes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo importante es el ahora, el momento que tenemos delante...
 
 この瞬間……%K%N
 At this very moment...
 CN PLACEHOLDER
 RU PLACEHOLDER
+En este mismo momento...
 
 ……いづみさんと一緒にいること。%K%P
 ... I'm with Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...estoy con Izumi-san.
 
 いづみ「違うのよ、誠くん！　そういうことじゃっ」%K%P
 You're wrong, Makoto-kun! That's not what I-
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No, Makoto-kun! No me refiero a eso, yo―
 
 誠「だから、いいんだって！」%K%P
 I said that's enough!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Te dije que ya basta!
 
 誠「そういうことだろうと、どういうことだろうと、もうオレには関係ないんだ！」%K%P
 Those things have nothing to do with me anymore!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Todo eso ya no tiene nada que ver conmigo!
 
 いづみ「でもっ」%K%P
 But-
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero―
 
 誠「ほんとに！」%K%P
 I'm serious!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Lo digo en serio!
 
 誠「ほんとにいづみさん……」%K%P
 I'm serious, Izumi-san...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo digo en serio, Izumi-san...
 
 誠「……お願いだから……もうやめてよ……」%K%P
 ... Please... stop it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Por favor... basta...
 
 誠「予知の話なんて……やめようよ……」%K%P
 Stop talking... about premonitions...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No hables más... de premoniciones...
 
 いづみ「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 ………………。%N…………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...%N...%N...
 
 沈黙が、続いた。%K%P
 The silence continues.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El silencio se alarga.
 
 いづみさんはうつむいたまま、まだ何かを思い悩んでいるようだった。%K%P
 Izumi-san hangs her head downwards, apparently still worrying about something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san sigue con la cabeza baja, preocupada por algo.
 
 そんないづみさんの表情が、オレの胸をしめつける。%K%P
 Izumi-san's expression causes my chest to tighten.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al verla así, se me encoge el corazón.
 
 誠「ほらっ、だから別の話、しようよ！」%K%P
 Come on, let's talk about something else!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Vamos, hablemos de otra cosa!
 
 いづみ「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「なんか、オモシロイ話！」%K%P
 Let's talk about something interesting!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡De algo divertido!
 
 誠「そうだなぁ……例えば……」%K%P
 Like... for example...
 CN PLACEHOLDER
 RU PLACEHOLDER
+De... por ejemplo...
 
 いづみ「………………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「あっ、そうだ！　星の話は？」%K%P
 Oh, I know! How about we talk about stars?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah, ya sé! ¿Qué tal de las estrellas?
 
 いづみ「……星？」%K%P
 ... Stars?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿De las estrellas?
 
 誠「だっていづみさん、なんか星とか、詳しそうだから」%K%P
 Yeah. After all, you seem to know a whole lot about stars.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí. Tú sabes muchísimo de estrellas, ¿no?
 
 誠「レグルスとかピノキオンとか、オレの知らない星の名前、知ってたし」%K%P
 Tell me the names of more stars I don't know, and stuff about Regulus and Pinnochion.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Enséñame más nombres que no conozca, y cosas de Régulo y de Pinoción.
 
 いづみ「ピノキオンじゃなくて……」%K%P
 It's not ‘Pinnochion’...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es ‘Pinoción’...
 
 いづみ「……プロキオン」%K%P
 ... It's Procyon.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Es Proción.
 
 そう言ったいづみさんの口もとが、かすかにゆるんだ。%K%P
 When Izumi-san says that, a faint smile appears on her face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san lo dice con una leve sonrisa.
 
 その表情を見て、オレはさらに勢いづいて話し続けた。%K%P
 When I see that expression, I become more determined, and continue to talk.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al verla, me animo y sigo hablando.
 
 誠「あっ、そうだった、そうだった」%K%P
 Ah, right, right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, claro, claro.
 
 誠「ピノキオンじゃなくて、プロキオンね」%K%P
 It's Procyon, not Pinnochion.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es Proción, no Pinoción.
 
 誠「まっ、どっちでもいいんだけど……」%K%P
 Well, either one's fine...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, da igual uno que otro...
 
 誠「いや、よくないか……よくないぞ？　きっとよくない」%K%P
 No, that's no good... that's no good at all. Definitely not.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, eso no puede ser... No puede ser, de ninguna manera.
 
 誠「プロキオン、%T030プロキオン、%T015と……%T030よしっ、覚えた！」%K%P
 Procyon, Procyon, Procyon... There, I've memorized it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Proción, Proción, Proción... ¡Listo, ya me lo aprendí!
 
 誠「で、そのピノキオンがっ」%K%P
 So, about Pinnochion-
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, el Pinoción ese―
 
 いづみ「プロキオン！」%K%P
 Procyon!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Proción!
 
 いづみさんは、笑った。%K%N
 Izumi-san smiles.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san sonríe.
 
 あの優しい微笑みが、そこにはあった。%K%P
 Her kind smile is back.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahí está otra vez su sonrisa dulce.
 
 いづみ「……わかったわ」%K%P
 ... All right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Bueno.
 
 いづみ「じゃあ星の話……」%K%P
 Then, shall we talk...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, ¿entonces hablamos...
 
 いづみ「……しましょうか？」%K%P
 ... About stars?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...de las estrellas?
 
 オレは満面の笑顔でこたえた。%K%P
 I smile widely in reply.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le sonrío de oreja a oreja.
 
 誠「うんっ！」%K%P
 Yeah!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sí!
 
 子供のように、元気良くうなずいてみせた……。%K%P
 I nod my head energetically, like a child...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y asiento con toda mi energía, como un niño...
 

@@ -2,954 +2,1145 @@
 Welcome back...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya volviste...
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 遙「どうしたの……？」%K%P
 What's wrong...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué pasa...?
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 遙「まだ２時間……経ってないよ」%K%P
 It hasn't even been... two hours yet.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Todavía... no han pasado ni dos horas.
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 遙「あっ……」%K%P
 Ah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah...
 
 その瞬間、遙の釣り竿がグンッとしなった。%K%P
 In that instant, something tugs on Haruka's fishing rod.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En ese instante, algo tira de la caña de Haruka.
 
 ジリジリとリールを巻く遙の姿……。%K%P
 Haruka slowly but steadily winds the reel...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka recoge el sedal, despacio pero sin parar...
 
 西日を浴びた頬はキラキラと輝き、くちもとには無邪気な笑みが浮かんでいる。%K%P
 Her cheeks bathed by the setting sun glitter radiantly, and an innocent smile rises to her face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El sol poniente le ilumina las mejillas, y en la cara se le dibuja una sonrisa inocente.
 
 優夏も、くるみも、そして遙も……前以上にこの合宿を楽しんでいるように見えた。%K%P
 Yuka, Kurumi, and Haruka... They seem to be enjoying the Seminar Camp more than they were last time.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Yuka, Kurumi y Haruka... Parece que disfrutan el Campamento de Seminario más que la vez pasada.
 
 世界は、今日も変わることなく動き続けている。%K%P
 The world continues to move on without change today as well.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El mundo sigue su curso, hoy igual que siempre.
 
 悶々と悩み苦しむオレのことなんか、置き去りにして……。%K%P
 I'm the only one who's continuously anxious...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El único que está siempre angustiado soy yo...
 
 （このままじゃいけない！）%K%P
 (I can't go on like this!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡No puedo seguir así!)
 
 一方ではそう思いながらも、いまだ解き明かすことのできない多くの謎が、オレの心をユウウツにさせた。%K%P
 On the other hand, although I think this, my mind is filled with melancholy due to the many mysteries that I still can't explain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, aunque lo pienso, los muchos misterios que sigo sin poder explicar me llenan de melancolía.
 
 （未来なんか……知らない方がいい……）%K%P
 (It's best... not to know the future...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Es mejor... no saber el futuro...)
 
 （前みたいに、何も考えずにのんびりと過ごせたなら、どんなに幸せだろう）%K%P
 (It's way happier to be like I was in the past, where I didn't think about anything and just leisurely passed the time.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Era mucho más feliz antes, cuando no pensaba en nada y dejaba pasar el tiempo tranquilamente.)
 
 けれど、もう仕方がないのだ。%K%P
 But there's nothing that can be done about it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ya no tiene remedio.
 
 今できることだけを、考えていくしかない。%K%P
 The only thing I can do now is think.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo único que puedo hacer ahora es pensar.
 
 過去に戻ることはできても……%K%N
 Even though I can go back to the past...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque pueda volver al pasado...
 
 過去のオレに戻ることは……できないのだから……。%K%P
 I can't go back... to who I was...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...no puedo volver... a ser el de antes...
 
 西の空が赤く染まっていく。%K%P
 The western sky begins to turn red.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El cielo del oeste empieza a ponerse rojo.
 
 時間は刻々と過ぎ去っていく。%K%P
 Time begins to pass away moment after moment.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El tiempo va pasando, segundo a segundo.
 
 遙は釣り糸をたらしながら、移ろい行く雲の色を確かめている。%K%P
 Haruka hangs her fishing rod down while checking the color of the moving clouds.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka deja colgar el sedal mientras mira cómo cambia el color de las nubes que pasan.
 
 遙「誠……？」%K%P
 Makoto...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Makoto...?
 
 誠「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 遙「キス、したことある？」%K%P
 Have you ever kissed someone?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Alguna vez has besado a alguien?
 
 世界は、今日も変わることなく動き続けている。%K%P
 The world continues to move on without change today as well.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El mundo sigue su curso, hoy igual que siempre.
 
 ひとり取り残されたオレは、為す術もなくたたずんでいる。%K%P
 I've been left behind, loitering around at my wits' end.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me he quedado atrás, perdido, sin saber qué hacer.
 
 さらさらとそよぐ海風に、遙の前髪が揺れていた……。%K%P
 Haruka's bangs sway in the sea breeze...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El fleco de Haruka se mece con la brisa del mar...
 
 ………………。%N…………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 
 その後……。%K%N
 After that...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y después...
 
 オレと遙はロッジに戻って来た。%K%N
 Haruka and I return to the lodge.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Haruka y yo volvemos al albergue.
 
 テラスに出ると億彦が、何やらひとりでわめいていた。%K%N
 Okuhiko was out on the terrace, shouting something to himself.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Okuhiko estaba en la terraza, gritando algo él solo.
 
 残念ながら、何を言っていたのかはよく覚えていない。%K%N%N
 Unfortunately, I don't really remember what he said.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lamentablemente, no recuerdo muy bien qué decía.
 
 やがて沙紀がやって来て、何事もなかったかのように平然と、オレ達のわきを通り過ぎて行った。%K%P
 Before long, Saki came over, but she calmly and silently passed by, as if nothing was happening.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Al rato apareció Saki, pero pasó de largo, tranquila y en silencio, como si nada.
 
 無論、バスケットも無事だった。%K%N
 Naturally, the basket remained unscathed as well.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por supuesto, la cesta también se salvó.
 
 沙紀が海に落ちなかったおかげで、億彦に対する好意も芽生えず、結果的に沙紀が激怒することもなくなったというわけだ。%K%P
 Since Saki didn't fall into the ocean, she doesn't have any feelings for Okuhiko. Thus, she didn't get angry.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como Saki no se cayó al mar, no siente nada especial por Okuhiko. Por eso no se enojó.
 
 したがって、遙がクローンだという事実を、みんなは知らない。%K%N
 That also means that no one knows that Haruka is a clone.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y eso quiere decir también que nadie sabe que Haruka es un clon.
 
 沙紀でさえ、知っているのかどうか疑わしい。%K%N
 I'm doubtful whether or not Saki even knew that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La verdad, dudo que Saki lo sepa siquiera.
 
 なにしろ、沙紀と遙の関係は、前の歴史が嘘だったかのように、和気あいあいとしているのだから……。%K%N
 They're so friendly to each other now that it's hard to believe that they were fighting in the last history...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora se llevan tan bien que cuesta creer que en la historia anterior se pelearan...
 
 歴史は、着々と良い方向にむかって進んでいるようだ。%K%P
 It seems that history is steadily proceeding in a good direction.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Parece que la historia va avanzando poco a poco por buen camino.
 
 にもかかわらず、オレの心の中だけが、時の経過とともに、ずぶずぶと奈落の底へと呑み込まれていく……。%K%N%N
 Despite that, my heart feels like it's sinking deeper and deeper into an abyss as time passes...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A pesar de eso, siento que, con el paso del tiempo, mi corazón se hunde más y más en un abismo...
 
 このまま、果てしなく落ち続けていくのだろうか？%K%N
 Will it continue to fall forever?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Seguirá cayendo para siempre?
 
 それとも、やがて這い上がることができるのだろうか？%K%P
 Or will it eventually climb back up?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿O volverá a subir algún día?
 
 いずれにせよ、運命の時が近づいていることに間違いはなかった。%K%N%N
 At any rate, there's no doubt that the fated time is approaching quickly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De todos modos, no hay duda de que la hora señalada se acerca muy rápido.
 
 運命の時……すべての真相が明かされる、その瞬間が……。%K%N%N
 The fated time... The moment where the truth will be revealed...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La hora señalada... El momento en que se revelará la verdad...
 
 ………………。%N…………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 
 くるみ「わぁ〜〜♪　ここって、カニがいっぱいいるよぉ〜♪」%K%P
 Wow〜〜♪ There's a lot of crabs here〜♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Guau〜〜!♪ ¡Aquí hay un montón de cangrejos〜!♪
 
 ──姫ヶ浜の岩場。%K%P
 —We're by the rocky area at Princess Beach.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Estamos en las rocas de Princess Beach.
 
 その潮だまりを覗き込みながら、くるみが黄色い声をあげた。%K%P
 Kurumi's shrill voice rings out as she peeks into the tide pool.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi, asomada a una poza de marea, da gritos de alegría.
 
 くるみ「ねえねえ？　ここってカニさんの学校なのかな？」%K%P
 Hey, hey, do you think this is a school for crabs?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, oye, ¿esto será una escuela de cangrejos?
 
 誠「う〜ん……学校って言うよりも……部屋じゃないか？」%K%P
 Hmm... Rather than a school... I'd call it a stable.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Más que una escuela... yo diría que es un establo.
 
 くるみ「部屋？　部屋って何の？」%K%P
 A stable? What do you mean, stable?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Un establo? ¿Cómo que un establo?
 
 誠「そんなの決まってるだろ？　──相撲部屋！」%K%P
 Isn't that obvious? —It's a sumo stable!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No es obvio? ―¡Un establo de luchadores de sumo!
 
 くるみ「ほっほぉ〜……ってことは、この一番ちっこいやつが親方かな？」%K%P
 Oh ho〜... Which means the smallest one is the stable master?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ohh〜... Entonces, ¿el más chiquito es el maestro del establo?
 
 誠「……なんで？」%K%P
 ... Why's that?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Y eso por qué?
 
 くるみ「だって、ふつう親方よりも、現役力士の方がおっきいでしょ？」%K%P
 Because usually, the active sumo wrestler is bigger than the stable master, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque los luchadores en activo suelen ser más grandes que el maestro, ¿no?
 
 誠「ああ、なるほどね」%K%P
 Oh, I see.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah, claro.
 
 くるみ「わ〜い♪　カニカニ……」%K%P
 Yay♪ Crabs...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Yupi!♪ Cangrejos...
 
 くるみ「カニィ〜〜♪」%K%P
 Crabs〜〜♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Cangrejos〜〜!♪
 
 歓声をあげながら、くるみは『親方』をむんずとつかみ取った。%K%P
 As she shouts in joy, Kurumi picks out and takes the “stable manager”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Gritando de alegría, Kurumi agarra al “maestro del establo”.
 
 くるみ「ねぇ、カニさん。くるみとジャンケンしようか？」%K%P
 Hey, Mr. Crab. Wanna play Rock-Paper-Scissors with Kurumi?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oiga, señor Cangrejo, ¿jugamos a piedra, papel o tijera?
 
 くるみ「せ〜の、じゃ〜んけ〜ん…………グ〜！」%K%P
 Ready, set, Rock, Paper, Scissors... Rock!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Listos, ya, piedra, papel o tijera... ¡Piedra!
 
 くるみ「わ〜い、勝った勝った〜♪」%K%P
 Yay, Kurumi won♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Yupi, ganó Kurumi!♪
 
 岩場の上で、くるみはこおどりして喜んでいた。%K%P
 Kurumi dances in joy on top of the rocks.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi baila de alegría encima de las rocas.
 
 天真らんまんな笑み……。%K%P
 Her innocent smile...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Su sonrisa inocente...
 
 いつもと変わらない日常……。%K%P
 These unchanging days...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estos días que no cambian...
 
 動き続ける世界……。%K%P
 The world continues to go on...
 CN PLACEHOLDER
 RU PLACEHOLDER
+El mundo sigue su curso...
 
 ふと、空を見上げた。%K%P
 Suddenly, I look up at the sky.
 CN PLACEHOLDER
 RU PLACEHOLDER
+De pronto, miro el cielo.
 
 １羽のトビが、まるい輪を描きながら飛んでいた。%K%P
 I see a black kite flying in the air, circling around.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un milano negro vuela en círculos.
 
 くるくると、くるくると、飽きもせずに回り続けている。%K%P
 It continues to turn around and around, without getting tired of flapping.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Gira y gira, sin cansarse.
 
 すると……%K%P
 Just then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Justo entonces...
 
 くるみ「あれ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 ……ふいに発せられたその声に、オレは視線を戻した。%K%P
 ... I tear my gaze from the sky and return it to Kurumi.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Bajo la vista del cielo y vuelvo a mirar a Kurumi.
 
 誠「ん？　どうしたんだ？」%K%P
 Hmm? What's wrong?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Mmm? ¿Qué pasa?
 
 くるみ「ううん……なんでもない」%K%P
 No... it's nothing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... Nada.
 
 くるみ「ちょっと、面白いものを拾っただけ……」%K%P
 Kurumi just picked up something a little interesting...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es que Kurumi encontró algo interesante...
 
 誠「……面白い……もの？」%K%P
 ... Something... interesting?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Algo... interesante?
 
 （オモシロイ……モノ……？）%K%P
 (Something... interesting...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Algo... interesante...?)
 
 いづみ「ああ……これ？」%K%P
 Oh... this?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ah... ¿Esto?
 
 いづみ「これは、くるみにもらったの」%K%P
 Kurumi gave this to me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Me lo dio Kurumi.
 
 いづみ「確かおとといの、夜だったかしら？　『姫ヶ浜で拾ったの』って言って……」%K%P
 It was the night of the 4th. Kurumi said she ‘picked it up on Princess Beach’...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Fue la noche del 4. Kurumi dijo que ‘lo encontró en Princess Beach’...
 
 ってことは、まさか……%K%P
 Which means that's...
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea que es...
 
 ──鈴！？%K%P
 —The bell!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡¿La campana?!
 
 前の４日、くるみは姫ヶ浜で鈴を拾い、それをいづみさんに渡した。%K%P
 On the last 4th, Kurumi picked up the bell on Princess Beach, and gave it to Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El 4 pasado, Kurumi encontró la campana en Princess Beach y se la dio a Izumi-san.
 
 もしも同じ歴史が繰り返すとすれば……%K%P
 If the same history repeats itself, then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si se repite la misma historia...
 
 誠「な、なあ、くるみ？」%K%P
 H-Hey, Kurumi?
 CN PLACEHOLDER
 RU PLACEHOLDER
+O-Oye, Kurumi...
 
 誠「ちょっとそれ……見せてもらえないかな？」%K%P
 Can I... have a look at it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Me lo... enseñas?
 
 くるみ「いいけど……ジャンケンして勝ったらね♪」%K%P
 All right... If you beat Kurumi at Rock-Paper-Scissors♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Está bien... si le ganas a Kurumi en piedra, papel o tijera♪
 
 誠「ジャ、ジャンケン！？」%K%P
 R-Rock-Paper-Scissors!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿P-Piedra, papel o tijera?!
 
 誠「そんなことしてる場合じゃっ」%K%P
 Now's not the time for-
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es momento para―
 
 くるみ「いいから、いいから！」%K%P
 It's fine, it's fine!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Anda, anda!
 
 くるみ「じゃあ、いくよぉ〜♪　せぇ〜の……」%K%P
 Then let's go〜♪ Ready, set...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Vamos〜!♪ Listos, ya...
 
 ──その瞬間、オレの思考は超速で回転し始めた。%K%P
 —Just then, the gears in my mind start to whirl ultra fast.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Justo entonces, los engranajes de mi cerebro empiezan a girar a toda velocidad.
 
 （前回のくるみの手は確か……チョキ）%K%P
 (Last time, Kurumi used... Scissors.)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(La vez pasada, Kurumi sacó... tijera.)
 
 （そうだよ、そう！　くるみは手に持ったカニを差し出して……）%K%P
 (Yes, that's right! Kurumi extended the crab she was holding...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡Sí, eso es! ¡Sacó el cangrejo que tenía en la mano...!)
 
 （だとすれば、恐らく今回も！）%K%P
 (If that's the case, then she'll probably do the same thing now!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡Entonces, seguro que ahora hará lo mismo!)
 
 くるみ「じゃ〜んけ〜ん……ホイ！」%K%P
 Rock, Paper, Scissors... Go!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Piedra, papel o tijera... ¡Ya!
 
 そのかけ声とともに、オレはにぎりしめた拳を突き出した！%K%P
 When she shouts this, I stick out my firmly clenched fist!
 CN PLACEHOLDER
 RU PLACEHOLDER
+A su grito, ¡saco el puño bien cerrado!
 
 当然、くるみの出した手は『カニ』%K%P
 Naturally, Kurumi has stuck out the “crab”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y, por supuesto, Kurumi saca el “cangrejo”.
 
 くるみ「うわぁ〜ん、負けちゃったよぉ〜」%K%P
 Uwaa, Kurumi lost〜
 CN PLACEHOLDER
 RU PLACEHOLDER
+Buaa, perdió Kurumi〜
 
 くるみ「こらっ！　カニ大道楽！　きみのせいだからね？」%K%P
 Hey! Sumo Crab! This is your fault, isn't it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, Cangrejo Sumo! ¡Fue por tu culpa!
 
 くるみ「そうやってチョキばっか出してるから負けちゃうんじゃない！」%K%P
 We lost because you used scissors!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Perdimos porque sacaste tijera!
 
 親方は何も言わず、口からブクブクと白い泡を吹いていた。%K%P
 The stable manager says nothing, white foam coming from its mouth.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El maestro del establo no dice nada. Solo echa espuma blanca por la boca.
 
 くるみ「もう、しょうがないなぁ〜」%K%P
 Geez, it can't be helped〜
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, qué se le va a hacer〜
 
 くるみ「それじゃあ約束どおり、見せてあげよぉ」%K%P
 Then as promised, Kurumi will show you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, lo prometido es deuda: Kurumi te lo enseña.
 
 そう言って、くるみは左手をすっと伸ばし、手の平を開いた。%K%P
 As she says this, Kurumi quickly extends her left hand, and opens her palm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi alarga enseguida la mano izquierda y abre la palma.
 
 誠「……………………えっ？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 何も、無かった。%K%P
 There's nothing there.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No hay nada.
 
 くるみの手の平には、海水と、いくつかの砂がこびり付いているだけで、他には何も……無かったのだ。%K%P
 In Kurumi's palm is just seawater and countless grains of sand, and... nothing else.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la palma de Kurumi solo hay agua de mar, un montón de granos de arena y... nada más.
 
 誠「なあ、くるみ！　もったいぶってないで、早く見せろよ？」%K%P
 Hey, Kurumi! Quit lording it over me. Hurry up and show me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, Kurumi! No te hagas la interesante. Enséñamelo ya.
 
 くるみ「え？　だから見せてるでしょ？」%K%P
 Huh? But Kurumi is showing you, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? Pero si Kurumi te lo está enseñando, ¿no?
 
 誠「見せてないだろ！？　ったく、大人をからかうんじゃない！」%K%P
 No you're not! Geez, don't joke around with adults!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Claro que no! ¡Ay, no te burles de los adultos!
 
 くるみ「からかってなんかいないもん！」%K%P
 Kurumi's not joking around!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kurumi no se está burlando!
 
 くるみ「もっとちゃ〜んとよく見てよ！」%K%P
 Just take a closer look!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Mira más de cerca!
 
 誠「……ちゃんと？」%K%P
 ... Closer?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Más de cerca?
 
 くるみ「うん……」%K%P
 Yeah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí...
 
 うなずきながら、くるみは手の平をオレの目の前に突きつけた。%K%P
 Kurumi thrusts her palm right in front of my eyes while nodding.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi asiente y me pone la palma justo delante de los ojos.
 
 じーっと、手の平を見つめるオレ……。%K%P
 I firmly stare at her palm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+La miro fijamente...
 
 誠「なんだよ！　やっぱり何にも無いじゃないか！」%K%P
 What the hell!? There really is nothing there!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué diablos?! ¡De verdad no hay nada!
 
 くるみ「あるってばぁ！」%K%P
 There is!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sí que hay!
 
 くるみ「ほらっ、ここ、ここ！」%K%P
 See, it's here, here!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Mira, aquí, aquí!
 
 カニの爪先で、手の平の真ん中を指し示すくるみ。%K%P
 Using the crab's toes, Kurumi points to the center of her hand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con la pata del cangrejo, Kurumi señala el centro de su palma.
 
 よく見ると、そこには確かに……%K%P
 Looking closely, there certainly is something...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si me fijo bien, sí que hay algo...
 
 くるみ「ねっ？　あるでしょ？」%K%P
 Well? It's there, isn't it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ves? Está ahí, ¿verdad?
 
 くるみ「──星の砂♪」%K%P
 —It's a star sand♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Es arena de estrellas!♪
 
 ……ギザギザに尖った小さな粒。%K%P
 ... It's a jagged, pointy small grain.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Es un granito con puntas.
 
 あの鈴ではなく、星の砂……。%K%P
 It's not the bell, but a star sand...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es la campana, sino arena de estrellas...
 
 手の平にたまったしずくの中に、星はまばゆく輝いていた。%K%P
 The star in her palm sparkles brightly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La estrella brilla con fuerza en su palma.
 
 くるみ「はっけよ〜い！　……のこった！」%K%P
 Ready! ... Go!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡En sus marcas! ...¡Ya!
 
 くるみ「のこった、のこった」%K%P
 Go, go!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Vamos, vamos!
 
 くるみ「のぉこったぁ〜〜！」%K%P
 GOOOOO〜〜!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡VAMOOOS〜〜!
 
 くるみ「押し出しでぇ、カニ大道楽の勝ちぃ〜♪」%K%P
 Ring out! Sumo Crab wins〜♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Fuera del ring! ¡Gana Cangrejo Sumo〜!♪
 
 勝った『親方』と負けたカニ……その両方のコウラを、くるみは指先で撫でていた。%K%P
 Kurumi takes the winning crab (the “stable manager”) and the losing crab, and strokes them equally.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi toma al cangrejo ganador (el “maestro del establo”) y al perdedor, y los acaricia a los dos por igual.
 
 弾けるような笑顔を、満面に浮かべながら……。%K%P
 A smile crosses her entire face...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una sonrisa le ilumina toda la cara...
 
 ──変わらない現実。%K%N
 —This is an unchanging reality.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Esta es una realidad que no cambia.
 
 ──変わりゆく現実……星の砂。%K%P
 —And yet a dynamic one... what with the star sand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Y, sin embargo, cambia... con la arena de estrellas.
 
 いづみ「──そう！　──誠くんの妄想の中の出来事に過ぎないのよ！」%K%P
 —Yes! —It's nothing more than an event in your delusion, Makoto-kun!
 CN PLACEHOLDER
 RU PLACEHOLDER
+―¡Eso es! ―¡No es más que algo que pasa en tu delirio, Makoto-kun!
 
 ふと、昨夜のいづみさんの言葉が脳裏をよぎる……。%K%P
 Suddenly, the words Izumi-san said last night cross my mind...
 CN PLACEHOLDER
 RU PLACEHOLDER
+De repente me vienen a la mente las palabras que me dijo Izumi-san anoche...
 
 （この光景が、すべて妄想だと……？）%K%P
 (This scene is all just a delusion...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Todo esto es solo un delirio...?)
 
 （くるみの笑顔も、やわらかな陽射しも、打ち寄せる波の音も……）%K%P
 (Kurumi's smile, the soft sunlight, and the roar of the waves breaking on the shore...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(La sonrisa de Kurumi, la luz suave del sol, el rumor de las olas que rompen en la orilla...)
 
 （全部、オレの意識が創り出した幻影だと言うのか……？）%K%P
 (You're saying that all this is an illusion invented by my consciousness...?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¿Todo esto es una ilusión que inventa mi mente...?)
 
 （………………………………）%K%P
 (...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(...)
 
 （はぁ…………なに考えてんだよ、オレは！）%K%P
 (Haah... what the hell am I thinking!?)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Uf... ¡¿Qué diablos estoy pensando?!)
 
 （そんな愚にもつかない子供ダマシ、信じるほうがどうかしてるぞ！）%K%P
 (I'd have to be nuts to believe in such utter bullshit!)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(¡Tendría que estar loco para creerme semejante estupidez!)
 
 今のオレには、むしろタイムスリップや無限ループの方が、よほど現実的な出来事のように思えた。%K%P
 Rather than be bothered with time travel and infinite loops, I should be more focused on realistic things.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En vez de preocuparme por viajes en el tiempo y bucles infinitos, debería concentrarme en cosas más reales.
 
 くるみ「ん？　お兄ちゃん、どうしたの？」%K%P
 Hmm? What's wrong, Onii-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Mmm? ¿Qué pasa, Onii-chan?
 
 くるみ「ミケンにキュッとシワなんか寄せちゃってさ」%K%P
 Your eyebrows and face are all scrunched up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tienes el ceño fruncido y la cara toda arrugada.
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「ひょっとして……面白くない？　カニ相撲」%K%P
 Could it be... that you don't find the crab sumo interesting?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Será... que no te parece divertido el sumo de cangrejos?
 
 誠「そ、そんなこと……ないぞ？」%K%P
 N-No, that's not it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+N-No, no es eso.
 
 くるみ「ほんとに？」%K%P
 Really?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿De verdad?
 
 誠「ああ……」%K%P
 Yeah...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí...
 
 くるみ「無理に合わせてくれなくっても、いいんだよ？」%K%P
 You don't have to be here if you don't want to.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si no quieres, no hace falta que te quedes.
 
 誠「だから、マジでオモシロイって！」%K%P
 I'm telling you, it's really interesting!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Que sí, que es muy divertido!
 
 誠「血沸き肉躍るほど、激烈にエキサイティングだよ！」%K%P
 It's so exciting that it feels like my skin's gonna melt with how hot my blood is boiling!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es tan emocionante que me hierve la sangre y se me va a derretir la piel!
 
 くるみ「ふ〜ん……」%K%P
 Hmm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vaya...
 
 くるみ「……ならいいんだけど♪」%K%P
 ... Then it's fine♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Entonces, qué bien♪
 
 くるみ「くるみひとりで喜んでるのかと思って、ちょっと心配しちゃったから♪」%K%P
 Kurumi thought she was the only one having fun, so she was a little worried♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi creyó que solo se estaba divirtiendo ella, y se preocupó un poquito♪
 
 くるみの顔に、ぽっとあかりが灯った。%K%P
 Kurumi's face lights up slightly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A Kurumi se le ilumina un poco la cara.
 
 誠「おいっ、くるみ！　そんなこと言ってる間に……ほらっ、親方が逃げちゃってるぞ？　いいのか？」%K%P
 Hey, Kurumi! While we've been talking... the crabs have been running away. Is that what you want?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Oye, Kurumi! Mientras hablamos... se escapan los cangrejos. ¿Los vas a dejar?
 
 くるみ「ああっ！　こらっ、待てぇ〜、カニ大道楽！」%K%P
 Ah! Hey, wait up, Sumo Crab!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah! ¡Eh, espera, Cangrejo Sumo!
 
 くるみはあわてて立ち上がると、親方を追って駆け出した。%K%P
 Kurumi frantically stands up, and starts chasing after the crabs.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi se levanta de un salto y corre detrás de los cangrejos.
 
 だが次の瞬間……。%K%P
 But one second later...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, un segundo después...
 
 前のめりになって、くるみは激しく転倒した。%K%P
 Kurumi trips, and falls straight into the ground.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...se tropieza y cae de bruces.
 
 舞い上がる砂埃……エビ反りになった背中……顔面がズボッと砂の中に埋もれている。%K%P
 A cloud of sand soars up... She holds out her hands and arches her back like a shrimp... and her face is buried in the sand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Se levanta una nube de arena... Con los brazos estirados y la espalda arqueada como un camarón... tiene la cara hundida en la arena.
 
 誠「な、なにやってんだよ、くるみ！？」%K%P
 Wh-What are you doing, Kurumi!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Q-Qué haces, Kurumi?!
 
 オレはくるみのそばに駆け寄って、その体を抱き起こしてやった。%K%P
 I run over to Kurumi's side, and help her up.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Corro a su lado y la ayudo a levantarse.
 
 砂まみれの顔で、きょとんとオレの方を見るくるみ。%K%P
 Kurumi looks at me, her face covered in sand.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi me mira con la cara llena de arena.
 
 誠「だいじょうぶか？」%K%P
 Are you all right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Estás bien?
 
 くるみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「……えへっ♪」%K%P
 ... Eheh♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Je je♪
 
 くるみ「ずっとしゃがんでたから、足がしびれちゃってぇ〜♪」%K%P
 Kurumi was crouching all this time, so her legs fell asleep〜♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Kurumi estuvo todo el rato en cuclillas y se le durmieron las piernas〜!♪
 
 くるみは照れ笑いを浮かべた。%K%P
 An embarrassed smile rises to Kurumi's face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sonríe, avergonzada.
 
 ほころんだ頬からポロポロと、砂の粒が落ちて行く。%K%P
 Grains of sand fall off her face like rain drops.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los granos de arena le caen de la cara como gotas de lluvia.
 
 ──変わらない現実。%K%N
 —This is an unchanging reality.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Esta es una realidad que no cambia.
 
 ──変わりゆく現実……砂まみれの顔。%K%P
 —And yet a dynamic one... what with that sand covered face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Y, sin embargo, cambia... con esa cara llena de arena.
 
 これでいいんだと思った。%K%P
 I think that this is all right.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Creo que así está bien.
 
 『真実かどうかよりも、信じれるかどうかのほうが大切』%K%P
 “What's more important than whether it's true or not is whether you can believe it or not.”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Más que si es verdad o no, lo importante es si puedes creerlo.”
 
 （要するに……そういうことなのだ……）%K%P
 (In short... that's how it is...)
 CN PLACEHOLDER
 RU PLACEHOLDER
+(Es decir... de eso se trata...)
 
 くるみはキュッと目をつぶって、顔に付いた砂を手の平で拭った。%K%P
 Kurumi shuts her eyes tightly, and wipes the sand off her face with her palm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi cierra los ojos con fuerza y se limpia la arena de la cara con la mano.
 
 けれど、濡れたその手の平にも、大量の砂がこびり付いている。%K%P
 However, her hands are wet, so now a lot of sand is stuck to her palm.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero como la tiene mojada, se le pega un montón de arena.
 
 当然のこととして、砂を払おうとすればするほど、くるみの顔はますます汚れていった。%K%P
 As a matter of course, the more she tries to wipe off, the dirtier her face gets.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así que, cuanto más se limpia, más se ensucia la cara.
 
 誠「はぁ……ったく……」%K%P
 Haah... geez...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay... De verdad...
 
 つぶやきながら、オレは人差し指の背中で、くるみの頬を拭いてやった。%K%P
 While muttering this, I use the back of my index finger to wipe Kurumi's face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Le limpio la cara con el dorso del dedo índice.
 
 くるみ「てへへへっ……♪」%K%P
 Teheheheh...♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Je je je...♪
 
 はにかんで、小さな舌をペロッと出すくるみ。%K%P
 Kurumi bashfully sticks out her tongue.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi saca la lengua, un poco avergonzada.
 
 気がつくと、オレの口元には微笑みが浮かんでいた。%K%P
 Before I realize it, a smile has risen to my face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin darme cuenta, yo también estoy sonriendo.
 
 ………………。%N…………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........%N........%N........
 

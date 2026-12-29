@@ -1,0 +1,447 @@
+text area offset and size:
+0x970
+0x1C4E
+0x74
+Al poco rato, llegamos al Parque Mirador.%K%P
+
+0x80
+Izumi-san est„@ parada junto a la baranda de%Nseguridad, mirando el mar.%K%P
+
+0x8C
+La brisa suave del mar pasa junto a Izumi-san y le%Nmece el pelo.%K%P
+
+0x98
+Lo „Dnico que se escucha alrededor es el rugido%Ntranquilo de las olas, que de vez en cuando rompen%Nal pie del cabo.%K%P
+
+0xA4
+Izumi-san no ha dicho ni una palabra desde que%Nllegamos al parque...%K%P
+
+0xBC
+(No lo entiendo... „GQu„A espera Izumi-san tray„Andome%Nhasta un lugar como este?)%K%P
+
+0xC8
+(„GSer„@ mejor que se lo pregunte directamente...?)%K%P
+
+0xD4
+Me acerco despacio a Izumi-san.%K%P
+
+0xF8
+IzumigMakoto-kun...h%K%P
+
+0x104
+Makotog„H„GS-S„B...?!h%K%P
+
+0x110
+Izumi-san abre la boca justo cuando me paro detr„@s%Nde ella.%K%P
+
+0x11C
+IzumigAunque nos dimos el trabajo de venir corriendo,%Nel viento volvi„C a pasar de fresco a fr„Bo, „Gno?h%K%P
+
+0x128
+MakotogT... Tienes raz„Cn.h%K%P
+
+0x134
+Es cierto. Todo el sudor que solt„A corriendo se me%Nenfri„C por completo.%K%P
+
+0x140
+IzumigPero... tal como pensaba...h%K%P
+
+0x14C
+(Tal como pensaba... „Gqu„A?)%K%P
+
+0x158
+IzumigTal como pensaba... hoy es...h%K%P
+
+0x164
+(„GHoy es qu„A?)%K%P
+
+0x170
+IzumigHace un poco de fr„Bo, pero, tal como pensaba,%Nhoy...h%K%P
+
+0x17C
+Makotog„G...?h%K%P
+
+0x190
+IzumigHoy es el d„Ba en que las estrellas est„@n m„@s%Nhermosas.h%K%P
+
+0x19C
+Suelta un suspiro de asombro.%K%P
+
+0x1B8
+Makotog„GEh? „GLas estrellas?h%K%P
+
+0x1C4
+IzumigQu„A bueno que vinimos, „Gno?h%K%P
+
+0x1D0
+Makotog... „HAh!h%K%P
+
+0x224
+Un manto de estrellas cuelga sobre m„B.%K%P
+
+0x230
+Las estrellas brillan como gemas sobre un terciopelo%Nnegro azabache.%K%P
+
+0x23C
+No... no solo gemas... diamantes de los m„@s puros...%NNunca hab„Ba visto algo tan radiante en toda mi vida.%K%P
+
+0x248
+Este cielo estrellado es de verdad cautivador.%K%P
+
+0x254
+Se siente como si me jalara el alma hacia los cielos...%Ncomo si me atrajera hacia arriba... As„B de incre„Bble es.%K%P
+
+0x260
+IzumigGracias... por lo de hoy.h%K%P
+
+0x26C
+Makotog„G...?h%K%P
+
+0x278
+IzumigPor lo de Kurumi.h%K%P
+
+0x284
+MakotogC-Claro...h%K%P
+
+0x290
+Izumi-san se da vuelta despacio.%K%P
+
+0x2A4
+IzumigSi t„D y los dem„@s no hubieran estado aqu„B...%Nquiz„@s todav„Ba no la habr„Ba encontrado.h%K%P
+
+0x2B0
+MakotogPara nada... est„@s exagerando.h%K%P
+
+0x2BC
+Me da un poco de verg„Fenza recibir tantos elogios.%K%P
+
+0x2C8
+MakotogAunque no la hubi„Aramos buscado, „Gno%Ncrees que igual habr„Ba vuelto sana y salva?h%K%P
+
+0x2D4
+MakotogAl final, Kurumi es sorprendentemente%Nsensata...h%K%P
+
+0x2E0
+Izumig........h%K%P
+
+0x2EC
+Izumi-san baja la cabeza.%K%P
+
+0x2F8
+„GQu„A pasa?%K%N„GDije algo que no deb„Ba?%K%P
+
+0x304
+Izumig... Eh, „GMakoto-kun...?h%K%P
+
+0x310
+Makotog„GS„B...?h%K%P
+
+0x31C
+IzumigKurumi tiene la costumbre de andar vagando...h%K%P
+
+0x328
+IzumigDe vez en cuando sale de repente y vuelve al%Nrato.h%K%P
+
+0x334
+IzumigPor eso... esta vez me preocup„A...h%K%P
+
+0x340
+MakotogPero igual vuelve sola, „Gno? Digo, hasta%Nahora siempre lo ha hecho, „Gno?h%K%P
+
+0x34C
+IzumigHasta ahora... s„B. Pero... Pero „Gsabes?h%K%P
+
+0x358
+Makotog„G?h%K%P
+
+0x364
+Izumig... No... no es nada... No te preocupes.h%K%P
+
+0x370
+Makotog........h%K%P
+
+0x37C
+No me atrevo a preguntarle qu„A quiere decir.%K%P
+
+0x388
+Siento que si lo hiciera, estar„Ba negando su sonrisa.%K%P
+
+0x394
+IzumigOye, „GMakoto-kun?h%K%P
+
+0x3A0
+Izumi-san me lo pregunta en un susurro casi inaudible.%K%P
+
+0x3AC
+Me mira, con los ojos brillando por la luz de las%Nestrellas.%K%P
+
+0x3B8
+Izumig„GSabes por qu„A... te traje aqu„B?h%K
+
+0x948
+S„B s„A.
+
+0x954
+No s„A.
+
+0x3F8
+MakotogS„B...h%K%P
+
+0x404
+Le respondo.%K%P
+
+0x410
+MakotogPorque quer„Bas mostrarme las estrellas,%N„Gno?h%K%P
+
+0x41C
+MakotogSab„Bas que el Parque Mirador ten„Ba la mejor%Nvista de las estrellas, as„B que quer„Bas mostr„@rmela a%Nm„B tambi„An...h%K%P
+
+0x428
+IzumigMm...h%K%P
+
+0x434
+Izumig... La mitad es cierta y la otra mitad no.h%K%P
+
+0x440
+Izumi-san lo dice mientras se le dibuja una sonrisa.%K%P
+
+0x44C
+Aunque sonr„Be, parece preocupada.%K%P
+
+0x458
+MakotogEntonces... „Gcu„@l es la otra mitad?h%K%P
+
+0x46C
+MakotogNo...h%K%P
+
+0x478
+Respondo con sinceridad.%K%P
+
+0x484
+Izumig... „GQuieres saberlo?h%K%P
+
+0x490
+MakotogS„B...h%K%P
+
+0x49C
+Izumig„GDe verdad?h%K%P
+
+0x4A8
+Izumi-san me mira de reojo, coqueta.%K%P
+
+0x4B4
+MakotogS-S„B...h%K%P
+
+0x4C0
+IzumigEntonces te lo digo.h%K%P
+
+0x4CC
+Makotog........h%K%P
+
+0x4D8
+IzumigEh...h%K%P
+
+0x4E4
+IzumigHay algo que tengo que decirte...h%K%P
+
+0x4F0
+Makotog„GEh...?h%K%P
+
+0x4FC
+IzumigPero antes quiero que sepas algo... s„B o s„B...h%K%P
+
+0x508
+Makotog........h%K%P
+
+0x514
+IzumigYo... todo este tiempo...h%K%P
+
+0x520
+IzumigDesde que nos conocimos, yo...h%K%P
+
+0x52C
+Makotog........h%K%P
+
+0x538
+Izumig........h%K%P
+
+0x544
+Makotog........h%K%P
+
+0x550
+Izumig........h%K%P
+
+0x55C
+Est„@ buscando las palabras adecuadas.%K%P
+
+0x568
+Se queda quieta y callada mientras las piensa.%K%P
+
+0x574
+Yo solo espero en silencio.%K%P
+
+0x580
+Por alguna raz„Cn, siento el pecho caliente.%K%P
+
+0x58C
+Izumig... Por... Por ejemplo... Es as„B.h%K%P
+
+0x598
+Makotog„G?h%K%P
+
+0x5A4
+IzumigEs como el cielo estrellado que vemos desde%Naqu„B...h%K%P
+
+0x5B0
+Izumig... La luz que brilla ahora no es la luz que las%Nestrellas est„@n emitiendo en este mismo instante,%N„Gcierto?h%K%P
+
+0x5BC
+Izumi-san dirige la mirada al inmenso oc„Aano de%Nestrellas sobre nosotros.%K%P
+
+0x5D0
+IzumigPor ejemplo, la luz de Proci„Cn, de la constelaci„Cn%Ndel Can Menor, sali„C hace 11 a„Eos...h%K%P
+
+0x5DC
+IzumigY la luz de R„Agulo, de la constelaci„Cn de Leo,%Nsali„C hace 84 a„Eos...h%K%P
+
+0x5E8
+IzumigO sea...h%K%P
+
+0x5F4
+Izumig... Quiz„@s esa luz desaparezca en este mismo%Nmomento.h%K%P
+
+0x600
+IzumigNadie sabe si esa estrella existe ahora, en este%Nmismo instante...h%K%P
+
+0x60C
+IzumigNadie puede afirmar que todo lo que ve es la%Nverdad...h%K%P
+
+0x618
+Makotog........h%K%P
+
+0x624
+Izumig„GNo pasa lo mismo con el coraz„Cn de las%Npersonas?h%K%P
+
+0x630
+Makotog... „GEl coraz„Cn?h%K%P
+
+0x63C
+Izumi-san asiente mientras me mira.%K%P
+
+0x650
+IzumigNadie sabe si lo que pienso es verdad o no.h%K%P
+
+0x65C
+IzumigNadie sabe si lo que siento es correcto o no...%NS„B... ni siquiera yo lo s„A.h%K%P
+
+0x668
+Izumig... Pero... Pero „Gsabes qu„A?h%K%P
+
+0x674
+IzumigCreo que eso est„@ bien.h%K%P
+
+0x680
+IzumiggAhora mismo, R„Agulo sigue brillando como%Nsiempreh... Creo que es m„@s feliz... creer eso.h%K%P
+
+0x68C
+IzumigLa verdad, m„@s importante que si es cierto o no%Nes si puedes creerlo o no, „Gno? ... Eso es lo que%Nsiento.h%K%P
+
+0x6B4
+La brisa del mar pasa junto a nosotros.%K%P
+
+0x6C0
+En la oscuridad, se escucha el sonido de las olas%Nrompiendo muy abajo, al pie del cabo.%K%P
+
+0x6CC
+Los labios de Izumi-san tiemblan un poco.%K%P
+
+0x6D8
+Veo c„Cmo le titubean los ojos, en los que se reflejan%Nlas estrellas.%K%P
+
+0x6F0
+IzumigAs„B que, Makoto-kun...h%K%P
+
+0x6FC
+IzumigPor favor... no digas nada...h%K%P
+
+0x708
+IzumigSolo quer„Ba... decirte esto...h%K%P
+
+0x714
+IzumigSolo quer„Ba que lo supieras antes...h%K%P
+
+0x730
+Tiene los ojos fijos en los m„Bos.%K%P
+
+0x73C
+IzumigMakoto-kun...h%K%P
+
+0x748
+IzumigYo...h%K%P
+
+0x764
+IzumigYo...h%K%P
+
+0x770
+Izumi-san respira despacio.%K%P
+
+0x77C
+Y entonces...%K%P
+
+0x788
+IzumigMakoto-kun...h%K%P
+
+0x794
+IzumigTe amo...h%K%P
+
+0x7BC
+El coraz„Cn me late con fuerza.%K%P
+
+0x7E0
+Se me seca la garganta y el cuerpo se me calienta.%K%P
+
+0x7EC
+Hago todo lo posible por disimular que tiemblo...%K%P
+
+0x7F8
+... Tengo... tengo que decir algo. Es lo primero que%Npienso.%K%P
+
+0x804
+MakotogIzumi-san... yo...h%K%P
+
+0x820
+Izumig„HOye!h%K%P
+
+0x82C
+IzumigTe dije gNo digas nadah, „Gno?h%K%P
+
+0x838
+Izumi-san me pone el dedo „Bndice sobre la boca%Nabierta.%K%P
+
+0x844
+IzumigIncluso ahora, R„Agulo sigue brillando...h%K%P
+
+0x850
+Izumig... Con eso me basta.h%K%P
+
+0x85C
+Makotog........h%K%P
+
+0x868
+Me quedo inm„Cvil en silencio.%K%P
+
+0x874
+Izumi-san aparta el dedo de mis labios, pero todav„Ba%Nno puedo decir ni una palabra.%K%P
+
+0x880
+(„GEsto es lo que se siente... ser amado... por otra%Npersona?)%K%P
+
+0x88C
+No, quiz„@s no sea eso.%K%P
+
+0x898
+No me est„@ amando una gpersonah...%K%N
+
+0x8A4
+\Quiz„@s me est„@ amando... una gdiosah.%K%P
+

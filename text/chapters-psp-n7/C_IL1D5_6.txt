@@ -2,1264 +2,1517 @@
 Once they've finished laughing, Kurumi repeats her first question.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Cuando terminan de reírse, Kurumi repite la pregunta de antes.
 
 くるみ「で、何やってたの？　お兄ちゃん？」%K%P
 So, what are you doing, Onii-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, ¿y qué estás haciendo, Onii-chan?
 
 誠「いや、やってたんじゃなくて、これからやろうと思ってた所なんだ」%K%P
 No, we're not ‘doing’ anything, we were only thinking about where to start.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, no estamos ‘haciendo’ nada. Estábamos pensando con cuál empezar.
 
 くるみ「なにを？」%K%P
 Start what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Empezar qué?
 
 誠「トランプを」%K%P
 Playing cards.
 CN PLACEHOLDER
 RU PLACEHOLDER
+A jugar a las cartas.
 
 くるみ「えっ、トランプゥ〜？　じゃあくるみも一緒にやるぅ〜♪」%K%P
 Huh, cards? Then Kurumi will join in〜♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh, a las cartas? ¡Entonces Kurumi también juega〜!♪
 
 誠「よしっ、それじゃあ３人でやるか？」%K%P
 All right, then that makes three of us.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, entonces somos tres.
 
 くるみ「うん♪」%K%P
 Yes♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sí!♪
 
 いづみ「そうね、そうしましょう♪」%K%P
 Very well, then let's get started♪
 CN PLACEHOLDER
 RU PLACEHOLDER
+Muy bien, ¡pues empecemos!♪
 
 誠「さてと、それじゃあ、何をやろうか？」%K%P
 Well then, what shall we play?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, ¿a qué jugamos?
 
 くるみ「う〜んとぉ……う〜んとねぇ……」%K%P
 Let's see... let's see...
 CN PLACEHOLDER
 RU PLACEHOLDER
+A ver... a ver...
 
 くるみ「……あっ、そうだっ！」%K%P
 ... Ah, got it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¡Ah, ya sé!
 
 くるみ「ピロピロピンポンドォーン！　やろっ？」%K%P
 How about Mental Guts!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué tal a Agallas Mentales?!
 
 いづみ「……え？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 誠「……は？」%K%P
 ... What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Qué?
 
 くるみ「ええっ！？　知らないのぉ！？　ピロピロピンポンドォーン！」%K%P
 What!? You don't know Mental Guts!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué?! ¡¿No conocen Agallas Mentales?!
 
 いづみ「知らないわよっ、そんなの！」%K%P
 I've never heard of it!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No lo había oído nunca!
 
 くるみ「お兄ちゃんも？」%K%P
 What about you, Onii-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y tú, Onii-chan?
 
 誠「ああ……知らない」%K%P
 Nope... never heard of it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... Yo tampoco.
 
 くるみ「うそぉ〜！？」%K%P
 You're kidding, right!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Es broma, no?!
 
 いづみ「だったら、ここはひとつ、定番のヤツでいきましょうよ？」%K%P
 Then how about we try a staple game?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, ¿qué tal si jugamos a un clásico?
 
 誠「定番のヤツ？　……ってことは、ひょっとして？」%K%P
 A staple game? ... Wait, do you mean...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Un clásico? ...Espera, ¿no será...?
 
 いづみ「そうっ！　スーパーめくりんちょ！」%K%P
 Right! It's Super Memory!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Exacto! ¡Súper Memoria!
 
 くるみ「……え？」%K%P
 ... Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Eh?
 
 誠「……は、はい？」%K%P
 ... C-Come again?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿C-Cómo dices?
 
 いづみ「ね？　そうしましょ？　そうしましょ？」%K%P
 Well? Shall we play it? Shall we play it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué dicen? ¿Jugamos? ¿Jugamos?
 
 くるみ「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「ん？　どうしたの？」%K%P
 Huh? What's wrong?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ¿Qué pasa?
 
 オレとくるみは、顔を見合わせた。%K%P
 Kurumi and I exchange glances.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi y yo nos miramos.
 
 いづみ「ああっ！　さては、スーパーめくりんちょ、苦手なんでしょ？」%K%P
 Oh! Are you bad at Super Memory?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah! ¿Se les da mal la Súper Memoria?
 
 誠「い、いや……苦手とか得意とか、そういう問題ではなく……」%K%P
 N-No... whether we're good or bad at it isn't the problem...
 CN PLACEHOLDER
 RU PLACEHOLDER
+N-No... No se trata de si se nos da bien o mal...
 
 くるみ「くるみ、そんなの知らないもん。やったことないから、わかんないよぉ」%K%P
 Kurumi's never heard of it before. She's never played it, so she doesn't know it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi no lo había oído nunca. Nunca ha jugado, así que no sabe cómo es.
 
 いづみ「ええっ！？　うそぉ！？」%K%P
 What!? Are you kidding me!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué?! ¡¿Es una broma?!
 
 誠「ごめん、いづみさん。実はオレも、知らないんだ」%K%P
 Sorry, Izumi-san. Truth is, I've never heard of it either.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Perdona, Izumi-san. La verdad es que yo tampoco lo había oído.
 
 いづみ「ほんとにぃ！？」%K%P
 Are you serious!?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿En serio?!
 
 驚いて目を丸くしているいづみさんに、オレはうなずいて示した。%K%P
 I nod to the wide-eyed Izumi-san.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Asiento, mientras Izumi-san me mira con los ojos como platos.
 
 いづみ「オカシイなぁ……絶対知ってるはずなんだけど……」%K%P
 That's strange... I thought you'd definitely know it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Qué raro... Creía que seguro lo conocían...
 
 いづみ「……まあ、いいわ」%K%P
 ... Well, that's fine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Bueno, no importa.
 
 いづみ「簡単なルールだから、教えてあげるわよ」%K%P
 The rules are simple, so I'll just explain them.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Las reglas son muy fáciles, así que se las explico.
 
 いづみさんはそう言って、トランプを手に取り、かれいな手さばきでシャッフルし始めた。%K%P
 Izumi-san says this, takes the cards, and begins shuffling them with skillful handling.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san toma las cartas y empieza a barajarlas con mucha habilidad.
 
 いづみ「いい？　まずはよく切ったトランプを……」%K%P
 All right? First, you have to shuffle the cards really good...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Listos? Primero hay que barajar muy bien las cartas...
 
 いづみ「……こんな感じで、テーブルの上に広げるの」%K%P
 ... Then you spread the cards on the table like this.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...y luego se extienden así en la mesa.
 
 まるで『神経衰弱』をするときのように、いづみさんはトランプを、デタラメに広げた。%K%P
 Izumi-san then spreads the cards out randomly, like you do when you play “Concentration”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san las reparte al azar, como cuando se juega a “Concentración”.
 
 いづみ「そしたらジャンケンをして、負けた人から順番に、カードをめくるのね？」%K%P
 Then we do Rock-Paper-Scissors, and you turn over cards starting with the loser.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Luego jugamos a piedra, papel o tijera, y el que pierda empieza a voltear cartas.
 
 いづみ「こういうふうに……１枚めくったら、もう１枚めくる……みたいな感じで」%K%P
 Like this... You turn over one card and then one more...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Así... Se voltea una, y luego otra...
 
 いづみ「で、もしもこの２枚のカードが同じ数だったら、そのカードは、めくった人のものになるの」%K%P
 And if the cards are the same number, then the person that turned them over gets them.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y si las dos tienen el mismo número, se las queda quien las volteó.
 
 いづみ「ねっ？　簡単でしょ？」%K%P
 So? It's easy, huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Ven? Es fácil, ¿no?
 
 誠「…………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「…………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「…………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「っていうかそれ『神経衰弱』だろっ！！」%K%P
 That's ‘Concentration’!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡Eso es ‘Concentración’!!
 
 いづみ「しんけいすいじゃくぅ？？？」%K%P
 Concentration???
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿¿¿Concentración???
 
 くるみ「違うよ！　ピロピロピンポンドォーン！だよ、それ！」%K%P
 You're wrong! It's called Mental Guts!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Que no! ¡Se llama Agallas Mentales!
 
 誠「はぁ？」%K%P
 Huh?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh?
 
 いづみ「もうっ、誠くんも、くるみも、勝手な名前つけないでよぉ」%K%P
 Geez, Makoto-kun, Kurumi, don't give it such terrible names.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay, Makoto-kun, Kurumi, no le pongan nombres tan raros.
 
 いづみ「これは間違いなく、スーパーめくりんちょなんだからぁ」%K%P
 This is definitely called Super Memory.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esto es Súper Memoria y punto.
 
 くるみ「なんでぇ〜！　オカシイよ、お姉ちゃん！」%K%P
 What!? That name is weird, Onee-chan!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Qué?! ¡Ese nombre sí que es raro, Onee-chan!
 
 いづみ「オカシイのは、くるみのほうでしょ？」%K%P
 Isn't your name weirder, Kurumi?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿No será más raro el tuyo, Kurumi?
 
 くるみ「お姉ちゃんのほうだってば！」%K%P
 No, it's yours, Onee-chan!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡No, el tuyo, Onee-chan!
 
 いづみ「くるみのほうですぅ！」%K%P
 It's yours!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es el tuyo!
 
 くるみ「お姉ちゃんだって！」%K%P
 It's yours!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Es el tuyo!
 
 いづみ「くるみのほう！」%K%P
 Yours!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡El tuyo!
 
 くるみ「お姉ちゃん！」%K%P
 Yours!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡El tuyo!
 
 いづみ「くるみ！」%K%P
 Yours!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡El tuyo!
 
 くるみ「お姉ちゃんっ！！」%K%P
 Yours!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡El tuyo!!
 
 いづみ「くるみっ！！」%K%P
 Yours!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡El tuyo!!
 
 誠「わかったぁぁぁぁぁぁぁぁ！！！」%K%P
 ENOOOOOOOOOOOUUUUUGH!!!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¡¡YA BAAAAAAAAAAASTAAAAA!!!
 
 くるみ「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「…………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「じゃあここは、あいだを取って……」%K%P
 Why don't we just call it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Y si lo llamamos...
 
 誠「……神経ピロりんちょ、ってことで……」%K%P
 ... Mental Concemory...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Concemoria Mental...?
 
 くるみ「しんけい……」%K%P
 Mental...
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Concemoria...
 
 いづみ「……ぴろりんちょ？？？」%K%P
 ... Concemory???
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Mental???
 
 といったわけで、オレ、いづみさん、くるみの３人で『神経ピロりんちょ』をすることになった。%K%P
 And so, Izumi-san, Kurumi, and I begin to play “Mental Concemory”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y así, Izumi-san, Kurumi y yo empezamos a jugar a “Concemoria Mental”.
 
 くるみ「ほいじゃあ、いくよ？」%K%P
 Well then, let's go!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, ¡allá va Kurumi!
 
 くるみ「ピロッ……」%K%P
 Flippy...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Voltea...
 
 くるみ「ピロッ、と……」%K%P
 Flippy flip...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...voltea, volteadita...
 
 くるみがめくったのは『ダイヤの３』と『スペードのＫ』だった。%K%P
 Kurumi flips over the “3 of Diamonds” and the “King of Spades”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi voltea el “3 de diamantes” y el “rey de picas”.
 
 くるみ「あ〜、惜しいっ！」%K%P
 Ah, so close!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ay, por poquito!
 
 どこが惜しいんだかよくわからんが……。%K%P
 How was that remotely close...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Cómo que por poquito...?
 
 いづみ「次は、私ね？」%K%P
 Well then, I'm next.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, me toca a mí.
 
 いづみ「めくりんちょ……」%K%P
 Memmy...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Memo...
 
 いづみ「めくりんちょ……」%K%P
 Memmy memory...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...memo, memorita...
 
 あやしいかけ声とともにめくられたカードは『ハートのＡ』と『ハートのＫ』%K%P
 With a doubtful voice, she flips over her cards: the “Ace of Hearts” and the “King of Hearts”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con voz dudosa, voltea el “as de corazones” y el “rey de corazones”.
 
 誠「おっ、ラッキー！」%K%P
 Oh, looks I got lucky!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Uy, qué suerte la mía!
 
 いづみ「あ〜、やっちゃったぁ……」%K%P
 Ah〜, I failed...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay〜, no me salió...
 
 くやしがるいづみさんの様子を横目で見ながら、オレはあっさりと、いづみさんのめくった『ハートのＫ』と、くるみのめくった『スペードのＫ』を開いてみせた。%K%P
 While giving a sidelong glance at the disappointed Izumi-san, I take the “King of Hearts” she flipped as well as the “King of Spades” that Kurumi had flipped.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mirando de reojo a Izumi-san, desilusionada, me quedo con el “rey de corazones” que volteó ella y el “rey de picas” que había volteado Kurumi.
 
 誠「さてと……」%K%P
 Well then...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno...
 
 続いて、次のカードに手を伸ばす。%K%P
 I reach out for the next card.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estiro la mano hacia otra carta.
 
 ──ペラッ。%K%P
 —Flip.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Flip.
 
 今度は『スペードのＡ』だ。%K%P
 This time, it's the “Ace of Spades”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esta vez es el “as de picas”.
 
 誠「またまたラッキー！」%K%P
 I got lucky again!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Otra vez con suerte!
 
 いづみさんのめくった『ハートのＡ』を開き、これでペアは２組になった。%K%P
 I then flip over and take the “Ace of Hearts” that Izumi-san had flipped over on her turn. This makes two pairs for me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Volteo el “as de corazones” que había sacado antes Izumi-san y me lo quedo también. Con eso ya tengo dos pares.
 
 いづみ「誠くん、調子いいわね？」%K%P
 Not bad, Makoto-kun.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Nada mal, Makoto-kun.
 
 照れ笑いを浮かべつつ、次のカードへ……。%K%P
 With an embarrassed smile, I reach for the next card...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Con una sonrisa tímida, estiro la mano hacia la siguiente carta...
 
 ──ペラッ。%K%N
 —Flip.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Flip.
 
 『クラブの１０』%K%P
 It's the “10 of Clubs”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es el “10 de tréboles”.
 
 確かまだ『１０』は出てないと思ったが……？%K%P
 I don't think anyone flipped another “10” earlier, so...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Creo que hasta ahora no ha salido ningún “10”, así que...
 
 ──ペラッ。%K%P
 —Flip.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Flip.
 
 くるみ「あっ！　すっごぉ〜い、お兄ちゃん！」%K%P
 Ah! Amazing, Onii-chan!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Ah! ¡Qué bárbaro, Onii-chan!
 
 運よく、めくったカードは『スペードの１０』だった。%K%P
 Luckily, the card that I flipped is the “10 of Spades”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por suerte, la carta que volteé es el “10 de picas”.
 
 誠「おっしゃー！」%K%P
 Woohoo!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Sí!
 
 拳をにぎりしめて、さらに別のカードを開く。%K%P
 I pump my fist, and reach for another card.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Levanto el puño y voy por otra carta.
 
 ──ペラッ。%K%N
 —Flip.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Flip.
 
 『ハートの６』%K%N
 “6 of Hearts”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“6 de corazones”.
 
 『ダイヤの６』%K%P
 “6 of Diamonds”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“6 de diamantes”.
 
 誠「うわっ、マジかよぉ……」%K%P
 Whoa, are you serious...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Vaya, ¿en serio...?
 
 『ダイヤの２』%K%N
 “2 of Diamonds”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“2 de diamantes”.
 
 『ハートの２』%K%P
 “2 of Hearts”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“2 de corazones”.
 
 誠「……な、なんだよぉ、すごいツイテルなぁ」%K%P
 ... D-Damn, yet again?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿O-Otra vez?
 
 『クラブの４』%K%N
 “4 of Clubs”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“4 de tréboles”.
 
 『ハートの４』%K%P
 “4 of Hearts”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“4 de corazones”.
 
 誠「……はははっ」%K%P
 ... Ha ha ha-
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Ja ja ja...
 
 『ダイヤのＫ』%K%N
 “King of Diamonds”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Rey de diamantes”.
 
 『クラブのＫ』%K%P
 “King of Clubs”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Rey de tréboles”.
 
 誠「……………………え？」%K%P
 ... What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...¿Qué?
 
 『スペードの９』%K%N
 “9 of Spades”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“9 de picas”.
 
 『ハートの９』%K%P
 “9 of Hearts”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“9 de corazones”.
 
 誠「…………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 『スペードのＪ』%K%N
 “Jack of Spades”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Jota de picas”.
 
 『ダイヤのＪ』%K%P
 “Jack of Diamonds”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Jota de diamantes”.
 
 誠「…………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「…………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「…………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 ──ペラッ。%K%P
 —Flip.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Flip.
 
 静寂の中、プラスチックの硬い音が響いた。%K%P
 In this silence, the only sound is me flipping the plastic cards.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En el silencio, solo se oyen las cartas de plástico que voy volteando.
 
 カードには、赤いハートが７つ、並んでいる。%K%P
 The card is the “7 of Hearts”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sale el “7 de corazones”.
 
 ゆっくりと、次のカードに手を伸ばした。%K%P
 I slowly reach for the next card.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Estiro despacio la mano hacia la siguiente.
 
 いつの間にか、オレの指先は小刻みに震えていた。%K%P
 Before I know it, my fingertips are trembling like crazy.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sin darme cuenta, me tiemblan los dedos.
 
 ──ペラッ。%K%N
 —Flip.
 CN PLACEHOLDER
 RU PLACEHOLDER
+―Flip.
 
 『クラブの………………%K%N
 It's the...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Es el...
 
 ………………７』%K%P
 ... “7 of Clubs”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...“7 de tréboles”.
 
 いづみ「ど……どうして……？」%K%P
 H... How...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿C...Cómo...?
 
 誠「い、いや……偶然だよ……きっと……」%K%P
 N-No... it's got... to be a coincidence...
 CN PLACEHOLDER
 RU PLACEHOLDER
+N-No... Tiene que ser... una casualidad...
 
 いづみ「偶然、って……」%K%P
 A coincidence...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una casualidad...
 
 オレはそのことを示そうと、２枚のカードをデタラメに開いた。%K%P
 As if trying to prove that, I flip two random cards.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como para demostrarlo, volteo dos cartas cualesquiera.
 
 『クラブの８』と『ダイヤの８』%K%P
 The “8 of Clubs” and the “8 of Diamonds”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El “8 de tréboles” y el “8 de diamantes”.
 
 誠「そんな…………っ」%K%P
 No way...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro que no...
 
 凍りつくような悪寒が背筋を駆け抜けた。%K%P
 Shivers run up my spine.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Un escalofrío me recorre la espalda.
 
 認めたくない現実を前に、焦燥感だけがつのっていく。%K%P
 The reality before me that I don't want to accept is making me only feel uneasy.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No quiero aceptar lo que estoy viendo, y eso me inquieta todavía más.
 
 誠「違うよ……こんなこと……」%K%P
 This... can't be...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No... puede ser...
 
 つぶやきながら、カードをめくった。%K%P
 As I mutter this, I flip more cards.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Murmurando, volteo más cartas.
 
 『スペードのＱ』と『クラブのＱ』%K%N
 The “Queen of Spades” and the “Queen of Clubs”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La “reina de picas” y la “reina de tréboles”.
 
 『ダイヤの４』と『スペードの４』%K%N
 The “4 of Diamonds” and the “4 of Spades”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El “4 de diamantes” y el “4 de picas”.
 
 『ダイヤの５』と『クラブの５』%K%P
 The “5 of Diamonds” and the “5 of Clubs”.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El “5 de diamantes” y el “5 de tréboles”.
 
 何かに追い立てられるかのようにして、次から次へとめくり続けた……。%K%P
 As if something's driving me onwards, I continue continuing to flip card after card...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como si algo me empujara, sigo volteando una carta tras otra...
 
 ………………。%N…………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...%N...%N...
 
 誠「偶然だよ……きっと……」%K%P
 It has to be... a coincidence...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Tiene que ser... una casualidad...
 
 オレ達３人は、ぼう然とテーブルの上を見つめていた。%K%P
 The three of us blankly stare at the table.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Los tres miramos la mesa, atónitos.
 
 そこに散らばっていた５２枚のカードはすべて……表を向いていた。%K%P
 There lie all 52 cards, scattered about... and flipped over.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahí están las 52 cartas, desparramadas... y todas boca arriba.
 
 いづみ「偶然……ですって？」%K%P
 A... coincidence, you say?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Una... casualidad, dices?
 
 くるみ「そうだよぉ！　このくらいのこと、一生に１度や２度はっ」%K%P
 That's right! This is something that only happens once or twice in a lifetime!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Claro! ¡Es algo que pasa solo una o dos veces en la vida!
 
 いづみ「あり得ないわよ……」%K%P
 It's impossible...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es imposible...
 
 いづみ「絶対に、偶然じゃあり得ないのよ、こんなこと……」%K%P
 It's absolutely impossible for this to be a coincidence...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Es absolutamente imposible que esto sea una casualidad...
 
 そう言ったいづみさんの顔に、笑顔は無かった。%K%P
 There's no traces of a smile on Izumi-san's face.
 CN PLACEHOLDER
 RU PLACEHOLDER
+En la cara de Izumi-san ya no queda ni rastro de sonrisa.
 
 不穏な空気……張りつめた緊迫感に、今にも押しつぶされてしまいそうだった。%K%P
 A restless atmosphere... the tension is so great right now that it feels like it could crush me.
 CN PLACEHOLDER
 RU PLACEHOLDER
+El aire está cargado... La tensión es tanta que casi me aplasta.
 
 いづみ「いい？」%K%P
 All right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Escúchenme.
 
 いづみ「もしも仮に、私とくるみが最初にめくったカード……『Ａ』と『３』と『Ｋ』が１組ずつ無かったとしても……」%K%P
 Let's say, for argument's sake, even if the first cards Kurumi and I picked weren't an ‘Ace’, ‘3’, and ‘King’...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Dejemos a un lado, si quieren, el ‘as’, el ‘3’ y los ‘reyes’ que volteamos primero Kurumi y yo...
 
 いづみ「残されたカードは４６枚もあるのよ？」%K%P
 Then there'd still be 46 cards left.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aun así, quedaban 46 cartas.
 
 いづみ「その４６枚の位置に関しては、誠くんは絶対に知らないはずでしょ？」%K%P
 And there's absolutely no way that Makoto-kun should have known the positioning of those 46 cards, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y es absolutamente imposible que Makoto-kun supiera dónde estaba cada una de esas 46 cartas, ¿no?
 
 『知らない……はず……』%K%P
 “Absolutely no way...”
 CN PLACEHOLDER
 RU PLACEHOLDER
+“Absolutamente imposible...”
 
 その言葉が、胸の底に重くひびいた。%K%P
 Those words feel heavy on my heart.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esas palabras me pesan en el corazón.
 
 いづみ「だとすると、今みたいなことが起こる確率は……」%K%P
 If that's the case, then the probability of something like what happened just now occurring...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, la probabilidad de que pase algo como lo de ahora...
 
 いづみ「約２．３２７１６５×１０のマイナス２４乗」%K%P
 Would be approximately 2.327165 x 10^-24...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...es aproximadamente de 2.327165 x 10^-24...
 
 くるみ「まいなす……にじゅうよんじょう？」%K%P
 Negative... twenty fourth power?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Diez a la... menos veinticuatro?
 
 いづみ「要するに、もっとわかりやすく言うと……」%K%P
 In short, if I were to put it in clearer terms...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para que se entienda mejor...
 
 いづみ「例えば、１億人の人間が、１日に１万回同じことをしたとしても……」%K%P
 For example, even if one hundred million people were to play this game ten thousand times in one day...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por ejemplo, aunque cien millones de personas jugaran a esto diez mil veces al día...
 
 いづみ「今みたいなことが起こるのは、１３億７千万年に、たった１度だけ……ということ」%K%P
 The odds of what happened just now occurring would be once in 1,370,000,000 years... That's what it means.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...lo que acaba de pasar solo ocurriría una vez cada 1,370 millones de años... Eso es lo que significa.
 
 くるみ「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 誠「……………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 いづみ「これでも……偶然だって言うの？」%K%P
 Even so... you call this a coincidence?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aun así... ¿lo llamas casualidad?
 
 何も、言い返すことはできなかった。%K%P
 I'm unable to give any sort of retort.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No puedo contestarle nada.
 
 オレが今、何をしたのか……？%K%P
 What did I do just now...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué fue lo que hice...?
 
 目の前にあらわれた現実が、何を意味するのか……？%K%P
 What does the reality that appeared before my eyes mean...?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué significa lo que acaba de pasar ante mis ojos...?
 
 頭が極度に混乱していて、オレにはまるで、わからなかった。%K%P
 Unable to process this, my brain falls into massive confusion.
 CN PLACEHOLDER
 RU PLACEHOLDER
+La cabeza no me da para tanto, y ya no entiendo nada.
 
 くるみ「う〜ん……」%K%P
 Hmm...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mm...
 
 くるみ「だけど、しょうがないじゃん？」%K%P
 Well, yeah, it is a coincidence.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pues sí, es una casualidad.
 
 いづみ「えっ？」%K%P
 What?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Qué?
 
 くるみ「そんなに深く考えること、ないと思うよ？　くるみは……」%K%P
 Kurumi doesn't think this is something you should be thinking so deeply about...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi no cree que haya que pensarlo tanto...
 
 くるみ「だって、実際に起こっちゃったものは、起こっちゃったんだから」%K%P
 Because what actually happened is what happened, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Porque lo que pasó, pasó, ¿no?
 
 くるみ「ただ、それだけのことだから」%K%P
 That's all that needs to be said.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No hay nada más que decir.
 
 いづみ「くるみ？　私の話、聞いてなかったの？」%K%P
 Kurumi? Weren't you just listening to what I said?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Oye, Kurumi, ¿no oíste lo que acabo de decir?
 
 くるみ「聞いてたよぉ。ちゃんと聞いてました」%K%P
 Yep, Kurumi heard the whole thing.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sí, Kurumi lo oyó todo.
 
 いづみ「だったらっ」%K%P
 Then-
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces―
 
 くるみ「でもさぁ？」%K%P
 But you know what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ¿sabes qué?
 
 くるみ「『１３億７千万年に、たった１度だけ』って……お姉ちゃん、そう言ったでしょ？」%K%P
 You said it yourself, didn't you? ... You said that it would happen once in every 1,370,000,000 years.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si lo dijiste tú misma... Que pasaría una vez cada 1,370 millones de años.
 
 くるみ「ってことはぁ、その『１度だけ』っていうのが、今だったのかもしれないじゃない！」%K%P
 Which means that just now might have been that ‘once’!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡Pues a lo mejor lo de ahora fue esa ‘una vez’!
 
 いづみ「違うのよ、そういうことじゃないのよ、くるみ……」%K%P
 You're wrong, that's not what I meant, Kurumi...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No, Kurumi, no lo decía en ese sentido...
 
 いづみ「あれはただ、わかりやすく説明しただけなの」%K%P
 That was merely a simplified explanation.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso era solo una forma sencilla de explicarlo.
 
 いづみ「さっきも言ったけど、実際の確率は、ほとんどゼロに近くてっ」%K%P
 I said it earlier too, but the actual probability is almost close to zero.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ya te lo dije, la probabilidad real es casi cero.
 
 くるみ「だけど、ゼロじゃないんだよねぇ？」%K%P
 But it's not zero, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero no es cero, ¿verdad?
 
 くるみ「ほとんどゼロに近くっても、ゼロではないんでしょ？」%K%P
 ‘Almost close to zero’ isn't actually zero, is it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Casi cero’ no es cero, ¿no?
 
 いづみ「それは確かに、そうだけど……」%K%P
 That's certainly true, but...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso es verdad, pero...
 
 くるみ「だとしたらぁ、今みたいなことが起こっても、オカシクはないんじゃないの？」%K%P
 If that's true, then even if something like what happened just now occurs, it wouldn't be strange.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, no tiene nada de raro que pase algo como lo de ahora.
 
 くるみ「ほんとにほんとに偶然に、たまたまこうなっちゃっただけでぇ……」%K%P
 It's just nothing but a really, really unexpected coincidence...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es más que una casualidad muy, muy inesperada...
 
 いづみ「…………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「ん？　……その顔。まだ納得できてないみたいだねぇ？」%K%P
 Huh? ... That face... It seems this still isn't reasonable enough for you.
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Eh? ...Esa cara... Parece que todavía no te convence.
 
 いづみ「当たり前よ……。常識的に考えれば、疑って当然だもの」%K%P
 Of course it's not... If you think about it sensibly, it's only natural to be doubtful.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Claro que no... Si lo piensas con lógica, lo natural es sospechar.
 
 くるみ「疑う？　疑うって、何を疑ってるの？」%K%P
 Doubtful? Doubtful about what?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Sospechar? ¿Sospechar qué?
 
 いづみ「そ、それは……」%K%P
 Th-That's...
 CN PLACEHOLDER
 RU PLACEHOLDER
+E-Eso...
 
 そう言ったきり、いづみさんは言葉を詰まらせた。%K%P
 When she says that, she cuts herself short.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san no termina la frase.
 
 落ち着きをなくした視線が、きょろきょろと宙をさまよう。%K%P
 Her eyes wander around restlessly.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Sus ojos van de un lado a otro, inquietos.
 
 くるみ「まっ、どうでもいいやぁ、そんなこと……」%K%P
 Well, this isn't really important...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Bueno, eso no importa mucho...
 
 くるみ「とにかくぅ〜、さっきも言ったけど、起こっちゃったものは起こっちゃったんだから、しょうがないんだってば！」%K%P
 Anyway, as Kurumi said earlier, what's already happened has happened, so it can't be helped!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Como dijo antes Kurumi, lo que ya pasó, pasó, ¡y no hay nada que hacer!
 
 いづみ「…………………………」%K%P
 ...
 CN PLACEHOLDER
 RU PLACEHOLDER
+........
 
 くるみ「それに、お姉ちゃんの言ってる『確率』って、ゲームをやる前の話でしょ？」%K%P
 Besides, the ‘probability’ you mentioned really only mattered before the game started.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Además, esa ‘probabilidad’ que dices solo importa antes de empezar el juego.
 
 いづみ「？」%K%P
 ?
 CN PLACEHOLDER
 RU PLACEHOLDER
+?
 
 くるみ「ゲームをやる前に『今みたいなことが起こる確率は？』って聞かれたら……」%K%P
 If you were to ask ‘What is the probability of something like what happened just now occurring?’ before the game started...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Si antes de empezar alguien preguntara: ‘¿Qué probabilidad hay de que pase algo así?’...
 
 くるみ「それはもちろん、２．３２…………えーっと、何だっけ？」%K%P
 Then obviously, the answer would be 2.32... um, what was it again?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...la respuesta sería, claro, 2.32... Eh, ¿cuánto era?
 
 いづみ「２．３２７１６５×１０のマイナス２４乗」%K%P
 2.327165 x 10^-24.
 CN PLACEHOLDER
 RU PLACEHOLDER
+2.327165 x 10^-24.
 
 くるみ「……っていう確率になるのかもしれないけどさぁ〜」%K%P
 ... So it might become that probability.
 CN PLACEHOLDER
 RU PLACEHOLDER
+...Pues esa sería la probabilidad.
 
 くるみ「でも、本当はそういうことじゃないじゃん」%K%P
 But it's actually not like that.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero ahora ya no es así.
 
 いづみ「えっ……？」%K%P
 Huh...?!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡¿Eh...?!
 
 くるみ「『現実に、今みたいなことが、起きた確率は？』ってことになるとぉ……」%K%P
 The question now is ‘What is the probability that what happened just now actually happened?’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ahora la pregunta es: ‘¿Qué probabilidad hay de que lo que acaba de pasar haya pasado de verdad?’.
 
 くるみ「１回やって、１回そうなったんだから……つまり『１００％起きました』っていうのが事実だよねぇ？」%K%P
 We did it once and that happened once as a result, so... that means it's a fact that ‘it happened 100％ of the time’, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Jugamos una vez y esa vez pasó, así que... es un hecho que ‘pasó el 100％ de las veces’, ¿no?
 
 いづみ「？？？」%K%P
 ???
 CN PLACEHOLDER
 RU PLACEHOLDER
+???
 
 くるみ「もぉ〜っ、わかんないかなぁ〜？」%K%P
 Geez〜, you don't get it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Ay〜, ¿no lo entiendes?
 
 くるみ「要するにぃ〜、くるみが言いたいのはぁ〜」%K%P
 In short, what Kurumi wants to say is...
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea, lo que Kurumi quiere decir es que...
 
 くるみ「『シュレディンガーの猫』の話と、おんなじことなんだよぉ！」%K%P
 This is the same thing as ‘Schrödinger's cat’!
 CN PLACEHOLDER
 RU PLACEHOLDER
+¡...esto es lo mismo que el ‘gato de Schrödinger’!
 
 シュレディンガーの……%T030猫？？？%K%P
 Schrödinger's... cat???
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿¿¿El gato... de Schrödinger???
 
 くるみ「くるみもあんまり、詳しくは知らないんだけど……」%K%P
 Kurumi isn't that well-informed about it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi no sabe mucho de eso...
 
 くるみ「ほらっ『カンタンアイランド』っていうマンガ、あるじゃない？」%K%P
 But it was in that manga, ‘Vain Island’.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero salía en un manga, ‘Isla Vana’.
 
 くるみ「あれでちょっと、読んだだけだから……」%K%P
 Kurumi just read a little of it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Kurumi leyó solo un poquito...
 
 カンタン……%T030アイランド？？？%K%P
 Vain... Island???
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿¿¿Isla... Vana???
 
 くるみ「でもお姉ちゃんなら、知ってるでしょ？」%K%P
 But of course, you know about it already, right, Onee-chan?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero tú sí lo conoces, claro, ¿verdad, Onee-chan?
 
 いづみ「それは……もちろん知ってるけど……」%K%P
 That's... of course I know it...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Eso... Claro que lo conozco...
 
 くるみ「あれって確かぁ……」%K%P
 It's something like...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Era algo así como...
 
 くるみ「『箱の中に入ってる猫は、そのフタを開けるまで、生きてるか死んでるかわからない』っていう話だったよねぇ？」%K%P
 ‘There's a cat put inside a box, and until the lid on that box is opened, it's unknown whether the cat is dead or alive.’
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Metieron un gato en una caja y, hasta que se abra la tapa, no se sabe si el gato está vivo o muerto.’
 
 いづみ「正確にはちょっと違うけど……まあ、簡単に言えば、そうなるかしら……」%K%P
 That's a little different from the whole thing, but... Well, that's how it is if you put it simply...
 CN PLACEHOLDER
 RU PLACEHOLDER
+No es exactamente así, pero... Bueno, en pocas palabras, sí...
 
 くるみ「ってことはぁ……そうだなぁ……」%K%P
 Which means... that's right...
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea... a ver...
 
 くるみ「例えば、箱の中の毒ガス発生装置の作動する確率が、仮に５０％だったとするとぉ……」%K%P
 For example, if we assume that the probability of a poison gas generator inside the box functioning is 50％...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Digamos que hay un 50％ de probabilidades de que se ponga en marcha el generador de gas venenoso de la caja...
 
 くるみ「フタを開けてみる前のニャンコは、５０％は死んでるっぽいニャンコで、５０％は生きてるっぽいニャンコ、ってことになるじゃない？」%K%P
 Then before you open the lid, there's a 50％ chance that the kitty in the box is dead, and a 50％ chance that the kitty in the box is alive.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, antes de abrir la tapa, el gatito tiene un 50％ de probabilidades de estar muerto y un 50％ de estar vivo.
 
 くるみ「だけどぉ、実際フタを開けてみたら、そこにいるのは確実に、１００％死んでるニャンコか、１００％生きてるニャンコで……」%K%P
 But when you open up the lid, it's certain that inside is either a 100％ alive kitty, or a 100％ dead kitty...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Pero, cuando abres la tapa, lo que hay dentro es un gatito 100％ vivo o un gatito 100％ muerto...
 
 くるみ「絶対に、そのどっちかのニャンコしかあり得ないんだよぉ」%K%P
 It's absolutely impossible for the kitty to be in the other state.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No puede ser otra cosa, eso es imposible.
 
 くるみ「言いかえるとぉ、フタを開ける前から、そのニャンコは、１００％生きてたか、０％生きてたか、必ずそのどっちかになるわけでぇ……」%K%P
 In other words, from the time before the lid is opened, you can definitely say that the chance that the kitty is alive is either 100％ or 0％...
 CN PLACEHOLDER
 RU PLACEHOLDER
+O sea que, si lo miras desde el momento en que se abre la tapa, la probabilidad de que el gatito esté vivo es del 100％ o del 0％...
 
 くるみ「じゃあ、５０％っていうのは何だったのかって言うとぉ……つまりそれは『予測』の値だったってことになるよねぇ？」%K%P
 Well then, if you are to explain what the 50％ means... It was the value of the ‘prediction’, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Entonces, ¿qué era ese 50％ de antes? Pues una ‘predicción’, ¿no?
 
 くるみ「だからね？　くるみは思うんだけど……」%K%P
 So what Kurumi thinks is...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Y lo que Kurumi piensa es...
 
 くるみ「『予測』と『現実』っていうのは、ほんとは一緒にして考えちゃイケナイものなんじゃないのかなぁ？」%K%P
 Isn't it true that one shouldn't actually consider ‘prediction’ and ‘reality’ in the same way?
 CN PLACEHOLDER
 RU PLACEHOLDER
+...que no hay que mezclar la ‘predicción’ con la ‘realidad’, ¿no?
 
 くるみ「確率って結局は、何かが起こる前の話でしょ？」%K%P
 In the end, probability is something that only applies before something happens, right?
 CN PLACEHOLDER
 RU PLACEHOLDER
+La probabilidad solo sirve antes de que pasen las cosas, ¿no?
 
 くるみ「起こった後には、ひとつの『現実』が残るだけでしょ？」%K%P
 After it's happened, all that remains is one ‘reality’, correct?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Una vez que pasan, lo único que queda es una sola ‘realidad’, ¿no?
 
 くるみ「たとえその確率が、どんなにどんなにちっちゃくっても……」%K%P
 Even if that probability is really, really low...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Aunque la probabilidad fuera muy, muy bajita...
 
 くるみ「『フタを開けたら、ニャンコは生きてました』」%K%P
 ‘When the lid was opened, the kitty was alive.’
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Cuando abrieron la tapa, el gatito estaba vivo.’
 
 くるみ「『ゲームをやったら、お兄ちゃんはすべてのカードを当てることができました』」%K%P
 ‘When we played the game, Onii-chan was able to get all of the cards right.’
 CN PLACEHOLDER
 RU PLACEHOLDER
+‘Cuando jugamos, Onii-chan acertó todas las cartas.’
 
 くるみ「それだけが、現実でしょ？」%K%P
 That's the only reality, isn't it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Esa es la única realidad, ¿no?
 
 くるみ「う〜ん……うまく言えないけど……要するに、そういうこと！」%K%P
 Hmm... Kurumi couldn't put that into good words... but in short, it's like that!
 CN PLACEHOLDER
 RU PLACEHOLDER
+Mmm... Kurumi no sabe explicarlo bien... ¡pero, en resumen, es eso!
 
 くるみ「なんだけどぉ……わかった？」%K%P
 Do you get it?
 CN PLACEHOLDER
 RU PLACEHOLDER
+¿Entiendes?
 
 いづみさんは、くるみの問いかけに答えようともせず、じっと何かを考え込んでいた。%K%P
 Izumi-san doesn't answer Kurumi's question, and seems to be thinking about something.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Izumi-san no contesta. Parece que está pensando en algo.
 
 オレは、何かを考えることさえもできなかった。%K%P
 I can't even guess what it could be.
 CN PLACEHOLDER
 RU PLACEHOLDER
+No tengo ni idea de en qué.
 
 くるみの話……その正確な意味が、オレにはよくわからない。%K%P
 What Kurumi just said... To be honest, I don't really get it.
 CN PLACEHOLDER
 RU PLACEHOLDER
+Lo que acaba de decir Kurumi... La verdad, no lo entendí muy bien.
 
 そもそも『シュレディンガーの猫』って、いったい何なんだろう？%K%P
 In the first place, just what the hell is “Schrödinger's cat”?
 CN PLACEHOLDER
 RU PLACEHOLDER
+Para empezar, ¿qué diablos es eso del “gato de Schrödinger”?
 
 考えるキッカケさえつかめないまま、時はゆっくりと、ゆっくりと、過ぎ去っていった……。%K%P
 Thinking about it does me no good, and so time slowly, slowly passes by...
 CN PLACEHOLDER
 RU PLACEHOLDER
+Por más que pienso, no llego a nada, y el tiempo pasa despacio, muy despacio...
 
 ………………。%N…………。%N……。%K%P
 ...%N...%N...
 CN PLACEHOLDER
 RU PLACEHOLDER
+...%N...%N...
 
